@@ -211,6 +211,7 @@ function header(base, active = '') {
     </nav>
     <div class="header-actions">
       <a class="search-link" href="${base}search.html">${icon('search')}<span>ابحث عن مادة</span></a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
       <button class="nav-toggle" id="navToggle" aria-label="القائمة">${icon('menu')}</button>
     </div>
   </div>
@@ -304,8 +305,9 @@ const bgStyle = (key) => {
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${T}' height='${T}' viewBox='0 0 ${T} ${T}'>${g}${one(T * 0.12, T * 0.12, -8)}${one(T * 0.62, T * 0.62, 10)}</g></svg>`;
   const HO = process.env.HERO_OP || '.40';
   const hsvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 68 68'><g fill='none' stroke='#fff' stroke-opacity='${HO}' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'>${m}</g></svg>`;
+  const dsvg = svg.replace("stroke='#0B3C4D' stroke-opacity='${BG_OP}'", "stroke='#8CC9DB' stroke-opacity='.20'");
   const enc = (x) => encodeURIComponent(x).replace(/'/g, '%27');
-  return `<style>body{background-image:url("data:image/svg+xml,${enc(svg)}");background-size:${T}px ${T}px}.page-hero::before{content:"";position:absolute;inset-inline-end:-40px;inset-block-start:-30px;width:min(300px,72vw);aspect-ratio:1;background:url("data:image/svg+xml,${enc(hsvg)}") center/contain no-repeat;pointer-events:none}</style>`;
+  return `<style>body{background-image:url("data:image/svg+xml,${enc(svg)}");background-size:${T}px ${T}px}:root[data-theme="dark"] body{background-image:url("data:image/svg+xml,${enc(dsvg)}")}.page-hero::before{content:"";position:absolute;inset-inline-end:-40px;inset-block-start:-30px;width:min(300px,72vw);aspect-ratio:1;background:url("data:image/svg+xml,${enc(hsvg)}") center/contain no-repeat;pointer-events:none}</style>`;
 };
 
 function layout({ base = '', title, desc, active, body, bg = '' }) {
@@ -319,6 +321,8 @@ function layout({ base = '', title, desc, active, body, bg = '' }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc || site.description)}">
 <meta property="og:type" content="website">
+<script>(function(){try{var t=localStorage.getItem('zmp:theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.backgroundColor=t==='dark'?'#0C161C':'#F5F7F9'}catch(e){}})()</script>
+<meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
 ${bg}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">

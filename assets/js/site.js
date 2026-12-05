@@ -1,6 +1,28 @@
 /* تفاعلات بسيطة: القائمة، التنقل بين الأقسام، نسخ اللينك، والبحث */
 
 (function () {
+  /* --- الوضع الليلي --- */
+  var tbtn = document.getElementById('themeToggle');
+  var root = document.documentElement;
+  var setTheme = function (t, save) {
+    root.setAttribute('data-theme', t);
+    root.style.backgroundColor = t === 'dark' ? '#0C161C' : '#F5F7F9';
+    if (save) { try { localStorage.setItem('zmp:theme', t); } catch (e) {} }
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#0C161C' : '#0B3C4D');
+    if (tbtn) tbtn.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+  };
+  if (tbtn) {
+    setTheme(root.getAttribute('data-theme') || 'light', false);
+    tbtn.addEventListener('click', function () { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true); });
+  }
+  try {
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+      var saved = null; try { saved = localStorage.getItem('zmp:theme'); } catch (x) {}
+      if (!saved) setTheme(e.matches ? 'dark' : 'light', false);
+    });
+  } catch (e) {}
+
   'use strict';
 
   /* --- قائمة الموبايل --- */
