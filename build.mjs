@@ -508,7 +508,7 @@ function buildHome() {
 
   const features = [
     ['video', 'محاضرات بالفيديو', 'محاضرات الدكاترة مرتبة بالترم، مضمّنة من يوتيوب ومش مرفوعة على الموقع.'],
-    ['board', 'سكاشن وم. معاونة', 'شرح السكاشن والمسائل من هيئة المعاونة، جنب محاضرة كل أسبوع.'],
+    ['board', 'سكاشن', 'شرح السكاشن والمسائل من هيئة المعاونة، جنب محاضرة كل أسبوع.'],
     ['cloud', 'لينكات درايف', 'فولدر لكل مادة فيه السلايدات والشيتات، لينك واحد بدل ما تدور في جروبات.'],
     ['file', 'امتحانات سابقة', 'امتحانات السنين اللي فاتت في مكان واحد، مع الحلول لو موجودة.'],
   ]
@@ -521,6 +521,15 @@ function buildHome() {
       </div>`
     )
     .join('\n');
+
+  // كارت آخر واحد: بلاغ عن حاجة ناقصة — واتساب مباشرة، والرقم مش مكتوب على الصفحة
+  const reportCard = `
+      <div class="feature">
+        <span class="ic">${icon('info')}</span>
+        <h3>حاجة ناقصة؟</h3>
+        <p>لو لقيت مادة ناقصة أو ملف مش بيفتح، ابعت لنا وهنضيفها.</p>
+        <a class="btn btn-primary feature-btn" href="${esc(waLink('السلام عليكم، فيه حاجة ناقصة على الموقع: '))}" target="_blank" rel="noopener">ابعت لنا</a>
+      </div>`;
 
   const body = `
 <div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span></div></div>
@@ -576,7 +585,7 @@ ${newStrip(base)}
         <p>كل صفحة مادة فيها أربع حاجات أساسية، وبتتحدث أول بأول.</p>
       </div>
     </div>
-    <div class="features">${features}</div>
+    <div class="features">${features}${reportCard}</div>
   </div>
 </section>
 

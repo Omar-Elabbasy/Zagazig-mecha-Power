@@ -333,11 +333,14 @@ button { font-family: inherit; }
 .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(226px, 1fr)); gap: 15px; }
 
 .feature {
+  display: flex;
+  flex-direction: column;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 20px;
 }
+.feature .feature-btn { margin-top: 14px; align-self: flex-start; }
 .feature .ic {
   width: 40px; height: 40px;
   border-radius: 12px;
