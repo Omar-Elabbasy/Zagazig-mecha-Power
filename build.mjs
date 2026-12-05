@@ -55,6 +55,8 @@ const playlistsFor = (yearId, courseName) => {
 };
 // لينكات فاضية أو بايظة بتتشال من الصفحات — عشان مفيش طالب يدوس على فولدر فاضي
 const HIDDEN = new Set([...(linkReport.empty || []), ...((linkReport.failed || []).map((f) => f.url))]);
+// جداول المحاضرات والامتحانات القديمة اتشالت من الموقع (قسم الجداول اتشال)، والملفات نفسها لسه على درايف
+const isTimetable = (n) => /جدول/.test(String(n || ''));
 const hiddenCount = { n: 0 };
 const isHidden = (url) => {
   const hide = HIDDEN.has(url);
@@ -607,7 +609,7 @@ ${newStrip(base)}
 function sharedBlock(y, t, base) {
   if (!SHOW_SHARED) return '';
   const td = termDrive(y, t);
-  const shared = ((td && td.shared) || []).filter((s) => !HIDDEN.has(s.url));
+  const shared = ((td && td.shared) || []).filter((s) => !HIDDEN.has(s.url) && !(s.kind === 'file' && isTimetable(s.name)));
   if (!shared.length) return '';
   return `
       <div class="block-head" style="margin:36px 0 14px">
@@ -653,7 +655,7 @@ function buildYear(y) {
   const prev = years[idx - 1];
   const next = years[idx + 1];
   const yd = yearDrive(y);
-  const yearFiles = ((yd && yd.shared) || []).filter((f) => !HIDDEN.has(f.url));
+  const yearFiles = ((yd && yd.shared) || []).filter((f) => !HIDDEN.has(f.url) && !(f.kind === 'file' && isTimetable(f.name)));
 
   const body = `
 <section class="page-hero">
