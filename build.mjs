@@ -534,6 +534,7 @@ function buildHome() {
   </div>
 </section>
 
+${newStrip(base)}
 <section class="section" id="years">
   <div class="wrap">
     <div class="section-head">
@@ -955,6 +956,7 @@ function buildCoursePage(c, o) {
         <span class="chip">${esc(y.name)} — ${esc(t.name)}</span>
         ${option ? electiveTag(c, entry) : electiveTag(c, entry)}
         ${entry ? `<span class="chip">${icon('cloud')}محتوى على درايف</span>` : ''}
+        ${NEW_BY_COURSE[courseSlug(c)] ? `<span class="chip new-chip">جديد · ${NEW_BY_COURSE[courseSlug(c)]} ملف</span>` : ''}
         ${option ? '' : `<span class="chip views-chip" id="viewsChip" data-views="c-${esc(courseSlug(c))}" hidden>${icon('eye')}<span id="viewsNum"></span></span>`}
       </div>
       <h1>${esc(pageName)}</h1>
@@ -1170,6 +1172,7 @@ function buildSearchIndex() {
     playlistsFor(c.year.id, name).forEach((p) => rows.push([3, p.title, `${p.channel || ''} · ${name}`, `courses/${c.slug}.html#yt`]));
   });
   years.forEach((y) => rows.push([2, y.name, '', `years/${y.id}.html`]));
+  DOCTORS.forEach((d) => rows.push([6, 'د. ' + d.key, `${new Set(d.items.map((i) => i.owner.slug)).size} مادة · ${d.items.length} فولدر`, `doctors/${docSlug(d.key)}.html`]));
   // الفولدرات والملفات اللي ليها صفحات جوه الموقع (أسماء الدكاترة والفولدرات والملفات)
   Object.entries(TF)
     .filter(([id, f]) => !f.error && folderHasContent(id))
@@ -1357,6 +1360,122 @@ if (problems.length) {
   console.error('مشاكل في data/curriculum.json:\n- ' + problems.join('\n- '));
   process.exit(1);
 }
+
+
+// ===== جديد: أول مرة الملف ظهر في الشجرة (بيتحدّث وقت البناء بس) =====
+const NEW_DAYS = 14;
+const FS_PATH = path.join(ROOT, 'data', 'first-seen.json');
+const todayCairo = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+const firstSeen = (() => { try { return JSON.parse(fs.readFileSync(FS_PATH, 'utf8')); } catch { return null; } })();
+const NEWITEMS = [];
+(function trackNew() {
+  const baseline = firstSeen === null; // أول تشغيل: كل اللي موجود دلوقتي يعتبر قديم
+  const seen = firstSeen || {};
+  Object.entries(TF).forEach(([id, f]) => {
+    if (f.error || !folderHasContent(id)) return;
+    (f.files || []).forEach((x) => {
+      const fid = driveFileId(x.url);
+      if (!fid) return;
+      if (!(fid in seen)) seen[fid] = baseline ? '0' : todayCairo;
+    });
+  });
+  if (!process.env.NO_WRITE_SEEN) fs.writeFileSync(FS_PATH, JSON.stringify(seen));
+  const cutoff = new Date(todayCairo + 'T00:00:00Z').getTime() - NEW_DAYS * 86400000;
+  Object.entries(TF).forEach(([id, f]) => {
+    if (f.error || !folderHasContent(id)) return;
+    const chain = folderChain(id);
+    const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
+    if (oi < 0) return;
+    const owner = COURSE_BY_FOLDER[chain[oi].id];
+    (f.files || []).forEach((x) => {
+      const fid = driveFileId(x.url);
+      const d = fid && seen[fid];
+      if (!d || d === '0') return;
+      if (new Date(d + 'T00:00:00Z').getTime() < cutoff) return;
+      NEWITEMS.push({ fid, name: x.name, folder: id, owner, date: d });
+    });
+  });
+  NEWITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
+})();
+const NEW_BY_COURSE = NEWITEMS.reduce((m, i) => ((m[i.owner.slug] = (m[i.owner.slug] || 0) + 1), m), {});
+const newStrip = (base) => {
+  if (!NEWITEMS.length) return '';
+  const shown = NEWITEMS.slice(0, 8);
+  return `<section class="section new-strip" id="new"><div class="wrap">
+  <div class="block-head"><h2><span class="ic">${icon('file')}</span>جديد على الموقع</h2><span class="hint">آخر ${NEW_DAYS} يوم · ${NEWITEMS.length} ملف</span></div>
+  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name)}</b><span>${esc(i.owner.name)} · ${esc(i.date)}</span></span><span class="go"><em class="new-pill">جديد</em></span></a>`).join('')}</div>
+</div></section>`;
+};
+
+// ===== صفحات الدكاترة (تجريبي: دكتور واحد بس لحد ما نراجع التجميع) =====
+const DOCTOR_PILOT = process.env.DOCS === '1' ? ['محمد عادل'] : []; // مش بيتنشر غير بموافقة
+const DOC_HOLD_YEARS = new Set(['fourth']); // الفرقة الرابعة مستنية توجيهات صاحب الموقع
+const nzAr = (s) => String(s).replace(/[\u064B-\u065F\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+const DOC_GEN = new Set('مذكرات مذكره ملخص ملخصات ورق مراجعه مراجعات منهج كامل شيتات شيت اسئله امتحانات امتحان ميد فاينل محاضرات محاضره الاسبوع حل اهم مسائل تجميعات للمنهج سكاشن سكشن pdf pdfs ملف ملفات'.split(' '));
+const DOC_RE = /(?:^|[\s\-_(])(?:ا\.?\s*د\.?|دكتور|الدكتور|دكتوره|د)(?:\s*[./\\\-]+\s*|\s+)([^\d()\[\]/\\.\-_,]+(?:\s+[^\d()\[\]/\\.\-_,]+){0,2})/i;
+function doctorOf(name) {
+  const m = DOC_RE.exec(nzAr(name || '').trim());
+  if (!m) return null;
+  const out = [];
+  for (const w of m[1].trim().split(/\s+/)) { if (DOC_GEN.has(w) || w.toLowerCase() === 'pdf') break; out.push(w); }
+  return out.length ? out.slice(0, 3).join(' ') : null;
+}
+const folderFileCount = (id, g = 0) => {
+  const f = TF[id];
+  if (!f || f.error || g > 12) return 0;
+  return (f.files || []).length + (f.folders || []).reduce((n, s) => n + folderFileCount(s.id, g + 1), 0);
+};
+function collectDoctors() {
+  const map = new Map();
+  Object.entries(TF).forEach(([id, f]) => {
+    if (f.error || !folderHasContent(id)) return;
+    const key = doctorOf(f.name);
+    if (!key) return;
+    const chain = folderChain(id);
+    const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
+    if (oi < 0) return;
+    const owner = COURSE_BY_FOLDER[chain[oi].id];
+    if (DOC_HOLD_YEARS.has(owner.yearId)) return;
+    const trail = chain.slice(oi + 1, -1).map((x) => x.name).filter(Boolean).join(' › ');
+    const e = map.get(key) || { key, names: new Map(), items: [] };
+    e.names.set(f.name, (e.names.get(f.name) || 0) + 1);
+    e.items.push({ id, name: f.name, owner, trail, n: folderFileCount(id) });
+    map.set(key, e);
+  });
+  return [...map.values()];
+}
+const docSlug = (key) => 'd-' + createHash('md5').update(key).digest('hex').slice(0, 6);
+const DOCTORS = collectDoctors().filter((d) => DOCTOR_PILOT.includes(d.key));
+function buildDoctorPage(d) {
+  const base = '../';
+  CUR_BASE = base;
+  const byCourse = new Map();
+  d.items.forEach((it) => { const k = it.owner.slug; if (!byCourse.has(k)) byCourse.set(k, { owner: it.owner, items: [] }); byCourse.get(k).items.push(it); });
+  const groups = [...byCourse.values()].sort((a, b) => years.findIndex((y) => y.id === a.owner.yearId) - years.findIndex((y) => y.id === b.owner.yearId));
+  const totalFiles = d.items.reduce((n, it) => n + it.n, 0);
+  const display = 'د. ' + d.key;
+  const body = `
+<section class="page-hero" style="padding-bottom:56px"><div class="wrap"><nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">${esc(display)}</span></nav></div></section>
+<div class="wrap">
+  <div class="course-head"><div class="main">
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="chip">${icon('folder')}${groups.length} مادة · ${d.items.length} فولدر</span></div>
+    <h1>${esc(display)}</h1>
+    <p class="sub">كل الفولدرات اللي اسم الدكتور مكتوب عليها في الدرايف، متجمعة حسب المادة. التجميع بالاسم المكتوب على الفولدر، فممكن يكون ناقص.</p>
+  </div></div>
+</div>
+<div class="wrap">
+  ${groups.map((g) => `<section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('folder')}</span>${esc(g.owner.name)}</h2><span class="hint">${esc(g.owner.yearName)}</span></div>
+    <div class="links">${g.items.map((it) => `<a class="link-row" href="${base}folders/${it.id}.html">
+      <span class="ic">${icon('folder')}</span>
+      <span class="txt"><b>${esc(it.name)}</b><span>${esc([it.trail, it.n + ' ملف'].filter(Boolean).join(' · '))}</span></span>
+      <span class="go">افتح${icon('arrowLeft')}</span></a>`).join('')}</div>
+    <p class="hint" style="margin:8px 4px 0"><a href="${base}courses/${g.owner.slug}.html">صفحة المادة</a></p>
+  </section>`).join('')}
+</div>`;
+  return layout({ base, title: `${display} — ${site.title}`, active: '', body });
+}
+DOCTORS.forEach((d) => write(`doctors/${docSlug(d.key)}.html`, buildDoctorPage(d)));
 
 write('index.html', buildHome());
 write('search.html', buildSearch());
