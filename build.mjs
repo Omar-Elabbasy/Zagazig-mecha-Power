@@ -248,7 +248,61 @@ function footer(base) {
 </footer>`;
 }
 
-function layout({ base = '', title, desc, active, body }) {
+
+// خلفيات خفيفة لكل مادة: رسمة خطية واحدة بتتكرر بشفافية عالية (SVG جوه الصفحة نفسها، من غير ملفات صور)
+const MOTIFS = {
+  turbine: '<circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="5"/>' + [0, 60, 120, 180, 240, 300].map((a) => `<ellipse cx="32" cy="17" rx="5" ry="11" transform="rotate(${a} 32 32)"/>`).join(''),
+  plant: '<path d="M4 58 C12 44 14 32 12 20 L12 14 H30 L30 20 C28 32 30 44 38 58 Z"/><rect x="44" y="12" width="7" height="46"/><path d="M14 8 q4 -6 9 -2 q5 -5 8 1"/><path d="M42 8 q3 -5 6 -2 q3 -3 6 1"/>',
+  thermo: '<path d="M8 56 V6 M8 56 H60"/><path d="M20 42 L20 22 Q38 12 50 24 L50 42 Q36 48 20 42 Z"/>',
+  fluid: '<path d="M2 18 q8 -9 15 0 t15 0 t15 0 t15 0"/><path d="M2 32 q8 -9 15 0 t15 0 t15 0 t15 0"/><path d="M2 46 q8 -9 15 0 t15 0 t15 0 t15 0"/>',
+  heat: '<path d="M6 54 H58 M6 46 H58 V54 H6 Z"/>' + [12, 22, 32, 42, 52].map((x) => `<path d="M${x} 46 V26"/>`).join('') + '<path d="M18 20 q-4 -5 0 -10 M32 20 q-4 -5 0 -10 M46 20 q-4 -5 0 -10"/>',
+  snow: [0, 60, 120].map((a) => `<path d="M32 4 V60 M25 11 L32 18 L39 11 M25 53 L32 46 L39 53" transform="rotate(${a} 32 32)"/>`).join(''),
+  piston: '<rect x="20" y="4" width="24" height="30" rx="2"/><rect x="22" y="16" width="20" height="9"/><path d="M32 25 L32 46"/><circle cx="32" cy="52" r="8"/><circle cx="32" cy="52" r="1.5"/>',
+  flame: '<path d="M32 4 C40 18 50 26 46 42 C44 52 38 58 32 58 C26 58 18 52 18 42 C18 33 24 29 26 21 C29 25 30 14 32 4 Z"/><path d="M32 34 C36 40 38 44 36 49 C35 52 33 53 32 53 C30 53 28 52 28 49 C28 44 30 42 32 34 Z"/>',
+  sun: '<circle cx="32" cy="32" r="10"/>' + [0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<path d="M32 8 V16" transform="rotate(${a} 32 32)"/>`).join(''),
+  battery: '<rect x="8" y="18" width="42" height="28" rx="4"/><path d="M50 27 H56 V37 H50"/><path d="M30 24 L22 33 H30 L24 41"/>',
+  bolt: '<path d="M36 4 L14 36 H29 L26 60 L50 26 H34 Z"/>',
+  hydraulic: '<rect x="6" y="24" width="36" height="16" rx="2"/><path d="M24 24 V40 M42 32 H60 M14 24 V12 H4 M34 40 V54 H46"/>',
+  control: '<circle cx="10" cy="26" r="4"/><rect x="22" y="16" width="20" height="20"/><path d="M14 26 H22 M42 26 H58 M50 26 V50 H10 V30"/><path d="M16 23 L19 26 L16 29"/>',
+  wave: '<path d="M2 32 C6 6 12 6 16 32 S26 58 30 32 S38 18 42 32 S48 38 52 32 S58 31 62 32"/>',
+  mesh: '<path d="M4 14 H60 M4 26 H60 M4 38 H60 M4 50 H60 M14 4 V60 M26 4 V60 M38 4 V60 M50 4 V60"/><ellipse cx="32" cy="32" rx="14" ry="8"/>',
+  airfoil: '<path d="M16 34 C24 22 44 24 52 34 C44 38 26 40 16 34 Z"/><path d="M2 20 C20 12 40 12 62 22 M2 48 C20 56 40 56 62 46 M2 34 H12"/>',
+  nozzle: '<path d="M4 14 C20 14 24 26 32 26 C40 26 44 14 60 14 M4 50 C20 50 24 38 32 38 C40 38 44 50 60 50"/><path d="M8 32 H56"/><path d="M50 28 L56 32 L50 36"/>',
+  exchanger: '<rect x="8" y="16" width="48" height="32" rx="6"/><path d="M8 26 H56 M8 32 H56 M8 38 H56"/><path d="M2 22 H8 M56 42 H62"/>',
+  pipe: '<path d="M2 24 H20 M44 24 H62 M2 40 H20 M44 40 H62"/><circle cx="32" cy="32" r="14"/><path d="M26 38 V26 L40 32 Z"/>',
+  drop: '<path d="M22 6 C30 18 36 24 36 32 C36 39 30 44 22 44 C14 44 8 39 8 32 C8 24 14 18 22 6 Z"/><path d="M48 24 C53 31 56 35 56 40 C56 45 52 48 48 48 C44 48 40 45 40 40 C40 35 43 31 48 24 Z"/><path d="M4 56 q7 -6 14 0 t14 0 t14 0"/>',
+  square: '<path d="M8 56 V8 L56 56 Z"/><path d="M18 56 V38 L36 56"/>',
+  code: '<path d="M22 16 L6 32 L22 48 M42 16 L58 32 L42 48 M36 10 L28 54"/>',
+  crystal: '<path d="M32 6 L56 18 V44 L32 58 L8 44 V18 Z M8 18 L32 30 L56 18 M32 30 V58"/>',
+  beam: '<rect x="6" y="26" width="52" height="8"/><path d="M14 8 V24 M26 8 V24 M38 8 V24 M50 8 V24 M11 20 L14 24 L17 20 M23 20 L26 24 L29 20 M35 20 L38 24 L41 20 M47 20 L50 24 L53 20"/><path d="M10 34 L4 46 H16 Z M54 34 L48 46 H60 Z"/>',
+  truss: '<path d="M4 44 H60 L46 20 H18 Z M18 20 L32 44 L46 20 M4 44 L18 20"/>',
+  gear: '<circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="6"/>' + [0, 45, 90, 135].map((a) => `<rect x="28" y="4" width="8" height="10" transform="rotate(${a} 32 32)"/><rect x="28" y="50" width="8" height="10" transform="rotate(${a} 32 32)"/>`).join(''),
+  gauge: '<circle cx="32" cy="34" r="24"/><path d="M32 34 L44 20"/><path d="M12 34 H16 M48 34 H52 M32 14 V18 M18 20 L21 23 M46 20 L43 23"/>',
+  leaf: '<path d="M10 54 C8 28 24 10 54 8 C56 38 40 54 10 54 Z"/><path d="M10 54 C22 40 34 28 46 18"/>',
+};
+// اسم المادة → رسمة. المواد اللي ملهاش رسمة صادقة بتفضل من غير خلفية.
+const MOTIF_RULES = [
+  [/آلات الموائع/, 'turbine'], [/محطات الطاقة/, 'plant'], [/ديناميكا حرارية|الديناميكا الحرارية/, 'thermo'],
+  [/ديناميكا الموائع الحسابية/, 'mesh'], [/ميكانيكا موائع|ميكانيكا الموائع/, 'fluid'], [/انتقال/, 'heat'],
+  [/التبريد وتكييف/, 'snow'], [/محركات الاحتراق/, 'piston'], [/الوقود والاحتراق/, 'flame'],
+  [/الطاقة المتجددة|منظومات الطاقة الهجينة/, 'sun'], [/تخزين الطاقة/, 'battery'], [/ترشيد الطاقة|مصادر الطاقة|الكهربية/, 'bolt'],
+  [/الهيدروليكية/, 'hydraulic'], [/التحكم في منظومات/, 'control'], [/الاهتزازات/, 'wave'],
+  [/الديناميكا الهوائية/, 'airfoil'], [/ديناميكا الغازات/, 'nozzle'], [/المبادلات الحرارية/, 'exchanger'],
+  [/خطوط الأنابيب/, 'pipe'], [/تحلية المياه/, 'drop'], [/الرسم الهندسي/, 'square'], [/برمجة/, 'code'],
+  [/علوم المواد|علم الفلزات/, 'crystal'], [/تحليل الاجهادات/, 'beam'], [/نظرية الانشاءات/, 'truss'],
+  [/أسس التصميم|ميكانيكا الآلات/, 'gear'], [/القياس والمعايرة/, 'gauge'], [/البيئة|البيئي/, 'leaf'],
+];
+const motifFor = (name) => { const hit = MOTIF_RULES.find(([re]) => re.test(name)); return hit ? hit[1] : ''; };
+const bgStyle = (key) => {
+  const m = MOTIFS[key];
+  if (!m) return '';
+  const g = `<g fill='none' stroke='#0B3C4D' stroke-opacity='.08' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'>`;
+  const one = (x, y, r) => `<g transform='translate(${x} ${y}) rotate(${r}) scale(1.25)'>${m}</g>`;
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'>${g}${one(30, 30, -8)}${one(160, 160, 10)}</g></svg>`;
+  return `<style>body{background-image:url("data:image/svg+xml,${encodeURIComponent(svg).replace(/'/g, '%27')}");background-size:260px 260px}</style>`;
+};
+
+function layout({ base = '', title, desc, active, body, bg = '' }) {
   return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -260,6 +314,7 @@ function layout({ base = '', title, desc, active, body }) {
 <meta property="og:description" content="${esc(desc || site.description)}">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
+${bg}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
 </head>
 <body>
@@ -434,6 +489,7 @@ function buildHome() {
     .join('\n');
 
   const body = `
+<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span></div></div>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
@@ -919,6 +975,7 @@ ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div>
     title: `${pageName} — ${y.name} — ${site.title}`,
     desc: c.summary || `${pageName} — ${y.name} ${t.name} — محاضرات وسكاشن وامتحانات.`,
     active: 'courses',
+    bg: bgStyle(motifFor(pageName)),
     body,
   });
 }
