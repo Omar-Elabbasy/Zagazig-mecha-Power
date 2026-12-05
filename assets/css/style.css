@@ -958,3 +958,19 @@ body > .site-footer { margin-top: auto; }
   font-size: 11.5px; color: var(--muted); opacity: .9;
 }
 .home-views .views-chip svg { width: 12px; height: 12px; }
+
+/* قائمة فيديوهات قائمة التشغيل جوه الكارت */
+.video-grid { align-items: start; }
+.pl-toggle { display: flex; align-items: center; gap: 8px; width: 100%; margin-top: 10px; padding: 10px 12px; font: inherit; font-size: 13px; font-weight: 700; line-height: 1.5; text-align: start; color: var(--accent-ink); background: #FBF6EA; border: 1px solid #E7D3AE; border-radius: 10px; cursor: pointer; }
+.pl-toggle-t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.pl-toggle-n { flex: none; font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.pl-toggle-i { flex: none; transition: transform .2s; }
+.pl-toggle[aria-expanded="true"] .pl-toggle-i { transform: rotate(180deg); }
+.pl-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 320px; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; border: 1px solid var(--line, #E5E7EB); border-radius: 10px; }
+.pl-list[hidden] { display: none; }
+.pl-list li + li { border-top: 1px solid var(--line, #E5E7EB); }
+.pl-item { display: flex; gap: 10px; align-items: flex-start; width: 100%; padding: 10px 12px; font: inherit; font-size: 13px; line-height: 1.6; text-align: start; color: inherit; background: none; border: 0; cursor: pointer; }
+.pl-item:hover, .pl-item.on { background: #FBF6EA; }
+.pl-item.on { font-weight: 700; }
+.pl-n { flex: none; min-width: 22px; color: var(--muted); font-size: 12px; }
+.pl-t { flex: 1; min-width: 0; overflow-wrap: anywhere; }

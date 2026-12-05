@@ -66,19 +66,47 @@
     });
   });
 
-  /* --- تشغيل قائمة تشغيل يوتيوب عند الضغط على الكارت --- */
-  document.querySelectorAll('.poster[data-ytlist]').forEach(function (poster) {
-    poster.style.cursor = 'pointer';
-    poster.addEventListener('click', function () {
-      var list = poster.getAttribute('data-ytlist');
-      if (!list) return;
-      var frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0';
+  /* --- تشغيل قائمة تشغيل يوتيوب: الكارت يشغل من الأول، وزرار العنوان يفتح كل الفيديوهات --- */
+  function ytPlay(poster, vid) {
+    var list = poster.getAttribute('data-ytlist');
+    if (!list) return;
+    var src = vid
+      ? 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0&playsinline=1'
+      : 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0&playsinline=1';
+    var frame = poster.querySelector('iframe');
+    if (!frame) {
+      frame = document.createElement('iframe');
       frame.title = poster.getAttribute('data-title') || 'قائمة تشغيل';
       frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
       frame.setAttribute('allowfullscreen', '');
       frame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2';
       poster.appendChild(frame);
+    }
+    frame.src = src;
+  }
+  document.querySelectorAll('.poster[data-ytlist]').forEach(function (poster) {
+    poster.style.cursor = 'pointer';
+    poster.addEventListener('click', function () {
+      if (!poster.querySelector('iframe')) ytPlay(poster, null);
+    });
+  });
+  document.querySelectorAll('.pl-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if (panel) panel.hidden = open;
+    });
+  });
+  document.querySelectorAll('.pl-item').forEach(function (item) {
+    item.addEventListener('click', function () {
+      var card = item.closest('.video-card');
+      var poster = card && card.querySelector('.poster[data-ytlist]');
+      if (!poster) return;
+      card.querySelectorAll('.pl-item.on').forEach(function (x) { x.classList.remove('on'); });
+      item.classList.add('on');
+      ytPlay(poster, item.getAttribute('data-vid'));
+      poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   });
 

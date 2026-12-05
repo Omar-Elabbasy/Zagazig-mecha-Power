@@ -13,6 +13,11 @@
      "id": "PL_ic1cna9BjvrWbAIlqLhf4Zbz92RuV_E",
      "title": "Basics of Fluid Mechanics",
      "channel": "Islam Seif"
+    },
+    {
+     "id": "PLKhPr7_epe9UZeyxnsNzKjBWZfrbMDzWS",
+     "title": "Thermo-Fluid 2021/2022",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -34,6 +39,16 @@
      "id": "PLsCsS_SA50zVef57OOEOUpi-RhjCHX5N9",
      "title": "Basic Thermodynamics- Chapter two (Pure Substance)",
      "channel": "ThermoGuy"
+    },
+    {
+     "id": "PLph3akWRZO9Rub7QpUS-pbV8EgzzOUmh-",
+     "title": "الديناميكا الحرارية الاساسية (Basic Thermodynamics)",
+     "channel": "Engineering Pioneers"
+    },
+    {
+     "id": "PLKhPr7_epe9UZeyxnsNzKjBWZfrbMDzWS",
+     "title": "Thermo-Fluid 2021/2022",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -85,6 +100,21 @@
      "id": "PL5q014UYLITKRF66J0SSMdDkmpBCPvNqR",
      "title": "applied thermo dynamic summary",
      "channel": "م. يحيى هاني"
+    },
+    {
+     "id": "PLph3akWRZO9RxHi0aVKZB2w1ZxYWdSyD4",
+     "title": "الديناميكا الحرارية التطبيقية (Applied Thermodynamics)",
+     "channel": "Engineering Pioneers"
+    },
+    {
+     "id": "PLph3akWRZO9Q_tPtoQIzESumT37ZhbUrO",
+     "title": "شرح السكاشن فى الكلية",
+     "channel": "Engineering Pioneers"
+    },
+    {
+     "id": "PLKhPr7_epe9Vni9e8CXfLfu-54edBrE5E",
+     "title": "Thermo-Machines",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -214,6 +244,11 @@
      "id": "PLEvltSRh_pWxZZo8WiLla-8Wv0B6RhmHo",
      "title": "Fluid Machinery (1) || 3rd Mecha Power",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLKhPr7_epe9WYjaKB3oaiR51EfTTsJmg9",
+     "title": "Turbo machines 3rd year",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -240,6 +275,11 @@
      "id": "PL5q014UYLITLkE6kO8aGtltaBKaqhtVD3",
      "title": "Refregiration",
      "channel": "م. يحيى هاني"
+    },
+    {
+     "id": "PLph3akWRZO9QjdlZzocOxKC_njMM-1rNK",
+     "title": "HVAC - التكييف المركزى",
+     "channel": "Engineering Pioneers"
     }
    ]
   },
@@ -287,6 +327,11 @@
      "id": "PLw4UrbnHqQQ76-jSptsUnoue-cUowSPdx",
      "title": "Power Plant",
      "channel": "Ahmed Mustafa"
+    },
+    {
+     "id": "PLKhPr7_epe9UdVB7zJmF_wJPFJeUYWmpF",
+     "title": "Power Plants",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -354,6 +399,16 @@
      "id": "PLEvltSRh_pWyFiwT_3ZZT8xjpQj6nPHWO",
      "title": "Hydraulic Circuits - 3rd Mechanical Power",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLKhPr7_epe9W8PXJ7tsUoxJaaSyIROBTc",
+     "title": "FESTO Fluid SIM | Pneumatic",
+     "channel": "Issa Abdel-Fattah"
+    },
+    {
+     "id": "PLKhPr7_epe9WWXT5WtZv_DU9qrZglCgOO",
+     "title": "Festo Fluid Sim",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   },
@@ -523,6 +578,27 @@
      "id": "PLQEyExYc28-6dxPTyzXRKpfFy4539qJIo",
      "title": "ICE 4th mechanical",
      "channel": "ibrahim hamada"
+    },
+    {
+     "id": "PLph3akWRZO9T2UD01sXKk2HygH2793kjs",
+     "title": "محركات الاحتراق الداخلى (Internal Combustion Engines)",
+     "channel": "Engineering Pioneers"
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "انتقال حرارة (1)",
+   "playlists": [
+    {
+     "id": "PLKhPr7_epe9XcQWabHox7NGXMwAPdwE7P",
+     "title": "Heat Transfer 2022/2023",
+     "channel": "Issa Abdel-Fattah"
+    },
+    {
+     "id": "PLKhPr7_epe9X0W_20WpAtOje0Uw4QNIQc",
+     "title": "مراجعة شفوي Heat Transfer Oral Exam Revision",
+     "channel": "Issa Abdel-Fattah"
     }
    ]
   }

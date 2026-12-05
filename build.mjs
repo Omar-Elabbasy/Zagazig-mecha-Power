@@ -26,6 +26,8 @@ const TF = tree.folders || {};
 // قوائم تشغيل يوتيوب لكل مادة (data/playlists.json) — بتظهر كبلوك جوه صفحة المادة
 const playlistsPath = path.join(ROOT, 'data/playlists.json');
 const playlistData = fs.existsSync(playlistsPath) ? JSON.parse(fs.readFileSync(playlistsPath, 'utf8')) : { courses: [] };
+const plVidsPath = path.join(ROOT, 'data/playlist-videos.json');
+const playlistVideos = fs.existsSync(plVidsPath) ? JSON.parse(fs.readFileSync(plVidsPath, 'utf8')) : {};
 const YT = playlistData.channel || { name: 'YouTube', url: '' };
 const playlistsFor = (yearId, courseName) => {
   const hit = (playlistData.courses || []).find((x) => x.year === yearId && x.course === courseName);
@@ -700,8 +702,25 @@ function buildCoursePage(c, o) {
 
   // كارت قائمة تشغيل يوتيوب — بيفتح مشغل جوه الصفحة زي باقي الفيديوهات
   const playlistCards = playlists
-    .map(
-      (p) => `
+    .map((p, pi) => {
+      const vids = playlistVideos[p.id] || [];
+      const panelId = `pl-${esc(p.id)}-${pi}`;
+      const list = vids.length
+        ? `<button type="button" class="pl-toggle" aria-expanded="false" aria-controls="${panelId}">
+            <span class="pl-toggle-t">${esc(p.title)}</span>
+            <span class="pl-toggle-n">${vids.length} فيديو</span>
+            <span class="pl-toggle-i" aria-hidden="true">▾</span>
+          </button>
+          <ol class="pl-list" id="${panelId}" hidden>
+            ${vids
+              .map(
+                (v, i) =>
+                  `<li><button type="button" class="pl-item" data-vid="${esc(v.id)}"><span class="pl-n">${i + 1}</span><span class="pl-t">${esc(v.title)}</span></button></li>`
+              )
+              .join('')}
+          </ol>`
+        : '';
+      return `
       <article class="video-card play">
         <div class="poster" data-ytlist="${esc(p.id)}" data-title="${esc(p.title)}">
           <span class="tag">قائمة تشغيل</span>
@@ -710,9 +729,10 @@ function buildCoursePage(c, o) {
         <div class="body">
           <h4>${esc(p.title)}</h4>
           <div class="meta"><span class="badge">يوتيوب</span><span>${esc(p.channel || YT.name)}</span></div>
+          ${list}
         </div>
-      </article>`
-    )
+      </article>`;
+    })
     .join('');
 
   // مفيش قسم فاضي: أي قسم مفيهوش محتوى بيتشال خالص من الصفحة
