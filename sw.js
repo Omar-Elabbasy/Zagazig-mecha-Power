@@ -2,7 +2,7 @@
 const VER = '23a7f4c52653dec7';
 const CORE = 'zmp-core-' + VER;
 const RUNTIME = 'zmp-runtime';
-const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=23a7f4c5', 'assets/js/site.js?v=2653dec7', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
+const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=23a7f4c5', 'assets/js/site.js?v=2653dec7', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CORE).then((c) => Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))));
