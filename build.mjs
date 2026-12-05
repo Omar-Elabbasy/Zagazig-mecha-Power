@@ -35,6 +35,7 @@ const assetV = (rel) => {
 };
 const CSS_V = assetV('assets/css/style.css');
 const JS_V = assetV('assets/js/site.js');
+const AUDIO = fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/audio.json'), 'utf8')).courses : {};
 const YT = playlistData.channel || { name: 'YouTube', url: '' };
 const playlistsFor = (yearId, courseName) => {
   const hit = (playlistData.courses || []).find((x) => x.year === yearId && x.course === courseName);
@@ -817,7 +818,32 @@ function buildCoursePage(c, o) {
     .join('');
 
   // مفيش قسم فاضي: أي قسم مفيهوش محتوى بيتشال خالص من الصفحة
+  const audioData = !option ? AUDIO[courseSlug(c)] : null;
+  const audioHtml = audioData
+    ? `<div class="aud" id="aud" data-base="${base}">
+  <p class="aud-note">${esc(audioData.note)}</p>
+  <ol class="aud-list">${audioData.lectures
+    .map((l) => `<li><button type="button" class="aud-item" data-i="${l.n - 1}" data-src="${l.base}"><span class="aud-play">${icon('play')}</span><span class="aud-t"><b>محاضرة ${l.n}</b> ${esc(l.title)}</span></button></li>`)
+    .join('')}</ol>
+  <div class="aud-player" hidden>
+    <div class="aud-now" id="audNow"></div>
+    <input type="range" id="audSeek" min="0" max="1000" value="0" aria-label="موضع التشغيل">
+    <div class="aud-time"><span id="audCur">0:00</span><span id="audDur">0:00</span></div>
+    <div class="aud-ctl">
+      <button type="button" id="audBack" aria-label="رجوع عشر ثواني">-10</button>
+      <button type="button" id="audToggle" class="aud-main" aria-label="تشغيل">${icon('play')}</button>
+      <button type="button" id="audFwd" aria-label="تقديم عشر ثواني">+10</button>
+      <button type="button" id="audRate" aria-label="السرعة">1x</button>
+    </div>
+    <audio id="audEl" preload="none"></audio>
+  </div>
+  <details class="aud-tr" id="audTr"><summary>النص المكتوب</summary><div id="audText"></div></details>
+  <script type="application/json" id="audData">${JSON.stringify(audioData.lectures.map((l) => ({ n: l.n, t: l.title, b: l.base, x: l.text }))).replace(/</g, '\\u003c')}</script>
+  <script src="${base}assets/js/audio.js?v=${assetV('assets/js/audio.js')}" defer></script>
+</div>`
+    : '';
   const blockDefs = [
+    { id: 'audio', title: 'ملخصات صوتية', ic: 'play', has: !!audioHtml, html: audioHtml },
     {
       id: 'lectures',
       title: 'المحاضرات',
@@ -1559,11 +1585,36 @@ const cacheFirst = async (req) => {
   return res;
 };
 
+// الصوت: بيتخزن كامل مرة واحدة، وبعدها بيتقدّم بطلبات Range (206) من الكاش، فبيشتغل أوفلاين وعلى iOS
+const audioResp = async (req) => {
+  const cache = await caches.open(RUNTIME);
+  let hit = await cache.match(req.url);
+  if (!hit) {
+    try {
+      const res = await fetch(req.url);
+      if (!res || !res.ok) return res;
+      await cache.put(req.url, res.clone());
+      hit = res;
+    } catch (err) { return Response.error(); }
+  }
+  const range = req.headers.get('range');
+  if (!range) return hit;
+  const buf = await hit.arrayBuffer();
+  const m = /bytes=(\\d*)-(\\d*)/.exec(range) || [];
+  let s = m[1] ? parseInt(m[1], 10) : 0;
+  let en = m[2] ? parseInt(m[2], 10) : buf.byteLength - 1;
+  if (!m[1] && m[2]) { s = Math.max(0, buf.byteLength - parseInt(m[2], 10)); en = buf.byteLength - 1; }
+  en = Math.min(en, buf.byteLength - 1);
+  if (s > en) return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + buf.byteLength } });
+  return new Response(buf.slice(s, en + 1), { status: 206, headers: { 'Content-Type': hit.headers.get('Content-Type') || 'audio/ogg', 'Content-Range': 'bytes ' + s + '-' + en + '/' + buf.byteLength, 'Content-Length': String(en - s + 1), 'Accept-Ranges': 'bytes' } });
+};
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  if (url.pathname.includes('/assets/audio/')) { e.respondWith(audioResp(req)); return; }
   const isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
   if (isHTML) {
     e.respondWith(networkFirst(req, RUNTIME).catch(() => caches.match('index.html')));
