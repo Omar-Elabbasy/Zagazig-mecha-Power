@@ -1,0 +1,30 @@
+{
+  "اخت351": {
+    "heading": "الخيارات المتاحة",
+    "note": "المادة دي بتتاخد كواحد من خيارين، افتح اللي بتدرسه.",
+    "options": [
+      {
+        "label": "المعالجات الحرارية واختيار المواد (قوى م)",
+        "folder": "Heat Treatments & Material Selection(Mech P)"
+      },
+      {
+        "label": "هندسة الأمان الصناعي",
+        "folder": "Industrial Safety"
+      }
+    ]
+  },
+  "اخت352": {
+    "heading": "الخيارات المتاحة",
+    "note": "المادة دي بتتاخد كواحد من خيارين، افتح اللي بتدرسه.",
+    "options": [
+      {
+        "label": "ادارة وترشيد الطاقة",
+        "folder": "Energy Efficiency"
+      },
+      {
+        "label": "منظومات تخزين الطاقة",
+        "folder": "Energy Storage Systems"
+      }
+    ]
+  }
+}

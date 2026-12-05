@@ -1,0 +1,1278 @@
+#!/usr/bin/env node
+/**
+ * مولّد الموقع — بيقرأ data/curriculum.json (+ data/drive.json) وينتج صفحات HTML ثابتة.
+ * التشغيل: node build.mjs
+ *
+ * لإضافة مادة: ضيف { "code": "...", "name": "..." } في الترم المناسب.
+ * لربط فولدر درايف: node sync-drive.mjs <yearId> <folderUrl> وبعدها build تاني.
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/curriculum.json'), 'utf8'));
+const drivePath = path.join(ROOT, 'data/drive.json');
+const drive = fs.existsSync(drivePath) ? JSON.parse(fs.readFileSync(drivePath, 'utf8')) : { years: {} };
+const reportPath = path.join(ROOT, 'data/link-report.json');
+const linkReport = fs.existsSync(reportPath) ? JSON.parse(fs.readFileSync(reportPath, 'utf8')) : { empty: [], failed: [] };
+const optPath = path.join(ROOT, 'data/elective-options.json');
+const electiveOptionsData = fs.existsSync(optPath) ? JSON.parse(fs.readFileSync(optPath, 'utf8')) : {};
+const treePath = path.join(ROOT, 'data/drive-tree.json');
+const tree = fs.existsSync(treePath) ? JSON.parse(fs.readFileSync(treePath, 'utf8')) : { folders: {} };
+const TF = tree.folders || {};
+// لينكات فاضية أو بايظة بتتشال من الصفحات — عشان مفيش طالب يدوس على فولدر فاضي
+const HIDDEN = new Set([...(linkReport.empty || []), ...((linkReport.failed || []).map((f) => f.url))]);
+const hiddenCount = { n: 0 };
+const isHidden = (url) => {
+  const hide = HIDDEN.has(url);
+  if (hide) hiddenCount.n++;
+  return hide;
+};
+
+const site = data.site;
+// وين تروح طلبات "مواد ناقصة": واتساب الرقم اللي المشروع كله متبني عليه
+const WA = 'https://wa.me/201125509387?text=';
+const waLink = (what) => WA + encodeURIComponent(what || 'عندي مواد ناقصة للموقع');
+const years = data.years;
+const SHOW_SHARED = !!site.showShared; // بلوك فولدرات الفرقة المشتركة (نشرات/تجميعات) — بيتفعّل لما يتأكد
+
+/* ---------------- helpers ---------------- */
+
+const esc = (s = '') =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+const norm = (s = '') =>
+  String(s)
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/[أإآا]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+
+const AR2LAT = {
+  ا: 'a', أ: 'a', إ: 'e', آ: 'aa', ب: 'b', ت: 't', ث: 'th', ج: 'j', ح: 'h', خ: 'kh',
+  د: 'd', ذ: 'dh', ر: 'r', ز: 'z', س: 's', ش: 'sh', ص: 's', ض: 'd', ط: 't', ظ: 'z',
+  ع: 'a', غ: 'g', ف: 'f', ق: 'q', ك: 'k', ل: 'l', م: 'm', ن: 'n', ه: 'h', و: 'w',
+  ي: 'y', ى: 'a', ة: 'h', ء: '', ئ: 'e', ؤ: 'o', ' ': '-',
+};
+
+const slugify = (s) =>
+  String(s || '')
+    .trim()
+    .split('')
+    .map((ch) => (ch in AR2LAT ? AR2LAT[ch] : ch))
+    .join('')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 60);
+
+const icon = (name, cls = '') => {
+  const paths = {
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>',
+    arrowLeft: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
+    play: '<path d="M7 4.5v15l13-7.5-13-7.5Z" fill="currentColor" stroke="none"/>',
+    video: '<rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 11 5-3v8l-5-3"/>',
+    folder: '<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h3.2l2 2.5h7.8A2.5 2.5 0 0 1 21 10v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7.5Z"/>',
+    file: '<path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/>',
+    book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 3v18"/>',
+    board: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4"/><path d="M8 20h8"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/>',
+    calendar: '<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3 10h18"/>',
+    eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+    link: '<path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/>',
+    menu: '<path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>',
+    copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>',
+    cloud: '<path d="M6.5 19a4.5 4.5 0 0 1-.4-9 6 6 0 0 1 11.6 1.3A3.6 3.6 0 0 1 17.5 19h-11Z"/>',
+  };
+  return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
+};
+
+const courseSlug = (c) => c.slug || slugify(c.name);
+const yearUrl = (y, base = '') => `${base}years/${y.id}.html`;
+const courseUrl = (c, base = '') => `${base}courses/${courseSlug(c)}.html`;
+const optionSlug = (c, o) => `${courseSlug(c)}-${slugify(o.label)}`.slice(0, 80);
+const optionUrl = (c, o, base = '') => `${base}courses/${optionSlug(c, o)}.html`;
+
+const allCourses = () =>
+  years.flatMap((y) =>
+    (y.terms || []).flatMap((t) =>
+      (t.courses || []).map((c) => ({ ...c, slug: courseSlug(c), year: y, term: t }))
+    )
+  );
+
+const counts = (c) => ({
+  lectures: (c.lectures || []).length,
+  sections: (c.sections || []).length,
+  drive: (c.drive || []).length,
+  exams: (c.exams || []).length,
+  extras: (c.extras || []).length,
+});
+
+const totalFor = (y) => (y.terms || []).reduce((a, t) => a + (t.courses || []).length, 0);
+
+// المواد الاختيارية: بنعرض اسم الفولدر زي ما هو على درايف، وجنبه تاج "اختياري N"
+const electiveNo = (name) => {
+  const m = String(name || '').match(/اختياري\s*\(?\s*(\d+)/);
+  return m ? m[1] : null;
+};
+const displayName = (c) => c.display || c.name;
+const electiveTag = (c, entry) =>
+  entry && electiveNo(c.name) ? `<span class="chip elect">اختياري ${electiveNo(c.name)}</span>` : '';
+
+/* ---------- drive lookups ---------- */
+
+const yearDrive = (y) => (drive.years || {})[y.id] || null;
+const termDrive = (y, t) => {
+  const yd = yearDrive(y);
+  return (yd && yd.terms && yd.terms[t.id]) || null;
+};
+const driveEntry = (c) => {
+  const td = termDrive(c.year, c.term);
+  if (!td || !td.courses) return null;
+  const entry = td.courses[norm(c.name)] || null;
+  if (!entry) return null;
+  if (HIDDEN.has(entry.url)) return null;
+  const subs = (entry.subfolders || []).filter((s) => {
+    if (HIDDEN.has(s.url)) return false;
+    // فولدر معروف إنه فاضي جوه شجرة درايف: مش بيتعرض أصلاً (مفيش صناديق فاضية)
+    if (s.kind !== 'file') {
+      const fid = driveFileId(s.url);
+      if (fid && TF[fid] && !TF[fid].error && !folderHasContent(fid)) return false;
+    }
+    return true;
+  });
+  return { ...entry, subfolders: subs };
+};
+const findSub = (entry, re) => (entry ? (entry.subfolders || []).filter((s) => re.test(s.name)) : []);
+// مادة اختيارية فولدرها فيه أكتر من خيار (زي اختياري 1 و2): بنعرض الخيارات بأسمائها الحقيقية
+const electiveOptions = (c, entry) => {
+  const spec = electiveOptionsData[c.code];
+  if (!spec || !entry) return null;
+  const subs = entry.subfolders || [];
+  const opts = (spec.options || [])
+    .map((o) => {
+      const sub = subs.find((s) => s.name === o.folder);
+      return sub ? { label: o.label, folder: sub.name, url: sub.url } : null;
+    })
+    .filter(Boolean);
+  if (!opts.length) return null;
+  return { ...spec, options: opts, rest: subs.filter((s) => !opts.some((o) => o.folder === s.name)) };
+};
+
+/* ---------------- shared chrome ---------------- */
+
+function header(base, active = '') {
+  const nav = [
+    ['الرئيسية', `${base}index.html`, 'home'],
+    ['الفرق الدراسية', `${base}index.html#years`, 'years'],
+    ['كل المواد', `${base}courses/index.html`, 'courses'],
+    ['الجداول', `${base}schedules.html`, 'schedules'],
+    ['عن الموقع', `${base}index.html#about`, 'about'],
+  ];
+  return `
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="logo" href="${base}index.html" aria-label="${esc(site.title)}">
+      <span class="logo-mark">ق</span>
+      <span>
+        <span class="logo-name">${esc(site.shortTitle)}</span>
+        <span class="logo-sub">${esc(site.faculty)}</span>
+      </span>
+    </a>
+    <nav class="nav" id="siteNav">
+      ${nav.map(([label, href, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`).join('\n      ')}
+    </nav>
+    <div class="header-actions">
+      <a class="search-link" href="${base}search.html">${icon('search')}<span>ابحث عن مادة</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="القائمة">${icon('menu')}</button>
+    </div>
+  </div>
+</header>`;
+}
+
+function footer(base) {
+  return `
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark">ق</span>
+          <span>
+            <span class="logo-name">${esc(site.title)}</span>
+            <span class="logo-sub">${esc(site.department)}</span>
+          </span>
+        </div>
+        <p>${esc(site.disclaimer)}</p>
+      </div>
+      <div class="footer-links">
+        <a href="${base}index.html">الرئيسية</a>
+        <a href="${base}index.html#years">الفرق الدراسية</a>
+        <a href="${base}courses/index.html">كل المواد</a>
+        <a href="${base}search.html">بحث</a>
+        <a href="${esc(waLink('عندي مواد ناقصة للموقع'))}" target="_blank" rel="noopener">ابعت مواد ناقصة</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>آخر تحديث: ${esc(site.updated)}</span>
+      <span>محتوى الطلاب لأهل الطلاب</span>
+    </div>
+  </div>
+</footer>`;
+}
+
+function layout({ base = '', title, desc, active, body }) {
+  return `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc || site.description)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc || site.description)}">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="${base}assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
+</head>
+<body>
+${header(base, active)}
+${body}
+${footer(base)}
+<script src="${base}assets/js/site.js"></script>
+</body>
+</html>
+`;
+}
+
+/* ---------------- pieces ---------------- */
+
+function noticeBar() {
+  return `<div class="notice">${icon('info')}<div>${esc(site.notice)}</div></div>`;
+}
+
+const driveFileId = (url) => {
+  const m = String(url || '').match(/(?:file\/d\/|folders\/)([-\w]{10,})/);
+  return m ? m[1] : null;
+};
+
+// أساس اللينكات الداخلية وقت بناء الصفحة الحالية ('' من الجذر، '../' من جوه مجلد)
+let CUR_BASE = '';
+
+// فولدرات درايف اللي بقت صفحات جوه الموقع: مفتاحها id الفولدر
+const contentMemo = new Map();
+function folderHasContent(id, seen = new Set()) {
+  const f = TF[id];
+  if (!f) return false;
+  if (contentMemo.has(id)) return contentMemo.get(id);
+  if (seen.has(id)) return false;
+  seen.add(id);
+  let ok = (f.files || []).length > 0;
+  if (!ok) ok = (f.folders || []).some((c) => folderHasContent(c.id, seen));
+  contentMemo.set(id, ok);
+  return ok;
+}
+// null معناها: الفولدر مش معروف أو قراءته فشلت — ساعتها بنسيب لينك درايف زي ما هو
+const folderInSite = (url) => {
+  const id = driveFileId(url);
+  if (!id || !TF[id] || TF[id].error) return null;
+  return folderHasContent(id) ? id : null;
+};
+
+// صف لينك: الملف بيتفتح جوه الصفحة (preview)، والفولدر بيفتح صفحته جوه الموقع.
+// لينك درايف بيفضل للاحتياطي بس (فولدر مش معروف أو قراءته فشلت).
+const outboundFolders = new Map();
+function driveRow(title, url, note, compact = false, kind = 'folder') {
+  const isFile = kind === 'file' || /\/file\/d\//.test(String(url || ''));
+  const id = driveFileId(url);
+
+  if (isFile) {
+    const isVideo = /\.(mp4|mov|m4v|webm|mkv|avi)$/i.test(String(title || ''));
+    const attrs = id
+      ? ` data-preview="drive:${id}" data-title="${esc(title)}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
+      : ` class="link-row"`;
+    return `<a${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
+    <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
+    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
+    <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
+  </a>`;
+  }
+
+  const f = id ? TF[id] : null;
+  if (f && !f.error) {
+    if (!folderHasContent(id)) return ''; // فولدر فاضي: مش بيتعرض خالص
+    const bits = [];
+    if ((f.folders || []).length) bits.push(`${f.folders.length} فولدر`);
+    if ((f.files || []).length) bits.push(`${f.files.length} ملف`);
+    return `<a class="link-row" href="${CUR_BASE}folders/${id}.html">
+    <span class="ic">${icon('folder')}</span>
+    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : bits.length ? `<span>${esc(bits.join(' · '))}</span>` : ''}</span>
+    <span class="go">${compact ? '' : 'افتح'}${icon('arrowLeft')}</span>
+  </a>`;
+  }
+
+  if (id) outboundFolders.set(id, title);
+  return `<a class="link-row" href="${esc(url)}" target="_blank" rel="noopener">
+    <span class="ic">${icon('folder')}</span>
+    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
+    <span class="go">${compact ? '' : 'فتح '}${icon('arrowLeft')}</span>
+  </a>`;
+}
+
+function courseCard(c, base = '', showTerm = false) {
+  const n = counts(c);
+  const entry = driveEntry(c);
+  const name = displayName(c, entry);
+  const chips = [];
+  if (n.lectures) chips.push(`<span class="chip">${icon('video')}${n.lectures} محاضرة</span>`);
+  if (n.sections) chips.push(`<span class="chip">${icon('board')}${n.sections} سكشن</span>`);
+  if (n.exams) chips.push(`<span class="chip">${icon('file')}${n.exams} امتحان</span>`);
+  const slotOpts = electiveOptions(c, entry);
+  if (slotOpts) chips.push(`<span class="chip">${icon('folder')}${slotOpts.options.length} خيارات</span>`);
+  else if (entry) chips.push(`<span class="chip">${icon('cloud')}درايف · ${(entry.subfolders || []).length}</span>`);
+  if (!chips.length) chips.push(`<span class="chip">${icon('file')}المحتوى هيتضاف</span>`);
+
+  return `
+    <article class="course-card">
+      ${showTerm && c.term ? `<div class="top"><span class="chip">${esc(c.term.name)}</span></div>` : ''}
+      <h3><a href="${courseUrl({ slug: courseSlug(c) }, base)}">${esc(name)}</a></h3>
+      ${c.summary ? `<p>${esc(c.summary)}</p>` : ''}
+      <div class="chips">${electiveTag(c, entry)}${chips.join('')}</div>
+      <div class="foot"><span>افتح المادة</span><span>${icon('arrowLeft')}</span></div>
+    </article>`;
+}
+
+// فولدر المادة نفسه (وأي فولدر إضافي) → بيانات المادة، عشان الـ breadcrumbs والبحث
+const COURSE_BY_FOLDER = {};
+allCourses().forEach((c) => {
+  const entry = driveEntry(c);
+  if (!entry) return;
+  const info = { slug: courseSlug(c), name: displayName(c), yearId: c.year.id, yearName: c.year.name };
+  [entry.url, ...(entry.extraFolders || []).map((f) => f.url)].forEach((u) => {
+    const fid = driveFileId(u);
+    if (fid && !COURSE_BY_FOLDER[fid]) COURSE_BY_FOLDER[fid] = info;
+  });
+});
+
+/* ---------------- pages ---------------- */
+
+function buildHome() {
+  const base = '';
+  const termCount = years.reduce((a, y) => a + (y.terms || []).length, 0);
+  const coursesTotal = allCourses().length;
+  const withDrive = allCourses().filter((c) => driveEntry(c)).length;
+
+  const yearsGrid = years
+    .map((y) => {
+      const names = allCourses()
+        .filter((c) => c.year.id === y.id)
+        .slice(0, 3)
+        .map((c) => c.name)
+        .join(' · ');
+      return `
+      <a class="year-card" href="${yearUrl(y, base)}">
+        <span class="num">${esc(y.num)}</span>
+        <h3>${esc(y.name)}</h3>
+        <p class="names">${esc(names)} …</p>
+        <span class="meta"><span>${(y.terms || []).length} ترم · ${totalFor(y)} مادة</span><span class="arrow">${icon('arrowLeft')}</span></span>
+      </a>`;
+    })
+    .join('\n');
+
+  const jumpRows = years
+    .map(
+      (y) => `
+        <a class="jump-row" href="${yearUrl(y, base)}">
+          <span class="jn">${esc(y.num)}</span>
+          <span class="jt">${esc(y.name)}</span>
+          <span class="jc">${totalFor(y)} مادة</span>
+        </a>`
+    )
+    .join('');
+
+  const features = [
+    ['video', 'محاضرات بالفيديو', 'محاضرات الدكاترة مرتبة بالترم، مضمّنة من يوتيوب ومش مرفوعة على الموقع.'],
+    ['board', 'سكاشن وم. معاونة', 'شرح السكاشن والمسائل من هيئة المعاونة، جنب محاضرة كل أسبوع.'],
+    ['cloud', 'لينكات درايف', 'فولدر لكل مادة فيه السلايدات والشيتات، لينك واحد بدل ما تدور في جروبات.'],
+    ['file', 'امتحانات سابقة', 'امتحانات السنين اللي فاتت في مكان واحد، مع الحلول لو موجودة.'],
+  ]
+    .map(
+      ([ic, t, d]) => `
+      <div class="feature">
+        <span class="ic">${icon(ic)}</span>
+        <h3>${t}</h3>
+        <p>${d}</p>
+      </div>`
+    )
+    .join('\n');
+
+  const body = `
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-main">
+        <span class="eyebrow"><span class="dot"></span>${esc(site.faculty)}</span>
+        <h1>كل مواد <span class="hl">قوى ميكانيكا</span><br>في مكان واحد</h1>
+        <p class="lead">محاضرات وسكاشن بالفيديو، لينكات درايف، وامتحانات السنين اللي فاتت — مرتبة بالفرقة والترم والمادة، بدل ما تدور في درايفات وجروبات متفرقة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="${yearUrl(years[0], base)}">ابدأ من ${esc(years[0].name)} ${icon('arrowLeft')}</a>
+          <a class="btn btn-ghost" href="${base}courses/index.html">كل المواد (${coursesTotal})</a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <div class="jump-card">
+          <span class="jump-title">ادخل على فرقتك</span>
+          ${jumpRows}
+        </div>
+      </aside>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>${years.length}</b><span>فرق دراسية</span></div>
+      <div class="stat"><b>${termCount}</b><span>ترمات</span></div>
+      <div class="stat"><b>${coursesTotal}</b><span>مادة على اللائحة</span></div>
+      <div class="stat"><b>${withDrive}</b><span>مادة عليها محتوى درايف</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="years">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>الفرق الدراسية</h2>
+        <p>اختار فرقتك، وبعدين الترم، وهتلاقي كل موادها بترتيبها.</p>
+      </div>
+    </div>
+    <div style="margin-bottom:22px">${noticeBar()}</div>
+    <div class="years">
+      ${yearsGrid}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>إيه اللي هتلاقيه في كل مادة</h2>
+        <p>كل صفحة مادة فيها أربع حاجات أساسية، وبتتحدث أول بأول.</p>
+      </div>
+    </div>
+    <div class="features">${features}</div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>عن الموقع</h2>
+        <p>مبادرة طلابية بسيطة: نجمع محتوى القسم في مكان واحد منظم بدل ما يتوه.</p>
+      </div>
+    </div>
+    <p class="about-made">
+      الموقع ده عامله <b>Omar Elabbasy</b>، طالب في قسم هندسة القوى الميكانيكية بجامعة الزقازيق،
+      عشان هو وزمايله في القسم يلاقوا المحاضرات والسكاشن والامتحانات في مكان واحد، بدل ما كل حاجة
+      تبقى متفرقة على لينكات وفولدرات. المحتوى نفسه لسه ملك أصحابه من الدكاترة والمعيدين اللي رفعوه،
+      والموقع مش تابع للكلية ولا بيبيع أي حاجة.
+    </p>
+    <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية.</b> ${esc(site.disclaimer)}</div></div>
+    <p class="home-credit">إعداد: Omar Elabbasy</p>
+  </div>
+</section>
+`;
+  return layout({
+    base,
+    title: `${site.title} — ${site.tagline}`,
+    desc: site.description,
+    active: 'home',
+    body,
+  });
+}
+
+function sharedBlock(y, t, base) {
+  if (!SHOW_SHARED) return '';
+  const td = termDrive(y, t);
+  const shared = ((td && td.shared) || []).filter((s) => !HIDDEN.has(s.url));
+  if (!shared.length) return '';
+  return `
+      <div class="block-head" style="margin:36px 0 14px">
+        <h2 style="font-size:17px"><span class="ic">${icon('cloud')}</span>نشرات وتجميعات</h2>
+        <span class="hint">${esc(t.name)} على درايف</span>
+      </div>
+      <div class="sub-grid">
+        ${shared.map((s) => driveRow(s.name, s.url, s.kind === 'file' ? 'ملف' : 'فولدر', true)).join('')}
+      </div>`;
+}
+
+function buildYear(y) {
+  const base = '../';
+  CUR_BASE = base;
+  const terms = y.terms || [];
+  const termNav = terms
+    .map(
+      (t, i) =>
+        `<a class="pill${i === 0 ? ' active' : ''}" href="#${t.id}" data-term="${t.id}">${esc(t.name)} <span class="count">${(t.courses || []).length}</span></a>`
+    )
+    .join('');
+
+  const termSections = terms
+    .map((t) => {
+      const courses = (t.courses || []).map((c) => courseCard({ ...c, year: y, term: t }, base)).join('\n');
+      const td = termDrive(y, t);
+      return `
+    <section class="section tight" id="${t.id}" data-term-section>
+      <div class="section-head">
+        <div>
+          <h2>${esc(t.name)}</h2>
+          <p>${(t.courses || []).length} مادة${td ? ' — كل مادة ليها فولدرها على درايف' : ''}</p>
+        </div>
+        ${td ? `<a class="link-more" href="${esc(td.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر الترم على درايف ${icon('arrowLeft')}</a>` : ''}
+      </div>
+      ${(t.courses || []).length ? `<div class="courses">${courses}</div>` : `<div class="empty">المقررات هتتضاف.</div>`}
+      ${sharedBlock(y, t, base)}
+    </section>`;
+    })
+    .join('\n');
+
+  const idx = years.findIndex((x) => x.id === y.id);
+  const prev = years[idx - 1];
+  const next = years[idx + 1];
+  const yd = yearDrive(y);
+  const yearFiles = ((yd && yd.shared) || []).filter((f) => !HIDDEN.has(f.url));
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}index.html#years">الفرق الدراسية</a><span class="sep">/</span>
+      <span class="current">${esc(y.name)}</span>
+    </nav>
+    <h1>${esc(y.name)} — هندسة القوى الميكانيكية</h1>
+    <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة، حسب لائحة الكلية.</p>
+  </div>
+</section>
+
+<div class="term-nav">
+  <div class="wrap">
+    <span class="label">الترم:</span>
+    ${termNav}
+  </div>
+</div>
+
+<div class="wrap">
+  ${termSections}
+  ${SHOW_SHARED && yearFiles.length ? `<div class="block"><div class="block-head"><h2><span class="ic">${icon('file')}</span>ملفات الفرقة</h2></div><div class="sub-grid">${yearFiles.map((f) => driveRow(f.name, f.url, 'ملف', true)).join('')}</div></div>` : ''}
+  <div class="pager">
+    ${next ? `<a href="${yearUrl(next, base)}"><span class="k">الفرقة اللي بعدها</span><span class="v">${esc(next.name)}</span></a>` : '<span></span>'}
+    ${prev ? `<a href="${yearUrl(prev, base)}" style="text-align:left"><span class="k">الفرقة اللي قبلها</span><span class="v">${esc(prev.name)}</span></a>` : '<span></span>'}
+  </div>
+</div>
+`;
+  return layout({
+    base,
+    title: `${y.name} — ${site.title}`,
+    desc: `${y.name} هندسة القوى الميكانيكية — كلية الهندسة جامعة الزقازيق: ${totalFor(y)} مادة على ترمين.`,
+    active: 'years',
+    body,
+  });
+}
+
+function posterBlock(item) {
+  const yt = item.youtube || '';
+  return `<div class="poster${yt ? '' : ' pending'}" ${yt ? `data-yt="${esc(yt)}"` : ''}>
+      <span class="tag">${yt ? 'يوتيوب' : 'الفيديو هيتضاف'}</span>
+      <span class="play">${icon('play')}</span>
+    </div>`;
+}
+
+/* ---------- صفحة المادة ---------- */
+
+// صفحة مادة كاملة. o = { entry, pageName, option? } — الـ option بتتبعت بس لصفحات خيارات المواد الاختيارية
+function buildCoursePage(c, o) {
+  const base = '../';
+  CUR_BASE = base;
+  const n = counts(c);
+  const y = c.year;
+  const t = c.term;
+  const entry = o.entry || null;
+  const pageName = o.pageName || displayName(c);
+  const option = o.option || null;
+
+  const playerSrc = (v) =>
+    v.youtube ? `https://www.youtube-nocookie.com/embed/${esc(v.youtube)}` : v.drive ? `https://drive.google.com/file/d/${esc(v.drive)}/preview` : '';
+
+  const videoCards = (list) =>
+    (list || [])
+      .filter((v) => !v.playlist)
+      .map(
+        (v) => `
+      <article class="video-card play">
+        ${
+          playerSrc(v)
+            ? `<div class="frame"><iframe src="${playerSrc(v)}" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="${esc(v.title)}"></iframe></div>`
+            : posterBlock(v)
+        }
+        <div class="body">
+          <h4>${esc(v.title)}</h4>
+          <div class="meta">${playerSrc(v) ? '<span class="badge">متاح</span>' : '<span class="badge pending">قريبًا</span>'}${v.from ? `<span>${esc(v.from)}</span>` : ''}${v.url ? `<a class="mini" href="${esc(v.url)}" target="_blank" rel="noopener">درايف</a>` : ''}</div>
+        </div>
+      </article>`
+      )
+      .join('');
+
+  const playlistRows = (list) =>
+    (list || [])
+      .filter((v) => v.playlist)
+      .map((v) => driveRow(v.title, v.url, 'قائمة تشغيل', false, 'file'))
+      .join('');
+
+  const extras = (c.extras || [])
+    .map((x) =>
+      x.url
+        ? `<a class="chip" href="${esc(x.url)}" target="_blank" rel="noopener">${icon('link')}${esc(x.title)}</a>`
+        : `<span class="chip">${icon('link')}${esc(x.title)} <span style="opacity:.6">— قريبًا</span></span>`
+    )
+    .join('');
+
+  const slot = (text) => `<div class="slot">${icon('info')}<span>${text}</span></div>`;
+
+  /* --- مطابقة فولدرات درايف مع أقسام الصفحة --- */
+  const subs = entry ? entry.subfolders || [] : [];
+  const driveVideos = (entry && entry.videos) || [];
+  const driveExams = (entry && entry.examFiles) || [];
+  const RE = {
+    lectures: /محاضر|lecture|شرح|فديو|فيديو|video|playlist/i,
+    sections: /شيت|سكشن|sheet|section|مسائل|tutorial/i,
+    exams: /امتحان|exam|فاينل|final|ميد|mid|quiz|كويز/i,
+    extras: /ملخص|summary|مرجع|مراجع|review|مراجعة|mcq|pdf|كتاب|book/i,
+  };
+  const rowsFor = (re) =>
+    subs.filter((s) => re.test(s.name)).map((s) => driveRow(s.name, s.url, '')).join('');
+
+  const lectureRows = rowsFor(RE.lectures);
+  const sectionRows = rowsFor(RE.sections);
+  const examRows = rowsFor(RE.exams);
+  const extraRows = rowsFor(RE.extras);
+
+  const extraFolders = (entry && entry.extraFolders) || [];
+  const driveBlockContent = entry
+    ? `
+    <div class="link-list">
+      ${driveRow(pageName, entry.url, `${entry.direct && entry.folder && entry.folder.trim() !== pageName ? entry.folder.trim() + ' · ' : ''}${subs.length} عنصر جوه الفولدر`)}
+    </div>
+    ${
+      subs.length
+        ? `<div class="sub-grid" style="margin-top:10px">${subs.map((s) => driveRow(s.name, s.url, s.kind === 'file' ? 'ملف' : '', true, s.kind)).join('')}</div>`
+        : ''
+    }
+    ${extraFolders
+      .filter((f) => folderInSite(f.url) || !TF[driveFileId(f.url)])
+      .map(
+        (f) => `
+    <div class="link-list" style="margin-top:10px">
+      ${driveRow(f.name, f.url, `${(f.subfolders || []).length} عنصر جوه الفولدر`)}
+    </div>`
+      )
+      .join('')}`
+    : '';
+
+  // مفيش قسم فاضي: أي قسم مفيهوش محتوى بيتشال خالص من الصفحة
+  const blockDefs = [
+    {
+      id: 'lectures',
+      title: 'المحاضرات',
+      ic: 'video',
+      has: !!(c.lectures || []).length || driveVideos.some((v) => !v.playlist) || !!playlistRows(driveVideos) || !!lectureRows,
+      html: [
+        videoCards([...(c.lectures || []), ...driveVideos]).trim()
+          ? `<div class="video-grid">${videoCards([...(c.lectures || []), ...driveVideos])}</div>`
+          : '',
+        playlistRows(driveVideos) ? `<div class="link-list" style="margin-top:12px">${playlistRows(driveVideos)}</div>` : '',
+        !(c.lectures || []).length && !driveVideos.length && lectureRows ? `<div class="link-list">${lectureRows}</div>` : '',
+      ].join(''),
+    },
+    {
+      id: 'sections',
+      title: 'السكاشن',
+      ic: 'board',
+      has: n.sections > 0 || !!sectionRows,
+      html: n.sections ? `<div class="video-grid">${videoCards(c.sections)}</div>` : `<div class="link-list">${sectionRows}</div>`,
+    },
+    { id: 'drive', title: 'الدرايف', ic: 'cloud', has: !!entry, html: driveBlockContent },
+    {
+      id: 'exams',
+      title: 'الامتحانات',
+      ic: 'file',
+      has: n.exams > 0 || driveExams.length > 0 || !!examRows,
+      html: driveExams.length
+        ? `<div class="link-list">${driveExams
+            .slice()
+            .sort((a, b) => String(b.year || '0').localeCompare(String(a.year || '0')))
+            .map((e) => driveRow(e.title, e.url, e.year ? `امتحان ${e.year}` : e.from || 'امتحان', false, 'file'))
+            .join('')}</div>`
+        : n.exams
+        ? (c.exams || [])
+            .map(
+              (e) => `
+      <div class="exam-row${e.url ? '' : ' disabled'}">
+        <span class="name">${esc(e.title)}</span>
+        <span class="type">${esc(e.type || 'PDF')}</span>
+        <span class="dl">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">تحميل</a>` : 'قريبًا'}</span>
+      </div>`
+            )
+            .join('')
+        : `<div class="link-list">${examRows}</div>`,
+    },
+    {
+      id: 'extras',
+      title: 'مصادر إضافية',
+      ic: 'book',
+      has: n.extras > 0 || !!extraRows,
+      html: n.extras ? `<div class="chips-row">${extras}</div>` : `<div class="link-list">${extraRows}</div>`,
+    },
+  ];
+
+  const shown = blockDefs.filter((b) => b.has);
+
+  const blocks = shown
+    .map(
+      (b) => `
+  <section class="block" id="${b.id}">
+    <div class="block-head">
+      <h2><span class="ic">${icon(b.ic)}</span>${b.title}</h2>
+    </div>
+    ${b.html}
+  </section>`
+    )
+    .join('');
+
+  const sectionNav = shown
+    .map((b, i) => `<a href="#${b.id}"${i === 0 ? ' class="active"' : ''} data-sec="${b.id}">${b.title === 'مصادر إضافية' ? 'إضافي' : b.title}</a>`)
+    .join('');
+
+  // صفحة مفيهاش أي محتوى: سطر واحد واضح بدل صناديق فاضية
+  // مادة مفيهاش محتوى: لو ليها ملاحظة من اللائحة بتظهر هنا، وإلا سطر واحد بيوضح إن المحتوى هيتضاف
+  const emptyPanel = `
+  <section class="block">
+    <div class="block-head">
+      <h2><span class="ic">${icon('info')}</span>${c.note ? 'عن المادة' : 'المحتوى'}</h2>
+    </div>
+    ${
+      c.note
+        ? `<p class="empty-note note-lead">${esc(c.note)}</p>`
+        : `<p class="empty-note">المادة متسجلة من اللائحة، ومحتواها هيتضاف أول بأول. مفيش مواد مرفوعة للمادة دي لسه.</p>`
+    }
+    <p style="margin-top:14px"><a class="btn btn-outline" href="${esc(waLink(`عندي مواد لمادة ${pageName}`))}" target="_blank" rel="noopener">عندك مواد للمادة دي؟ ابعتها على واتساب</a></p>
+  </section>`;
+
+  /* --- التنقل --- */
+  let pagerNext = '';
+  let pagerPrev = '';
+  if (option) {
+    const other = option.other;
+    const slotHref = `${base}courses/${option.slotFile}`;
+    pagerNext = other
+      ? `<a href="${base}${optionUrl(c, other)}"><span class="k">الخيار التاني</span><span class="v">${esc(other.label)}</span></a>`
+      : '';
+    pagerPrev = `<a href="${slotHref}" style="text-align:left"><span class="k">رجوع</span><span class="v">${esc(option.slotName)}</span></a>`;
+  } else {
+    const siblings = allCourses().filter((x) => x.year.id === y.id && x.term.id === t.id);
+    const i = siblings.findIndex((x) => x.slug === courseSlug(c));
+    const prevC = siblings[i - 1];
+    const nextC = siblings[i + 1];
+    pagerNext = nextC
+      ? `<a href="${courseUrl(nextC, base)}"><span class="k">المادة اللي بعدها</span><span class="v">${esc(nextC.name)}</span></a>`
+      : '';
+    pagerPrev = prevC
+      ? `<a href="${courseUrl(prevC, base)}" style="text-align:left"><span class="k">المادة اللي قبلها</span><span class="v">${esc(prevC.name)}</span></a>`
+      : '';
+  }
+
+  const crumbs = `
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${yearUrl(y, base)}">${esc(y.name)}</a><span class="sep">/</span>
+      <a href="${yearUrl(y, base)}#${t.id}">${esc(t.name)}</a><span class="sep">/</span>
+      ${option ? `<a href="${base}courses/${option.slotFile}">${esc(option.slotName)}</a><span class="sep">/</span>` : ''}
+      <span class="current">${esc(pageName)}</span>`;
+
+  const body = `
+<section class="page-hero" style="padding-bottom:56px">
+  <div class="wrap">
+    <nav class="crumbs">${crumbs}</nav>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="course-head">
+    <div class="main">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="chip">${esc(y.name)} — ${esc(t.name)}</span>
+        ${option ? electiveTag(c, entry) : electiveTag(c, entry)}
+        ${entry ? `<span class="chip">${icon('cloud')}محتوى على درايف</span>` : ''}
+        ${option ? '' : `<span class="chip views-chip" id="viewsChip" data-views="c-${esc(courseSlug(c))}" hidden>${icon('eye')}<span id="viewsNum"></span></span>`}
+      </div>
+      <h1>${esc(pageName)}</h1>
+      <p class="sub">${esc(c.summary || (option ? `خيار من ${option.slotName}. محاضرات وسكاشن وامتحانات الخيار ده في صفحة واحدة.` : c.note ? 'مادة من لائحة الكلية، والتفاصيل في الملاحظة تحت.' : 'كل محاضرات وسكاشن وامتحانات المادة هتتجمع هنا في صفحة واحدة.'))}</p>
+    </div>
+    <div class="actions">
+      ${
+        entry
+          ? (() => {
+              const fid = folderInSite(entry.url);
+              return fid
+                ? `<a class="btn btn-primary" href="${base}folders/${fid}.html">${icon('folder')}كل محتوى المادة</a><a class="btn btn-outline" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}درايف</a>`
+                : `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>`;
+            })()
+          : ''
+      }
+      <button class="btn btn-outline" id="copyLink" data-copy="${esc(option ? `${base}${optionUrl(c, option)}` : courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
+    </div>
+  </div>
+</div>
+
+${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div></div>` : ''}
+
+<div class="wrap">
+  ${shown.length ? blocks : emptyPanel}
+  <div class="pager">
+    ${pagerNext || '<span></span>'}
+    ${pagerPrev || '<span></span>'}
+  </div>
+</div>
+`;
+  return layout({
+    base,
+    title: `${pageName} — ${y.name} — ${site.title}`,
+    desc: c.summary || `${pageName} — ${y.name} ${t.name} — محاضرات وسكاشن وامتحانات.`,
+    active: 'courses',
+    body,
+  });
+}
+
+/* ---------- صفحة المادة الاختيارية اللي فولدرها فيه أكتر من خيار ---------- */
+
+// صفحة اختيار: عنوان المادة وتاجها والخيارات بس. كل خيار ليه صفحته الكاملة.
+function buildElectiveSlot(c, entry, opts) {
+  const base = '../';
+  CUR_BASE = base;
+  const y = c.year;
+  const t = c.term;
+  const pageName = displayName(c);
+  const no = electiveNo(c.name);
+
+  const cards = opts.options
+    .map((o) => {
+      const sub = (entry && entry.optionFolders && entry.optionFolders[o.folder]) || [];
+      const count = sub.length;
+      return `
+      <a class="opt-card" href="${base}${optionUrl(c, o)}">
+        <span class="oc-top">
+          <span class="oc-ic">${icon('folder')}</span>
+          <span class="oc-meta">${count ? `${count} عنصر` : 'المحتوى هيتضاف'}</span>
+        </span>
+        <b>${esc(o.label)}</b>
+        <span class="oc-folder">${esc(o.folder)}</span>
+        ${
+          count
+            ? `<span class="oc-chips">${sub
+                .slice(0, 4)
+                .map((x) => `<span class="oc-chip">${esc(x.name)}</span>`)
+                .join('')}${count > 4 ? `<span class="oc-chip">+${count - 4}</span>` : ''}</span>`
+            : ''
+        }
+        <span class="oc-go">افتح الخيار ${icon('arrowLeft')}</span>
+      </a>`;
+    })
+    .join('');
+
+  const body = `
+<section class="page-hero" style="padding-bottom:56px">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${yearUrl(y, base)}">${esc(y.name)}</a><span class="sep">/</span>
+      <a href="${yearUrl(y, base)}#${t.id}">${esc(t.name)}</a><span class="sep">/</span>
+      <span class="current">${esc(pageName)}</span>
+    </nav>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="course-head">
+    <div class="main">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="chip">${esc(y.name)} — ${esc(t.name)}</span>
+        ${no ? `<span class="chip elect">اختياري ${no}</span>` : ''}
+      </div>
+      <h1>${esc(pageName)}</h1>
+      <p class="sub">المادة دي بتتاخد كواحد من ${opts.options.length === 2 ? 'خيارين' : `${opts.options.length} خيارات`} — اختار اللي بتدرسه عشان تشوف محاضراته وسكاشنه وامتحاناته.</p>
+    </div>
+    <div class="actions">
+      ${entry ? `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>` : ''}
+      <button class="btn btn-outline" id="copyLink" data-copy="${esc(courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="opt-cards">${cards}</div>
+</div>
+`;
+  return layout({
+    base,
+    title: `${pageName} — ${y.name} — ${site.title}`,
+    desc: `${pageName} — ${y.name} ${t.name} — اختار الخيار اللي بتدرسه.`,
+    active: 'courses',
+    body,
+  });
+}
+
+function buildCourse(c) {
+  const entry = driveEntry(c);
+  const opts = electiveOptions(c, entry);
+  if (opts) return buildElectiveSlot(c, entry, opts);
+  return buildCoursePage(c, { entry, pageName: displayName(c) });
+}
+
+function buildCoursesIndex() {
+  const base = '../';
+  const groups = years
+    .map((y) => {
+      const rows = (y.terms || [])
+        .map((t) =>
+          (t.courses || []).length
+            ? `
+        <div style="margin-top:18px">
+          <div class="section-head" style="margin-bottom:12px"><div><h2 style="font-size:17px">${esc(t.name)}</h2></div></div>
+          <div class="courses">${(t.courses || []).map((c) => courseCard({ ...c, year: y, term: t }, base, true)).join('')}</div>
+        </div>`
+            : ''
+        )
+        .join('');
+      return `
+      <section class="section tight" id="year-${y.id}">
+        <div class="section-head">
+          <div>
+            <h2>${esc(y.name)}</h2>
+            <p>${totalFor(y)} مادة على ${(y.terms || []).length} ترم</p>
+          </div>
+          <a class="link-more" href="${yearUrl(y, base)}">صفحة الفرقة ${icon('arrowLeft')}</a>
+        </div>
+        ${rows || '<div class="empty">المقررات هتتضاف.</div>'}
+      </section>`;
+    })
+    .join('');
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">كل المواد</span></nav>
+    <h1>كل مواد القسم</h1>
+    <p class="lede">قائمة واحدة بكل مواد الفرق الأربعة، ${allCourses().length} مادة.</p>
+  </div>
+</section>
+<div class="wrap">
+  ${groups}
+</div>
+`;
+  return layout({ base, title: `كل المواد — ${site.title}`, active: 'courses', body });
+}
+
+function buildSearch() {
+  const base = '';
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">بحث</span></nav>
+    <h1>ابحث عن مادة</h1>
+    <p class="lede">اكتب اسم المادة، أو اسم الفرقة.</p>
+  </div>
+</section>
+<div class="wrap" style="padding-top:30px">
+  <div class="search-box">
+    ${icon('search')}
+    <input id="searchInput" type="search" placeholder="مثال: ميكانيكا الموائع" autocomplete="off" autofocus>
+  </div>
+  <div class="results" id="searchResults"></div>
+</div>
+`;
+  return layout({ base, title: `بحث — ${site.title}`, active: 'search', body });
+}
+
+const folderNames = (entry) => {
+  if (!entry) return '';
+  const names = [];
+  for (const s of entry.subfolders || []) names.push(s.name);
+  for (const f of entry.extraFolders || []) names.push(f.name, ...(f.subfolders || []).map((x) => x.name));
+  for (const v of entry.videos || []) names.push(v.title);
+  for (const e of entry.examFiles || []) names.push(e.title);
+  for (const list of Object.values(entry.optionFolders || {})) for (const x of list) names.push(x.name);
+  return names.join(' · ');
+};
+
+function buildSearchIndex() {
+  const items = allCourses().flatMap((c) => {
+    const entry = driveEntry(c);
+    const row = {
+      t: displayName(c, entry),
+      a: c.name,
+      y: c.year.name,
+      tm: c.term.name,
+      u: `courses/${c.slug}.html`,
+      k: 'مادة',
+      f: folderNames(entry),
+    };
+    const opts = electiveOptions(c, entry);
+    if (!opts) return [row];
+    return [
+      row,
+      ...opts.options.map((o) => ({
+        t: o.label,
+        a: `${displayName(c, entry)} — ${o.label}`,
+        y: c.year.name,
+        tm: c.term.name,
+        u: optionUrl(c, o),
+        k: 'خيار',
+      })),
+    ];
+  });
+  years.forEach((y) => items.push({ t: y.name, y: '', tm: '', u: `years/${y.id}.html`, k: 'فرقة' }));
+  // الفولدرات اللي بقت صفحات جوه الموقع (أسماء الدكاترة والفولدرات) — عشان البحث يوصلها
+  const folderList = Object.entries(TF)
+    .filter(([id, f]) => !f.error && folderHasContent(id))
+    .sort((a, b) => (a[1].depth || 0) - (b[1].depth || 0) || String(a[1].name || '').localeCompare(String(b[1].name || ''), 'ar'));
+  let folderEntries = 0;
+  for (const [id, f] of folderList) {
+    if (folderEntries >= 1200) break;
+    const owner = COURSE_BY_FOLDER[id] || null;
+    items.push({
+      t: f.name || 'فولدر',
+      a: owner ? owner.name : '',
+      y: owner ? owner.yearName : '',
+      tm: '',
+      u: `folders/${id}.html`,
+      k: 'فولدر',
+    });
+    folderEntries++;
+  }
+  return JSON.stringify(items);
+}
+
+function schedulesFor() {
+  // جداول المحاضرات/الامتحانات اللي مرفوعة على درايف — بتتجمع من بلوك "نشرات وتجميعات" لكل فرقة وترم
+  const out = [];
+  years.forEach((y) => {
+    const yd = (drive.years || {})[y.id] || {};
+    const terms = [];
+    (y.terms || []).forEach((t) => {
+      const td = ((yd.terms || {})[t.id]) || {};
+      const files = (td.shared || []).filter((f) => f.kind === 'file' && /جدول/.test(f.name) && !HIDDEN.has(f.url));
+      if (files.length) terms.push({ name: t.name, files });
+    });
+    const yearFiles = ((yd.shared || []) || []).filter((f) => f.kind === 'file' && /جدول/.test(f.name) && !HIDDEN.has(f.url));
+    if (terms.length || yearFiles.length) out.push({ year: y, terms, yearFiles });
+  });
+  return out;
+}
+
+function buildSchedules() {
+  const base = '';
+  CUR_BASE = base;
+  const data2 = schedulesFor();
+  const total = data2.reduce((a, g) => a + g.yearFiles.length + g.terms.reduce((b, t) => b + t.files.length, 0), 0);
+
+  const groups = data2
+    .map(
+      (g) => `
+  <section class="block" id="${esc(g.year.id)}">
+    <div class="block-head">
+      <h2><span class="ic">${icon('calendar')}</span>${esc(g.year.name)}</h2>
+      <a class="see-all" href="${yearUrl(g.year, base)}">صفحة الفرقة ${icon('arrowLeft')}</a>
+    </div>
+    ${g.yearFiles.length ? `<div class="links">${g.yearFiles.map((f) => driveRow(f.name, f.url, 'PDF', false, 'file')).join('')}</div>` : ''}
+    ${g.terms
+      .map(
+        (t) => `
+    <h3 class="sub-head">${esc(t.name)}</h3>
+    <div class="links">${t.files.map((f) => driveRow(f.name, f.url, 'PDF', false, 'file')).join('')}</div>`
+      )
+      .join('')}
+  </section>`
+    )
+    .join('');
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">الجداول</span></nav>
+    <h1>جداول المحاضرات والامتحانات</h1>
+    <p class="lede">${total} جدول مرفوع على درايف. دوس على أي جدول يتفتح هنا على طول، ومن جواه تقدر تنزّله.</p>
+  </div>
+</section>
+<div class="wrap">
+  ${groups}
+  <section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('info')}</span>جدول ناقص؟</h2></div>
+    <p class="empty-note">لو فيه جدول مش موجود هنا، ابعته على واتساب وهيتضاف.</p>
+    <p style="margin-top:14px"><a class="btn btn-outline" href="${esc(waLink('عندي جدول مش موجود على الموقع'))}" target="_blank" rel="noopener">ابعت الجدول على واتساب</a></p>
+  </section>
+</div>
+`;
+  return layout({ base, title: `الجداول — ${site.title}`, active: 'schedules', body });
+}
+
+/* ---------- صفحات الفولدرات: التنقل جوه الموقع بدل ما نروح درايف ---------- */
+
+function folderChain(id) {
+  const chain = [];
+  let cur = TF[id];
+  let guard = 0;
+  while (cur && guard++ < 15) {
+    chain.unshift(cur);
+    cur = cur.parent ? TF[cur.parent] : null;
+  }
+  return chain;
+}
+
+function buildFolderPage(id) {
+  const base = '../';
+  CUR_BASE = base;
+  const f = TF[id];
+  const chain = folderChain(id);
+  const ownerIdx = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
+  const owner = ownerIdx >= 0 ? COURSE_BY_FOLDER[chain[ownerIdx].id] : null;
+
+  const crumbs = [
+    `<a href="${base}index.html">الرئيسية</a>`,
+    owner ? `<a href="${base}years/${owner.yearId}.html">${esc(owner.yearName)}</a>` : '',
+    owner ? `<a href="${base}courses/${owner.slug}.html">${esc(owner.name)}</a>` : '',
+    ...chain.slice(ownerIdx + 1).map((x, i, arr) =>
+      i === arr.length - 1 ? `<span class="current">${esc(x.name || 'فولدر')}</span>` : `<a href="${base}folders/${x.id}.html">${esc(x.name || 'فولدر')}</a>`
+    ),
+  ]
+    .filter(Boolean)
+    .join('<span class="sep">/</span>');
+
+  const subs = (f.folders || []).filter((x) => TF[x.id] && !TF[x.id].error && folderHasContent(x.id));
+  const files = f.files || [];
+  const parent = f.parent ? TF[f.parent] : null;
+  const backHref = parent && folderHasContent(parent.id) ? `${base}folders/${parent.id}.html` : owner ? `${base}courses/${owner.slug}.html` : `${base}index.html`;
+
+  const body = `
+<section class="page-hero" style="padding-bottom:56px">
+  <div class="wrap">
+    <nav class="crumbs">${crumbs}</nav>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="course-head">
+    <div class="main">
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="chip">${icon('folder')}${subs.length} فولدر · ${files.length} ملف</span>
+      </div>
+      <h1>${esc(f.name || 'فولدر')}</h1>
+      <p class="sub">${subs.length ? 'اختار الفولدر اللي بعده، أو افتح أي ملف من هنا على طول.' : 'كل الملفات اللي في الفولدر ده، بتتفتح هنا على طول.'}</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-outline" href="${esc(f.url)}" target="_blank" rel="noopener">${icon('cloud')}افتح في درايف</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  ${
+    subs.length
+      ? `<section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('folder')}</span>الفولدرات</h2><span class="hint">${subs.length}</span></div>
+    <div class="links">${subs.map((x) => driveRow(x.name, x.url, '')).join('')}</div>
+  </section>`
+      : ''
+  }
+  ${
+    files.length
+      ? `<section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('file')}</span>الملفات</h2><span class="hint">${files.length} ملف</span></div>
+    <div class="links">${files.map((x) => driveRow(x.name, x.url, '', false, 'file')).join('')}</div>
+  </section>`
+      : ''
+  }
+  <div class="pager">
+    <a href="${backHref}"><span class="k">رجوع</span><span class="v">${esc(parent && folderHasContent(parent.id) ? parent.name || 'الفولدر الأب' : owner ? owner.name : 'الرئيسية')}</span></a>
+    <span></span>
+  </div>
+</div>
+`;
+  return layout({ base, title: `${f.name || 'فولدر'} — ${owner ? owner.name + ' — ' : ''}${site.title}`, active: owner ? 'courses' : '', body });
+}
+
+/* ---------------- write ---------------- */
+
+function write(rel, content) {
+  const p = path.join(ROOT, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, content);
+}
+
+const problems = [];
+const seen = new Set();
+allCourses().forEach((c) => {
+  if (!c.name) problems.push(`مادة بدون اسم في ${c.year.name} / ${c.term.name}`);
+  if (seen.has(c.slug)) problems.push(`slug مكرر: ${c.slug} (${c.name})`);
+  seen.add(c.slug);
+});
+if (problems.length) {
+  console.error('مشاكل في data/curriculum.json:\n- ' + problems.join('\n- '));
+  process.exit(1);
+}
+
+write('index.html', buildHome());
+write('search.html', buildSearch());
+write('search-index.json', buildSearchIndex());
+write('courses/index.html', buildCoursesIndex());
+if (schedulesFor().length) write('schedules.html', buildSchedules());
+years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
+allCourses().forEach((c) => {
+  write(`courses/${c.slug}.html`, buildCourse(c));
+  const entry = driveEntry(c);
+  const opts = electiveOptions(c, entry);
+  if (!opts) return;
+  opts.options.forEach((o) => {
+    const oEntry = {
+      url: o.url,
+      folder: o.folder,
+      subfolders: ((entry.optionFolders || {})[o.folder] || []).filter((x) => !HIDDEN.has(x.url)),
+    };
+    const other = opts.options.find((x) => x.folder !== o.folder) || null;
+    write(
+      optionUrl(c, o),
+      buildCoursePage(c, {
+        entry: oEntry,
+        pageName: o.label,
+        option: { ...o, slotFile: `${c.slug}.html`, slotName: displayName(c), other },
+      })
+    );
+  });
+});
+let folderPages = 0;
+for (const id of Object.keys(TF)) {
+  if (!folderHasContent(id)) continue;
+  write(`folders/${id}.html`, buildFolderPage(id));
+  folderPages++;
+}
+write('.nojekyll', '');
+
+const linked = allCourses().filter((c) => driveEntry(c)).length;
+console.log(`تم بناء ${years.length} فرقة و${allCourses().length} مادة، منها ${linked} مادة مربوطة بدرايف، و${folderPages} صفحة فولدر جوه الموقع.`);
+if (outboundFolders.size) console.log(`فولدرات لسه بتفتح درايف: ${outboundFolders.size}`);
