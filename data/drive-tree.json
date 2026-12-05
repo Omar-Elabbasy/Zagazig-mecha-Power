@@ -45789,45 +45789,21 @@
    "url": "https://drive.google.com/drive/folders/15-h-ZxlNxd8Hqeb00_9tdRMKStEPwq0_",
    "parent": "1OhJJ-hQ7l4xaX5sQ2-f6Kxu4kjy6ZCPu",
    "depth": 2,
-   "folders": [],
-   "files": [
+   "folders": [
     {
-     "id": "1iJdj9HBZHjQu7o3341umzJk8sjw4ipys/view",
-     "name": "impulse turbine نظري.pdf",
-     "url": "https://drive.google.com/file/d/1iJdj9HBZHjQu7o3341umzJk8sjw4ipys/view",
-     "kind": "file"
+     "id": "1Efgyj1SQz2KExRvWv6cP5rqY0rTKa3F1",
+     "name": "impulse turbine",
+     "url": "https://drive.google.com/drive/folders/1Efgyj1SQz2KExRvWv6cP5rqY0rTKa3F1",
+     "kind": "folder"
     },
     {
-     "id": "1UkjfDqurZ72PRhLexyJP9zw5rsI_LoDI/view",
-     "name": "PART1.mp4",
-     "url": "https://drive.google.com/file/d/1UkjfDqurZ72PRhLexyJP9zw5rsI_LoDI/view",
-     "kind": "file"
-    },
-    {
-     "id": "1q5sMcJXyj3U8a6C5jqR2Gky6c9JbD2yL/view",
-     "name": "PART2.mp4",
-     "url": "https://drive.google.com/file/d/1q5sMcJXyj3U8a6C5jqR2Gky6c9JbD2yL/view",
-     "kind": "file"
-    },
-    {
-     "id": "1Dv-zS6ptZ1ScdNB77mR6g5mBp6QTzK4t/view",
-     "name": "PART3.mp4",
-     "url": "https://drive.google.com/file/d/1Dv-zS6ptZ1ScdNB77mR6g5mBp6QTzK4t/view",
-     "kind": "file"
-    },
-    {
-     "id": "1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
-     "name": "شرح وقوانين.pdf",
-     "url": "https://drive.google.com/file/d/1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
-     "kind": "file"
-    },
-    {
-     "id": "1FHydMEeZJHTXnix9AXPKLXgtCP-tJNcX/view",
-     "name": "مسائل +نظري.mp4",
-     "url": "https://drive.google.com/file/d/1FHydMEeZJHTXnix9AXPKLXgtCP-tJNcX/view",
-     "kind": "file"
+     "id": "1qMlXy3K_oXER96lHpZ0HtO8W_-wbA3qi",
+     "name": "Reaction turbine",
+     "url": "https://drive.google.com/drive/folders/1qMlXy3K_oXER96lHpZ0HtO8W_-wbA3qi",
+     "kind": "folder"
     }
-   ]
+   ],
+   "files": []
   },
   "1ZYfgV8pLt7WTeKKZ489_85WhX9euADlQ": {
    "id": "1ZYfgV8pLt7WTeKKZ489_85WhX9euADlQ",
@@ -52689,6 +52665,74 @@
      "id": "1ysuqgeWqZdR1E42TKQFD6jjV21yJ2KiD/view",
      "name": "Final 2025 solution.pdf",
      "url": "https://drive.google.com/file/d/1ysuqgeWqZdR1E42TKQFD6jjV21yJ2KiD/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1qMlXy3K_oXER96lHpZ0HtO8W_-wbA3qi": {
+   "id": "1qMlXy3K_oXER96lHpZ0HtO8W_-wbA3qi",
+   "name": "Reaction turbine",
+   "url": "https://drive.google.com/drive/folders/1qMlXy3K_oXER96lHpZ0HtO8W_-wbA3qi",
+   "parent": "15-h-ZxlNxd8Hqeb00_9tdRMKStEPwq0_",
+   "depth": 3,
+   "folders": [],
+   "files": [
+    {
+     "id": "1uM1vZ7xVadQWSPSMVnCLaUc7bMVMNsaV/view",
+     "name": "Reaction Turbine نظري.pdf",
+     "url": "https://drive.google.com/file/d/1uM1vZ7xVadQWSPSMVnCLaUc7bMVMNsaV/view",
+     "kind": "file"
+    },
+    {
+     "id": "1b4dZt4mUvhs1C3GLqUerlSJy_9LD4Ykj/view",
+     "name": "قوانين.pdf",
+     "url": "https://drive.google.com/file/d/1b4dZt4mUvhs1C3GLqUerlSJy_9LD4Ykj/view",
+     "kind": "file"
+    },
+    {
+     "id": "1FHydMEeZJHTXnix9AXPKLXgtCP-tJNcX/view",
+     "name": "مسائل +نظري.mp4",
+     "url": "https://drive.google.com/file/d/1FHydMEeZJHTXnix9AXPKLXgtCP-tJNcX/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1Efgyj1SQz2KExRvWv6cP5rqY0rTKa3F1": {
+   "id": "1Efgyj1SQz2KExRvWv6cP5rqY0rTKa3F1",
+   "name": "impulse turbine",
+   "url": "https://drive.google.com/drive/folders/1Efgyj1SQz2KExRvWv6cP5rqY0rTKa3F1",
+   "parent": "15-h-ZxlNxd8Hqeb00_9tdRMKStEPwq0_",
+   "depth": 3,
+   "folders": [],
+   "files": [
+    {
+     "id": "1iJdj9HBZHjQu7o3341umzJk8sjw4ipys/view",
+     "name": "impulse turbine نظري.pdf",
+     "url": "https://drive.google.com/file/d/1iJdj9HBZHjQu7o3341umzJk8sjw4ipys/view",
+     "kind": "file"
+    },
+    {
+     "id": "1UkjfDqurZ72PRhLexyJP9zw5rsI_LoDI/view",
+     "name": "PART1.mp4",
+     "url": "https://drive.google.com/file/d/1UkjfDqurZ72PRhLexyJP9zw5rsI_LoDI/view",
+     "kind": "file"
+    },
+    {
+     "id": "1q5sMcJXyj3U8a6C5jqR2Gky6c9JbD2yL/view",
+     "name": "PART2.mp4",
+     "url": "https://drive.google.com/file/d/1q5sMcJXyj3U8a6C5jqR2Gky6c9JbD2yL/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Dv-zS6ptZ1ScdNB77mR6g5mBp6QTzK4t/view",
+     "name": "PART3.mp4",
+     "url": "https://drive.google.com/file/d/1Dv-zS6ptZ1ScdNB77mR6g5mBp6QTzK4t/view",
+     "kind": "file"
+    },
+    {
+     "id": "1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
+     "name": "شرح وقوانين.pdf",
+     "url": "https://drive.google.com/file/d/1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
      "kind": "file"
     }
    ]
