@@ -16,6 +16,7 @@ p='data/drive-tree.json'; t=json.load(open(p))
 for f in t['folders'].values(): f.pop('rs',None)
 json.dump(t,open(p,'w'),ensure_ascii=False,indent=1)
 PY
+printf '{"date": "%s"}\n' "$STAMP" > data/last-sync.json
 node build.mjs | tail -1
 if [ -n "$(git status --porcelain)" ]; then
   git add -A

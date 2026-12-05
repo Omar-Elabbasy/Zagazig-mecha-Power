@@ -42,6 +42,8 @@ jobs:
           for f in t['folders'].values(): f.pop('rs',None)
           json.dump(t,open(p,'w'),ensure_ascii=False,indent=1)
           PY
+      - name: تاريخ آخر مزامنة
+        run: printf '{"date": "%s"}\n' "$(TZ=Africa/Cairo date +%F)" > data/last-sync.json
       - name: بناء الموقع
         run: node build.mjs
       - name: نشر لو فيه تغيير

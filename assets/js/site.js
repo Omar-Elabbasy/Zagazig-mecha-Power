@@ -503,3 +503,13 @@
     }).catch(function () {});
   });
 })();
+
+/* آخر تحديث: بيتقرأ من data/last-sync.json (الصفحات نفسها مش بتتغير) */
+(function(){
+  var el=document.getElementById('last-sync'); if(!el) return;
+  var sc=document.querySelector('script[src*="assets/js/site.js"]'); if(!sc) return;
+  var base=sc.getAttribute('src').split('assets/js/site.js')[0];
+  fetch(base+'data/last-sync.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+    if(d&&d.date) el.textContent=d.date;
+  }).catch(function(){ el.textContent=''; el.parentNode.style.display='none'; });
+})();

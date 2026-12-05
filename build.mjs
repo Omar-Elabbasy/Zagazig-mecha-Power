@@ -242,7 +242,7 @@ function footer(base) {
       </div>
     </div>
     <div class="footer-bottom">
-      <span>آخر تحديث: ${esc(site.updated)}</span>
+      <span>آخر تحديث: <span id="last-sync">…</span></span>
       <span>محتوى الطلاب لأهل الطلاب</span>
     </div>
   </div>
