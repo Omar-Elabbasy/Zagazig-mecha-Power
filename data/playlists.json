@@ -1,9 +1,4 @@
 {
- "channel": {
-  "handle": "@zigzag_club",
-  "name": "ZigZag Club",
-  "url": "https://www.youtube.com/@zigzag_club"
- },
  "courses": [
   {
    "year": "first",
@@ -12,7 +7,23 @@
     {
      "id": "PLEvltSRh_pWxtas39Q8DOf6vKucmLW2Je",
      "title": "fluid1 || 1st Mechanical Power",
-     "count": 10
+     "channel": "ZigZag Club"
+    },
+    {
+     "id": "PL_ic1cna9BjvrWbAIlqLhf4Zbz92RuV_E",
+     "title": "Basics of Fluid Mechanics",
+     "channel": "Islam Seif for mechanical engineering courses"
+    }
+   ]
+  },
+  {
+   "year": "first",
+   "course": "الديناميكا الحرارية (1)",
+   "playlists": [
+    {
+     "id": "PL6yPHWTthPpUqB_dzxl4omsXV0NhHTWhw",
+     "title": "Thermo Lvl 100",
+     "channel": "عمر عادل — Omar Adel"
     }
    ]
   },
@@ -23,7 +34,7 @@
     {
      "id": "PLEvltSRh_pWzRLbRnJTW6XEHlyzyOPNRN",
      "title": "Thermo 2nd Mechanics || Eng Abderhman Farouk",
-     "count": 11
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -34,7 +45,17 @@
     {
      "id": "PLEvltSRh_pWwqW6j5Bbl5CUm0pHIEDc6I",
      "title": "Fluid 2 || 2nd Mechanical Power",
-     "count": 8
+     "channel": "ZigZag Club"
+    },
+    {
+     "id": "PL_ic1cna9BjuSA0agEd6-UU5PTbKflIHt",
+     "title": "Fluid Mechanics 2",
+     "channel": "Islam Seif for mechanical engineering courses"
+    },
+    {
+     "id": "PL_ic1cna9BjvWJ12bYw85xCINpKseegf0",
+     "title": "Fluid (2) Mid term answers",
+     "channel": "Islam Seif for mechanical engineering courses"
     }
    ]
   },
@@ -45,7 +66,7 @@
     {
      "id": "PLEvltSRh_pWz82QjpyhkTqnd_2u4i2AF6",
      "title": "Stress Analysis || 2nd mechanic",
-     "count": 6
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -56,12 +77,12 @@
     {
      "id": "PLEvltSRh_pWwOOLm_Z8BSOUuLG1UxzIVi",
      "title": "Metallurgy || 2nd Mechanical Power 2024",
-     "count": 8
+     "channel": "ZigZag Club"
     },
     {
      "id": "PLEvltSRh_pWz7BXPquSx39-AYbqalxbOx",
      "title": "Metallurgy 2nd Mechanics || Eng Eslam Emam",
-     "count": 7
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -72,7 +93,7 @@
     {
      "id": "PLEvltSRh_pWxoovGOIjiJbNQHbW0KgbhP",
      "title": "Math and Statistics ll 2nd mecha power",
-     "count": 8
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -83,7 +104,7 @@
     {
      "id": "PLEvltSRh_pWzhC8V8MIGOZwb1NzPXGeRD",
      "title": "Measure || 2ND Mecha power",
-     "count": 6
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -94,7 +115,18 @@
     {
      "id": "PLEvltSRh_pWzMnGLPKlQsvJhhbqp9k5Yb",
      "title": "Numerical Methods",
-     "count": 13
+     "channel": "ZigZag Club"
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "ديناميكا الغازات",
+   "playlists": [
+    {
+     "id": "PL_ic1cna9Bjuaa0YwWEYNaVf__gnmJGjn",
+     "title": "Gas dynamics_level 1 _Compressible Fluid flow",
+     "channel": "Islam Seif for mechanical engineering courses"
     }
    ]
   },
@@ -105,7 +137,7 @@
     {
      "id": "PLEvltSRh_pWza5BdBzOIAdn0GrPZrP5Ye",
      "title": "Water Desalination || 3rd Mecha Power",
-     "count": 4
+     "channel": "ZigZag Club"
     }
    ]
   },
@@ -116,7 +148,101 @@
     {
      "id": "PLEvltSRh_pWxZZo8WiLla-8Wv0B6RhmHo",
      "title": "Fluid Machinery (1) || 3rd Mecha Power",
-     "count": 6
+     "channel": "ZigZag Club"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "التبريد وتكييف الهواء (1)",
+   "playlists": [
+    {
+     "id": "PL_ic1cna9Bjvv8ND1ltKyP20to5bfruTP",
+     "title": "Refrigeration Systems",
+     "channel": "Islam Seif for mechanical engineering courses"
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "التبريد وتكييف الهواء (2)",
+   "playlists": [
+    {
+     "id": "PL6yPHWTthPpXHzeqp0yQy-zKkdJdvQpd6",
+     "title": "A/C 2",
+     "channel": "عمر عادل — Omar Adel"
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "محطات الطاقة",
+   "playlists": [
+    {
+     "id": "PL6yPHWTthPpUJUKn4Lq5T2bb1tfFe0N4U",
+     "title": "Power plant",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL_ic1cna9BjuYt0g3463-0G7WEjhpyR5c",
+     "title": "Steam Power Cycles",
+     "channel": "Islam Seif for mechanical engineering courses"
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "ديناميكا الموائع الحسابية",
+   "playlists": [
+    {
+     "id": "PL6yPHWTthPpUgEIZtqFKLI5rN10uT9ZGn",
+     "title": "CFD 2022-2023",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL6yPHWTthPpVeBGp43NhjvTg3i_V7ItXS",
+     "title": "Chapter 1 CFD",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL6yPHWTthPpU4qrRAJK2ucoDSulHgI34R",
+     "title": "Chapter 2 CFD",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL6yPHWTthPpW-F7c0qX4W1I27saMHOEHg",
+     "title": "Chapter 3 CFD",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL6yPHWTthPpUJXH9XLKOXxQlLV5Ku7yzl",
+     "title": "Chapter 5 CFD",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL6yPHWTthPpUsKunvqrYFSdxC9CBDz8YQ",
+     "title": "Revision 2022/2023",
+     "channel": "عمر عادل — Omar Adel"
+    },
+    {
+     "id": "PL_ic1cna9BjsQcnsX2OuQ-sww9yj-11Lb",
+     "title": "Computational Fluid Dynamics",
+     "channel": "Islam Seif for mechanical engineering courses"
+    },
+    {
+     "id": "PL_ic1cna9Bjv2WVjd3b1JBqtpnLN-ubZS",
+     "title": "CFD- Parabolic Equations",
+     "channel": "Islam Seif for mechanical engineering courses"
+    },
+    {
+     "id": "PL_ic1cna9BjvYQ4h9a9asxRYuQoBOSshx",
+     "title": "Elliptic PDEs",
+     "channel": "Islam Seif for mechanical engineering courses"
+    },
+    {
+     "id": "PL_ic1cna9BjtL-iRJwadl9Ili_S9JfJI6",
+     "title": "Hyperbolic PDEs",
+     "channel": "Islam Seif for mechanical engineering courses"
     }
    ]
   },
@@ -127,7 +253,7 @@
     {
      "id": "PLEvltSRh_pWyFiwT_3ZZT8xjpQj6nPHWO",
      "title": "Hydraulic Circuits - 3rd Mechanical Power",
-     "count": 17
+     "channel": "ZigZag Club"
     }
    ]
   }

@@ -708,7 +708,7 @@ function buildCoursePage(c, o) {
         </div>
         <div class="body">
           <h4>${esc(p.title)}</h4>
-          <div class="meta"><span class="badge">يوتيوب</span><span>${esc(YT.name)}</span></div>
+          <div class="meta"><span class="badge">يوتيوب</span><span>${esc(p.channel || YT.name)}</span></div>
         </div>
       </article>`
     )
