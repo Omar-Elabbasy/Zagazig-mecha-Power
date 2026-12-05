@@ -249,7 +249,6 @@ function footer(base) {
             <span class="logo-sub">${esc(site.department)}</span>
           </span>
         </div>
-        <p>${esc(site.disclaimer)}</p>
       </div>
       <div class="footer-links">
         <a href="${base}index.html">الرئيسية</a>
@@ -261,7 +260,6 @@ function footer(base) {
     </div>
     <div class="footer-bottom">
       <span>آخر تحديث: <span id="last-sync">…</span></span>
-      <span>محتوى الطلاب لأهل الطلاب</span>
     </div>
   </div>
 </footer>`;
@@ -597,14 +595,9 @@ ${newStrip(base)}
         <p>مبادرة طلابية بسيطة: نجمع محتوى القسم في مكان واحد منظم بدل ما يتوه.</p>
       </div>
     </div>
-    <p class="about-made">
-      الموقع ده عامله <b>Omar Elabbasy</b>، طالب في قسم هندسة القوى الميكانيكية بجامعة الزقازيق،
-      عشان هو وزمايله في القسم يلاقوا المحاضرات والسكاشن والامتحانات في مكان واحد، بدل ما كل حاجة
-      تبقى متفرقة على لينكات وفولدرات. المحتوى نفسه لسه ملك أصحابه من الدكاترة والمعيدين اللي رفعوه،
-      والموقع مش تابع للكلية ولا بيبيع أي حاجة.
-    </p>
-    <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية.</b> ${esc(site.disclaimer)}</div></div>
-    <p class="home-credit">إعداد: Omar Elabbasy</p>
+    <p class="about-made">الموقع ده مبادرة طلابية بتجمع محتوى قسم هندسة القوى الميكانيكية بجامعة الزقازيق في مكان واحد: محاضرات، سكاشن، لينكات درايف، وامتحانات سابقة، بدل ما كل حاجة تبقى متفرقة.</p>
+    <p class="about-by">عامله <b>Omar Elabbasy</b>، طالب في القسم.</p>
+    <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية،</b> ومحتواه ملك أصحابه من أعضاء هيئة التدريس والهيئة المعاونة. الموقع بينظّم اللينكات بس.</div></div>
     <p class="home-views"><span class="views-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span></p>
   </div>
 </section>
