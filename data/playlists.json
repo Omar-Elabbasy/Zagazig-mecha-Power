@@ -60,6 +60,26 @@
      "id": "PLsCsS_SA50zWuvCh1iVlIIwuDLi2PwUef",
      "title": "Vapor Power Cycle (Rankine Cycle)",
      "channel": "ThermoGuy"
+    },
+    {
+     "id": "PLQEyExYc28-7bA_J33nk2EEh7uzK4d04n",
+     "title": "applied thermodynamics (2nd mech)",
+     "channel": "ibrahim hamada"
+    },
+    {
+     "id": "PLQEyExYc28-5RUGnaviMYk93DKLcByQUO",
+     "title": "Gas cycles",
+     "channel": "ibrahim hamada"
+    },
+    {
+     "id": "PLQEyExYc28-75nv8StH6ZrFfxQ8tpc19N",
+     "title": "gas turbine",
+     "channel": "ibrahim hamada"
+    },
+    {
+     "id": "PLQEyExYc28-5P7J9xOMeWbXDIWniH7-R2",
+     "title": "steam",
+     "channel": "ibrahim hamada"
     }
    ]
   },
@@ -226,6 +246,11 @@
      "id": "PLw4UrbnHqQQ6Ov8SZoI6Pms493Jcc8c6G",
      "title": "Air Conditioning (HVAC)",
      "channel": "Ahmed Mustafa"
+    },
+    {
+     "id": "PLQEyExYc28-5lsFaMT6OpfSDW779kJCjy",
+     "title": "AC lab (4th mechanical)",
+     "channel": "ibrahim hamada"
     }
    ]
   },
@@ -462,6 +487,17 @@
      "id": "PLzX5jfU7Bi9Gy2fG7sfBhhUkol5STTId6",
      "title": "Turbomachinery 2 — تربو 2",
      "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "محركات الاحتراق الداخلي",
+   "playlists": [
+    {
+     "id": "PLQEyExYc28-6dxPTyzXRKpfFy4539qJIo",
+     "title": "ICE 4th mechanical",
+     "channel": "ibrahim hamada"
     }
    ]
   }
