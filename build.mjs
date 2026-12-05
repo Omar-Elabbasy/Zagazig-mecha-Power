@@ -206,7 +206,6 @@ function header(base, active = '') {
     ['الرئيسية', `${base}index.html`, 'home'],
     ['الفرق الدراسية', `${base}index.html#years`, 'years'],
     ['كل المواد', `${base}courses/index.html`, 'courses'],
-    ['الجداول', `${base}schedules.html`, 'schedules'],
     ['عن الموقع', `${base}index.html#about`, 'about'],
   ];
   return `
@@ -1238,69 +1237,6 @@ function buildSearchIndex() {
   return JSON.stringify({ v: 2, items: rows });
 }
 
-function schedulesFor() {
-  // جداول المحاضرات/الامتحانات اللي مرفوعة على درايف — بتتجمع من بلوك "نشرات وتجميعات" لكل فرقة وترم
-  const out = [];
-  years.forEach((y) => {
-    const yd = (drive.years || {})[y.id] || {};
-    const terms = [];
-    (y.terms || []).forEach((t) => {
-      const td = ((yd.terms || {})[t.id]) || {};
-      const files = (td.shared || []).filter((f) => f.kind === 'file' && /جدول/.test(f.name) && !HIDDEN.has(f.url));
-      if (files.length) terms.push({ name: t.name, files });
-    });
-    const yearFiles = ((yd.shared || []) || []).filter((f) => f.kind === 'file' && /جدول/.test(f.name) && !HIDDEN.has(f.url));
-    if (terms.length || yearFiles.length) out.push({ year: y, terms, yearFiles });
-  });
-  return out;
-}
-
-function buildSchedules() {
-  const base = '';
-  CUR_BASE = base;
-  const data2 = schedulesFor();
-  const total = data2.reduce((a, g) => a + g.yearFiles.length + g.terms.reduce((b, t) => b + t.files.length, 0), 0);
-
-  const groups = data2
-    .map(
-      (g) => `
-  <section class="block" id="${esc(g.year.id)}">
-    <div class="block-head">
-      <h2><span class="ic">${icon('calendar')}</span>${esc(g.year.name)}</h2>
-      <a class="see-all" href="${yearUrl(g.year, base)}">صفحة الفرقة ${icon('arrowLeft')}</a>
-    </div>
-    ${g.yearFiles.length ? `<div class="links">${g.yearFiles.map((f) => driveRow(f.name, f.url, 'PDF', false, 'file')).join('')}</div>` : ''}
-    ${g.terms
-      .map(
-        (t) => `
-    <h3 class="sub-head">${esc(t.name)}</h3>
-    <div class="links">${t.files.map((f) => driveRow(f.name, f.url, 'PDF', false, 'file')).join('')}</div>`
-      )
-      .join('')}
-  </section>`
-    )
-    .join('');
-
-  const body = `
-<section class="page-hero">
-  <div class="wrap">
-    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">الجداول</span></nav>
-    <h1>جداول المحاضرات والامتحانات</h1>
-    <p class="lede">${total} جدول مرفوع على درايف. دوس على أي جدول يتفتح هنا على طول، ومن جواه تقدر تنزّله.</p>
-  </div>
-</section>
-<div class="wrap">
-  ${groups}
-  <section class="block">
-    <div class="block-head"><h2><span class="ic">${icon('info')}</span>جدول ناقص؟</h2></div>
-    <p class="empty-note">لو فيه جدول مش موجود هنا، ابعته على واتساب وهيتضاف.</p>
-    <p style="margin-top:14px"><a class="btn btn-outline" href="${esc(waLink('عندي جدول مش موجود على الموقع'))}" target="_blank" rel="noopener">ابعت الجدول على واتساب</a></p>
-  </section>
-</div>
-`;
-  return layout({ base, title: `الجداول — ${site.title}`, active: 'schedules', body });
-}
-
 /* ---------- صفحات الفولدرات: التنقل جوه الموقع بدل ما نروح درايف ---------- */
 
 function folderChain(id) {
@@ -1646,7 +1582,6 @@ self.addEventListener('fetch', (e) => {
 write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V).replace(/__CSS__/g, CSS_V).replace(/__JS__/g, JS_V));
 
 write('courses/index.html', buildCoursesIndex());
-if (schedulesFor().length) write('schedules.html', buildSchedules());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
 allCourses().forEach((c) => {
   write(`courses/${c.slug}.html`, buildCourse(c));

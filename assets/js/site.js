@@ -34,15 +34,23 @@
       document.documentElement.style.setProperty('--header-h', Math.round(header.getBoundingClientRect().height) + 'px');
     };
     /* شريط البسملة بيفضل ظاهر فوق الصفحة، وبينزل بره الشاشة أول ما تبدأ تقرا */
+    /* عتبتين مش عتبة واحدة: بيتقفل بعد 110px وبيتفتح تاني تحت 30px،
+       عشان مايفضلش يتقفل ويتفتح على نفس النقطة ويرجّ الصفحة. */
+    var COLLAPSE_AT = 110;
+    var EXPAND_AT = 30;
     var tick = false;
     var onScroll = function () {
       if (tick) return;
       tick = true;
       requestAnimationFrame(function () {
         tick = false;
-        var compact = (window.scrollY || document.documentElement.scrollTop) > 60;
-        if (compact !== header.classList.contains('compact')) {
-          header.classList.toggle('compact', compact);
+        var y = window.scrollY || document.documentElement.scrollTop || 0;
+        var isCompact = header.classList.contains('compact');
+        if (!isCompact && y > COLLAPSE_AT) {
+          header.classList.add('compact');
+          sync();
+        } else if (isCompact && y < EXPAND_AT) {
+          header.classList.remove('compact');
           sync();
         }
       });
