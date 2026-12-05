@@ -41,7 +41,6 @@ const GRADES = fs.existsSync(path.join(ROOT, 'data/grades.json')) ? JSON.parse(f
 const gradeFor = (y, t, name) => ((GRADES[y] || {})[t] || {})[name] || null;
 const gradesLine = (g) => g ? `<div class="grade-line"><span class="gl-t">الدرجات</span><span class="gl-v"><b>${g.total}</b> = ${g.oral} شفوي/عملي + ${g.coursework} أعمال سنة + ${g.written} تحريري</span></div>` : '';
 // شريط هادي أعلى كل صفحة مادة
-const SALAH = `<div class="salah-strip">ما تنساش تصلي على النبي ﷺ</div>`;
 // حديث/بسملة أعلى الصفحة الرئيسية: بيتقرا من data/home-verse.json، ولو الملف مش موجود مفيش حاجة بتظهر
 const VERSE = fs.existsSync(path.join(ROOT, 'data/verse.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/verse.json'), 'utf8')) : null;
 // الترتيب: بسملة / اسم الموقع / حديث + رواه مسلم — عشان الآية تبان لوحدها ومحدش يقرا الحديث على إنه قرآن
@@ -217,7 +216,7 @@ function header(base, active = '') {
   <div class="wrap header-inner">
     <a class="logo" href="${base}index.html" aria-label="${esc(site.title)}">
       <span class="logo-mark">ق</span>
-      ${VERSE ? '' : `<span>
+      ${VERSE && active === 'home' ? '' : `<span>
         <span class="logo-name">${esc(site.shortTitle)}</span>
         <span class="logo-sub">${esc(site.faculty)}</span>
       </span>`}
@@ -231,7 +230,7 @@ function header(base, active = '') {
       <button class="nav-toggle" id="navToggle" aria-label="القائمة">${icon('menu')}</button>
     </div>
   </div>
-  ${verseBox(base)}
+  ${active === 'home' ? verseBox(base) : ''}
 </header>`;
 }
 
@@ -986,7 +985,6 @@ function buildCoursePage(c, o) {
       <span class="current">${esc(pageName)}</span>`;
 
   const body = `
-${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">${crumbs}</nav>
@@ -1081,7 +1079,6 @@ function buildElectiveSlot(c, entry, opts) {
     .join('');
 
   const body = `
-${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">
