@@ -977,3 +977,7 @@ body > .site-footer { margin-top: auto; }
 .poster .thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
 .poster:has(.thumb)::after { display: none; }
 .poster .tag { z-index: 1; }
+/* زرار التشغيل صغير في ركن الصورة عشان ما يغطيش كلام جوه الصورة المصغرة */
+.poster[data-ytlist] { display: block; }
+.poster[data-ytlist] .play { position: absolute; z-index: 1; inset-inline-start: 8px; inset-block-end: 8px; width: 32px; height: 32px; }
+.poster[data-ytlist] .play svg { width: 12px; height: 12px; }

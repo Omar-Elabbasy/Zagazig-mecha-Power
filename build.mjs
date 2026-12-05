@@ -724,12 +724,11 @@ function buildCoursePage(c, o) {
       <article class="video-card play">
         <div class="poster" data-ytlist="${esc(p.id)}" data-title="${esc(p.title)}">
           ${vids.length ? `<img class="thumb" src="https://i.ytimg.com/vi/${esc(vids[0].id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
-          <span class="tag">قائمة تشغيل</span>
           <span class="play">${icon('play')}</span>
         </div>
         <div class="body">
           <h4>${esc(p.title)}</h4>
-          <div class="meta"><span class="badge">يوتيوب</span><span>${esc(p.channel || YT.name)}</span></div>
+          <div class="meta"><span class="badge">قائمة تشغيل · يوتيوب</span><span>${esc(p.channel || YT.name)}</span></div>
           ${list}
         </div>
       </article>`;
