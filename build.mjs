@@ -1172,7 +1172,7 @@ function buildSearchIndex() {
     playlistsFor(c.year.id, name).forEach((p) => rows.push([3, p.title, `${p.channel || ''} · ${name}`, `courses/${c.slug}.html#yt`]));
   });
   years.forEach((y) => rows.push([2, y.name, '', `years/${y.id}.html`]));
-  DOCTORS.forEach((d) => rows.push([6, 'د. ' + d.key, `${new Set(d.items.map((i) => i.owner.slug)).size} مادة · ${d.items.length} فولدر`, `doctors/${docSlug(d.key)}.html`]));
+  DOCTORS.forEach((d) => rows.push([6, 'د. ' + d.display, `${new Set(d.items.map((i) => i.owner.slug)).size} مادة · ${d.items.length} فولدر`, `doctors/${docSlug(d.key)}.html`]));
   // الفولدرات والملفات اللي ليها صفحات جوه الموقع (أسماء الدكاترة والفولدرات والملفات)
   Object.entries(TF)
     .filter(([id, f]) => !f.error && folderHasContent(id))
@@ -1408,11 +1408,11 @@ const newStrip = (base) => {
 };
 
 // ===== صفحات الدكاترة (تجريبي: دكتور واحد بس لحد ما نراجع التجميع) =====
-const DOCTOR_PILOT = process.env.DOCS === '1' ? ['محمد عادل'] : []; // مش بيتنشر غير بموافقة
+const DOCTOR_MIN_FOLDERS = 5; // الدكاترة اللي ليهم 5 فولدرات أو أكتر بس (موافقة صاحب الموقع)
 const DOC_HOLD_YEARS = new Set(['fourth']); // الفرقة الرابعة مستنية توجيهات صاحب الموقع
 const nzAr = (s) => String(s).replace(/[\u064B-\u065F\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
 const DOC_GEN = new Set('مذكرات مذكره ملخص ملخصات ورق مراجعه مراجعات منهج كامل شيتات شيت اسئله امتحانات امتحان ميد فاينل محاضرات محاضره الاسبوع حل اهم مسائل تجميعات للمنهج سكاشن سكشن pdf pdfs ملف ملفات'.split(' '));
-const DOC_RE = /(?:^|[\s\-_(])(?:ا\.?\s*د\.?|دكتور|الدكتور|دكتوره|د)(?:\s*[./\\\-]+\s*|\s+)([^\d()\[\]/\\.\-_,]+(?:\s+[^\d()\[\]/\\.\-_,]+){0,2})/i;
+const DOC_RE = /(?:^|[\s\-_(])(?:[اأ]\.?\s*د\.?|دكتور|الدكتور|دكتوره|د)(?:\s*[./\\\-]+\s*|\s+)([^\d()\[\]/\\.\-_,]+(?:\s+[^\d()\[\]/\\.\-_,]+){0,2})/i;
 function doctorOf(name) {
   const m = DOC_RE.exec(nzAr(name || '').trim());
   if (!m) return null;
@@ -1445,7 +1445,16 @@ function collectDoctors() {
   return [...map.values()];
 }
 const docSlug = (key) => 'd-' + createHash('md5').update(key).digest('hex').slice(0, 6);
-const DOCTORS = collectDoctors().filter((d) => DOCTOR_PILOT.includes(d.key));
+const DOCTORS = collectDoctors().filter((d) => d.items.length >= DOCTOR_MIN_FOLDERS).sort((a, b) => b.items.length - a.items.length);
+const rawDocName = (name, k) => {
+  const m = DOC_RE.exec(String(name || '').trim());
+  return m ? m[1].trim().split(/\s+/).slice(0, k).join(' ') : null;
+};
+DOCTORS.forEach((d) => {
+  const c = new Map();
+  d.items.forEach((it) => { const r = rawDocName(it.name, d.key.split(' ').length); if (r) c.set(r, (c.get(r) || 0) + 1); });
+  d.display = [...c.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || d.key;
+});
 function buildDoctorPage(d) {
   const base = '../';
   CUR_BASE = base;
@@ -1453,7 +1462,7 @@ function buildDoctorPage(d) {
   d.items.forEach((it) => { const k = it.owner.slug; if (!byCourse.has(k)) byCourse.set(k, { owner: it.owner, items: [] }); byCourse.get(k).items.push(it); });
   const groups = [...byCourse.values()].sort((a, b) => years.findIndex((y) => y.id === a.owner.yearId) - years.findIndex((y) => y.id === b.owner.yearId));
   const totalFiles = d.items.reduce((n, it) => n + it.n, 0);
-  const display = 'د. ' + d.key;
+  const display = 'د. ' + d.display;
   const body = `
 <section class="page-hero" style="padding-bottom:56px"><div class="wrap"><nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">${esc(display)}</span></nav></div></section>
 <div class="wrap">
