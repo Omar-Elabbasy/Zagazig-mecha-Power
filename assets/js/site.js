@@ -246,53 +246,101 @@
     });
   }
 
-  /* --- البحث --- */
+  /* --- البحث: فهرس ثابت يتحمّل مرة واحدة، تطبيع عربي، نتايج مقسّمة بالنوع --- */
   var input = document.getElementById('searchInput');
   var results = document.getElementById('searchResults');
   if (input && results) {
-    var items = [];
+    var KINDS = [
+      [0, 'المواد'], [3, 'قوائم التشغيل'], [4, 'الفولدرات والدكاترة'], [5, 'الملفات'], [1, 'خيارات المواد الاختيارية'], [2, 'الفرق']
+    ];
+    var LIMIT = 6;
+    var rows = null, expanded = {};
     var norm = function (s) {
       return String(s || '')
-        .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
-        .replace(/[أإآا]/g, 'ا')
+        .replace(/[\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/g, '')
+        .replace(/[أإآٱ]/g, 'ا')
         .replace(/ى/g, 'ي')
         .replace(/ة/g, 'ه')
+        .replace(/ؤ/g, 'و')
+        .replace(/ئ/g, 'ي')
+        .replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 1632); })
+        .replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 1776); })
         .toLowerCase()
+        .replace(/\s+/g, ' ')
         .trim();
     };
-
+    var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var qs = /[?&]q=([^&]*)/.exec(location.search);
+    if (qs) { try { input.value = decodeURIComponent(qs[1].replace(/\+/g, ' ')); } catch (e) {} }
+    results.innerHTML = '<div class="empty">بيحمّل الفهرس…</div>';
     fetch('search-index.json')
       .then(function (r) { return r.json(); })
-      .then(function (d) { items = d; render(''); })
-      .catch(function () { results.innerHTML = '<div class="empty">البحث مش شغال على الملف ده محليًا.</div>'; });
+      .then(function (d) {
+        rows = d.items.map(function (r) { return { k: r[0], t: r[1], c: r[2], u: r[3], nt: norm(r[1]), nc: norm(r[2]) }; });
+        render();
+      })
+      .catch(function () { results.innerHTML = '<div class="empty">الفهرس مش متاح دلوقتي. افتح الصفحة مرة وانت متصل بالنت وبعدين هتشتغل أوفلاين.</div>'; });
 
-    function render(q) {
-      var nq = norm(q);
-      var list = nq
-        ? items.filter(function (it) {
-            return norm(it.t + ' ' + (it.a || '') + ' ' + it.y + ' ' + it.tm + ' ' + (it.f || '')).indexOf(nq) !== -1;
-          })
-        : items.slice(0, 8);
-      if (!list.length) {
-        results.innerHTML = '<div class="empty">مفيش مادة بالاسم ده. جرّب كلمة أقصر.</div>';
-        return;
+    function score(it, toks) {
+      var s = 0;
+      for (var i = 0; i < toks.length; i++) {
+        var k = toks[i], p = it.nt.indexOf(k);
+        if (p === -1) {
+          if (it.nc.indexOf(k) === -1) return -1;
+          s += 1;
+        } else {
+          s += p === 0 ? 6 : it.nt.charAt(p - 1) === ' ' ? 4 : 2;
+        }
       }
-      results.innerHTML = list
-        .slice(0, 30)
-        .map(function (it) {
-          return (
-            '<a class="result-row" href="' + it.u + '">' +
-            '<span><b>' + it.t + '</b>' + (it.y ? ' <span class="path">' + it.y + ' — ' + it.tm + '</span>' : '') +
-              (input.value && it.f && norm(it.f).indexOf(norm(input.value)) !== -1
-                ? ' <span class="path">· فيه: ' + it.f.split(' · ').filter(function (x) { return norm(x).indexOf(norm(input.value)) !== -1; }).slice(0, 2).join('، ') + '</span>'
-                : '') + '</span>' +
-            '<span class="kind">' + it.k + '</span></a>'
-          );
-        })
-        .join('');
+      if (it.nt === toks.join(' ')) s += 8;
+      return s;
     }
 
-    input.addEventListener('input', function () { render(input.value); });
+    function row(it) {
+      return '<a class="result-row" href="' + esc(it.u) + '"><span><b>' + esc(it.t) + '</b>' +
+        (it.c ? '<span class="path">' + esc(it.c) + '</span>' : '') + '</span></a>';
+    }
+
+    function render() {
+      if (!rows) return;
+      var q = norm(input.value);
+      if (!q) {
+        results.innerHTML = '<div class="empty">اكتب اسم مادة، دكتور، ملف، أو قائمة تشغيل. مش لازم الكلمة كاملة.</div>';
+        return;
+      }
+      var toks = q.split(' ');
+      var found = {};
+      rows.forEach(function (it) {
+        var s = score(it, toks);
+        if (s < 0) return;
+        (found[it.k] = found[it.k] || []).push({ s: s, it: it });
+      });
+      var html = '', any = false;
+      KINDS.forEach(function (g) {
+        var list = found[g[0]];
+        if (!list) return;
+        any = true;
+        list.sort(function (a, b) { return b.s - a.s || a.it.t.length - b.it.t.length; });
+        var open = expanded[g[0]];
+        var shown = open ? list.slice(0, 200) : list.slice(0, LIMIT);
+        html += '<section class="res-group"><h3>' + g[1] + ' <span class="cnt">' + list.length + '</span></h3>' +
+          shown.map(function (x) { return row(x.it); }).join('') +
+          (list.length > LIMIT && !open ? '<button type="button" class="res-more" data-k="' + g[0] + '">عرض كل النتايج (' + list.length + ')</button>' : '') +
+          '</section>';
+      });
+      results.innerHTML = any ? html : '<div class="empty">مفيش نتيجة. جرّب كلمة أقصر أو بحروف تانية.</div>';
+    }
+
+    var timer = null;
+    input.addEventListener('input', function () {
+      expanded = {};
+      clearTimeout(timer);
+      timer = setTimeout(render, 70);
+    });
+    results.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.res-more');
+      if (b) { expanded[b.getAttribute('data-k')] = true; render(); }
+    });
   }
 })();
 

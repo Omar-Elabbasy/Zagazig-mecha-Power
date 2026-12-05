@@ -379,7 +379,7 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
     const attrs = id
       ? ` data-preview="drive:${id}" data-title="${esc(title)}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
       : ` class="link-row"`;
-    return `<a${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
+    return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
     <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
     <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
@@ -1121,14 +1121,14 @@ function buildSearch() {
 <section class="page-hero">
   <div class="wrap">
     <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">بحث</span></nav>
-    <h1>ابحث عن مادة</h1>
-    <p class="lede">اكتب اسم المادة، أو اسم الفرقة.</p>
+    <h1>ابحث في الموقع</h1>
+    <p class="lede">اكتب اسم مادة، دكتور، ملف، أو قائمة تشغيل.</p>
   </div>
 </section>
 <div class="wrap" style="padding-top:30px">
   <div class="search-box">
     ${icon('search')}
-    <input id="searchInput" type="search" placeholder="مثال: ميكانيكا الموائع" autocomplete="off" autofocus>
+    <input id="searchInput" type="search" placeholder="مثال: موايع، د أيمن، شيت" autocomplete="off" autofocus>
   </div>
   <div class="results" id="searchResults"></div>
 </div>
@@ -1148,51 +1148,36 @@ const folderNames = (entry) => {
 };
 
 function buildSearchIndex() {
-  const items = allCourses().flatMap((c) => {
+  // صيغة مضغوطة: [نوع، العنوان، السياق، اللينك]. الأنواع: 0 مادة، 1 خيار، 2 فرقة، 3 قائمة تشغيل، 4 فولدر، 5 ملف
+  const rows = [];
+  allCourses().forEach((c) => {
     const entry = driveEntry(c);
-    const row = {
-      t: displayName(c, entry),
-      a: c.name,
-      y: c.year.name,
-      tm: c.term.name,
-      u: `courses/${c.slug}.html`,
-      k: 'مادة',
-      f: folderNames(entry),
-    };
+    const name = displayName(c, entry);
+    const ctx = `${c.year.name} — ${c.term.name}`;
+    rows.push([0, name, ctx + (c.name !== name ? ` · ${c.name}` : ''), `courses/${c.slug}.html`]);
     const opts = electiveOptions(c, entry);
-    if (!opts) return [row];
-    return [
-      row,
-      ...opts.options.map((o) => ({
-        t: o.label,
-        a: `${displayName(c, entry)} — ${o.label}`,
-        y: c.year.name,
-        tm: c.term.name,
-        u: optionUrl(c, o),
-        k: 'خيار',
-      })),
-    ];
+    if (opts) opts.options.forEach((o) => rows.push([1, o.label, `${name} — ${ctx}`, optionUrl(c, o)]));
+    playlistsFor(c.year.id, name).forEach((p) => rows.push([3, p.title, `${p.channel || ''} · ${name}`, `courses/${c.slug}.html#yt`]));
   });
-  years.forEach((y) => items.push({ t: y.name, y: '', tm: '', u: `years/${y.id}.html`, k: 'فرقة' }));
-  // الفولدرات اللي بقت صفحات جوه الموقع (أسماء الدكاترة والفولدرات) — عشان البحث يوصلها
-  const folderList = Object.entries(TF)
+  years.forEach((y) => rows.push([2, y.name, '', `years/${y.id}.html`]));
+  // الفولدرات والملفات اللي ليها صفحات جوه الموقع (أسماء الدكاترة والفولدرات والملفات)
+  Object.entries(TF)
     .filter(([id, f]) => !f.error && folderHasContent(id))
-    .sort((a, b) => (a[1].depth || 0) - (b[1].depth || 0) || String(a[1].name || '').localeCompare(String(b[1].name || ''), 'ar'));
-  let folderEntries = 0;
-  for (const [id, f] of folderList) {
-    if (folderEntries >= 1200) break;
-    const owner = COURSE_BY_FOLDER[id] || null;
-    items.push({
-      t: f.name || 'فولدر',
-      a: owner ? owner.name : '',
-      y: owner ? owner.yearName : '',
-      tm: '',
-      u: `folders/${id}.html`,
-      k: 'فولدر',
+    .sort((x, y) => (x[1].depth || 0) - (y[1].depth || 0))
+    .forEach(([id, f]) => {
+      const owner = COURSE_BY_FOLDER[id] || null;
+      const chain = folderChain(id);
+      const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
+      const ownerRow = oi >= 0 ? COURSE_BY_FOLDER[chain[oi].id] : null;
+      const trail = [ownerRow ? ownerRow.name : '', ...chain.slice(oi + 1, -1).map((x) => x.name)].filter(Boolean).join(' › ');
+      rows.push([4, f.name || 'فولدر', trail, `folders/${id}.html`]);
+      (f.files || []).forEach((x) => {
+        const fid = driveFileId(x.url);
+        const here = [trail, f.name].filter(Boolean).join(' › ');
+        rows.push([5, x.name, here, `folders/${id}.html${fid ? '#f-' + fid : ''}`]);
+      });
     });
-    folderEntries++;
-  }
-  return JSON.stringify(items);
+  return JSON.stringify({ v: 2, items: rows });
 }
 
 function schedulesFor() {

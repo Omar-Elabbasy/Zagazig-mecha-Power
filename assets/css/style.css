@@ -1006,3 +1006,11 @@ body > .site-footer { margin-top: auto; }
 .home-badge .wrap { display: flex; align-items: center; gap: 9px; padding-top: 8px; padding-bottom: 8px; }
 .home-badge img { display: block; width: 30px; height: auto; opacity: .92; }
 .home-badge span { font-size: 12.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
+
+/* البحث: نتايج مقسّمة */
+.res-group { margin-bottom: 18px; }
+.res-group h3 { margin: 0 0 8px; font-size: 14px; font-weight: 800; color: var(--brand); display: flex; align-items: center; gap: 8px; }
+.res-group .cnt { font-size: 11.5px; font-weight: 700; color: var(--muted); background: #EAF3F6; border-radius: 999px; padding: 1px 8px; }
+.res-group .result-row .path { display: block; margin: 2px 0 0; overflow-wrap: anywhere; }
+.res-more { display: block; width: 100%; margin-top: 6px; padding: 10px 12px; font: inherit; font-size: 13px; font-weight: 700; color: var(--accent-ink); background: #FBF6EA; border: 1px solid #E7D3AE; border-radius: 10px; cursor: pointer; }
+.link-row:target { outline: 3px solid var(--accent, #E79A2E); outline-offset: 2px; }
