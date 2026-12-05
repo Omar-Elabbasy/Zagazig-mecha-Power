@@ -1477,6 +1477,34 @@ function buildDoctorPage(d) {
 }
 DOCTORS.forEach((d) => write(`doctors/${docSlug(d.key)}.html`, buildDoctorPage(d)));
 
+// ===== امتحن نفسك (تجريبي، مش بيتنشر غير بموافقة: QUIZ=1) =====
+const QUIZ = process.env.QUIZ === '1' ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8')) : null;
+function buildQuizPage() {
+  const base = '../';
+  CUR_BASE = base;
+  const c = allCourses().find((x) => courseSlug(x) === QUIZ.course);
+  const name = displayName(c);
+  const data = {
+    questions: QUIZ.questions,
+    sourceLabel: QUIZ.source.file,
+    sheetHref: `${base}folders/${QUIZ.source.folderId}.html#f-${QUIZ.source.fileId}`,
+  };
+  const body = `
+<section class="page-hero" style="padding-bottom:56px"><div class="wrap"><nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><a href="${base}courses/${QUIZ.course}.html">${esc(name)}</a><span class="sep">/</span><span class="current">امتحن نفسك</span></nav></div></section>
+<div class="wrap">
+  <div class="course-head"><div class="main">
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip">${QUIZ.questions.length} مسائل محلولة</span></div>
+    <h1>امتحن نفسك: ${esc(name)}</h1>
+    <p class="sub">مسائل بأرقامها الأصلية من شيت 7 (الإنتروبي)، بإجابات اختيار من متعدد. الإجابة الصح من حل الشيت، والغلط أخطاء حساب شائعة.</p>
+  </div></div>
+</div>
+<div class="wrap"><div id="quiz" class="quiz"></div></div>
+<script type="application/json" id="quizData">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
+<script src="${base}assets/js/quiz.js?v=${assetV('assets/js/quiz.js')}"></script>`;
+  return layout({ base, title: `امتحن نفسك — ${name} — ${site.title}`, active: 'courses', body });
+}
+if (QUIZ) write(`quiz/${QUIZ.course}.html`, buildQuizPage());
+
 write('index.html', buildHome());
 write('search.html', buildSearch());
 write('search-index.json', buildSearchIndex());
