@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/curriculum.json'), 'utf8'));
@@ -28,6 +29,12 @@ const playlistsPath = path.join(ROOT, 'data/playlists.json');
 const playlistData = fs.existsSync(playlistsPath) ? JSON.parse(fs.readFileSync(playlistsPath, 'utf8')) : { courses: [] };
 const plVidsPath = path.join(ROOT, 'data/playlist-videos.json');
 const playlistVideos = fs.existsSync(plVidsPath) ? JSON.parse(fs.readFileSync(plVidsPath, 'utf8')) : {};
+// رقم نسخة للـ CSS/JS: لو الملف اتغير اللينك بيتغير والموبايل ما يفضلش على نسخة قديمة
+const assetV = (rel) => {
+  try { return createHash('md5').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 8); } catch { return '0'; }
+};
+const CSS_V = assetV('assets/css/style.css');
+const JS_V = assetV('assets/js/site.js');
 const YT = playlistData.channel || { name: 'YouTube', url: '' };
 const playlistsFor = (yearId, courseName) => {
   const hit = (playlistData.courses || []).find((x) => x.year === yearId && x.course === courseName);
@@ -252,14 +259,14 @@ function layout({ base = '', title, desc, active, body }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc || site.description)}">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="${base}assets/css/style.css">
+<link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
 </head>
 <body>
 ${header(base, active)}
 ${body}
 ${footer(base)}
-<script src="${base}assets/js/site.js"></script>
+<script src="${base}assets/js/site.js?v=${JS_V}"></script>
 </body>
 </html>
 `;

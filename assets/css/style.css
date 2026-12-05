@@ -998,3 +998,5 @@ body > .site-footer { margin-top: auto; }
 .pl-list li.done .pl-check svg { background: #2F9E6B; border-color: #2F9E6B; stroke: #fff; }
 .pl-list li.done .pl-t { color: var(--muted); }
 .poster .pl-frame, .poster iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; z-index: 2; }
+.pl-check { width: 56px; touch-action: manipulation; -webkit-tap-highlight-color: rgba(20,113,138,.18); }
+.pl-item { touch-action: manipulation; min-height: 52px; }

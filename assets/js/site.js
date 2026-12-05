@@ -69,7 +69,7 @@
   /* --- قوائم تشغيل يوتيوب: مشغل، قائمة فيديوهات، تقدّم المشاهدة (محفوظ في المتصفح) --- */
   var STORE = 'zmp:v1';
   var store = {};
-  try { store = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { store = {}; }
+  try { store = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { store = {}; } /* لو التخزين مش متاح العلامات بتشتغل في الذاكرة لحد ما الصفحة تتقفل */
   function save() { try { localStorage.setItem(STORE, JSON.stringify(store)); } catch (e) {} }
   function st(pid) { return store[pid] || (store[pid] = { done: {}, last: '' }); }
 
@@ -185,35 +185,41 @@
     if (vid) { card.setAttribute('data-cur', vid); var q = st(pid); q.last = vid; save(); refresh(card); }
   }
 
-  document.querySelectorAll('.video-card').forEach(function (card) {
-    var poster = card.querySelector('.poster[data-ytlist]');
-    if (!poster) return;
-    poster.style.cursor = 'pointer';
-    poster.addEventListener('click', function () { if (!poster._pl) play(card, null); });
-    var btn = card.querySelector('.pl-toggle');
-    if (btn) btn.addEventListener('click', function () {
-      var panel = document.getElementById(btn.getAttribute('aria-controls'));
-      var open = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+  /* تفويض أحداث: شغال حتى لو العناصر اتبنت بعد التحميل، ومن غير ما نربط مستمع بكل زرار */
+  function cardOf(el) { return el.closest ? el.closest('.video-card') : null; }
+  function posterOf(card) { return card && card.querySelector('.poster[data-ytlist]'); }
+  document.addEventListener('click', function (e) {
+    var t = e.target; if (!t || !t.closest) return;
+    var el;
+    if ((el = t.closest('.pl-check'))) {
+      var li = el.closest('li'), card = cardOf(el), p = posterOf(card);
+      if (li && p) mark(card, li.getAttribute('data-vid'), !st(p.getAttribute('data-ytlist')).done[li.getAttribute('data-vid')]);
+      return;
+    }
+    if ((el = t.closest('.pl-item'))) {
+      var card2 = cardOf(el), p2 = posterOf(card2);
+      if (card2 && p2) { play(card2, el.getAttribute('data-vid')); p2.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+      return;
+    }
+    if ((el = t.closest('.pl-resume'))) {
+      var card3 = cardOf(el), p3 = posterOf(card3);
+      var l = p3 && st(p3.getAttribute('data-ytlist')).last;
+      if (l) { play(card3, l); p3.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+      return;
+    }
+    if ((el = t.closest('.pl-toggle'))) {
+      var panel = document.getElementById(el.getAttribute('aria-controls'));
+      var open = el.getAttribute('aria-expanded') === 'true';
+      el.setAttribute('aria-expanded', open ? 'false' : 'true');
       if (panel) panel.hidden = open;
-    });
-    card.querySelectorAll('.pl-list li').forEach(function (li) {
-      var v = li.getAttribute('data-vid');
-      li.querySelector('.pl-item').addEventListener('click', function () {
-        play(card, v);
-        poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      });
-      li.querySelector('.pl-check').addEventListener('click', function () {
-        mark(card, v, !st(poster.getAttribute('data-ytlist')).done[v]);
-      });
-    });
-    var rb = card.querySelector('.pl-resume');
-    if (rb) rb.addEventListener('click', function () {
-      var l = st(poster.getAttribute('data-ytlist')).last;
-      if (l) { play(card, l); poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-    });
-    refresh(card);
+      return;
+    }
+    if ((el = t.closest('.poster[data-ytlist]'))) {
+      if (!el._pl) play(cardOf(el), null);
+    }
   });
+  document.querySelectorAll('.poster[data-ytlist]').forEach(function (p) { p.style.cursor = 'pointer'; });
+  document.querySelectorAll('.video-card').forEach(function (card) { if (posterOf(card)) refresh(card); });
 
   /* --- نسخ لينك المادة --- */
   var copyBtn = document.getElementById('copyLink');
