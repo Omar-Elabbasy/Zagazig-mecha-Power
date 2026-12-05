@@ -90,7 +90,37 @@ for (const [yearId, y] of Object.entries(drive.years || {})) {
   }
 }
 
+const REFRESH = args.includes('--refresh');
 const started = Date.now();
+
+/* ---------- --refresh: أعد قراءة كل فولدر موجود عشان نلقط الملفات الجديدة ----------
+   لو القراءة فشلت بنسيب القديم زي ما هو (مش بنمسح حاجة بسبب خطأ مؤقت). */
+let refreshed = 0, refreshFailed = 0;
+if (REFRESH) {
+  const STAMP = (args[args.indexOf('--stamp') + 1] || new Date().toISOString().slice(0, 10));
+  const ids = Object.keys(tree.folders).filter((id) => tree.folders[id].rs !== STAMP);
+  for (let i = 0; i < ids.length && Date.now() - started < BUDGET_MS; i += CONCURRENCY) {
+    await Promise.all(
+      ids.slice(i, i + CONCURRENCY).map(async (id) => {
+        const f = tree.folders[id];
+        try {
+          const entries = await listFolder(id);
+          f.folders = entries.filter((e) => e.kind === 'folder');
+          f.files = entries.filter((e) => e.kind === 'file');
+          delete f.error;
+          f.rs = STAMP;
+          refreshed++;
+        } catch {
+          refreshFailed++;
+        }
+      })
+    );
+  }
+  save();
+  console.log(`فاضل ${Object.values(tree.folders).filter((x) => x.rs !== STAMP).length} فولدر لسه ما اتحدّثش في دورة ${STAMP}.`);
+  console.log(`تحديث: اتقرأ ${refreshed} فولدر من تاني، فشل ${refreshFailed}.`);
+}
+
 const queue = [...seeds.entries()].filter(([id]) => !tree.folders[id]).map(([id, name]) => ({ id, name, depth: 0, parent: null }));
 // كمّل من حيث ما وقفت: أي فولدر اتقرأ قبل كده ولسه أطفاله مش مقروءين
 for (const f of Object.values(tree.folders)) {

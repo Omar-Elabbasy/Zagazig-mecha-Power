@@ -973,6 +973,7 @@ function buildCoursePage(c, o) {
             })()
           : ''
       }
+      ${!option && courseSlug(c) === QUIZ.course ? `<a class="btn btn-outline" href="${base}quiz/${QUIZ.course}.html">${icon('file')}امتحن نفسك</a>` : ''}
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(option ? `${base}${optionUrl(c, option)}` : courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
     </div>
   </div>
@@ -1486,8 +1487,8 @@ function buildDoctorPage(d) {
 }
 DOCTORS.forEach((d) => write(`doctors/${docSlug(d.key)}.html`, buildDoctorPage(d)));
 
-// ===== امتحن نفسك (تجريبي، مش بيتنشر غير بموافقة: QUIZ=1) =====
-const QUIZ = process.env.QUIZ === '1' ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8')) : null;
+// ===== امتحن نفسك (المادة التجريبية: الديناميكا الحرارية 1، اتوافق على نشرها) =====
+const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
 function buildQuizPage() {
   const base = '../';
   CUR_BASE = base;
