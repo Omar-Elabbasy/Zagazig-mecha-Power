@@ -596,6 +596,7 @@ ${newStrip(base)}
     </div>
     <p class="about-made">الموقع ده مبادرة طلابية بتجمع محتوى قسم هندسة القوى الميكانيكية بجامعة الزقازيق في مكان واحد: محاضرات، سكاشن، لينكات درايف، وامتحانات سابقة، بدل ما كل حاجة تبقى متفرقة.</p>
     <p class="about-by">عامله <b>Omar Elabbasy</b>، طالب في القسم.</p>
+    <p class="about-dua">لا تنسونا من صالح دعائكم.</p>
     <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية،</b> ومحتواه ملك أصحابه من أعضاء هيئة التدريس والهيئة المعاونة. الموقع بينظّم اللينكات بس.</div></div>
     <p class="home-views"><span class="views-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span></p>
   </div>
