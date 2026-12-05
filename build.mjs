@@ -36,6 +36,21 @@ const assetV = (rel) => {
 const CSS_V = assetV('assets/css/style.css');
 const JS_V = assetV('assets/js/site.js');
 const AUDIO = fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/audio.json'), 'utf8')).courses : {};
+// درجات المواد من لائحة الكلية: سنة > ترم > اسم المادة. مفيش بيانات = مفيش سطر في الصفحة
+const GRADES = fs.existsSync(path.join(ROOT, 'data/grades.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grades.json'), 'utf8')).years : {};
+const gradeFor = (y, t, name) => ((GRADES[y] || {})[t] || {})[name] || null;
+const gradesLine = (g) => g ? `<div class="grade-line"><span class="gl-t">الدرجات</span><span class="gl-v"><b>${g.total}</b> = ${g.oral} شفوي/عملي + ${g.coursework} أعمال سنة + ${g.written} تحريري</span></div>` : '';
+// شريط هادي أعلى كل صفحة مادة
+const SALAH = `<div class="salah-strip">ما تنساش تصلي على النبي ﷺ</div>`;
+// حديث/بسملة أعلى الصفحة الرئيسية: بيتقرا من data/home-verse.json، ولو الملف مش موجود مفيش حاجة بتظهر
+const VERSE = fs.existsSync(path.join(ROOT, 'data/home-verse.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/home-verse.json'), 'utf8')) : null;
+const verseHtml = () => VERSE
+  ? `<section class="home-bism"><div class="wrap">
+  <p class="bsm">${esc(VERSE.basmala)}</p>
+  <p class="had">${esc(VERSE.hadith)}</p>
+  ${VERSE.source ? `<p class="src">${esc(VERSE.source)}</p>` : ''}
+</div></section>`
+  : '';
 const YT = playlistData.channel || { name: 'YouTube', url: '' };
 const playlistsFor = (yearId, courseName) => {
   const hit = (playlistData.courses || []).find((x) => x.year === yearId && x.course === courseName);
@@ -506,6 +521,7 @@ function buildHome() {
     .join('\n');
 
   const body = `
+${verseHtml()}
 <div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span></div></div>
 <section class="hero">
   <div class="wrap">
@@ -819,6 +835,7 @@ function buildCoursePage(c, o) {
 
   // مفيش قسم فاضي: أي قسم مفيهوش محتوى بيتشال خالص من الصفحة
   const audioData = !option ? AUDIO[courseSlug(c)] : null;
+  const gradeData = !option ? gradeFor(y.id, t.id, c.name) : null;
   const audioHtml = audioData
     ? `<div class="aud" id="aud" data-base="${base}">
   <p class="aud-note">${esc(audioData.note)}</p>
@@ -969,6 +986,7 @@ function buildCoursePage(c, o) {
       <span class="current">${esc(pageName)}</span>`;
 
   const body = `
+${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">${crumbs}</nav>
@@ -1003,6 +1021,7 @@ function buildCoursePage(c, o) {
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(option ? `${base}${optionUrl(c, option)}` : courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
     </div>
   </div>
+  ${gradesLine(gradeData)}
 </div>
 
 ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div></div>` : ''}
@@ -1062,6 +1081,7 @@ function buildElectiveSlot(c, entry, opts) {
     .join('');
 
   const body = `
+${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">
@@ -1088,6 +1108,7 @@ function buildElectiveSlot(c, entry, opts) {
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
     </div>
   </div>
+  ${gradesLine(gradeFor(y.id, t.id, c.name))}
 </div>
 
 <div class="wrap">
