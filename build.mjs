@@ -40,6 +40,8 @@ const AUDIO = fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.
 const GRADES = fs.existsSync(path.join(ROOT, 'data/grades.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grades.json'), 'utf8')).years : {};
 const gradeFor = (y, t, name) => ((GRADES[y] || {})[t] || {})[name] || null;
 const gradesLine = (g) => g ? `<div class="grade-line"><span class="gl-t">الدرجات</span><span class="gl-v"><b>${g.total}</b> = ${g.oral} شفوي/عملي + ${g.coursework} أعمال سنة + ${g.written} تحريري</span></div>` : '';
+// شريط هادي أعلى صفحة كل مادة (صفحات المواد والاختياري بس)
+const SALAH = `<div class="salah-strip">ما تنساش تصلي على النبي ﷺ</div>`;
 // شريط هادي أعلى كل صفحة مادة
 // حديث/بسملة أعلى الصفحة الرئيسية: بيتقرا من data/home-verse.json، ولو الملف مش موجود مفيش حاجة بتظهر
 const VERSE = fs.existsSync(path.join(ROOT, 'data/verse.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/verse.json'), 'utf8')) : null;
@@ -985,6 +987,7 @@ function buildCoursePage(c, o) {
       <span class="current">${esc(pageName)}</span>`;
 
   const body = `
+${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">${crumbs}</nav>
@@ -1079,6 +1082,7 @@ function buildElectiveSlot(c, entry, opts) {
     .join('');
 
   const body = `
+${SALAH}
 <section class="page-hero" style="padding-bottom:56px">
   <div class="wrap">
     <nav class="crumbs">
