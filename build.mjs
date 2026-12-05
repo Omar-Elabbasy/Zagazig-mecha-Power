@@ -659,7 +659,7 @@ function buildCoursePage(c, o) {
   /* --- مطابقة فولدرات درايف مع أقسام الصفحة --- */
   const subs = entry ? entry.subfolders || [] : [];
   const driveVideos = (entry && entry.videos) || [];
-  const playlists = playlistsFor(y.id, c.name);
+  const playlists = playlistsFor(y.id, pageName);
   const driveExams = (entry && entry.examFiles) || [];
   const RE = {
     lectures: /محاضر|lecture|شرح|فديو|فيديو|video|playlist/i,

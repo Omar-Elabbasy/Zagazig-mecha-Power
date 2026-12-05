@@ -256,6 +256,39 @@
      "channel": "ZigZag Club"
     }
    ]
+  },
+  {
+   "year": "third",
+   "course": "الديناميكا الهوائية",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWx5aE7gcNL5GfiAxiA9ae87",
+     "title": "Aerodynamics || 3rd Mecha Power",
+     "channel": "ZigZag Club"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "منظومات الطاقة الهجينة",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWxFMNA7Ur3Ch9aqgGUNEKqw",
+     "title": "Hybrid Energy || 3rd Mecha Power",
+     "channel": "ZigZag Club"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "ادارة وترشيد الطاقة",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWzd9Ss0Y2O5FYhUYx-EMeNM",
+     "title": "Energy Efficiency || 3rd Mech power",
+     "channel": "ZigZag Club"
+    }
+   ]
   }
  ]
 }
