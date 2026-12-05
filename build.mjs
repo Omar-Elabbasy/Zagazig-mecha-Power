@@ -715,7 +715,7 @@ function buildCoursePage(c, o) {
             ${vids
               .map(
                 (v, i) =>
-                  `<li><button type="button" class="pl-item" data-vid="${esc(v.id)}"><span class="pl-n">${i + 1}</span><span class="pl-t">${esc(v.title)}</span></button></li>`
+                  `<li data-vid="${esc(v.id)}"><button type="button" class="pl-check" aria-pressed="false" aria-label="علّم الفيديو كمشاهَد"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button><button type="button" class="pl-item" data-vid="${esc(v.id)}"><span class="pl-n">${i + 1}</span><span class="pl-t">${esc(v.title)}</span></button></li>`
               )
               .join('')}
           </ol>`
@@ -729,6 +729,7 @@ function buildCoursePage(c, o) {
         <div class="body">
           <h4>${esc(p.title)}</h4>
           <div class="meta"><span class="badge">قائمة تشغيل · يوتيوب</span><span>${esc(p.channel || YT.name)}</span></div>
+          ${vids.length ? `<div class="pl-prog" data-total="${vids.length}"><div class="pl-prog-t"><span class="pl-prog-l">خلصت 0 من ${vids.length} · 0%</span><button type="button" class="pl-resume" hidden>كمّل من آخر فيديو</button></div><div class="pl-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div></div>` : ''}
           ${list}
         </div>
       </article>`;

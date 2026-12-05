@@ -66,48 +66,153 @@
     });
   });
 
-  /* --- تشغيل قائمة تشغيل يوتيوب: الكارت يشغل من الأول، وزرار العنوان يفتح كل الفيديوهات --- */
-  function ytPlay(poster, vid) {
-    var list = poster.getAttribute('data-ytlist');
-    if (!list) return;
-    var src = vid
-      ? 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vid) + '?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0&playsinline=1'
-      : 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0&playsinline=1';
-    var frame = poster.querySelector('iframe');
-    if (!frame) {
-      frame = document.createElement('iframe');
-      frame.title = poster.getAttribute('data-title') || 'قائمة تشغيل';
-      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-      frame.setAttribute('allowfullscreen', '');
-      frame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2';
-      poster.appendChild(frame);
-    }
-    frame.src = src;
-  }
-  document.querySelectorAll('.poster[data-ytlist]').forEach(function (poster) {
-    poster.style.cursor = 'pointer';
-    poster.addEventListener('click', function () {
-      if (!poster.querySelector('iframe')) ytPlay(poster, null);
+  /* --- قوائم تشغيل يوتيوب: مشغل، قائمة فيديوهات، تقدّم المشاهدة (محفوظ في المتصفح) --- */
+  var STORE = 'zmp:v1';
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(store)); } catch (e) {} }
+  function st(pid) { return store[pid] || (store[pid] = { done: {}, last: '' }); }
+
+  var ytReady = null;
+  function loadYT() {
+    if (ytReady) return ytReady;
+    ytReady = new Promise(function (resolve) {
+      if (window.YT && window.YT.Player) return resolve();
+      var prev = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () { if (prev) prev(); resolve(); };
+      var s = document.createElement('script');
+      s.src = 'https://www.youtube.com/iframe_api';
+      s.async = true;
+      document.head.appendChild(s);
     });
-  });
-  document.querySelectorAll('.pl-toggle').forEach(function (btn) {
-    btn.addEventListener('click', function () {
+    return ytReady;
+  }
+
+  function refresh(card) {
+    var poster = card.querySelector('.poster[data-ytlist]');
+    var pid = poster.getAttribute('data-ytlist');
+    var s = st(pid), cur = card.getAttribute('data-cur') || '';
+    var items = card.querySelectorAll('.pl-list li');
+    var total = items.length, n = 0;
+    items.forEach(function (li) {
+      var v = li.getAttribute('data-vid'), on = !!s.done[v];
+      if (on) n++;
+      li.classList.toggle('done', on);
+      var c = li.querySelector('.pl-check');
+      c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      c.setAttribute('aria-label', on ? 'شيل علامة المشاهدة' : 'علّم الفيديو كمشاهَد');
+      li.querySelector('.pl-item').classList.toggle('on', v === cur);
+    });
+    var prog = card.querySelector('.pl-prog');
+    if (!prog || !total) return;
+    var pct = Math.round((n / total) * 100);
+    prog.querySelector('.pl-prog-l').textContent = 'خلصت ' + n + ' من ' + total + ' · ' + pct + '%';
+    var bar = prog.querySelector('.pl-bar');
+    bar.setAttribute('aria-valuenow', pct);
+    bar.firstElementChild.style.width = pct + '%';
+    prog.classList.toggle('full', n === total);
+    var rb = prog.querySelector('.pl-resume');
+    var hasLast = s.last && card.querySelector('.pl-list li[data-vid="' + s.last + '"]');
+    rb.hidden = !hasLast;
+  }
+
+  function mark(card, vid, on) {
+    var pid = card.querySelector('.poster[data-ytlist]').getAttribute('data-ytlist');
+    var s = st(pid);
+    if (on) s.done[vid] = 1; else delete s.done[vid];
+    save();
+    refresh(card);
+  }
+
+  function play(card, vid) {
+    var poster = card.querySelector('.poster[data-ytlist]');
+    var pid = poster.getAttribute('data-ytlist');
+    var old = poster._pl;
+    if (old) { clearInterval(old.timer); try { old.player.destroy(); } catch (e) {} poster._pl = null; }
+    var holder = document.createElement('div');
+    holder.className = 'pl-frame';
+    poster.querySelectorAll('iframe,.pl-frame').forEach(function (x) { x.remove(); });
+    poster.appendChild(holder);
+    var state = { timer: null, player: null };
+    poster._pl = state;
+    function cur() {
+      try { var d = state.player.getVideoData(); return d && d.video_id; } catch (e) { return ''; }
+    }
+    function tick() {
+      var v = cur();
+      if (!v) return;
+      if (card.getAttribute('data-cur') !== v) {
+        card.setAttribute('data-cur', v);
+        if (card.querySelector('.pl-list li[data-vid="' + v + '"]')) { st(pid).last = v; save(); }
+        refresh(card);
+      }
+      try {
+        var d = state.player.getDuration(), t = state.player.getCurrentTime();
+        if (d > 0 && t / d >= 0.9 && !st(pid).done[v] && card.querySelector('.pl-list li[data-vid="' + v + '"]')) mark(card, v, true);
+      } catch (e) {}
+    }
+    loadYT().then(function () {
+      var vars = { autoplay: 1, rel: 0, playsinline: 1, enablejsapi: 1, origin: location.origin };
+      var opts = {
+        host: 'https://www.youtube-nocookie.com',
+        width: '100%', height: '100%',
+        playerVars: vars,
+        events: {
+          onReady: function (e) { tick(); },
+          onStateChange: function (e) {
+            if (e.data === 1) {
+              clearInterval(state.timer);
+              tick();
+              state.timer = setInterval(tick, 1000);
+            } else {
+              clearInterval(state.timer);
+              tick();
+              if (e.data === 0) {
+                var v = cur();
+                if (v && card.querySelector('.pl-list li[data-vid="' + v + '"]')) mark(card, v, true);
+              }
+            }
+          }
+        }
+      };
+      if (vid) { opts.videoId = vid; vars.list = pid; vars.listType = 'playlist'; }
+      else { vars.list = pid; vars.listType = 'playlist'; }
+      state.player = new YT.Player(holder, opts);
+      holder.id = holder.id || '';
+      var f = poster.querySelector('iframe');
+      if (f) { f.title = poster.getAttribute('data-title') || 'قائمة تشغيل'; f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2'; }
+    });
+    if (vid) { card.setAttribute('data-cur', vid); var q = st(pid); q.last = vid; save(); refresh(card); }
+  }
+
+  document.querySelectorAll('.video-card').forEach(function (card) {
+    var poster = card.querySelector('.poster[data-ytlist]');
+    if (!poster) return;
+    poster.style.cursor = 'pointer';
+    poster.addEventListener('click', function () { if (!poster._pl) play(card, null); });
+    var btn = card.querySelector('.pl-toggle');
+    if (btn) btn.addEventListener('click', function () {
       var panel = document.getElementById(btn.getAttribute('aria-controls'));
       var open = btn.getAttribute('aria-expanded') === 'true';
       btn.setAttribute('aria-expanded', open ? 'false' : 'true');
       if (panel) panel.hidden = open;
     });
-  });
-  document.querySelectorAll('.pl-item').forEach(function (item) {
-    item.addEventListener('click', function () {
-      var card = item.closest('.video-card');
-      var poster = card && card.querySelector('.poster[data-ytlist]');
-      if (!poster) return;
-      card.querySelectorAll('.pl-item.on').forEach(function (x) { x.classList.remove('on'); });
-      item.classList.add('on');
-      ytPlay(poster, item.getAttribute('data-vid'));
-      poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    card.querySelectorAll('.pl-list li').forEach(function (li) {
+      var v = li.getAttribute('data-vid');
+      li.querySelector('.pl-item').addEventListener('click', function () {
+        play(card, v);
+        poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+      li.querySelector('.pl-check').addEventListener('click', function () {
+        mark(card, v, !st(poster.getAttribute('data-ytlist')).done[v]);
+      });
     });
+    var rb = card.querySelector('.pl-resume');
+    if (rb) rb.addEventListener('click', function () {
+      var l = st(poster.getAttribute('data-ytlist')).last;
+      if (l) { play(card, l); poster.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+    });
+    refresh(card);
   });
 
   /* --- نسخ لينك المادة --- */
