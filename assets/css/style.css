@@ -1038,3 +1038,9 @@ body > .site-footer { margin-top: auto; }
 :root[data-theme="dark"] .theme-toggle .i-sun { display: block; }
 :root[data-theme="dark"] .theme-toggle .i-moon { display: none; }
 body, .site-header, .card, .link-row { transition: background-color .2s, color .2s, border-color .2s; }
+
+/* رسالة التحديث */
+.upd-toast { position: fixed; inset-inline: 12px; bottom: 14px; z-index: 200; margin: 0 auto; max-width: 420px; display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 14px; background: var(--brand-3); color: #fff; border: 1px solid #1E5B70; border-radius: 14px; box-shadow: 0 14px 34px rgba(0,0,0,.35); font-size: 14px; font-weight: 700; }
+.upd-toast span { flex: 1; }
+.upd-go { font: inherit; font-size: 13px; font-weight: 800; padding: 7px 14px; border: 0; border-radius: 10px; background: var(--accent); color: #3B2503; cursor: pointer; }
+.upd-x { font: inherit; font-size: 20px; line-height: 1; width: 30px; height: 30px; border: 0; background: transparent; color: #A9C2CA; cursor: pointer; }

@@ -469,3 +469,37 @@
       .then(function () { if (timer) clearTimeout(timer); });
   })();
 })();
+
+/* --- PWA: تسجيل الـ service worker + رسالة "في تحديث جديد" --- */
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  var s = document.querySelector('script[src*="assets/js/site.js"]');
+  if (!s) return;
+  var base = s.getAttribute('src').split('assets/js/site.js')[0];
+  var refreshing = false;
+  function prompt(reg) {
+    if (document.getElementById('updToast')) return;
+    var d = document.createElement('div');
+    d.id = 'updToast'; d.className = 'upd-toast'; d.setAttribute('role', 'status');
+    d.innerHTML = '<span>في تحديث جديد</span><button type="button" class="upd-go">حدّث</button><button type="button" class="upd-x" aria-label="إغلاق">×</button>';
+    document.body.appendChild(d);
+    d.querySelector('.upd-go').onclick = function () { if (reg.waiting) reg.waiting.postMessage('SKIP_WAITING'); };
+    d.querySelector('.upd-x').onclick = function () { d.remove(); };
+  }
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (refreshing) return; refreshing = true; location.reload();
+  });
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register(base + 'sw.js').then(function (reg) {
+      if (reg.waiting && navigator.serviceWorker.controller) prompt(reg);
+      reg.addEventListener('updatefound', function () {
+        var w = reg.installing;
+        if (!w) return;
+        w.addEventListener('statechange', function () {
+          if (w.state === 'installed' && navigator.serviceWorker.controller) prompt(reg);
+        });
+      });
+      setInterval(function () { reg.update().catch(function () {}); }, 3600000);
+    }).catch(function () {});
+  });
+})();

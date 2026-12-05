@@ -323,6 +323,12 @@ function layout({ base = '', title, desc, active, body, bg = '' }) {
 <meta property="og:type" content="website">
 <script>(function(){try{var t=localStorage.getItem('zmp:theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.backgroundColor=t==='dark'?'#0C161C':'#F5F7F9'}catch(e){}})()</script>
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B3C4D">
+<link rel="manifest" href="${base}manifest.webmanifest">
+<link rel="apple-touch-icon" href="${base}assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="قوى الزقازيق">
 <link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
 ${bg}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
@@ -1355,6 +1361,64 @@ if (problems.length) {
 write('index.html', buildHome());
 write('search.html', buildSearch());
 write('search-index.json', buildSearchIndex());
+
+const SW_SRC = `/* مولّد من build.mjs. النسخة: __V__ */
+const VER = '__V__';
+const CORE = 'zmp-core-' + VER;
+const RUNTIME = 'zmp-runtime';
+const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=__CSS__', 'assets/js/site.js?v=__JS__', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CORE).then((c) => Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('zmp-core-') && k !== CORE).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'SKIP_WAITING') self.skipWaiting();
+});
+
+const networkFirst = async (req, store) => {
+  try {
+    const res = await fetch(req);
+    if (res && res.ok) { const c = await caches.open(store); c.put(req, res.clone()); }
+    return res;
+  } catch (err) {
+    const hit = await caches.match(req, { ignoreSearch: false }) || await caches.match(req, { ignoreSearch: true });
+    if (hit) return hit;
+    throw err;
+  }
+};
+
+const cacheFirst = async (req) => {
+  const hit = await caches.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res && res.ok) { const c = await caches.open(RUNTIME); c.put(req, res.clone()); }
+  return res;
+};
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== location.origin) return;
+  const isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
+  if (isHTML) {
+    e.respondWith(networkFirst(req, RUNTIME).catch(() => caches.match('index.html')));
+  } else if (url.pathname.endsWith('.json')) {
+    e.respondWith(networkFirst(req, RUNTIME));
+  } else {
+    e.respondWith(cacheFirst(req));
+  }
+});
+`;
+write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V).replace(/__CSS__/g, CSS_V).replace(/__JS__/g, JS_V));
+
 write('courses/index.html', buildCoursesIndex());
 if (schedulesFor().length) write('schedules.html', buildSchedules());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
