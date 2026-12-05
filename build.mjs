@@ -723,6 +723,7 @@ function buildCoursePage(c, o) {
       return `
       <article class="video-card play">
         <div class="poster" data-ytlist="${esc(p.id)}" data-title="${esc(p.title)}">
+          ${vids.length ? `<img class="thumb" src="https://i.ytimg.com/vi/${esc(vids[0].id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
           <span class="tag">قائمة تشغيل</span>
           <span class="play">${icon('play')}</span>
         </div>

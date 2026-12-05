@@ -974,3 +974,6 @@ body > .site-footer { margin-top: auto; }
 .pl-item.on { font-weight: 700; }
 .pl-n { flex: none; min-width: 22px; color: var(--muted); font-size: 12px; }
 .pl-t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.poster .thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.poster:has(.thumb)::after { display: none; }
+.poster .tag { z-index: 1; }
