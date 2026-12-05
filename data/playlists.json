@@ -12,7 +12,7 @@
     {
      "id": "PL_ic1cna9BjvrWbAIlqLhf4Zbz92RuV_E",
      "title": "Basics of Fluid Mechanics",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     }
    ]
   },
@@ -23,7 +23,17 @@
     {
      "id": "PL6yPHWTthPpUqB_dzxl4omsXV0NhHTWhw",
      "title": "Thermo Lvl 100",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
+    },
+    {
+     "id": "PLsCsS_SA50zVkFCTEkFeAiAS-igZJOxE_",
+     "title": "Basic Thermodynamics- Chapter one (Introduction)",
+     "channel": "ThermoGuy"
+    },
+    {
+     "id": "PLsCsS_SA50zVef57OOEOUpi-RhjCHX5N9",
+     "title": "Basic Thermodynamics- Chapter two (Pure Substance)",
+     "channel": "ThermoGuy"
     }
    ]
   },
@@ -35,6 +45,21 @@
      "id": "PLEvltSRh_pWzRLbRnJTW6XEHlyzyOPNRN",
      "title": "Thermo 2nd Mechanics || Eng Abderhman Farouk",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLsCsS_SA50zXpoEm_jjHPe9bg8MX7lJ_d",
+     "title": "Gas Cycles",
+     "channel": "ThermoGuy"
+    },
+    {
+     "id": "PLsCsS_SA50zWGcpNBcLuyjp4HWmDipSDS",
+     "title": "Brayton Cycle",
+     "channel": "ThermoGuy"
+    },
+    {
+     "id": "PLsCsS_SA50zWuvCh1iVlIIwuDLi2PwUef",
+     "title": "Vapor Power Cycle (Rankine Cycle)",
+     "channel": "ThermoGuy"
     }
    ]
   },
@@ -50,12 +75,12 @@
     {
      "id": "PL_ic1cna9BjuSA0agEd6-UU5PTbKflIHt",
      "title": "Fluid Mechanics 2",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     },
     {
      "id": "PL_ic1cna9BjvWJ12bYw85xCINpKseegf0",
      "title": "Fluid (2) Mid term answers",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     }
    ]
   },
@@ -67,6 +92,11 @@
      "id": "PLEvltSRh_pWz82QjpyhkTqnd_2u4i2AF6",
      "title": "Stress Analysis || 2nd mechanic",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLzX5jfU7Bi9FedV4dmlitPf8QpyJEP9_U",
+     "title": "Course Stress — تانية ميكانيكا",
+     "channel": "المهندسخانة Almohandes Khana"
     }
    ]
   },
@@ -116,6 +146,11 @@
      "id": "PLEvltSRh_pWzMnGLPKlQsvJhhbqp9k5Yb",
      "title": "Numerical Methods",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLzX5jfU7Bi9EWM5uYTduutDvQj21SIpKs",
+     "title": "Numerical — رياضيات نيوميركال",
+     "channel": "المهندسخانة Almohandes Khana"
     }
    ]
   },
@@ -126,7 +161,7 @@
     {
      "id": "PL_ic1cna9Bjuaa0YwWEYNaVf__gnmJGjn",
      "title": "Gas dynamics_level 1 _Compressible Fluid flow",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     }
    ]
   },
@@ -159,7 +194,17 @@
     {
      "id": "PL_ic1cna9Bjvv8ND1ltKyP20to5bfruTP",
      "title": "Refrigeration Systems",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
+    },
+    {
+     "id": "PLR2RsKKRngz53zNuRfxfcSwx07WKG3xkU",
+     "title": "Refrigeration and Air conditioning 3rd Mech. - Eng. Abdo Farouk",
+     "channel": "KimCam Academy"
+    },
+    {
+     "id": "PLw4UrbnHqQQ4JS5bt2Tg7EiVjQ-5Xfh6J",
+     "title": "Refrigeration",
+     "channel": "Ahmed Mustafa"
     }
    ]
   },
@@ -170,7 +215,17 @@
     {
      "id": "PL6yPHWTthPpXHzeqp0yQy-zKkdJdvQpd6",
      "title": "A/C 2",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
+    },
+    {
+     "id": "PLzX5jfU7Bi9EF0ghiLCh4py4DfP1s-HdB",
+     "title": "Air Conditioning — تبريد وتكييف رابعة ميكانيكا باور",
+     "channel": "المهندسخانة Almohandes Khana"
+    },
+    {
+     "id": "PLw4UrbnHqQQ6Ov8SZoI6Pms493Jcc8c6G",
+     "title": "Air Conditioning (HVAC)",
+     "channel": "Ahmed Mustafa"
     }
    ]
   },
@@ -181,12 +236,17 @@
     {
      "id": "PL6yPHWTthPpUJUKn4Lq5T2bb1tfFe0N4U",
      "title": "Power plant",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL_ic1cna9BjuYt0g3463-0G7WEjhpyR5c",
      "title": "Steam Power Cycles",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
+    },
+    {
+     "id": "PLw4UrbnHqQQ76-jSptsUnoue-cUowSPdx",
+     "title": "Power Plant",
+     "channel": "Ahmed Mustafa"
     }
    ]
   },
@@ -197,52 +257,52 @@
     {
      "id": "PL6yPHWTthPpUgEIZtqFKLI5rN10uT9ZGn",
      "title": "CFD 2022-2023",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL6yPHWTthPpVeBGp43NhjvTg3i_V7ItXS",
      "title": "Chapter 1 CFD",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL6yPHWTthPpU4qrRAJK2ucoDSulHgI34R",
      "title": "Chapter 2 CFD",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL6yPHWTthPpW-F7c0qX4W1I27saMHOEHg",
      "title": "Chapter 3 CFD",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL6yPHWTthPpUJXH9XLKOXxQlLV5Ku7yzl",
      "title": "Chapter 5 CFD",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL6yPHWTthPpUsKunvqrYFSdxC9CBDz8YQ",
      "title": "Revision 2022/2023",
-     "channel": "عمر عادل — Omar Adel"
+     "channel": "م. عمر عادل"
     },
     {
      "id": "PL_ic1cna9BjsQcnsX2OuQ-sww9yj-11Lb",
      "title": "Computational Fluid Dynamics",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     },
     {
      "id": "PL_ic1cna9Bjv2WVjd3b1JBqtpnLN-ubZS",
      "title": "CFD- Parabolic Equations",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     },
     {
      "id": "PL_ic1cna9BjvYQ4h9a9asxRYuQoBOSshx",
      "title": "Elliptic PDEs",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     },
     {
      "id": "PL_ic1cna9BjtL-iRJwadl9Ili_S9JfJI6",
      "title": "Hyperbolic PDEs",
-     "channel": "Islam Seif for mechanical engineering courses"
+     "channel": "Islam Seif"
     }
    ]
   },
@@ -287,6 +347,121 @@
      "id": "PLEvltSRh_pWzd9Ss0Y2O5FYhUYx-EMeNM",
      "title": "Energy Efficiency || 3rd Mech power",
      "channel": "ZigZag Club"
+    },
+    {
+     "id": "PLzX5jfU7Bi9Gy0s56yuRoQz-psAb788no",
+     "title": "Energy efficiency — شرح ترشيد الطاقة",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "الوقود والاحتراق",
+   "playlists": [
+    {
+     "id": "PLsCsS_SA50zW4km8yyCSE9wEWtVg8xlyo",
+     "title": "Combustion",
+     "channel": "ThermoGuy"
+    }
+   ]
+  },
+  {
+   "year": "first",
+   "course": "تكنولوجيا الانتاج",
+   "playlists": [
+    {
+     "id": "PLR2RsKKRngz4njTHvlDFmExgH8znj_YGR",
+     "title": "Production technology 1st Mech. - Eng. Sherif Youssef",
+     "channel": "KimCam Academy"
+    }
+   ]
+  },
+  {
+   "year": "first",
+   "course": "الرسم الهندسي الميكانيكي",
+   "playlists": [
+    {
+     "id": "PLR2RsKKRngz6Sl09osd-tga3FXK5ctf6v",
+     "title": "Drawing - Mechanics group",
+     "channel": "KimCam Academy"
+    }
+   ]
+  },
+  {
+   "year": "first",
+   "course": "برمجة الحاسب (2)",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9EcLEwbYvZ8Mj_yut-blbwv",
+     "title": "شرح مادة البرمجة (Visual Basic) — أولى هندسة الزقازيق",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "أسس التصميم الميكانيكي",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9F0_H6_NOb4tvWNmwPPiEVK",
+     "title": "Mechanical design — تصميم ميكانيكي (م. نورهان)",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "انتقال الحرارة (2)",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9GlSKeqzdHc5_D7-g8jBU2g",
+     "title": "Heat and Mass Transfer (2) — انتقال الطاقة",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "الاهتزازات الميكانيكية (قوى م)",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9GK2DJNu4CAVXwN6OCJADza",
+     "title": "Vibration Course — ثالثة ميكانيكا",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "التحكم في منظومات القوي الميكانيكية",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9H0Q-gAbzkRElppLjX8rS4W",
+     "title": "Control Of Mechanical Systems — تحكم ميكانيكي",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "ادارة المشروعات الهندسية",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9F-Nzuq1KS4kQVU0CZvGKKY",
+     "title": "Project Management — إدارة مشروعات (د. منصور)",
+     "channel": "المهندسخانة Almohandes Khana"
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "آلات الموائع (2)",
+   "playlists": [
+    {
+     "id": "PLzX5jfU7Bi9Gy2fG7sfBhhUkol5STTId6",
+     "title": "Turbomachinery 2 — تربو 2",
+     "channel": "المهندسخانة Almohandes Khana"
     }
    ]
   }
