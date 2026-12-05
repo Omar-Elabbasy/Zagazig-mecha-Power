@@ -27,6 +27,31 @@
 
   /* --- قائمة الموبايل --- */
   var header = document.getElementById('siteHeader');
+  /* ارتفاع الهيدر الحقيقي (بيقيس الشريط اللي فيه البسملة كمان) — التنقل اللاصق بيعتمد عليه */
+  (function () {
+    if (!header) return;
+    var sync = function () {
+      document.documentElement.style.setProperty('--header-h', Math.round(header.getBoundingClientRect().height) + 'px');
+    };
+    /* شريط البسملة بيفضل ظاهر فوق الصفحة، وبينزل بره الشاشة أول ما تبدأ تقرا */
+    var tick = false;
+    var onScroll = function () {
+      if (tick) return;
+      tick = true;
+      requestAnimationFrame(function () {
+        tick = false;
+        var compact = (window.scrollY || document.documentElement.scrollTop) > 60;
+        if (compact !== header.classList.contains('compact')) {
+          header.classList.toggle('compact', compact);
+          sync();
+        }
+      });
+    };
+    sync();
+    addEventListener('resize', sync);
+    addEventListener('load', sync);
+    addEventListener('scroll', onScroll, { passive: true });
+  })();
   var toggle = document.getElementById('navToggle');
   if (header && toggle) {
     toggle.addEventListener('click', function () {

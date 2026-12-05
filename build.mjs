@@ -43,13 +43,10 @@ const gradesLine = (g) => g ? `<div class="grade-line"><span class="gl-t">الد
 // شريط هادي أعلى كل صفحة مادة
 const SALAH = `<div class="salah-strip">ما تنساش تصلي على النبي ﷺ</div>`;
 // حديث/بسملة أعلى الصفحة الرئيسية: بيتقرا من data/home-verse.json، ولو الملف مش موجود مفيش حاجة بتظهر
-const VERSE = fs.existsSync(path.join(ROOT, 'data/home-verse.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/home-verse.json'), 'utf8')) : null;
-const verseHtml = () => VERSE
-  ? `<section class="home-bism"><div class="wrap">
-  <p class="bsm">${esc(VERSE.basmala)}</p>
-  <p class="had">${esc(VERSE.hadith)}</p>
-  ${VERSE.source ? `<p class="src">${esc(VERSE.source)}</p>` : ''}
-</div></section>`
+const VERSE = fs.existsSync(path.join(ROOT, 'data/verse.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/verse.json'), 'utf8')) : null;
+// الترتيب: بسملة / اسم الموقع / حديث + رواه مسلم — عشان الآية تبان لوحدها ومحدش يقرا الحديث على إنه قرآن
+const verseBox = (base = '') => VERSE
+  ? `<div class="header-verse"><div class="wrap"><div class="verse-box"><span class="vb-b">${esc(VERSE.basmala)}</span><a class="vb-name" href="${base}index.html">${esc(site.shortTitle)}</a><span class="vb-h">${esc(VERSE.hadith)}</span>${VERSE.source ? `<span class="vb-s">${esc(VERSE.source)}</span>` : ''}</div></div></div>`
   : '';
 const YT = playlistData.channel || { name: 'YouTube', url: '' };
 const playlistsFor = (yearId, courseName) => {
@@ -217,10 +214,10 @@ function header(base, active = '') {
   <div class="wrap header-inner">
     <a class="logo" href="${base}index.html" aria-label="${esc(site.title)}">
       <span class="logo-mark">ق</span>
-      <span>
+      ${VERSE ? '' : `<span>
         <span class="logo-name">${esc(site.shortTitle)}</span>
         <span class="logo-sub">${esc(site.faculty)}</span>
-      </span>
+      </span>`}
     </a>
     <nav class="nav" id="siteNav">
       ${nav.map(([label, href, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`).join('\n      ')}
@@ -231,6 +228,7 @@ function header(base, active = '') {
       <button class="nav-toggle" id="navToggle" aria-label="القائمة">${icon('menu')}</button>
     </div>
   </div>
+  ${verseBox(base)}
 </header>`;
 }
 
@@ -344,7 +342,7 @@ function layout({ base = '', title, desc, active, body, bg = '' }) {
 <link rel="apple-touch-icon" href="${base}assets/icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="قوى الزقازيق">
+<meta name="apple-mobile-web-app-title" content="ميكانيكا باور الزقازيق">
 <link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
 ${bg}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
@@ -521,7 +519,6 @@ function buildHome() {
     .join('\n');
 
   const body = `
-${verseHtml()}
 <div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span></div></div>
 <section class="hero">
   <div class="wrap">

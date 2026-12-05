@@ -27,6 +27,7 @@
   --shadow-md: 0 12px 34px rgba(11, 60, 77, .12);
   --wrap: 1160px;
   --header-h: 68px;
+  --header-row: 68px;
   --tint: #EAF3F6; --tint-2: #F4F7F9; --bd: #CBDDE4; --cream: #FBF6EA; --sand: #E7D3AE;
   --ok-bg: #EAF7F2; --ok-bd: #CFEDE2; --ok-ink: #17795D; --warn-bg: #FDECE4; --warn-bd: #F7D6C6; --warn-ink: #9A3412;
   --bar-bg: #E6ECEF; --check-bd: #B8C4CA; --btn-ink: #3B2503; --hdr: rgba(255, 255, 255, .9); --sec-nav: rgba(245, 247, 249, .93); --mark-a: #12718A; --mark-b: #0B3C4D; --on-brand: #0B3C4D; --pill-bg: #0B3C4D;
@@ -78,7 +79,7 @@ button { font-family: inherit; }
 }
 
 .header-inner {
-  height: var(--header-h);
+  height: var(--header-row, var(--header-h));
   display: flex;
   align-items: center;
   gap: 26px;
@@ -1133,13 +1134,25 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .grade-line .gl-t::after { content: ":"; margin-inline-start: 1px; }
 .grade-line .gl-v b { color: var(--ink); font-size: 14.5px; }
 
-/* ---------- أعلى الصفحة الرئيسية ---------- */
-.home-bism {
+/* ---------- البسملة والحديث جوه شريط الهيدر ---------- */
+.header-verse { padding-bottom: 7px; }
+.site-header.compact .header-verse { display: none; }
+.verse-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  max-width: 440px;
+  margin: 0 auto;
   background: var(--cream);
-  border-bottom: 1px solid var(--sand);
+  border: 1px solid var(--sand);
+  border-radius: 10px;
+  padding: 4px 14px 5px;
   text-align: center;
-  padding: 10px 16px 9px;
 }
-.home-bism .bsm { margin: 0 0 3px; font-size: 17px; font-weight: 800; color: var(--brand); }
-.home-bism .had { margin: 0 auto 3px; font-size: 12.5px; line-height: 1.8; color: var(--ink-2); max-width: 62ch; text-wrap: balance; }
-.home-bism .src { margin: 0; font-size: 10.5px; color: var(--muted); }
+.verse-box .vb-b { font-size: 12px; font-weight: 800; color: var(--brand); line-height: 1.45; }
+.verse-box .vb-name { font-size: 15.5px; font-weight: 900; color: var(--ink); line-height: 1.3; letter-spacing: -0.2px; text-decoration: none; }
+.verse-box .vb-sub { font-size: 9.5px; color: var(--muted); line-height: 1.45; margin-bottom: 4px; }
+.verse-box .vb-h { font-size: 10.5px; line-height: 1.6; color: var(--ink-2); text-wrap: balance; margin-top: 3px; }
+.verse-box .vb-s { font-size: 9px; color: var(--muted); line-height: 1.5; }
