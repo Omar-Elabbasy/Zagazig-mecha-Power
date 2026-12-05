@@ -496,6 +496,7 @@ function buildHome() {
     </p>
     <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية.</b> ${esc(site.disclaimer)}</div></div>
     <p class="home-credit">إعداد: Omar Elabbasy</p>
+    <p class="home-views"><span class="views-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span></p>
   </div>
 </section>
 `;
