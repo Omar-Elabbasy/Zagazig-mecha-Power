@@ -293,13 +293,19 @@ const MOTIF_RULES = [
   [/أسس التصميم|ميكانيكا الآلات/, 'gear'], [/القياس والمعايرة/, 'gauge'], [/البيئة|البيئي/, 'leaf'],
 ];
 const motifFor = (name) => { const hit = MOTIF_RULES.find(([re]) => re.test(name)); return hit ? hit[1] : ''; };
+const BG_OP = process.env.BG_OP || '.30';
+const BG_SC = Number(process.env.BG_SC || 2);
 const bgStyle = (key) => {
   const m = MOTIFS[key];
   if (!m) return '';
-  const g = `<g fill='none' stroke='#0B3C4D' stroke-opacity='.08' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'>`;
-  const one = (x, y, r) => `<g transform='translate(${x} ${y}) rotate(${r}) scale(1.25)'>${m}</g>`;
-  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'>${g}${one(30, 30, -8)}${one(160, 160, 10)}</g></svg>`;
-  return `<style>body{background-image:url("data:image/svg+xml,${encodeURIComponent(svg).replace(/'/g, '%27')}");background-size:260px 260px}</style>`;
+  const T = Math.round(208 * BG_SC); // حجم البلاطة بيكبر مع الرسمة
+  const g = `<g fill='none' stroke='#0B3C4D' stroke-opacity='${BG_OP}' stroke-width='${(1.6 / BG_SC * 1.25).toFixed(2)}' stroke-linecap='round' stroke-linejoin='round'>`;
+  const one = (x, y, r) => `<g transform='translate(${x} ${y}) rotate(${r}) scale(${BG_SC})'>${m}</g>`;
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='${T}' height='${T}' viewBox='0 0 ${T} ${T}'>${g}${one(T * 0.12, T * 0.12, -8)}${one(T * 0.62, T * 0.62, 10)}</g></svg>`;
+  const HO = process.env.HERO_OP || '.40';
+  const hsvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 68 68'><g fill='none' stroke='#fff' stroke-opacity='${HO}' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'>${m}</g></svg>`;
+  const enc = (x) => encodeURIComponent(x).replace(/'/g, '%27');
+  return `<style>body{background-image:url("data:image/svg+xml,${enc(svg)}");background-size:${T}px ${T}px}.page-hero::before{content:"";position:absolute;inset-inline-end:-40px;inset-block-start:-30px;width:min(300px,72vw);aspect-ratio:1;background:url("data:image/svg+xml,${enc(hsvg)}") center/contain no-repeat;pointer-events:none}</style>`;
 };
 
 function layout({ base = '', title, desc, active, body, bg = '' }) {
