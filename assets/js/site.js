@@ -66,6 +66,22 @@
     });
   });
 
+  /* --- تشغيل قائمة تشغيل يوتيوب عند الضغط على الكارت --- */
+  document.querySelectorAll('.poster[data-ytlist]').forEach(function (poster) {
+    poster.style.cursor = 'pointer';
+    poster.addEventListener('click', function () {
+      var list = poster.getAttribute('data-ytlist');
+      if (!list) return;
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(list) + '&autoplay=1&rel=0';
+      frame.title = poster.getAttribute('data-title') || 'قائمة تشغيل';
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      frame.setAttribute('allowfullscreen', '');
+      frame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2';
+      poster.appendChild(frame);
+    });
+  });
+
   /* --- نسخ لينك المادة --- */
   var copyBtn = document.getElementById('copyLink');
   if (copyBtn) {

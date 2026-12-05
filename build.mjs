@@ -22,6 +22,15 @@ const electiveOptionsData = fs.existsSync(optPath) ? JSON.parse(fs.readFileSync(
 const treePath = path.join(ROOT, 'data/drive-tree.json');
 const tree = fs.existsSync(treePath) ? JSON.parse(fs.readFileSync(treePath, 'utf8')) : { folders: {} };
 const TF = tree.folders || {};
+
+// قوائم تشغيل يوتيوب لكل مادة (data/playlists.json) — بتظهر كبلوك جوه صفحة المادة
+const playlistsPath = path.join(ROOT, 'data/playlists.json');
+const playlistData = fs.existsSync(playlistsPath) ? JSON.parse(fs.readFileSync(playlistsPath, 'utf8')) : { courses: [] };
+const YT = playlistData.channel || { name: 'YouTube', url: '' };
+const playlistsFor = (yearId, courseName) => {
+  const hit = (playlistData.courses || []).find((x) => x.year === yearId && x.course === courseName);
+  return hit ? hit.playlists || [] : [];
+};
 // لينكات فاضية أو بايظة بتتشال من الصفحات — عشان مفيش طالب يدوس على فولدر فاضي
 const HIDDEN = new Set([...(linkReport.empty || []), ...((linkReport.failed || []).map((f) => f.url))]);
 const hiddenCount = { n: 0 };
@@ -650,6 +659,7 @@ function buildCoursePage(c, o) {
   /* --- مطابقة فولدرات درايف مع أقسام الصفحة --- */
   const subs = entry ? entry.subfolders || [] : [];
   const driveVideos = (entry && entry.videos) || [];
+  const playlists = playlistsFor(y.id, c.name);
   const driveExams = (entry && entry.examFiles) || [];
   const RE = {
     lectures: /محاضر|lecture|شرح|فديو|فيديو|video|playlist/i,
@@ -687,6 +697,23 @@ function buildCoursePage(c, o) {
       .join('')}`
     : '';
 
+  // كارت قائمة تشغيل يوتيوب — بيفتح مشغل جوه الصفحة زي باقي الفيديوهات
+  const playlistCards = playlists
+    .map(
+      (p) => `
+      <article class="video-card play">
+        <div class="poster" data-ytlist="${esc(p.id)}" data-title="${esc(p.title)}">
+          <span class="tag">قائمة تشغيل</span>
+          <span class="play">${icon('play')}</span>
+        </div>
+        <div class="body">
+          <h4>${esc(p.title)}</h4>
+          <div class="meta"><span class="badge">يوتيوب</span><span>${esc(YT.name)}</span></div>
+        </div>
+      </article>`
+    )
+    .join('');
+
   // مفيش قسم فاضي: أي قسم مفيهوش محتوى بيتشال خالص من الصفحة
   const blockDefs = [
     {
@@ -708,6 +735,13 @@ function buildCoursePage(c, o) {
       ic: 'board',
       has: n.sections > 0 || !!sectionRows,
       html: n.sections ? `<div class="video-grid">${videoCards(c.sections)}</div>` : `<div class="link-list">${sectionRows}</div>`,
+    },
+    {
+      id: 'yt',
+      title: 'يوتيوب',
+      ic: 'video',
+      has: playlists.length > 0,
+      html: `<div class="video-grid">${playlistCards}</div>`,
     },
     { id: 'drive', title: 'الدرايف', ic: 'cloud', has: !!entry, html: driveBlockContent },
     {

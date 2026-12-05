@@ -1,0 +1,135 @@
+{
+ "channel": {
+  "handle": "@zigzag_club",
+  "name": "ZigZag Club",
+  "url": "https://www.youtube.com/@zigzag_club"
+ },
+ "courses": [
+  {
+   "year": "first",
+   "course": "ميكانيكا الموائع (1)",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWxtas39Q8DOf6vKucmLW2Je",
+     "title": "fluid1 || 1st Mechanical Power",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "ديناميكا حرارية (2)",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWzRLbRnJTW6XEHlyzyOPNRN",
+     "title": "Thermo 2nd Mechanics || Eng Abderhman Farouk",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "ميكانيكا موائع (2)",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWwqW6j5Bbl5CUm0pHIEDc6I",
+     "title": "Fluid 2 || 2nd Mechanical Power",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "تحليل الاجهادات (قوى م)",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWz82QjpyhkTqnd_2u4i2AF6",
+     "title": "Stress Analysis || 2nd mechanic",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "مبادئ علم الفلزات",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWwOOLm_Z8BSOUuLG1UxzIVi",
+     "title": "Metallurgy || 2nd Mechanical Power 2024",
+     "count": 8
+    },
+    {
+     "id": "PLEvltSRh_pWz7BXPquSx39-AYbqalxbOx",
+     "title": "Metallurgy 2nd Mechanics || Eng Eslam Emam",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "رياضيات واحصاء هندسي",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWxoovGOIjiJbNQHbW0KgbhP",
+     "title": "Math and Statistics ll 2nd mecha power",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "نظرية القياس والمعايرة",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWzhC8V8MIGOZwb1NzPXGeRD",
+     "title": "Measure || 2ND Mecha power",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "year": "second",
+   "course": "الطرق العددية",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWzMnGLPKlQsvJhhbqp9k5Yb",
+     "title": "Numerical Methods",
+     "count": 13
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "تحلية المياه",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWza5BdBzOIAdn0GrPZrP5Ye",
+     "title": "Water Desalination || 3rd Mecha Power",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "year": "third",
+   "course": "آلات الموائع (1)",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWxZZo8WiLla-8Wv0B6RhmHo",
+     "title": "Fluid Machinery (1) || 3rd Mecha Power",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "year": "fourth",
+   "course": "الدوائر الهيدروليكية والغازية",
+   "playlists": [
+    {
+     "id": "PLEvltSRh_pWyFiwT_3ZZT8xjpQj6nPHWO",
+     "title": "Hydraulic Circuits - 3rd Mechanical Power",
+     "count": 17
+    }
+   ]
+  }
+ ]
+}
