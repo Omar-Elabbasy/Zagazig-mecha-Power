@@ -128,6 +128,7 @@ const icon = (name, cls = '') => {
     menu: '<path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/>',
     copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>',
     cloud: '<path d="M6.5 19a4.5 4.5 0 0 1-.4-9 6 6 0 0 1 11.6 1.3A3.6 3.6 0 0 1 17.5 19h-11Z"/>',
+    star: '<path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/>',
   };
   return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
 };
@@ -448,6 +449,7 @@ function courseCard(c, base = '', showTerm = false) {
 
   return `
     <article class="course-card">
+      <button class="fav-btn" type="button" data-fav="${esc(courseSlug(c))}" aria-pressed="false" aria-label="ضيف ${esc(name)} لموادي" title="ضيف لموادي">${icon('star')}</button>
       ${showTerm && c.term ? `<div class="top"><span class="chip">${esc(c.term.name)}</span></div>` : ''}
       <h3><a href="${courseUrl({ slug: courseSlug(c) }, base)}">${esc(name)}</a></h3>
       ${c.summary ? `<p>${esc(c.summary)}</p>` : ''}
@@ -559,6 +561,13 @@ function buildHome() {
   </div>
 </section>
 
+<section class="section" id="mycourses" hidden>
+  <div class="wrap">
+    <div class="block-head"><h2><span class="ic">${icon('star')}</span>موادي</h2><span class="hint">محفوظة على جهازك</span></div>
+    <div class="links" id="favList"></div>
+  </div>
+</section>
+<script type="application/json" id="courseIndex">${JSON.stringify(allCourses().map((c) => ({ s: c.slug, n: displayName(c), u: courseUrl({ slug: c.slug }, ''), y: c.year.name, t: c.term.name }))).replace(/</g, '\\u003c')}</script>
 ${newStrip(base)}
 <section class="section" id="years">
   <div class="wrap">
@@ -1024,6 +1033,7 @@ ${SALAH}
       ${!option && courseSlug(c) === QUIZ.course ? `<a class="btn btn-outline" href="${base}quiz/${QUIZ.course}.html">${icon('file')}امتحن نفسك</a>` : ''}
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(option ? `${base}${optionUrl(c, option)}` : courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
       <button class="btn btn-outline" id="sharePage" data-share-title="${esc(pageName)}">${icon('link')}شارك المادة</button>
+      <button class="btn btn-outline fav-btn-lg" type="button" data-fav="${esc(courseSlug(c))}" aria-pressed="false">${icon('star')}<span class="fav-txt">ضيف لموادي</span></button>
     </div>
   </div>
   ${gradesLine(gradeData)}

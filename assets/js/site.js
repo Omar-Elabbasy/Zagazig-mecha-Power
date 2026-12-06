@@ -67,6 +67,51 @@
     });
   }
 
+  /* --- موادي: نجمة على كل مادة، محفوظة في المتصفح بتاع الطالب --- */
+  var FAV_KEY = 'zmp:favs';
+  var favs = [];
+  try { favs = JSON.parse(localStorage.getItem(FAV_KEY) || '[]') || []; } catch (e) { favs = []; }
+  if (!Array.isArray(favs)) favs = [];
+  var saveFavs = function () { try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) {} };
+  var isFav = function (slug) { return favs.indexOf(slug) > -1; };
+  var favIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/></svg>';
+  var renderFavs = function () {
+    var list = document.getElementById('favList');
+    var box = document.getElementById('mycourses');
+    if (!list || !box) return;
+    var idx = document.getElementById('courseIndex');
+    var all = [];
+    try { all = JSON.parse(idx ? idx.textContent : '[]'); } catch (e) { all = []; }
+    var items = all.filter(function (c) { return isFav(c.s); });
+    box.hidden = items.length === 0;
+    list.innerHTML = items.map(function (c) {
+      return '<a class="link-row" href="' + c.u + '"><span class="ic">' + favIcon + '</span><span class="txt"><b>' + c.n + '</b><span>' + c.y + ' · ' + c.t + '</span></span><span class="go">افتح</span></a>';
+    }).join('');
+  };
+  var paintFavs = function () {
+    var btns = document.querySelectorAll('[data-fav]');
+    for (var i = 0; i < btns.length; i++) {
+      var on = isFav(btns[i].getAttribute('data-fav'));
+      btns[i].classList.toggle('on', on);
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      var tx = btns[i].querySelector('.fav-txt');
+      if (tx) tx.textContent = on ? 'في موادي' : 'ضيف لموادي';
+    }
+    renderFavs();
+  };
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-fav]') : null;
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var slug = btn.getAttribute('data-fav');
+    var at = favs.indexOf(slug);
+    if (at > -1) favs.splice(at, 1); else favs.push(slug);
+    saveFavs();
+    paintFavs();
+  });
+  paintFavs();
+
   /* --- تمييز الترم الحالي في صفحة الفرقة --- */
   var termPills = document.querySelectorAll('.term-nav .pill');
   var termSections = document.querySelectorAll('[data-term-section]');

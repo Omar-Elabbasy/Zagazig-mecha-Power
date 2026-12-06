@@ -429,6 +429,29 @@ button { font-family: inherit; }
   transition: transform .18s, box-shadow .18s, border-color .18s;
 }
 .course-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--bd); }
+/* نجمة موادي: على الكارت وعلى رأس صفحة المادة */
+.fav-btn {
+  position: absolute;
+  inset-inline-end: 12px;
+  top: 12px;
+  z-index: 3;
+  width: 30px; height: 30px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+  transition: color .15s, background-color .15s, border-color .15s;
+}
+.fav-btn svg { width: 15px; height: 15px; }
+.fav-btn:hover { color: var(--accent-ink); border-color: var(--sand); }
+.fav-btn.on { background: var(--accent-soft); border-color: var(--sand); color: var(--accent-ink); }
+.fav-btn.on svg { fill: currentColor; }
+.fav-btn-lg.on { background: var(--accent-soft); border-color: var(--sand); color: var(--accent-ink); }
+.fav-btn-lg.on svg { fill: currentColor; }
+.fav-btn-lg svg { width: 15px; height: 15px; }
 .course-card .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .course-card h3 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.6; }
 .course-card h3 a::after { content: ""; position: absolute; inset: 0; }
