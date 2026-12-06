@@ -196,7 +196,7 @@
         var href = base + (f.p || 'index.html') + '#file=' + encodeURIComponent(f.id);
         return '<a class="link-row previewable" data-preview="drive:' + esc(f.id) + '" data-title="' + esc(f.n) + '" href="' + esc(href) + '">' +
           '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>' +
-          '<span class="txt"><b>' + esc(f.n.replace(/\.[A-Za-z0-9]{2,5}$/, '')) + '</b><span>' + esc(g.name) + '</span></span>' +
+          '<span class="txt"><b>' + esc(f.n.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, '')) + '</b><span>' + esc(g.name) + '</span></span>' +
           '<span class="fav-file on" role="button" tabindex="0" data-ff="' + esc(f.id) + '" aria-pressed="true" aria-label="شيل من المفضلة" title="شيل من المفضلة">' + ffStar + '</span>' +
           '<span class="go">افتح</span></a>';
       }).join('') + '</div></section>';

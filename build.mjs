@@ -406,11 +406,11 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
   if (isFile) {
     const isVideo = /\.(mp4|mov|m4v|webm|mkv|avi)$/i.test(String(title || ''));
     const attrs = id
-      ? ` data-preview="drive:${id}" data-title="${esc(String(title || '').replace(/\.[A-Za-z0-9]{2,5}$/, ''))}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
+      ? ` data-preview="drive:${id}" data-title="${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
       : ` class="link-row"`;
     return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
-    <span class="txt"><b>${esc(String(title || '').replace(/\.[A-Za-z0-9]{2,5}$/, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
+    <span class="txt"><b>${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
     <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
   </a>`;
   }
@@ -1479,7 +1479,7 @@ const newStrip = (base) => {
   const isRecent = (d) => new Date(d + 'T00:00:00Z').getTime() >= recentCut;
   return `<section class="section new-strip" id="new"><div class="wrap">
   <div class="block-head"><h2><span class="ic">${icon('file')}</span>أحدث الإضافات</h2><span class="hint">آخر ${shown.length} ملف على الموقع</span></div>
-  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/\.[A-Za-z0-9]{2,5}$/, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
+  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
 </div></section>`;
 };
 
