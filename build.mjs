@@ -1025,7 +1025,7 @@ ${SALAH}
           ? (() => {
               const fid = folderInSite(entry.url);
               return fid
-                ? `<a class="btn btn-primary" href="${base}folders/${fid}.html">${icon('folder')}كل محتوى المادة</a><a class="btn btn-outline" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}درايف</a>`
+                ? `<a class="btn btn-primary" href="${base}folders/${fid}.html">${icon('folder')}كل محتوى المادة</a>`
                 : `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>`;
             })()
           : ''
@@ -1438,7 +1438,7 @@ const newStrip = (base) => {
   const isRecent = (d) => new Date(d + 'T00:00:00Z').getTime() >= recentCut;
   return `<section class="section new-strip" id="new"><div class="wrap">
   <div class="block-head"><h2><span class="ic">${icon('file')}</span>أحدث الإضافات</h2><span class="hint">آخر ${shown.length} ملف على الموقع</span></div>
-  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name)}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
+  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/\.[A-Za-z0-9]{2,5}$/, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
 </div></section>`;
 };
 
