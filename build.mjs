@@ -486,7 +486,7 @@ function buildHome() {
         .map((c) => c.name)
         .join(' · ');
       return `
-      <a class="year-card" href="${yearUrl(y, base)}">
+      <a class="year-card" href="${yearUrl(y, base)}" data-year="${esc(y.id)}" data-year-name="${esc(y.name)}">
         <span class="num">${esc(y.num)}</span>
         <h3>${esc(y.name)}</h3>
         <p class="names">${esc(names)} …</p>
@@ -567,7 +567,7 @@ function buildHome() {
     <div class="links" id="favList"></div>
   </div>
 </section>
-<script type="application/json" id="courseIndex">${JSON.stringify(allCourses().map((c) => ({ s: c.slug, n: displayName(c), u: courseUrl({ slug: c.slug }, ''), y: c.year.name, t: c.term.name }))).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="courseIndex">${JSON.stringify(allCourses().map((c) => ({ s: c.slug, n: displayName(c), u: courseUrl({ slug: c.slug }, ''), y: c.year.name, yid: c.year.id, t: c.term.name }))).replace(/</g, '\\u003c')}</script>
 ${newStrip(base)}
 <section class="section" id="years">
   <div class="wrap">
@@ -578,6 +578,7 @@ ${newStrip(base)}
       </div>
     </div>
     <div style="margin-bottom:22px">${noticeBar()}</div>
+    <div class="year-bar" id="yearBar" hidden><span id="yearBarTxt"></span><button type="button" id="yearChange" class="year-change"></button></div>
     <div class="years">
       ${yearsGrid}
     </div>

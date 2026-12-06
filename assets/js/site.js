@@ -67,6 +67,63 @@
     });
   }
 
+  /* --- اختيار الفرقة: مرة واحدة، محفوظ على جهاز الطالب بس، ومفيش حاجة بتتبعت لأي مكان --- */
+  var YEAR_KEY = 'zmp:year';
+  var YEAR_SKIP = 'zmp:year-skip';
+  var YEARS = [['first', 'الفرقة الأولى'], ['second', 'الفرقة الثانية'], ['third', 'الفرقة الثالثة'], ['fourth', 'الفرقة الرابعة']];
+  function getYear() { try { var v = localStorage.getItem(YEAR_KEY); return YEARS.some(function (y) { return y[0] === v; }) ? v : ''; } catch (e) { return ''; } }
+  function setYear(v) { try { if (v) { localStorage.setItem(YEAR_KEY, v); localStorage.removeItem(YEAR_SKIP); } else { localStorage.removeItem(YEAR_KEY); } } catch (e) {} }
+  function yearName(v) { for (var i = 0; i < YEARS.length; i++) if (YEARS[i][0] === v) return YEARS[i][1]; return ''; }
+  var yearsBox = document.querySelector('#years .years');
+  var applyYear = function () {
+    if (!yearsBox) return;
+    var my = getYear();
+    var cards = yearsBox.querySelectorAll('.year-card');
+    for (var i = 0; i < cards.length; i++) {
+      var mine = my && cards[i].getAttribute('data-year') === my;
+      cards[i].classList.toggle('mine', !!mine);
+      var tag = cards[i].querySelector('.mine-tag');
+      if (mine && !tag) { tag = document.createElement('em'); tag.className = 'mine-tag'; tag.textContent = 'فرقتك'; cards[i].insertBefore(tag, cards[i].firstChild); }
+      if (!mine && tag) tag.remove();
+      if (mine) yearsBox.insertBefore(cards[i], yearsBox.firstChild);
+    }
+    var bar = document.getElementById('yearBar');
+    if (bar) {
+      bar.hidden = false;
+      document.getElementById('yearBarTxt').textContent = my ? 'فرقتك: ' + yearName(my) : 'ما اخترتش فرقتك لسه.';
+      document.getElementById('yearChange').textContent = my ? 'غيّرها' : 'اختار فرقتك';
+    }
+    if (typeof renderFavs === 'function') renderFavs();
+  };
+  var closePicker = function () { var d = document.getElementById('yearPicker'); if (d) d.remove(); };
+  var openPicker = function () {
+    if (document.getElementById('yearPicker')) return;
+    var w = document.createElement('div');
+    w.id = 'yearPicker'; w.className = 'year-picker'; w.setAttribute('role', 'dialog'); w.setAttribute('aria-modal', 'true'); w.setAttribute('aria-labelledby', 'ypTitle');
+    var cur = getYear();
+    w.innerHTML = '<div class="yp-card"><h2 id="ypTitle">انت في الفرقة الكام؟</h2><p>هنفتحلك فرقتك الأول. الاختيار بيتحفظ على جهازك بس، ومش بيتبعت لأي مكان.</p><div class="yp-opts">' +
+      YEARS.map(function (y) { return '<button type="button" class="yp-opt' + (cur === y[0] ? ' on' : '') + '" data-y="' + y[0] + '">' + y[1] + '</button>'; }).join('') +
+      '</div><button type="button" class="yp-skip">مش دلوقتي</button></div>';
+    document.body.appendChild(w);
+    w.addEventListener('click', function (e) {
+      var o = e.target.closest ? e.target.closest('.yp-opt') : null;
+      if (o) { setYear(o.getAttribute('data-y')); closePicker(); applyYear(); return; }
+      if ((e.target.closest && e.target.closest('.yp-skip')) || e.target === w) {
+        try { if (!getYear()) localStorage.setItem(YEAR_SKIP, '1'); } catch (er) {}
+        closePicker(); applyYear();
+      }
+    });
+    document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { closePicker(); document.removeEventListener('keydown', esc); } });
+    var first = w.querySelector('.yp-opt'); if (first) first.focus();
+  };
+  if (yearsBox) {
+    var yc = document.getElementById('yearChange');
+    if (yc) yc.addEventListener('click', openPicker);
+    var skipped = false;
+    try { skipped = !!localStorage.getItem(YEAR_SKIP); } catch (e) {}
+    if (!getYear() && !skipped) openPicker();
+  }
+
   /* --- موادي: نجمة على كل مادة، محفوظة في المتصفح بتاع الطالب --- */
   var FAV_KEY = 'zmp:favs';
   var favs = [];
@@ -83,6 +140,8 @@
     var all = [];
     try { all = JSON.parse(idx ? idx.textContent : '[]'); } catch (e) { all = []; }
     var items = all.filter(function (c) { return isFav(c.s); });
+    var my = getYear();
+    if (my) items.sort(function (a, b) { return (b.yid === my) - (a.yid === my); });
     box.hidden = items.length === 0;
     list.innerHTML = items.map(function (c) {
       return '<div class="link-row fav-row">' +
@@ -114,6 +173,7 @@
     paintFavs();
   });
   paintFavs();
+  applyYear();
 
   /* --- تمييز الترم الحالي في صفحة الفرقة --- */
   var termPills = document.querySelectorAll('.term-nav .pill');
