@@ -1207,3 +1207,15 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .yp-opt { font: inherit; font-size: 16px; font-weight: 700; padding: 13px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: inherit; cursor: pointer; }
 .yp-opt:hover, .yp-opt:focus-visible, .yp-opt.on { border-color: var(--sand); background: var(--accent-soft); color: var(--accent-ink); outline: none; }
 .yp-skip { margin-top: 12px; font: inherit; font-size: 13px; color: var(--muted); background: none; border: 0; cursor: pointer; padding: 6px 10px; }
+
+/* مفضلة الملفات */
+.fav-file { flex: 0 0 auto; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--muted); cursor: pointer; margin-inline-start: 4px; }
+.fav-file svg { width: 15px; height: 15px; }
+.fav-file:hover, .fav-file:focus-visible { color: var(--accent-ink); border-color: var(--sand); outline: none; }
+.fav-file.on { background: var(--accent-soft); border-color: var(--sand); color: var(--accent-ink); }
+.fav-file.on svg { fill: currentColor; }
+.fav-group { margin: 0 0 26px; }
+.fav-group h2 { font-size: 17px; margin: 0 0 10px; }
+.fav-empty { margin: 8px 0 0; padding: 18px; border: 1px dashed var(--line); border-radius: 14px; color: var(--muted); font-size: 14px; line-height: 1.9; text-align: center; }
+.fav-entry-sec { padding-top: 0; padding-bottom: 0; }
+#favPage { padding-top: 26px; }

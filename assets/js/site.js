@@ -124,6 +124,88 @@
     if (!getYear() && !skipped) openPicker();
   }
 
+  /* --- مفضلة الملفات: نجمة على كل ملف، محفوظة على الجهاز بس --- */
+  var FF_KEY = 'zmp:favfiles';
+  var ffiles = [];
+  try { ffiles = JSON.parse(localStorage.getItem(FF_KEY) || '[]') || []; } catch (e) { ffiles = []; }
+  if (!Array.isArray(ffiles)) ffiles = [];
+  var saveFF = function () { try { localStorage.setItem(FF_KEY, JSON.stringify(ffiles)); } catch (e) {} };
+  var ffIndex = function (id) { for (var i = 0; i < ffiles.length; i++) if (ffiles[i].id === id) return i; return -1; };
+  var ffStar = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/></svg>';
+  var ctxEl = document.getElementById('zmpCtx');
+  var paintFF = function () {
+    var els = document.querySelectorAll('.fav-file');
+    for (var i = 0; i < els.length; i++) {
+      var on = ffIndex(els[i].getAttribute('data-ff')) > -1;
+      els[i].classList.toggle('on', on);
+      els[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var cnt = document.getElementById('favFilesCount');
+    if (cnt) cnt.textContent = ffiles.length ? ffiles.length + ' ملف في المفضلة' : 'الملفات اللي تحط عليها نجمة بتتجمع هنا';
+  };
+  if (ctxEl) {
+    var rows = document.querySelectorAll('a.link-row[data-preview^="drive:"]');
+    for (var r = 0; r < rows.length; r++) {
+      var id = rows[r].getAttribute('data-preview').slice(6);
+      var st = document.createElement('span');
+      st.className = 'fav-file'; st.setAttribute('role', 'button'); st.setAttribute('tabindex', '0');
+      st.setAttribute('data-ff', id); st.setAttribute('aria-label', 'ضيف الملف للمفضلة'); st.title = 'ضيف للمفضلة';
+      st.innerHTML = ffStar;
+      var go = rows[r].querySelector('.go');
+      rows[r].insertBefore(st, go);
+    }
+  }
+  var toggleFF = function (el) {
+    var id = el.getAttribute('data-ff');
+    var at = ffIndex(id);
+    if (at > -1) { ffiles.splice(at, 1); }
+    else {
+      var row = el.closest('a.link-row');
+      var nm = row ? (row.getAttribute('data-title') || '') : '';
+      ffiles.push({ id: id, n: nm, s: ctxEl ? ctxEl.getAttribute('data-subject') : '', p: ctxEl ? ctxEl.getAttribute('data-page') : '' });
+    }
+    saveFF();
+    paintFF();
+    renderFFPage();
+  };
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('.fav-file') : null;
+    if (!el) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    toggleFF(el);
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('fav-file')) {
+      e.preventDefault(); toggleFF(e.target);
+    }
+  });
+  var renderFFPage = function () {
+    var box = document.getElementById('favPage');
+    if (!box) return;
+    var empty = document.getElementById('favEmpty');
+    var groups = [], map = {};
+    var esc = function (x) { return String(x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    ffiles.forEach(function (f) {
+      var k = f.s || 'ملفات تانية';
+      if (!map[k]) { map[k] = { name: k, items: [] }; groups.push(map[k]); }
+      map[k].items.push(f);
+    });
+    var base = location.pathname.replace(/[^\/]*$/, '');
+    box.innerHTML = groups.map(function (g) {
+      return '<section class="fav-group"><h2>' + esc(g.name) + '</h2><div class="links">' + g.items.map(function (f) {
+        var href = base + (f.p || 'index.html') + '#file=' + encodeURIComponent(f.id);
+        return '<a class="link-row previewable" data-preview="drive:' + esc(f.id) + '" data-title="' + esc(f.n) + '" href="' + esc(href) + '">' +
+          '<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>' +
+          '<span class="txt"><b>' + esc(f.n.replace(/\.[A-Za-z0-9]{2,5}$/, '')) + '</b><span>' + esc(g.name) + '</span></span>' +
+          '<span class="fav-file on" role="button" tabindex="0" data-ff="' + esc(f.id) + '" aria-pressed="true" aria-label="شيل من المفضلة" title="شيل من المفضلة">' + ffStar + '</span>' +
+          '<span class="go">افتح</span></a>';
+      }).join('') + '</div></section>';
+    }).join('');
+    if (empty) empty.hidden = ffiles.length > 0;
+  };
+  paintFF();
+  renderFFPage();
+
   /* --- موادي: نجمة على كل مادة، محفوظة في المتصفح بتاع الطالب --- */
   var FAV_KEY = 'zmp:favs';
   var favs = [];

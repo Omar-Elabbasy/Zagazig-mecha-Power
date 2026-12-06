@@ -212,6 +212,7 @@ function header(base, active = '') {
     ['الرئيسية', `${base}index.html`, 'home'],
     ['الفرق الدراسية', `${base}index.html#years`, 'years'],
     ['كل المواد', `${base}courses/index.html`, 'courses'],
+    ['المفضلة', `${base}favorites.html`, 'favs'],
     ['عن الموقع', `${base}index.html#about`, 'about'],
   ];
   return `
@@ -327,7 +328,7 @@ const bgStyle = (key) => {
   return `<style>body{background-image:url("data:image/svg+xml,${enc(svg)}");background-size:${T}px ${T}px}:root[data-theme="dark"] body{background-image:url("data:image/svg+xml,${enc(dsvg)}")}.page-hero::before{content:"";position:absolute;inset-inline-end:-40px;inset-block-start:-30px;width:min(300px,72vw);aspect-ratio:1;background:url("data:image/svg+xml,${enc(hsvg)}") center/contain no-repeat;pointer-events:none}</style>`;
 };
 
-function layout({ base = '', title, desc, active, body, bg = '' }) {
+function layout({ base = '', title, desc, active, body, bg = '', ctx = null }) {
   return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -353,6 +354,7 @@ ${bg}
 <body>
 ${header(base, active)}
 ${body}
+${ctx ? `<div id="zmpCtx" hidden data-subject="${esc(ctx.subject)}" data-page="${esc(ctx.page)}"></div>` : ''}
 ${footer(base)}
 <script src="${base}assets/js/site.js?v=${JS_V}"></script>
 </body>
@@ -561,6 +563,9 @@ function buildHome() {
   </div>
 </section>
 
+<section class="section fav-entry-sec"><div class="wrap">
+  <a class="link-row fav-entry" href="${base}favorites.html"><span class="ic">${icon('star')}</span><span class="txt"><b>المفضلة</b><span id="favFilesCount">الملفات اللي تحط عليها نجمة بتتجمع هنا</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>
+</div></section>
 <section class="section" id="mycourses" hidden>
   <div class="wrap">
     <div class="block-head"><h2><span class="ic">${icon('star')}</span>موادي</h2><span class="hint">محفوظة على جهازك</span></div>
@@ -1056,6 +1061,7 @@ ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div>
     active: 'courses',
     bg: bgStyle(motifFor(pageName)),
     body,
+    ctx: { subject: pageName, page: `courses/${courseSlug(c)}.html` },
   });
 }
 
@@ -1269,6 +1275,26 @@ function folderChain(id) {
   return chain;
 }
 
+// اسم المادة اللي الملف تابع ليها (للمفضلة): المادة لو الفولدر متوصل بيها، وإلا أقرب اسم مادة أو اسم مستعار
+function subjectOfFolder(id) {
+  const chain = folderChain(id);
+  const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
+  if (oi >= 0) return COURSE_BY_FOLDER[chain[oi].id].name;
+  for (let i = chain.length - 1; i >= 0; i--) {
+    const hit = allCourses().find((c) => displayName(c) === chain[i].name || c.name === chain[i].name);
+    if (hit) return displayName(hit);
+  }
+  for (let i = chain.length - 1; i >= 0; i--) {
+    const al = aliasOf(chain[i].name);
+    if (al) return al;
+  }
+  for (let i = chain.length - 1; i >= 0; i--) {
+    const n = chain[i].name || '';
+    if (!/^\s*(د\.?|دكتور)/.test(n) && !/Mech\s*Power/i.test(n)) return n;
+  }
+  return (chain[0] || {}).name || '';
+}
+
 function buildFolderPage(id) {
   const base = '../';
   CUR_BASE = base;
@@ -1338,10 +1364,26 @@ function buildFolderPage(id) {
   </div>
 </div>
 `;
-  return layout({ base, title: `${f.name || 'فولدر'} — ${owner ? owner.name + ' — ' : ''}${site.title}`, active: owner ? 'courses' : '', body });
+  return layout({ base, title: `${f.name || 'فولدر'} — ${owner ? owner.name + ' — ' : ''}${site.title}`, active: owner ? 'courses' : '', body, ctx: { subject: owner ? owner.name : subjectOfFolder(id), page: `folders/${id}.html` } });
 }
 
 /* ---------------- write ---------------- */
+
+function buildFavoritesPage() {
+  const base = '';
+  CUR_BASE = base;
+  const body = `
+<section class="page-hero" style="padding-bottom:40px"><div class="wrap">
+  <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">المفضلة</span></nav>
+  <h1 style="margin:10px 0 6px">المفضلة</h1>
+  <p class="sub">الملفات اللي حطيت عليها نجمة. محفوظة على جهازك بس.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:40px">
+  <div id="favPage"></div>
+  <p class="fav-empty" id="favEmpty" hidden>لسه ما حطيتش نجمة على أي ملف. افتح أي مادة وادوس على النجمة جنب الملف، وهيظهر هنا.</p>
+</div>`;
+  return layout({ base, title: `المفضلة — ${site.title}`, active: 'favs', body });
+}
 
 function write(rel, content) {
   const p = path.join(ROOT, rel);
@@ -1550,6 +1592,7 @@ if (QUIZ) write(`quiz/${QUIZ.course}.html`, buildQuizPage());
 
 write('index.html', buildHome());
 write('search.html', buildSearch());
+write('favorites.html', buildFavoritesPage());
 write('search-index.json', buildSearchIndex());
 
 const SW_SRC = `/* مولّد من build.mjs. النسخة: __V__ */
