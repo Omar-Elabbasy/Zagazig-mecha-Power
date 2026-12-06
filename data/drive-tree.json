@@ -11452,7 +11452,14 @@
    "url": "https://drive.google.com/drive/folders/1Ym-NZJJj-id8Ju875XscxucaWFr6q404",
    "parent": "1Z672iJqPAacKNFPPMBXk_LSW0ifEAC2u",
    "depth": 1,
-   "folders": [],
+   "folders": [
+    {
+     "id": "1wGI-sofq0Q85jSMoxqSL8DsQfOD8aELn",
+     "name": "سبورة د محمد عبدالعزيز",
+     "url": "https://drive.google.com/drive/folders/1wGI-sofq0Q85jSMoxqSL8DsQfOD8aELn",
+     "kind": "folder"
+    }
+   ],
    "files": [
     {
      "id": "1_6kgxTu42IqebiazoW26J119I44t2phj/view",
@@ -11947,6 +11954,12 @@
      "id": "1GjGatYvF-d5ElnmtALqn552eNxp7kR7b",
      "name": "د الشحات 2027",
      "url": "https://drive.google.com/drive/folders/1GjGatYvF-d5ElnmtALqn552eNxp7kR7b",
+     "kind": "folder"
+    },
+    {
+     "id": "1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
+     "name": "د هشام عبدالحميد 2027",
+     "url": "https://drive.google.com/drive/folders/1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
      "kind": "folder"
     },
     {
@@ -52745,6 +52758,80 @@
      "id": "1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
      "name": "شرح وقوانين.pdf",
      "url": "https://drive.google.com/file/d/1UtuInE65AvL4CPn3sc4In_DIS5k5CbJj/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10": {
+   "id": "1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
+   "name": "د هشام عبدالحميد 2027",
+   "url": "https://drive.google.com/drive/folders/1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
+   "parent": "1pDfzseCd9BwxqKHwn2VaaDU7Lnn2aAhJ",
+   "depth": 2,
+   "folders": [],
+   "files": [
+    {
+     "id": "1BU3x-QiIxWGYhVGo4M8wigvD0wuBho60/view",
+     "name": "Efficiency Improv of GT.ppt",
+     "url": "https://drive.google.com/file/d/1BU3x-QiIxWGYhVGo4M8wigvD0wuBho60/view",
+     "kind": "file"
+    },
+    {
+     "id": "1W1Y8PEGHce6Wh1mSctHzjGjxkS8Grntf/view",
+     "name": "Gas Turbine.ppt",
+     "url": "https://drive.google.com/file/d/1W1Y8PEGHce6Wh1mSctHzjGjxkS8Grntf/view",
+     "kind": "file"
+    },
+    {
+     "id": "17uH-X4PKqIZZyLFKzRN7gtJ8Ylpp3M1a/view",
+     "name": "Power Plant Technology by M.M. EI-Wakil.pdf",
+     "url": "https://drive.google.com/file/d/17uH-X4PKqIZZyLFKzRN7gtJ8Ylpp3M1a/view",
+     "kind": "file"
+    },
+    {
+     "id": "1y8x9ag4HMJz99xwliPmrSTmpFhuBSaRA/view",
+     "name": "sheet_gt_CC_co.docx",
+     "url": "https://drive.google.com/file/d/1y8x9ag4HMJz99xwliPmrSTmpFhuBSaRA/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1wGI-sofq0Q85jSMoxqSL8DsQfOD8aELn": {
+   "id": "1wGI-sofq0Q85jSMoxqSL8DsQfOD8aELn",
+   "name": "سبورة د محمد عبدالعزيز",
+   "url": "https://drive.google.com/drive/folders/1wGI-sofq0Q85jSMoxqSL8DsQfOD8aELn",
+   "parent": "1Ym-NZJJj-id8Ju875XscxucaWFr6q404",
+   "depth": 2,
+   "folders": [],
+   "files": [
+    {
+     "id": "19ySgOIVhud59FX1EKpOvEBWacsXYfIU8/view",
+     "name": "WhatsApp Image 2026-12-06 at 8.34.29 PM.jpeg",
+     "url": "https://drive.google.com/file/d/19ySgOIVhud59FX1EKpOvEBWacsXYfIU8/view",
+     "kind": "file"
+    },
+    {
+     "id": "1M03osL4WqYPTm2WEflM9gY6xw28kwRS_/view",
+     "name": "WhatsApp Image 2026-12-06 at 8.37.28 PM.jpeg",
+     "url": "https://drive.google.com/file/d/1M03osL4WqYPTm2WEflM9gY6xw28kwRS_/view",
+     "kind": "file"
+    },
+    {
+     "id": "1AWdQOw_sOqFJ6v7c-MP9P62pbwQcC9pX/view",
+     "name": "WhatsApp Image 2026-12-06 at 8.41.13 PM.jpeg",
+     "url": "https://drive.google.com/file/d/1AWdQOw_sOqFJ6v7c-MP9P62pbwQcC9pX/view",
+     "kind": "file"
+    },
+    {
+     "id": "1vSPi__lmQ-0PKAjl3jWvjxlouCdapS7a/view",
+     "name": "WhatsApp Image 2026-12-06 at 8.42.22 PM.jpeg",
+     "url": "https://drive.google.com/file/d/1vSPi__lmQ-0PKAjl3jWvjxlouCdapS7a/view",
+     "kind": "file"
+    },
+    {
+     "id": "1awQRLdqmeYw_ArEJv57z-YlhoEWWga08/view",
+     "name": "WhatsApp Image 2026-12-06 at 8.42.24 PM.jpeg",
+     "url": "https://drive.google.com/file/d/1awQRLdqmeYw_ArEJv57z-YlhoEWWga08/view",
      "kind": "file"
     }
    ]
