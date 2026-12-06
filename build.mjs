@@ -35,7 +35,10 @@ const assetV = (rel) => {
 };
 const CSS_V = assetV('assets/css/style.css');
 const JS_V = assetV('assets/js/site.js');
-const AUDIO = fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/audio.json'), 'utf8')).courses : {};
+// مفتاح واحد للصوت: false = الملخصات الصوتية مخفية خالص من الموقع (مفيش بلوك ولا تبويب ولا لينك صوت).
+// الملفات نفسها و data/audio.json وأداة التوليد كلهم زي ما هما، فلو رجعناها true بترجع بنفس المحتوى بالظبط.
+const AUDIO_ENABLED = false;
+const AUDIO = AUDIO_ENABLED && fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/audio.json'), 'utf8')).courses : {};
 // درجات المواد من لائحة الكلية: سنة > ترم > اسم المادة. مفيش بيانات = مفيش سطر في الصفحة
 const GRADES = fs.existsSync(path.join(ROOT, 'data/grades.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grades.json'), 'utf8')).years : {};
 const gradeFor = (y, t, name) => ((GRADES[y] || {})[t] || {})[name] || null;
@@ -879,7 +882,7 @@ function buildCoursePage(c, o) {
 </div>`
     : '';
   const blockDefs = [
-    { id: 'audio', title: 'ملخصات صوتية', ic: 'play', has: !!audioHtml, html: audioHtml },
+    ...(AUDIO_ENABLED ? [{ id: 'audio', title: 'ملخصات صوتية', ic: 'play', has: !!audioHtml, html: audioHtml }] : []),
     {
       id: 'lectures',
       title: 'المحاضرات',
