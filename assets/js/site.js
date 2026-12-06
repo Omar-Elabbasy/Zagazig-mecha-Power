@@ -144,15 +144,15 @@
     if (cnt) cnt.textContent = ffiles.length ? ffiles.length + ' ملف في المفضلة' : 'الملفات اللي تحط عليها نجمة بتتجمع هنا';
   };
   if (ctxEl) {
-    var rows = document.querySelectorAll('a.link-row[data-preview^="drive:"]');
-    for (var r = 0; r < rows.length; r++) {
-      var id = rows[r].getAttribute('data-preview').slice(6);
-      var st = document.createElement('span');
-      st.className = 'fav-file'; st.setAttribute('role', 'button'); st.setAttribute('tabindex', '0');
-      st.setAttribute('data-ff', id); st.setAttribute('aria-label', 'ضيف الملف للمفضلة'); st.title = 'ضيف للمفضلة';
-      st.innerHTML = ffStar;
-      var go = rows[r].querySelector('.go');
-      rows[r].insertBefore(st, go);
+    var ffRows = document.querySelectorAll('a.link-row[data-preview^="drive:"]');
+    for (var ffR = 0; ffR < ffRows.length; ffR++) {
+      var ffId = ffRows[ffR].getAttribute('data-preview').slice(6);
+      var ffStarEl = document.createElement('span');
+      ffStarEl.className = 'fav-file'; ffStarEl.setAttribute('role', 'button'); ffStarEl.setAttribute('tabindex', '0');
+      ffStarEl.setAttribute('data-ff', ffId); ffStarEl.setAttribute('aria-label', 'ضيف الملف للمفضلة'); ffStarEl.title = 'ضيف للمفضلة';
+      ffStarEl.innerHTML = ffStar;
+      var ffGo = ffRows[ffR].querySelector('.go');
+      ffRows[ffR].insertBefore(ffStarEl, ffGo);
     }
   }
   var toggleFF = function (el) {
@@ -467,27 +467,61 @@
   document.querySelectorAll('.video-card').forEach(function (card) { if (posterOf(card)) refresh(card); });
 
   /* --- نسخ لينك المادة --- */
-  /* شارك المادة: شيت المشاركة الأصلية على الموبايل، ولو مش متاحة ينسخ اللينك */
+  /* شارك المادة: شيت المشاركة الأصلية لو موجودة، ولو مش موجودة أو فشلت أو رمت خطأ بننسخ اللينك،
+     ولو النسخ نفسه فشل بنعرض اللينك للطالب. مفيش حالة بتعدي من غير أي رد فعل. */
   var shareBtn = document.getElementById('sharePage');
   if (shareBtn) {
+    var shareOrig = shareBtn.innerHTML;
+    var shareSay = function (txt) {
+      shareBtn.innerHTML = shareOrig.replace('شارك المادة', txt);
+      clearTimeout(shareBtn._t);
+      shareBtn._t = setTimeout(function () { shareBtn.innerHTML = shareOrig; }, 2200);
+    };
+    var legacyCopy = function (url) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return !!ok;
+      } catch (e) { return false; }
+    };
+    var copyLink = function (url, ok, fail) {
+      var withLegacy = function () { legacyCopy(url) ? ok() : fail(); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(ok, withLegacy);
+        return;
+      }
+      withLegacy();
+    };
     shareBtn.addEventListener('click', function () {
       var url = location.href.split('#')[0];
       var title = shareBtn.getAttribute('data-share-title') || document.title;
-      var done = function () {
-        var old = shareBtn.innerHTML;
-        shareBtn.innerHTML = shareBtn.innerHTML.replace('شارك المادة', 'اتنسخ اللينك');
-        setTimeout(function () { shareBtn.innerHTML = old; }, 1800);
+      var copied = function () { shareSay('اتنسخ اللينك'); };
+      var failed = function () {
+        shareSay('اللينك في الرسالة');
+        try { window.prompt('انسخ اللينك:', url); } catch (e) {}
       };
+      var fallback = function () { copyLink(url, copied, failed); };
       if (navigator.share) {
-        navigator.share({ title: title, url: url }).catch(function () {});
-        return;
+        var p = null;
+        try { p = navigator.share({ title: title, text: title, url: url }); } catch (e) { p = null; }
+        if (p && typeof p.then === 'function') {
+          p.then(function () { shareSay('تمت المشاركة'); }, function (err) {
+            if (err && err.name === 'AbortError') return; // المستخدم قفل الشيت بنفسه
+            fallback();
+          });
+          return;
+        }
       }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done, done);
-        return;
-      }
-      try { window.prompt('اللينك:', url); } catch (e) {}
-      done();
+      fallback();
     });
   }
 
