@@ -1309,9 +1309,9 @@ function buildFolderPage(id) {
       <h1>${esc(f.name || 'فولدر')}</h1>
       <p class="sub">${subs.length ? 'اختار الفولدر اللي بعده، أو افتح أي ملف من هنا على طول.' : 'كل الملفات اللي في الفولدر ده، بتتفتح هنا على طول.'}</p>
     </div>
-    <div class="actions">
+    ${(f.folders || []).some((x) => TF[x.id] && TF[x.id].error) ? `<div class="actions">
       <a class="btn btn-outline" href="${esc(f.url)}" target="_blank" rel="noopener">${icon('cloud')}افتح في درايف</a>
-    </div>
+    </div>` : ''}
   </div>
 </div>
 
