@@ -406,11 +406,11 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
   if (isFile) {
     const isVideo = /\.(mp4|mov|m4v|webm|mkv|avi)$/i.test(String(title || ''));
     const attrs = id
-      ? ` data-preview="drive:${id}" data-title="${esc(title)}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
+      ? ` data-preview="drive:${id}" data-title="${esc(String(title || '').replace(/\.[A-Za-z0-9]{2,5}$/, ''))}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
       : ` class="link-row"`;
     return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
-    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
+    <span class="txt"><b>${esc(String(title || '').replace(/\.[A-Za-z0-9]{2,5}$/, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
     <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
   </a>`;
   }
