@@ -1369,6 +1369,15 @@ const FS_PATH = path.join(ROOT, 'data', 'first-seen.json');
 const todayCairo = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
 const firstSeen = (() => { try { return JSON.parse(fs.readFileSync(FS_PATH, 'utf8')); } catch { return null; } })();
 const NEWITEMS = [];
+const ALLITEMS = []; // كل ملف ليه تاريخ ظهور، من غير حد زمني — ده اللي بيغذي «أحدث الإضافات»
+// أسماء فولدرات درايف الإنجليزية → اسم المادة في اللائحة (data/drive-aliases.json)
+const DRIVE_ALIASES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/drive-aliases.json'), 'utf8')); } catch { return {}; } })();
+const aliasOf = (n) => {
+  const key = String(n || '').trim();
+  if (DRIVE_ALIASES[key]) return DRIVE_ALIASES[key];
+  const noYear = key.replace(/\s*\d{4}\s*$/, '').trim();
+  return DRIVE_ALIASES[noYear] || '';
+};
 (function trackNew() {
   const baseline = firstSeen === null; // أول تشغيل: كل اللي موجود دلوقتي يعتبر قديم
   const seen = firstSeen || {};
@@ -1386,25 +1395,50 @@ const NEWITEMS = [];
     if (f.error || !folderHasContent(id)) return;
     const chain = folderChain(id);
     const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
-    if (oi < 0) return;
-    const owner = COURSE_BY_FOLDER[chain[oi].id];
+    /* اسم المادة اللي بيتعرض في «أحدث الإضافات»: المادة لو الفولدر متوصل بيها،
+       وإلا أقرب فولدر اسمه زي اسم مادة، وإلا اسم الفولدر نفسه (من غير فولدرات الدكاترة) */
+    const labelOf = () => {
+      for (let i = chain.length - 1; i >= 0; i--) {
+        const hit = allCourses().find((c) => displayName(c) === chain[i].name || c.name === chain[i].name);
+        if (hit) return displayName(hit);
+      }
+      for (let i = chain.length - 1; i >= 0; i--) {
+        const al = aliasOf(chain[i].name);
+        if (al) return al;
+      }
+      for (let i = chain.length - 1; i >= 0; i--) {
+        const n = chain[i].name || '';
+        if (!/^\s*(د\.?|دكتور)/.test(n) && !/Mech\s*Power/i.test(n)) return n;
+      }
+      return (chain[0] || {}).name || '';
+    };
+    const owner = oi >= 0 ? COURSE_BY_FOLDER[chain[oi].id] : { name: labelOf(), slug: null };
     (f.files || []).forEach((x) => {
       const fid = driveFileId(x.url);
       const d = fid && seen[fid];
       if (!d || d === '0') return;
+      ALLITEMS.push({ fid, name: x.name, folder: id, owner, date: d });
+      if (!owner.slug) return;
       if (new Date(d + 'T00:00:00Z').getTime() < cutoff) return;
       NEWITEMS.push({ fid, name: x.name, folder: id, owner, date: d });
     });
   });
   NEWITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
+  ALLITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
 })();
 const NEW_BY_COURSE = NEWITEMS.reduce((m, i) => ((m[i.owner.slug] = (m[i.owner.slug] || 0) + 1), m), {});
+const fmtDate = (d) => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ''));
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || '');
+};
 const newStrip = (base) => {
-  if (!NEWITEMS.length) return '';
-  const shown = NEWITEMS.slice(0, 8);
+  const shown = ALLITEMS.slice(0, 10);
+  if (!shown.length) return '';
+  const recentCut = new Date(todayCairo + 'T00:00:00Z').getTime() - NEW_DAYS * 86400000;
+  const isRecent = (d) => new Date(d + 'T00:00:00Z').getTime() >= recentCut;
   return `<section class="section new-strip" id="new"><div class="wrap">
-  <div class="block-head"><h2><span class="ic">${icon('file')}</span>جديد على الموقع</h2><span class="hint">آخر ${NEW_DAYS} يوم · ${NEWITEMS.length} ملف</span></div>
-  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name)}</b><span>${esc(i.owner.name)} · ${esc(i.date)}</span></span><span class="go"><em class="new-pill">جديد</em></span></a>`).join('')}</div>
+  <div class="block-head"><h2><span class="ic">${icon('file')}</span>أحدث الإضافات</h2><span class="hint">آخر ${shown.length} ملف على الموقع</span></div>
+  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name)}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
 </div></section>`;
 };
 

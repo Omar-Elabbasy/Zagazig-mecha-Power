@@ -451,6 +451,12 @@ button { font-family: inherit; }
 .fav-btn.on svg { fill: currentColor; }
 .fav-btn-lg.on { background: var(--accent-soft); border-color: var(--sand); color: var(--accent-ink); }
 .fav-btn-lg.on svg { fill: currentColor; }
+.fav-btn-row { position: static; width: 36px; height: 36px; border-radius: 10px; flex: 0 0 auto; }
+.fav-btn-row svg { width: 17px; height: 17px; }
+.fav-row .txt { text-decoration: none; color: inherit; }
+.fav-row .txt b { display: block; font-size: 14px; font-weight: 700; }
+.fav-row .txt span { font-size: 12.5px; color: var(--muted); }
+.fav-row .go { text-decoration: none; }
 .fav-btn-lg svg { width: 15px; height: 15px; }
 .course-card .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .course-card h3 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.6; }

@@ -85,7 +85,10 @@
     var items = all.filter(function (c) { return isFav(c.s); });
     box.hidden = items.length === 0;
     list.innerHTML = items.map(function (c) {
-      return '<a class="link-row" href="' + c.u + '"><span class="ic">' + favIcon + '</span><span class="txt"><b>' + c.n + '</b><span>' + c.y + ' · ' + c.t + '</span></span><span class="go">افتح</span></a>';
+      return '<div class="link-row fav-row">' +
+        '<button class="fav-btn fav-btn-row on" type="button" data-fav="' + c.s + '" aria-pressed="true" aria-label="شيل ' + c.n + ' من موادي" title="شيل من موادي">' + favIcon + '</button>' +
+        '<a class="txt" href="' + c.u + '"><b>' + c.n + '</b><span>' + c.y + ' · ' + c.t + '</span></a>' +
+        '<a class="go" href="' + c.u + '">افتح</a></div>';
     }).join('');
   };
   var paintFavs = function () {
