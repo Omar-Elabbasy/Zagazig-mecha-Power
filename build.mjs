@@ -1023,6 +1023,7 @@ ${SALAH}
       }
       ${!option && courseSlug(c) === QUIZ.course ? `<a class="btn btn-outline" href="${base}quiz/${QUIZ.course}.html">${icon('file')}امتحن نفسك</a>` : ''}
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(option ? `${base}${optionUrl(c, option)}` : courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
+      <button class="btn btn-outline" id="sharePage" data-share-title="${esc(pageName)}">${icon('link')}شارك المادة</button>
     </div>
   </div>
   ${gradesLine(gradeData)}
@@ -1110,6 +1111,7 @@ ${SALAH}
     <div class="actions">
       ${entry ? `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>` : ''}
       <button class="btn btn-outline" id="copyLink" data-copy="${esc(courseUrl({ slug: courseSlug(c) }, base))}">${icon('copy')}انسخ اللينك</button>
+      <button class="btn btn-outline" id="sharePage" data-share-title="${esc(pageName)}">${icon('link')}شارك المادة</button>
     </div>
   </div>
   ${gradesLine(gradeFor(y.id, t.id, c.name))}

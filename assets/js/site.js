@@ -277,6 +277,30 @@
   document.querySelectorAll('.video-card').forEach(function (card) { if (posterOf(card)) refresh(card); });
 
   /* --- نسخ لينك المادة --- */
+  /* شارك المادة: شيت المشاركة الأصلية على الموبايل، ولو مش متاحة ينسخ اللينك */
+  var shareBtn = document.getElementById('sharePage');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function () {
+      var url = location.href.split('#')[0];
+      var title = shareBtn.getAttribute('data-share-title') || document.title;
+      var done = function () {
+        var old = shareBtn.innerHTML;
+        shareBtn.innerHTML = shareBtn.innerHTML.replace('شارك المادة', 'اتنسخ اللينك');
+        setTimeout(function () { shareBtn.innerHTML = old; }, 1800);
+      };
+      if (navigator.share) {
+        navigator.share({ title: title, url: url }).catch(function () {});
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+        return;
+      }
+      try { window.prompt('اللينك:', url); } catch (e) {}
+      done();
+    });
+  }
+
   var copyBtn = document.getElementById('copyLink');
   if (copyBtn) {
     copyBtn.addEventListener('click', function () {
