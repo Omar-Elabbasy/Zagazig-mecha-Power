@@ -38,7 +38,14 @@ const JS_V = assetV('assets/js/site.js');
 // مفتاح واحد للصوت: false = الملخصات الصوتية مخفية خالص من الموقع (مفيش بلوك ولا تبويب ولا لينك صوت).
 // الملفات نفسها و data/audio.json وأداة التوليد كلهم زي ما هما، فلو رجعناها true بترجع بنفس المحتوى بالظبط.
 const AUDIO_ENABLED = false;
-const AUDIO = AUDIO_ENABLED && fs.existsSync(path.join(ROOT, 'data/audio.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/audio.json'), 'utf8')).courses : {};
+// الكتالوج والملفات عايشين بره الموقع في مجلد خاص (audio-private جنب مجلد الموقع)،
+// فمش بيتنشروا على Pages. لو المفتاح اتفتح، البناء بيرجّع الملفات لمكانها وينشرها تاني.
+const AUDIO_STAGING = path.join(ROOT, '..', 'audio-private');
+const audioCatalogPath = [path.join(ROOT, 'data/audio.json'), path.join(AUDIO_STAGING, 'audio.json')].find((p) => fs.existsSync(p)) || '';
+const AUDIO = AUDIO_ENABLED && audioCatalogPath ? JSON.parse(fs.readFileSync(audioCatalogPath, 'utf8')).courses : {};
+if (AUDIO_ENABLED && fs.existsSync(path.join(AUDIO_STAGING, 'audio')) && !fs.existsSync(path.join(ROOT, 'assets/audio'))) {
+  fs.cpSync(path.join(AUDIO_STAGING, 'audio'), path.join(ROOT, 'assets/audio'), { recursive: true });
+}
 // درجات المواد من لائحة الكلية: سنة > ترم > اسم المادة. مفيش بيانات = مفيش سطر في الصفحة
 const GRADES = fs.existsSync(path.join(ROOT, 'data/grades.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grades.json'), 'utf8')).years : {};
 const gradeFor = (y, t, name) => ((GRADES[y] || {})[t] || {})[name] || null;
