@@ -2,7 +2,8 @@ name: مزامنة درايف اليومية
 
 on:
   schedule:
-    - cron: '0 19 * * *'   # 09:00 مساءً بتوقيت القاهرة (شتا، UTC+2). الصيفي 10:00 م
+    - cron: '0 21 * * *'   # 09:00 مساءً بتوقيت القاهرة — الوقت بتوقيت المنطقة تحت
+      timezone: "Africa/Cairo"
   workflow_dispatch:
   push:
     paths: ['.github/sync-trigger']   # لتشغيل يدوي بتعديل الملف ده
