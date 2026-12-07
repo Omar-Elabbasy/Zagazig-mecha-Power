@@ -16,7 +16,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ميكانيكا باور الزقازيق">
-<link rel="stylesheet" href="../assets/css/style.css?v=2cb58d15">
+<link rel="stylesheet" href="../assets/css/style.css?v=5f632af1">
 <style>
 .drv-tabs{display:flex;gap:8px;margin:18px 0 14px;flex-wrap:wrap}
 .drv-tab{border:1px solid var(--line);background:var(--card);color:var(--ink-2);font:inherit;font-weight:700;font-size:14.5px;padding:9px 18px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
@@ -73,7 +73,7 @@
       <span class="current">درايف الفرقة</span>
     </nav>
     <h1>درايف الفرقة الثانية</h1>
-    <p class="lede">559 فولدر و 1070 ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
+    <p class="lede">559 فولدر و 1070 ملف.</p>
   </div>
 </section>
 
@@ -115,7 +115,7 @@
     var term=norm((q&&q.value||'').trim());
     var list=term?IDX.files.filter(function(f){return norm(f.n).indexOf(term)>-1||norm(f.p).indexOf(term)>-1}):IDX.files.slice(0,40);
     box.innerHTML=list.length?list.slice(0,150).map(row).join(''):'<div class="empty">مفيش ملف بالاسم ده.</div>';
-    if(meta)meta.textContent=term?(list.length+' نتيجة'):('أول '+Math.min(40,IDX.files.length)+' من '+IDX.files.length+' ملف — اكتب في البحث عشان توصل لأي واحد');
+    if(meta)meta.textContent=term?(list.length+' نتيجة'):('أول '+Math.min(40,IDX.files.length)+' من '+IDX.files.length+' ملف');
   }
   function load(){
     loaded=true;

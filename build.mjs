@@ -567,7 +567,7 @@ function buildHome() {
       </div>`;
 
   const body = `
-<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span></div></div>
+<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span><a class="badge-follow" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}<b>تابعنا</b></a></div></div>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
@@ -598,15 +598,6 @@ function buildHome() {
 
 <section class="section fav-entry-sec"><div class="wrap">
   <a class="link-row fav-entry" href="${base}favorites.html"><span class="ic">${icon('star')}</span><span class="txt"><b>المفضلة</b><span id="favFilesCount">الملفات اللي تحط عليها نجمة بتتجمع هنا</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>
-</div></section>
-<section class="section"><div class="wrap">
-  <div class="fb-strip">
-    <div class="fb-strip-txt"><b>تابعنا على فيسبوك</b><span>فيديوهات قصيرة كل يوم في مواد القسم — فكرة واحدة في كل فيديو.</span></div>
-    <div class="fb-strip-actions">
-      <a class="btn btn-primary" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا</a>
-      <a class="btn btn-ghost" href="${FB_SHARE}" target="_blank" rel="noopener">شارك الصفحة</a>
-    </div>
-  </div>
 </div></section>
 <section class="section" id="mycourses" hidden>
   <div class="wrap">
@@ -729,7 +720,7 @@ function buildYear(y) {
       <span class="current">${esc(y.name)}</span>
     </nav>
     <h1>${esc(y.name)} — هندسة القوى الميكانيكية</h1>
-    <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة، حسب لائحة الكلية.</p>
+    <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة.</p>
     <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a></div>
   </div>
 </section>
@@ -1614,7 +1605,7 @@ function buildDrivePage(y) {
       <span class="current">درايف الفرقة</span>
     </nav>
     <h1>درايف ${esc(y.name)}</h1>
-    <p class="lede">${folders.length} فولدر و ${files.length} ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
+    <p class="lede">${folders.length} فولدر و ${files.length} ملف.</p>
   </div>
 </section>
 
@@ -1652,7 +1643,7 @@ function buildDrivePage(y) {
     var term=norm((q&&q.value||'').trim());
     var list=term?IDX.files.filter(function(f){return norm(f.n).indexOf(term)>-1||norm(f.p).indexOf(term)>-1}):IDX.files.slice(0,40);
     box.innerHTML=list.length?list.slice(0,150).map(row).join(''):'<div class="empty">مفيش ملف بالاسم ده.</div>';
-    if(meta)meta.textContent=term?(list.length+' نتيجة'):('أول '+Math.min(40,IDX.files.length)+' من '+IDX.files.length+' ملف — اكتب في البحث عشان توصل لأي واحد');
+    if(meta)meta.textContent=term?(list.length+' نتيجة'):('أول '+Math.min(40,IDX.files.length)+' من '+IDX.files.length+' ملف');
   }
   function load(){
     loaded=true;

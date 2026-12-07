@@ -1,8 +1,8 @@
-/* مولّد من build.mjs. النسخة: 2cb58d156cccfbfb */
-const VER = '2cb58d156cccfbfb';
+/* مولّد من build.mjs. النسخة: 5f632af16cccfbfb */
+const VER = '5f632af16cccfbfb';
 const CORE = 'zmp-core-' + VER;
 const RUNTIME = 'zmp-runtime';
-const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=2cb58d15', 'assets/js/site.js?v=6cccfbfb', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
+const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=5f632af1', 'assets/js/site.js?v=6cccfbfb', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CORE).then((c) => Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))));
