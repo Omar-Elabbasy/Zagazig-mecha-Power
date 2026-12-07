@@ -1,3 +1,4 @@
 3
 manual run 2026-12-06 22:11 EET (cron now 19:00 UTC)
 manual run 2026-12-07 00:48 EET (cron 0 21 * * * Africa/Cairo)
+manual run 2026-12-07 22:30 EET (no schedule run fired today; cron now 7 21 Africa/Cairo)
