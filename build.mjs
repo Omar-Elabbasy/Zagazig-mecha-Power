@@ -139,6 +139,7 @@ const icon = (name, cls = '') => {
     copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>',
     cloud: '<path d="M6.5 19a4.5 4.5 0 0 1-.4-9 6 6 0 0 1 11.6 1.3A3.6 3.6 0 0 1 17.5 19h-11Z"/>',
     star: '<path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/>',
+    lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/>',
   };
   return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
 };
@@ -426,6 +427,13 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
   }
 
   const f = id ? TF[id] : null;
+  if (f && f.error) {
+    return `<a class="link-row is-locked" href="${esc(url)}" target="_blank" rel="noopener">
+    <span class="ic" style="color:var(--accent)">${icon('lock')}</span>
+    <span class="txt"><b>${esc(title)}</b><span>محتاج صلاحية — الفولدر مش متشارك على درايف</span></span>
+    <span class="go">فتح ${icon('arrowLeft')}</span>
+  </a>`;
+  }
   if (f && !f.error) {
     if (!folderHasContent(id)) return ''; // فولدر فاضي: مش بيتعرض خالص
     const bits = [];
@@ -698,6 +706,7 @@ function buildYear(y) {
     </nav>
     <h1>${esc(y.name)} — هندسة القوى الميكانيكية</h1>
     <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة، حسب لائحة الكلية.</p>
+    <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}درايف ${esc(y.name)} جوه الموقع</a></div>
   </div>
 </section>
 
@@ -1324,7 +1333,7 @@ function buildFolderPage(id) {
     .filter(Boolean)
     .join('<span class="sep">/</span>');
 
-  const subs = (f.folders || []).filter((x) => TF[x.id] && !TF[x.id].error && folderHasContent(x.id));
+  const subs = (f.folders || []).filter((x) => TF[x.id] && (TF[x.id].error || folderHasContent(x.id)));
   const files = f.files || [];
   const parent = f.parent ? TF[f.parent] : null;
   const backHref = parent && folderHasContent(parent.id) ? `${base}folders/${parent.id}.html` : owner ? `${base}courses/${owner.slug}.html` : `${base}index.html`;
@@ -1375,6 +1384,165 @@ function buildFolderPage(id) {
 </div>
 `;
   return layout({ base, title: `${f.name || 'فولدر'} — ${owner ? owner.name + ' — ' : ''}${site.title}`, active: owner ? 'courses' : '', body, ctx: { subject: owner ? owner.name : subjectOfFolder(id), page: `folders/${id}.html` } });
+}
+
+
+/* ---------------- درايف الفرقة: نافذة درايف جوه الموقع + قايمة قابلة للبحث ---------------- */
+
+const yearRootId = (y) => {
+  const yd = yearDrive(y);
+  const cand = [yd && yd.root && yd.root.url, ...Object.values((yd && yd.terms) || {}).flatMap((t) => [t.root && t.root.url, t.url])];
+  for (const u of cand) {
+    const id = driveFileId(u);
+    if (id && TF[id] && !TF[id].error) return id;
+  }
+  return null;
+};
+
+function walkYear(rootId) {
+  const folders = [];
+  const files = [];
+  const seen = new Set();
+  const queue = [[rootId, '']];
+  while (queue.length) {
+    const [id, trail] = queue.shift();
+    if (seen.has(id)) continue;
+    seen.add(id);
+    const f = TF[id];
+    if (!f || f.error) continue;
+    for (const sub of f.folders || []) {
+      if (!TF[sub.id] || TF[sub.id].error) continue;
+      folders.push({ id: sub.id, n: sub.name, u: sub.url, p: trail });
+      queue.push([sub.id, trail ? `${trail} / ${sub.name}` : sub.name]);
+    }
+    for (const fl of f.files || []) {
+      const fid = driveFileId(fl.url);
+      if (!fid) continue;
+      files.push({ id: fid, n: fl.name, u: fl.url, p: trail });
+    }
+  }
+  return { folders, files };
+}
+
+const DRIVE_CSS = `<style>
+.drv-tabs{display:flex;gap:8px;margin:18px 0 14px;flex-wrap:wrap}
+.drv-tab{border:1px solid var(--line);background:var(--card);color:var(--ink-2);font:inherit;font-weight:700;font-size:14.5px;padding:9px 18px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.drv-tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.drv-pane{display:none}
+.drv-pane.active{display:block}
+.drv-frame{position:relative;height:clamp(540px,80vh,920px);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.drv-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.drv-note{color:var(--muted);font-size:13.5px;margin:10px 2px 0;line-height:1.7}
+.drv-search{display:block;margin:0 0 8px}
+.drv-search input{width:100%;box-sizing:border-box;padding:14px 16px;border-radius:var(--radius-sm);border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+.drv-search input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.drv-meta{color:var(--muted);font-size:13px;margin:0 2px 12px}
+.drv-open{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+@media(max-width:640px){.drv-frame{height:clamp(460px,72vh,760px)}}
+</style>`;
+
+function buildDrivePage(y) {
+  const base = '../';
+  CUR_BASE = base;
+  const rootId = yearRootId(y);
+  if (!rootId) return null;
+  const { folders, files } = walkYear(rootId);
+  if (!folders.length && !files.length) return null;
+  const rootUrl = `https://drive.google.com/drive/folders/${rootId}`;
+  const topFolders = (TF[rootId].folders || []).filter((x) => TF[x.id]);
+  const lockedCount = topFolders.filter((x) => TF[x.id].error).length;
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}years/${y.id}.html">${esc(y.name)}</a><span class="sep">/</span>
+      <span class="current">درايف الفرقة</span>
+    </nav>
+    <h1>درايف ${esc(y.name)} جوه الموقع</h1>
+    <p class="lede">${folders.length} فولدر و ${files.length} ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
+    <div class="drv-open">
+      <a class="btn btn-outline" href="${esc(rootUrl)}" target="_blank" rel="noopener">${icon('cloud')}افتح في درايف</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="drv-tabs" role="tablist">
+    <button class="drv-tab active" role="tab" aria-selected="true" data-pane="drive">${icon('cloud')}نافذة درايف</button>
+    <button class="drv-tab" role="tab" aria-selected="false" data-pane="list">${icon('file')}قايمة الملفات</button>
+  </div>
+
+  <section class="drv-pane active" id="pane-drive">
+    <div class="drv-frame"><iframe src="https://drive.google.com/embeddedfolderview?id=${esc(rootId)}#grid" title="درايف ${esc(y.name)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق أو «افتح في درايف».</p>
+  </section>
+
+  <section class="drv-pane" id="pane-list">
+    ${
+      topFolders.length
+        ? `<div class="block"><div class="block-head"><h2><span class="ic">${icon('folder')}</span>الفولدرات</h2><span class="hint">${topFolders.length}</span></div>
+      <div class="links">${topFolders.map((x) => driveRow(x.name, x.url, '')).join('')}</div></div>`
+        : ''
+    }
+    <div class="block">
+      <div class="block-head"><h2><span class="ic">${icon('file')}</span>كل ملفات الفرقة</h2><span class="hint">${files.length} ملف</span></div>
+      <label class="drv-search"><input type="search" id="drvQ" placeholder="دوّر على ملف بالاسم أو باسم الفولدر…" autocomplete="off"></label>
+      <p class="drv-meta" id="drvMeta"></p>
+      <div class="links" id="drvResults"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.drv-tab'));
+  var panes={};tabs.forEach(function(t){panes[t.dataset.pane]=document.getElementById('pane-'+t.dataset.pane)});
+  var loaded=false,IDX=null;
+  var box=document.getElementById('drvResults'),q=document.getElementById('drvQ'),meta=document.getElementById('drvMeta');
+  function show(k){
+    tabs.forEach(function(t){var on=t.dataset.pane===k;t.classList.toggle('active',on);t.setAttribute('aria-selected',on?'true':'false')});
+    for(var p in panes)panes[p].classList.toggle('active',p===k);
+    if(k==='list'&&!loaded)load();
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.pane)})});
+  function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function norm(s){return String(s).replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase()}
+  var ICON='<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>';
+  function row(f){
+    var nm=f.n.replace(/\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf|wmv)$/i,'');
+    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'">'+ICON+
+      '<span class="txt"><b>'+esc(nm)+'</b><span>'+esc(f.p||'فولدر الفرقة')+'</span></span><span class="go">اعرض</span></a>';
+  }
+  function render(){
+    if(!IDX||!box)return;
+    var term=norm((q&&q.value||'').trim());
+    var list=term?IDX.files.filter(function(f){return norm(f.n).indexOf(term)>-1||norm(f.p).indexOf(term)>-1}):IDX.files.slice(0,40);
+    box.innerHTML=list.length?list.slice(0,150).map(row).join(''):'<div class="empty">مفيش ملف بالاسم ده.</div>';
+    if(meta)meta.textContent=term?(list.length+' نتيجة'):('أول '+Math.min(40,IDX.files.length)+' من '+IDX.files.length+' ملف — اكتب في البحث عشان توصل لأي واحد');
+  }
+  function load(){
+    loaded=true;
+    fetch('${base}data/drive-${y.id}.json').then(function(r){return r.json()}).then(function(j){IDX=j;render()}).catch(function(){if(box)box.innerHTML='<div class="empty">القايمة مش متاحة دلوقتي — استخدم نافذة درايف.</div>'});
+  }
+  if(q)q.addEventListener('input',render);
+})();
+</script>
+`;
+
+  return {
+    html: layout({
+      base,
+      title: `درايف ${y.name} جوه الموقع — ${site.title}`,
+      desc: `كل ملفات ${y.name} على درايف — تتصفح وتفتح جوه الموقع من غير ما تسيبه.`,
+      active: 'years',
+      bg: DRIVE_CSS,
+      body,
+      ctx: { subject: y.name, page: `drive/${y.id}.html` },
+    }),
+    index: JSON.stringify({ year: y.id, name: y.name, folders: folders.length, files }),
+  };
 }
 
 /* ---------------- write ---------------- */
@@ -1689,6 +1857,12 @@ write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V).replace(/__CSS__/g, CSS_V)
 
 write('courses/index.html', buildCoursesIndex());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
+years.forEach((y) => {
+  const d = buildDrivePage(y);
+  if (!d) return;
+  write(`drive/${y.id}.html`, d.html);
+  write(`data/drive-${y.id}.json`, d.index);
+});
 allCourses().forEach((c) => {
   write(`courses/${c.slug}.html`, buildCourse(c));
   const entry = driveEntry(c);
