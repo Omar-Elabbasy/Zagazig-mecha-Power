@@ -704,7 +704,7 @@ function buildYear(y) {
       <div class="section-head">
         <div>
           <h2>${esc(t.name)}</h2>
-          <p>${(t.courses || []).length} مادة${td ? ' — كل مادة ليها فولدرها على درايف' : ''}</p>
+          <p>${(t.courses || []).length} مادة</p>
         </div>
         ${td ? `<a class="link-more" href="${base}drive/${y.id}.html">${icon('cloud')}درايف الترم كامل ${icon('arrowLeft')}</a>` : ''}
       </div>
