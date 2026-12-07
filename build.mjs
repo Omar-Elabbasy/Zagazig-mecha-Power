@@ -706,7 +706,7 @@ function buildYear(y) {
           <h2>${esc(t.name)}</h2>
           <p>${(t.courses || []).length} مادة${td ? ' — كل مادة ليها فولدرها على درايف' : ''}</p>
         </div>
-        ${td ? `<a class="link-more" href="${base}drive/${y.id}.html">${icon('cloud')}درايف الترم جوه الموقع ${icon('arrowLeft')}</a>` : ''}
+        ${td ? `<a class="link-more" href="${base}drive/${y.id}.html">${icon('cloud')}درايف الترم كامل ${icon('arrowLeft')}</a>` : ''}
       </div>
       ${(t.courses || []).length ? `<div class="courses">${courses}</div>` : `<div class="empty">المقررات هتتضاف.</div>`}
       ${sharedBlock(y, t, base)}
@@ -730,7 +730,7 @@ function buildYear(y) {
     </nav>
     <h1>${esc(y.name)} — هندسة القوى الميكانيكية</h1>
     <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة، حسب لائحة الكلية.</p>
-    <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}درايف ${esc(y.name)} جوه الموقع</a></div>
+    <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a></div>
   </div>
 </section>
 
@@ -1081,7 +1081,7 @@ ${SALAH}
               const fid = folderInSite(entry.url);
               return fid
                 ? `<a class="btn btn-primary" href="${base}folders/${fid}.html">${icon('folder')}كل محتوى المادة</a>`
-                : `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة جوه الموقع</a>`;
+                : `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة كامل</a>`;
             })()
           : ''
       }
@@ -1174,7 +1174,7 @@ ${SALAH}
       <p class="sub">المادة دي بتتاخد كواحد من ${opts.options.length === 2 ? 'خيارين' : `${opts.options.length} خيارات`} — اختار اللي بتدرسه عشان تشوف محاضراته وسكاشنه وامتحاناته.</p>
     </div>
     <div class="actions">
-      ${entry ? `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة جوه الموقع</a>` : ''}
+      ${entry ? `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة كامل</a>` : ''}
       <button type="button" class="btn btn-outline" id="sharePage" data-share-title="${esc(pageName)}">${icon('link')}شارك المادة</button>
     </div>
   </div>
