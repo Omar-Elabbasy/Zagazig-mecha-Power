@@ -141,6 +141,7 @@ const icon = (name, cls = '') => {
     star: '<path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/>',
     lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/>',
     fb: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M15.6 8.2h-1.4c-1.1 0-1.8.7-1.8 1.8v1.5h3l-.4 2.6h-2.6V21"/>',
+    home: '<path d="M4 10.6 12 4l8 6.6"/><path d="M6.2 9.8V19a1.4 1.4 0 0 0 1.4 1.4h8.8A1.4 1.4 0 0 0 17.8 19V9.8"/>',
   };
   return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
 };
@@ -354,6 +355,26 @@ const bgStyle = (key) => {
   return `<style>body{background-image:url("data:image/svg+xml,${enc(svg)}");background-size:${T}px ${T}px}:root[data-theme="dark"] body{background-image:url("data:image/svg+xml,${enc(dsvg)}")}.page-hero::before{content:"";position:absolute;inset-inline-end:-40px;inset-block-start:-30px;width:min(300px,72vw);aspect-ratio:1;background:url("data:image/svg+xml,${enc(hsvg)}") center/contain no-repeat;pointer-events:none}</style>`;
 };
 
+// شريط تنقّل ثابت تحت الشاشة — موبايل بس
+function tabbar(base, active = '') {
+  const items = [
+    ['index.html', 'home', 'الرئيسية', 'home'],
+    ['index.html#years', 'years', 'الفرق', 'folder'],
+    ['courses/index.html', 'courses', 'المواد', 'book'],
+    ['videos/index.html', 'videos', 'الفيديوهات', 'video'],
+    ['favorites.html', 'favs', 'المفضلة', 'star'],
+  ];
+  return `<nav class="tabbar" aria-label="تنقل سريع">
+  ${items
+    .map(
+      ([href, key, label, ic]) =>
+        `<a href="${base}${href}"${active === key ? ' class="active" aria-current="page"' : ''}>${icon(ic)}<span>${label}</span></a>`
+    )
+    .join('\n  ')}
+  <span class="tb-off" aria-disabled="true">${icon('board')}<span>تدريب</span></span>
+</nav>`;
+}
+
 function layout({ base = '', title, desc, active, body, bg = '', ctx = null }) {
   return `<!doctype html>
 <html lang="ar" dir="rtl">
@@ -382,6 +403,7 @@ ${header(base, active)}
 ${body}
 ${ctx ? `<div id="zmpCtx" hidden data-subject="${esc(ctx.subject)}" data-page="${esc(ctx.page)}"></div>` : ''}
 ${footer(base)}
+${tabbar(base, active)}
 <script src="${base}assets/js/site.js?v=${JS_V}"></script>
 </body>
 </html>
