@@ -538,9 +538,9 @@ function buildHome() {
   const reportCard = `
       <div class="feature">
         <span class="ic">${icon('info')}</span>
-        <h3>حاجة ناقصة؟</h3>
+        <h3>حاجة ناقصة أو عندك اقتراح أو إضافة</h3>
         <p>لو لقيت مادة ناقصة أو ملف مش بيفتح، ابعت لنا وهنضيفها.</p>
-        <a class="btn btn-primary feature-btn" href="${esc(waLink('السلام عليكم، فيه حاجة ناقصة على الموقع: '))}" target="_blank" rel="noopener">ابعت لنا</a>
+        <a class="btn btn-primary feature-btn" href="${esc(waLink('السلام عليكم، فيه حاجة ناقصة على الموقع: '))}" target="_blank" rel="noopener">ابعتلنا</a>
       </div>`;
 
   const body = `
