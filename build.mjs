@@ -140,9 +140,20 @@ const icon = (name, cls = '') => {
     cloud: '<path d="M6.5 19a4.5 4.5 0 0 1-.4-9 6 6 0 0 1 11.6 1.3A3.6 3.6 0 0 1 17.5 19h-11Z"/>',
     star: '<path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/>',
     lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/>',
+    fb: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M15.6 8.2h-1.4c-1.1 0-1.8.7-1.8 1.8v1.5h3l-.4 2.6h-2.6V21"/>',
   };
   return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || ''}</svg>`;
 };
+
+// ===== فيديوهات صفحة فيسبوك =====
+const FB_PAGE = 'https://www.facebook.com/zu.mech.power.tlabyt';
+const FB_SHARE = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://omar-elabbasy.github.io/Zagazig-mecha-Power/');
+const VIDEOS = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'videos.json'), 'utf8')).videos || []; } catch { return []; }
+})();
+const fbVideoUrl = (v) => `https://www.facebook.com/reel/${v.fb}/`;
+const mmss = (n) => (n ? `${Math.floor(n / 60)}:${String(Math.round(n % 60)).padStart(2, '0')}` : '');
+const videosForCourse = (c) => VIDEOS.filter((v) => v.year === c.year.id && (v.course === c.name || v.course === displayName(c)));
 
 const courseSlug = (c) => c.slug || slugify(c.name);
 const yearUrl = (y, base = '') => `${base}years/${y.id}.html`;
@@ -223,6 +234,7 @@ function header(base, active = '') {
     ['الرئيسية', `${base}index.html`, 'home'],
     ['الفرق الدراسية', `${base}index.html#years`, 'years'],
     ['كل المواد', `${base}courses/index.html`, 'courses'],
+    ['الفيديوهات', `${base}videos/index.html`, 'videos'],
     ['المفضلة', `${base}favorites.html`, 'favs'],
     ['عن الموقع', `${base}index.html#about`, 'about'],
   ];
@@ -238,6 +250,7 @@ function header(base, active = '') {
     </a>
     <nav class="nav" id="siteNav">
       ${nav.map(([label, href, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`).join('\n      ')}
+      <a class="nav-cta" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}<span>تابعنا على فيسبوك</span></a>
     </nav>
     <div class="header-actions">
       <a class="search-link" href="${base}search.html">${icon('search')}<span>ابحث عن مادة</span></a>
@@ -269,6 +282,8 @@ function footer(base) {
         <a href="${base}courses/index.html">كل المواد</a>
         <a href="${base}search.html">بحث</a>
         <a href="${esc(waLink('عندي مواد ناقصة للموقع'))}" target="_blank" rel="noopener">ابعت مواد ناقصة</a>
+        <a href="${FB_PAGE}" target="_blank" rel="noopener">تابعنا على فيسبوك</a>
+        <a href="${FB_SHARE}" target="_blank" rel="noopener">شارك الصفحة</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -583,6 +598,15 @@ function buildHome() {
 
 <section class="section fav-entry-sec"><div class="wrap">
   <a class="link-row fav-entry" href="${base}favorites.html"><span class="ic">${icon('star')}</span><span class="txt"><b>المفضلة</b><span id="favFilesCount">الملفات اللي تحط عليها نجمة بتتجمع هنا</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="fb-strip">
+    <div class="fb-strip-txt"><b>تابعنا على فيسبوك</b><span>فيديوهات قصيرة كل يوم في مواد القسم — فكرة واحدة في كل فيديو.</span></div>
+    <div class="fb-strip-actions">
+      <a class="btn btn-primary" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا</a>
+      <a class="btn btn-ghost" href="${FB_SHARE}" target="_blank" rel="noopener">شارك الصفحة</a>
+    </div>
+  </div>
 </div></section>
 <section class="section" id="mycourses" hidden>
   <div class="wrap">
@@ -1169,6 +1193,131 @@ function buildCourse(c) {
   const opts = electiveOptions(c, entry);
   if (opts) return buildElectiveSlot(c, entry, opts);
   return buildCoursePage(c, { entry, pageName: displayName(c) });
+}
+
+
+// ===== صفحات الفيديوهات (قسم منفصل عن محتوى المواد) =====
+function videoCard(v, base = '../') {
+  const y = years.find((x) => x.id === v.year);
+  const href = fbVideoUrl(v);
+  const course = allCourses().find((c) => c.year.id === v.year && (c.name === v.course || displayName(c) === v.course));
+  const badge = [v.format === 'reel' ? 'ريل' : 'فيديو', mmss(v.duration)].filter(Boolean).join(' · ');
+  return `<article class="vid-card">
+  <a class="vid-thumb" href="${href}" target="_blank" rel="noopener" aria-label="افتح على فيسبوك">
+    ${v.thumb ? `<img src="${base}${esc(v.thumb)}" alt="" loading="lazy">` : ''}
+    <span class="vid-play">${icon('play')}</span>
+    ${badge ? `<span class="vid-badge">${esc(badge)}</span>` : ''}
+  </a>
+  <div class="vid-body">
+    <h3>${esc(v.title)}</h3>
+    ${v.desc ? `<p>${esc(v.desc)}</p>` : ''}
+    <div class="vid-meta">${y ? `<span>${esc(y.name)}</span>` : ''}${course ? `<a href="${base}videos/${course.slug}.html">${esc(displayName(course))}</a>` : `<span>${esc(v.course)}</span>`}</div>
+    <a class="vid-open" href="${href}" target="_blank" rel="noopener">فتح على فيسبوك ${icon('arrowLeft')}</a>
+  </div>
+</article>`;
+}
+
+function videosSorted(list) {
+  return list.slice().sort((a, b) => String(b.published || '').localeCompare(String(a.published || '')) || String(a.fb).localeCompare(String(b.fb)));
+}
+
+function buildVideosIndex() {
+  const base = '../';
+  const total = VIDEOS.length;
+  const yearCards = years.map((y) => {
+    const list = VIDEOS.filter((v) => v.year === y.id);
+    const coursesN = new Set(list.map((v) => v.course)).size;
+    return `<a class="vyd-card" href="${base}videos/${y.id}.html">
+      <span class="vyd-badge">${icon('video')}</span>
+      <b>${esc(y.name)}</b>
+      <span class="vyd-num">${list.length ? `${list.length} فيديو في ${coursesN} مادة` : 'لسه مفيش فيديوهات'}</span>
+      <span class="vyd-go">${list.length ? 'شوف الفيديوهات' : 'افتح الصفحة'}${icon('arrowLeft')}</span>
+    </a>`;
+  }).join('\n');
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">الفيديوهات</span></nav>
+    <h1>الفيديوهات</h1>
+    <p class="lede">${total} فيديو قصير من صفحتنا على فيسبوك — فكرة واحدة في كل فيديو، مرتبة بالفرقة والمادة. الضغط على أي فيديو بيفتحه على فيسبوك في تاب جديد.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا على فيسبوك</a></div>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><h2>بالفرقة</h2><p>اختار فرقتك تشوف فيديوهات موادها.</p></div></div>
+  <div class="vyd-grid">${yearCards}</div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><h2>كل الفيديوهات</h2><p>الأحدث الأول.</p></div></div>
+  <div class="vid-grid">${videosSorted(VIDEOS).map((v) => videoCard(v, base)).join('\n')}</div>
+</div></section>`;
+  return layout({ base, title: `الفيديوهات — ${site.title}`, desc: 'فيديوهات قصيرة في مواد قسم قوى ميكانيكا، مرتبة بالفرقة والمادة.', active: 'videos', body });
+}
+
+function buildVideosYear(y) {
+  const base = '../';
+  const list = videosSorted(VIDEOS.filter((v) => v.year === y.id));
+  const byCourse = new Map();
+  list.forEach((v) => {
+    const c = allCourses().find((x) => x.year.id === y.id && (x.name === v.course || displayName(x) === v.course));
+    const key = c ? c.slug : v.course;
+    if (!byCourse.has(key)) byCourse.set(key, { c, name: c ? displayName(c) : v.course, list: [] });
+    byCourse.get(key).list.push(v);
+  });
+  const rows = [...byCourse.values()].map(({ c, name, list: vs }) => `<a class="link-row" href="${c ? `${base}videos/${c.slug}.html` : fbVideoUrl(vs[0])}"${c ? '' : ' target="_blank" rel="noopener"'}>
+    <span class="ic">${icon('video')}</span>
+    <span class="txt"><b>${esc(name)}</b><span>${vs.length} فيديو${c && c.term ? ` · ${esc(c.term.name)}` : ''}</span></span>
+    <span class="go">${c ? 'شوف' : 'على فيسبوك'}${icon('arrowLeft')}</span>
+  </a>`).join('\n');
+  const idx = years.findIndex((x) => x.id === y.id);
+  const next = years[idx + 1];
+  const prev = years[idx - 1];
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><a href="${base}videos/index.html">الفيديوهات</a><span class="sep">/</span><span class="current">${esc(y.name)}</span></nav>
+    <h1>فيديوهات ${esc(y.name)}</h1>
+    <p class="lede">${list.length ? `${list.length} فيديو في ${byCourse.size} مادة.` : 'لسه مفيش فيديوهات للفرقة دي — أول ما ينزل فيديو هيظهر هنا.'}</p>
+  </div>
+</section>
+<div class="wrap">
+  ${list.length ? `<div class="links">${rows}</div>` : `<div class="empty-panel">${icon('video')}<b>لسه مفيش فيديوهات</b><span>تابعنا على فيسبوك وهتلاقي كل جديد.</span><a class="btn btn-primary" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا</a></div>`}
+  <div class="pager">
+    ${next ? `<a href="${base}videos/${next.id}.html"><span class="k">الفرقة اللي بعدها</span><span class="v">${esc(next.name)}</span></a>` : '<span></span>'}
+    ${prev ? `<a href="${base}videos/${prev.id}.html" style="text-align:left"><span class="k">الفرقة اللي قبلها</span><span class="v">${esc(prev.name)}</span></a>` : '<span></span>'}
+  </div>
+</div>`;
+  return layout({ base, title: `فيديوهات ${y.name} — ${site.title}`, desc: `فيديوهات ${y.name} في مواد قسم قوى ميكانيكا.`, active: 'videos', body });
+}
+
+function buildVideosCourse(c) {
+  const base = '../';
+  const list = videosSorted(videosForCourse(c));
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}videos/index.html">الفيديوهات</a><span class="sep">/</span>
+      <a href="${base}videos/${c.year.id}.html">${esc(c.year.name)}</a><span class="sep">/</span>
+      <span class="current">${esc(displayName(c))}</span>
+    </nav>
+    <h1>فيديوهات ${esc(displayName(c))}</h1>
+    <p class="lede">${list.length} فيديو قصير في المادة دي — ${esc(c.year.name)}، ${esc(c.term.name)}.</p>
+    <div class="hero-actions">
+      <a class="btn btn-outline" href="${base}courses/${c.slug}.html">${icon('book')}صفحة المادة</a>
+      <a class="btn btn-ghost" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا على فيسبوك</a>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <div class="vid-grid">${list.map((v) => videoCard(v, base)).join('\n')}</div>
+  <div class="pager">
+    <a href="${base}videos/${c.year.id}.html"><span class="k">رجوع</span><span class="v">فيديوهات ${esc(c.year.name)}</span></a>
+    <span></span>
+  </div>
+</div>`;
+  return layout({ base, title: `فيديوهات ${displayName(c)} — ${site.title}`, desc: `فيديوهات ${displayName(c)} — ${c.year.name} ${c.term.name}.`, active: 'videos', bg: bgStyle(motifFor(displayName(c))), body });
 }
 
 function buildCoursesIndex() {
@@ -1857,6 +2006,13 @@ write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V).replace(/__CSS__/g, CSS_V)
 
 write('courses/index.html', buildCoursesIndex());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
+
+// ===== الفيديوهات (قسم منفصل) =====
+write('videos/index.html', buildVideosIndex());
+years.forEach((y) => write(`videos/${y.id}.html`, buildVideosYear(y)));
+allCourses().forEach((c) => { if (videosForCourse(c).length) write(`videos/${c.slug}.html`, buildVideosCourse(c)); });
+const unmatched = VIDEOS.filter((v) => !allCourses().some((c) => c.year.id === v.year && (c.name === v.course || displayName(c) === v.course)));
+if (unmatched.length) console.warn('فيديوهات من غير مادة مطابقة: ' + unmatched.map((v) => `${v.year}/${v.course}`).join(', '));
 years.forEach((y) => {
   const d = buildDrivePage(y);
   if (!d) return;
