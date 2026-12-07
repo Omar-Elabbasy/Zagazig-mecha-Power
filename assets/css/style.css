@@ -1238,7 +1238,7 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .fb-strip-txt span { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.8; }
 .fb-strip-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
-.vyd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 14px; }
+.vyd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 14px; }
 .vyd-card {
   display: flex; flex-direction: column; gap: 7px; padding: 18px; background: var(--card);
   border: 1px solid var(--line); border-radius: var(--radius); transition: transform .15s, box-shadow .15s, border-color .15s;
@@ -1252,7 +1252,7 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .vyd-go svg { width: 15px; height: 15px; transition: transform .15s; }
 .vyd-card:hover .vyd-go svg { transform: translateX(-3px); }
 
-.vid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 16px; margin-bottom: 8px; }
+.vid-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 16px; margin-bottom: 8px; }
 .vid-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .vid-thumb { position: relative; display: block; aspect-ratio: 16 / 10; background: linear-gradient(155deg, #0B3C4D 0%, #12718A 58%, #0A2C38 100%); overflow: hidden; }
 .vid-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
