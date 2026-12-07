@@ -73,9 +73,6 @@
     </nav>
     <h1>درايف الفرقة الثانية جوه الموقع</h1>
     <p class="lede">559 فولدر و 1070 ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
-    <div class="drv-open">
-      <a class="btn btn-outline" href="https://drive.google.com/drive/folders/19L3vWRuf7vo1HZMangcke851zLI9mqLM" target="_blank" rel="noopener"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 19a4.5 4.5 0 0 1-.4-9 6 6 0 0 1 11.6 1.3A3.6 3.6 0 0 1 17.5 19h-11Z"/></svg>افتح في درايف</a>
-    </div>
   </div>
 </section>
 
@@ -87,7 +84,7 @@
 
   <section class="drv-pane active" id="pane-drive">
     <div class="drv-frame"><iframe src="https://drive.google.com/embeddedfolderview?id=19L3vWRuf7vo1HZMangcke851zLI9mqLM#grid" title="درايف الفرقة الثانية" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق أو «افتح في درايف».</p>
+    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق وهتلاقي كل حاجة مرتبة بالاسم.</p>
   </section>
 
   <section class="drv-pane" id="pane-list">
@@ -127,7 +124,7 @@
   var ICON='<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>';
   function row(f){
     var nm=f.n.replace(/.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf|wmv)$/i,'');
-    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'">'+ICON+
+    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'" target="_blank" rel="noopener">'+ICON+
       '<span class="txt"><b>'+esc(nm)+'</b><span>'+esc(f.p||'فولدر الفرقة')+'</span></span><span class="go">اعرض</span></a>';
   }
   function render(){

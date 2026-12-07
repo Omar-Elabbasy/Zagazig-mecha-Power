@@ -1597,7 +1597,6 @@ function buildDrivePage(y) {
   if (!rootId) return null;
   const { folders, files } = walkYear(rootId);
   if (!folders.length && !files.length) return null;
-  const rootUrl = `https://drive.google.com/drive/folders/${rootId}`;
   const topFolders = (TF[rootId].folders || []).filter((x) => TF[x.id]);
   const lockedCount = topFolders.filter((x) => TF[x.id].error).length;
 
@@ -1611,9 +1610,6 @@ function buildDrivePage(y) {
     </nav>
     <h1>درايف ${esc(y.name)} جوه الموقع</h1>
     <p class="lede">${folders.length} فولدر و ${files.length} ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
-    <div class="drv-open">
-      <a class="btn btn-outline" href="${esc(rootUrl)}" target="_blank" rel="noopener">${icon('cloud')}افتح في درايف</a>
-    </div>
   </div>
 </section>
 
@@ -1625,7 +1621,7 @@ function buildDrivePage(y) {
 
   <section class="drv-pane active" id="pane-drive">
     <div class="drv-frame"><iframe src="https://drive.google.com/embeddedfolderview?id=${esc(rootId)}#grid" title="درايف ${esc(y.name)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق أو «افتح في درايف».</p>
+    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق وهتلاقي كل حاجة مرتبة بالاسم.</p>
   </section>
 
   <section class="drv-pane" id="pane-list">
@@ -1661,7 +1657,7 @@ function buildDrivePage(y) {
   var ICON='<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>';
   function row(f){
     var nm=f.n.replace(/\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf|wmv)$/i,'');
-    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'">'+ICON+
+    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'" target="_blank" rel="noopener">'+ICON+
       '<span class="txt"><b>'+esc(nm)+'</b><span>'+esc(f.p||'فولدر الفرقة')+'</span></span><span class="go">اعرض</span></a>';
   }
   function render(){
