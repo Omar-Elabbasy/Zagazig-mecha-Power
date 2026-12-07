@@ -1293,19 +1293,25 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .poster.previewable { cursor: pointer; }
 .poster.previewable:hover .play { transform: scale(1.06); }
 
-/* زرار المتابعة في شريط الاسم أعلى الرئيسية */
+/* زرار المتابعة في شريط الاسم أعلى الرئيسية — CTA واضح بلون فيسبوك */
+.home-badge .wrap { flex-wrap: wrap; row-gap: 7px; }
 .home-badge .badge-follow {
-  margin-inline-start: auto; display: inline-flex; align-items: center; gap: 6px;
-  padding: 6px 11px; border-radius: 999px; background: #12718A; color: #fff;
-  font-size: 12.5px; font-weight: 700; line-height: 1; white-space: nowrap;
+  margin-inline-start: auto; display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 17px; border-radius: 999px; background: #1877F2; color: #fff;
+  font-size: 14px; font-weight: 800; line-height: 1; white-space: nowrap;
+  letter-spacing: .01em; text-decoration: none;
+  box-shadow: 0 3px 10px rgba(24,119,242,.32);
+  transition: background .15s, box-shadow .15s, transform .12s;
 }
-.home-badge .badge-follow b { font-weight: 700; }
-.home-badge .badge-follow svg { width: 14px; height: 14px; }
-.home-badge .badge-follow:hover { background: #0B3C4D; }
-@media (max-width: 420px) {
+.home-badge .badge-follow b { font-weight: 800; }
+.home-badge .badge-follow svg { width: 19px; height: 19px; flex: none; }
+.home-badge .badge-follow:hover { background: #0F65D6; box-shadow: 0 4px 14px rgba(24,119,242,.42); }
+.home-badge .badge-follow:active { transform: scale(.97); }
+@media (max-width: 480px) {
   .home-badge .wrap { gap: 7px; }
   .home-badge span { font-size: 11.5px; }
-  .home-badge .badge-follow { font-size: 11.5px; padding: 5px 9px; }
+  .home-badge .badge-follow { padding: 9px 14px; font-size: 13px; gap: 7px; }
+  .home-badge .badge-follow svg { width: 17px; height: 17px; }
 }
 
 /* ===== شريط التنقّل السفلي (موبايل) ===== */
