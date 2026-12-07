@@ -1586,6 +1586,7 @@ const DRIVE_CSS = `<style>
 .drv-meta{color:var(--muted);font-size:13px;margin:0 2px 12px}
 .drv-open{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 @media(max-width:640px){.drv-frame{height:clamp(460px,72vh,760px)}}
+@media(max-width:767px){.drv-tabs{display:none}#pane-drive{display:none !important}#pane-list{display:block}}
 </style>`;
 
 function buildDrivePage(y) {
@@ -1670,6 +1671,12 @@ function buildDrivePage(y) {
     fetch('${base}data/drive-${y.id}.json').then(function(r){return r.json()}).then(function(j){IDX=j;render()}).catch(function(){if(box)box.innerHTML='<div class="empty">القايمة مش متاحة دلوقتي — استخدم نافذة درايف.</div>'});
   }
   if(q)q.addEventListener('input',render);
+  if(window.matchMedia('(max-width:767px)').matches){
+    var tb=document.querySelector('.drv-tabs'); if(tb&&tb.parentNode)tb.parentNode.removeChild(tb);
+    var dp=document.getElementById('pane-drive'); if(dp&&dp.parentNode)dp.parentNode.removeChild(dp);
+    var lp=document.getElementById('pane-list'); if(lp)lp.classList.add('active');
+    load();
+  }
 })();
 </script>
 `;
