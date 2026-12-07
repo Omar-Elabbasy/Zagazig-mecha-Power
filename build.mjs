@@ -1613,7 +1613,7 @@ function buildDrivePage(y) {
       <a href="${base}years/${y.id}.html">${esc(y.name)}</a><span class="sep">/</span>
       <span class="current">درايف الفرقة</span>
     </nav>
-    <h1>درايف ${esc(y.name)} جوه الموقع</h1>
+    <h1>درايف ${esc(y.name)}</h1>
     <p class="lede">${folders.length} فولدر و ${files.length} ملف — تتصفح وتفتح من غير ما تسيب الموقع.</p>
   </div>
 </section>
@@ -1667,7 +1667,7 @@ function buildDrivePage(y) {
   return {
     html: layout({
       base,
-      title: `درايف ${y.name} جوه الموقع — ${site.title}`,
+      title: `درايف ${y.name} — ${site.title}`,
       desc: `كل ملفات ${y.name} على درايف — تتصفح وتفتح جوه الموقع من غير ما تسيبه.`,
       active: 'years',
       bg: DRIVE_CSS,
