@@ -434,7 +434,7 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
     const attrs = id
       ? ` data-preview="drive:${id}" data-title="${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
       : ` class="link-row"`;
-    return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
+    return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}" target="_blank" rel="noopener">
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
     <span class="txt"><b>${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
     <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
@@ -443,11 +443,11 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
 
   const f = id ? TF[id] : null;
   if (f && f.error) {
-    return `<a class="link-row is-locked" href="${esc(url)}" target="_blank" rel="noopener">
+    return `<div class="link-row is-locked">
     <span class="ic" style="color:var(--accent)">${icon('lock')}</span>
     <span class="txt"><b>${esc(title)}</b><span>محتاج صلاحية — الفولدر مش متشارك على درايف</span></span>
-    <span class="go">فتح ${icon('arrowLeft')}</span>
-  </a>`;
+    <span class="go">مقفول</span>
+  </div>`;
   }
   if (f && !f.error) {
     if (!folderHasContent(id)) return ''; // فولدر فاضي: مش بيتعرض خالص
@@ -462,11 +462,11 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
   }
 
   if (id) outboundFolders.set(id, title);
-  return `<a class="link-row" href="${esc(url)}" target="_blank" rel="noopener">
+  return `<div class="link-row">
     <span class="ic">${icon('folder')}</span>
-    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
-    <span class="go">${compact ? '' : 'فتح '}${icon('arrowLeft')}</span>
-  </a>`;
+    <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : '<span>مش متاح جوه الموقع دلوقتي</span>'}</span>
+    <span class="go">—</span>
+  </div>`;
 }
 
 function courseCard(c, base = '', showTerm = false) {
@@ -706,7 +706,7 @@ function buildYear(y) {
           <h2>${esc(t.name)}</h2>
           <p>${(t.courses || []).length} مادة${td ? ' — كل مادة ليها فولدرها على درايف' : ''}</p>
         </div>
-        ${td ? `<a class="link-more" href="${esc(td.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر الترم على درايف ${icon('arrowLeft')}</a>` : ''}
+        ${td ? `<a class="link-more" href="${base}drive/${y.id}.html">${icon('cloud')}درايف الترم جوه الموقع ${icon('arrowLeft')}</a>` : ''}
       </div>
       ${(t.courses || []).length ? `<div class="courses">${courses}</div>` : `<div class="empty">المقررات هتتضاف.</div>`}
       ${sharedBlock(y, t, base)}
@@ -796,7 +796,7 @@ function buildCoursePage(c, o) {
         }
         <div class="body">
           <h4>${esc(v.title)}</h4>
-          <div class="meta">${playerSrc(v) ? '<span class="badge">متاح</span>' : '<span class="badge pending">قريبًا</span>'}${v.from ? `<span>${esc(v.from)}</span>` : ''}${v.url ? `<a class="mini" href="${esc(v.url)}" target="_blank" rel="noopener">درايف</a>` : ''}</div>
+          <div class="meta">${playerSrc(v) ? '<span class="badge">متاح</span>' : '<span class="badge pending">قريبًا</span>'}${v.from ? `<span>${esc(v.from)}</span>` : ''}${v.url ? `<a class="mini${driveFileId(v.url) ? ' previewable' : ''}"${driveFileId(v.url) ? ` data-preview="drive:${esc(driveFileId(v.url))}" data-title="${esc(v.title || '')}"` : ''} href="${esc(v.url)}" target="_blank" rel="noopener">درايف</a>` : ''}</div>
         </div>
       </article>`
       )
@@ -1075,7 +1075,7 @@ ${SALAH}
               const fid = folderInSite(entry.url);
               return fid
                 ? `<a class="btn btn-primary" href="${base}folders/${fid}.html">${icon('folder')}كل محتوى المادة</a>`
-                : `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>`;
+                : `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة جوه الموقع</a>`;
             })()
           : ''
       }
@@ -1168,7 +1168,7 @@ ${SALAH}
       <p class="sub">المادة دي بتتاخد كواحد من ${opts.options.length === 2 ? 'خيارين' : `${opts.options.length} خيارات`} — اختار اللي بتدرسه عشان تشوف محاضراته وسكاشنه وامتحاناته.</p>
     </div>
     <div class="actions">
-      ${entry ? `<a class="btn btn-primary" href="${esc(entry.url)}" target="_blank" rel="noopener">${icon('cloud')}فولدر المادة</a>` : ''}
+      ${entry ? `<a class="btn btn-primary" href="${base}drive/${y.id}.html">${icon('cloud')}درايف المادة جوه الموقع</a>` : ''}
       <button type="button" class="btn btn-outline" id="sharePage" data-share-title="${esc(pageName)}">${icon('link')}شارك المادة</button>
     </div>
   </div>
@@ -1503,9 +1503,7 @@ function buildFolderPage(id) {
       <h1>${esc(f.name || 'فولدر')}</h1>
       <p class="sub">${subs.length ? 'اختار الفولدر اللي بعده، أو افتح أي ملف من هنا على طول.' : 'كل الملفات اللي في الفولدر ده، بتتفتح هنا على طول.'}</p>
     </div>
-    ${(f.folders || []).some((x) => TF[x.id] && TF[x.id].error) ? `<div class="actions">
-      <a class="btn btn-outline" href="${esc(f.url)}" target="_blank" rel="noopener">${icon('cloud')}افتح في درايف</a>
-    </div>` : ''}
+
   </div>
 </div>
 
