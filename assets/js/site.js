@@ -670,8 +670,7 @@
   function open(src, label, driveUrl) {
     box.innerHTML = '<iframe src="' + src + '" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="eager" title="' + label + '"></iframe>';
     title.textContent = label || '';
-    drive.href = driveUrl || '#';
-    drive.style.display = driveUrl ? '' : 'none';
+    if (drive) { drive.href = '#'; drive.style.display = 'none'; }
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -711,7 +710,7 @@
     if (!m) return;
     var el = document.querySelector('[data-preview="drive:' + m[1] + '"]');
     var label = el ? el.getAttribute('data-title') : 'ملف';
-    var href = el ? el.getAttribute('href') : 'https://drive.google.com/file/d/' + m[1] + '/view';
+    var href = el ? el.getAttribute('href') : '#';
     open('https://drive.google.com/file/d/' + m[1] + '/preview', label, href);
   }
   fromHash();

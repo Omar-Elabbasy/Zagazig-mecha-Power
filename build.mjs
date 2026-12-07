@@ -434,7 +434,7 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
     const attrs = id
       ? ` data-preview="drive:${id}" data-title="${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}" class="link-row previewable${isVideo ? ' is-video' : ''}"`
       : ` class="link-row"`;
-    return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${esc(url)}" target="_blank" rel="noopener">
+    return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${id ? `#file=${esc(id)}` : esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
     <span class="txt"><b>${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
     <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
@@ -780,8 +780,14 @@ function buildCoursePage(c, o) {
   const pageName = o.pageName || displayName(c);
   const option = o.option || null;
 
-  const playerSrc = (v) =>
-    v.youtube ? `https://www.youtube-nocookie.com/embed/${esc(v.youtube)}` : v.drive ? `https://drive.google.com/file/d/${esc(v.drive)}/preview` : '';
+  const playerSrc = (v) => (v.youtube ? `https://www.youtube-nocookie.com/embed/${esc(v.youtube)}` : '');
+  const drivePoster = (v) =>
+    v.drive
+      ? `<div class="poster previewable" data-preview="drive:${esc(v.drive)}" data-title="${esc(v.title || '')}" role="button" tabindex="0">
+      <span class="tag">درايف</span>
+      <span class="play">${icon('play')}</span>
+    </div>`
+      : posterBlock(v);
 
   const videoCards = (list) =>
     (list || [])
@@ -792,11 +798,11 @@ function buildCoursePage(c, o) {
         ${
           playerSrc(v)
             ? `<div class="frame"><iframe src="${playerSrc(v)}" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="${esc(v.title)}"></iframe></div>`
-            : posterBlock(v)
+            : drivePoster(v)
         }
         <div class="body">
           <h4>${esc(v.title)}</h4>
-          <div class="meta">${playerSrc(v) ? '<span class="badge">متاح</span>' : '<span class="badge pending">قريبًا</span>'}${v.from ? `<span>${esc(v.from)}</span>` : ''}${v.url ? `<a class="mini${driveFileId(v.url) ? ' previewable' : ''}"${driveFileId(v.url) ? ` data-preview="drive:${esc(driveFileId(v.url))}" data-title="${esc(v.title || '')}"` : ''} href="${esc(v.url)}" target="_blank" rel="noopener">درايف</a>` : ''}</div>
+          <div class="meta">${playerSrc(v) || v.drive ? '<span class="badge">متاح</span>' : '<span class="badge pending">قريبًا</span>'}${v.from ? `<span>${esc(v.from)}</span>` : ''}${v.url ? (() => { const fid = driveFileId(v.url); return `<a class="mini${fid ? ' previewable' : ''}"${fid ? ` data-preview="drive:${esc(fid)}" data-title="${esc(v.title || '')}"` : ''} href="${fid ? `#file=${esc(fid)}` : esc(v.url)}"${fid ? '' : ' target="_blank" rel="noopener"'}>درايف</a>`; })() : ''}</div>
         </div>
       </article>`
       )
@@ -1613,17 +1619,7 @@ function buildDrivePage(y) {
 </section>
 
 <div class="wrap">
-  <div class="drv-tabs" role="tablist">
-    <button class="drv-tab active" role="tab" aria-selected="true" data-pane="drive">${icon('cloud')}نافذة درايف</button>
-    <button class="drv-tab" role="tab" aria-selected="false" data-pane="list">${icon('file')}قايمة الملفات</button>
-  </div>
-
-  <section class="drv-pane active" id="pane-drive">
-    <div class="drv-frame"><iframe src="https://drive.google.com/embeddedfolderview?id=${esc(rootId)}#grid" title="درايف ${esc(y.name)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-    <p class="drv-note">النافذة دي هي درايف نفسه شغال جوه الصفحة. لو مطلعتش (متصفح بيمنع التضمين أو النت بطيء)، اضغط «قايمة الملفات» فوق وهتلاقي كل حاجة مرتبة بالاسم.</p>
-  </section>
-
-  <section class="drv-pane" id="pane-list">
+  <section class="drv-pane active" id="pane-list">
     ${
       topFolders.length
         ? `<div class="block"><div class="block-head"><h2><span class="ic">${icon('folder')}</span>الفولدرات</h2><span class="hint">${topFolders.length}</span></div>
@@ -1641,22 +1637,14 @@ function buildDrivePage(y) {
 
 <script>
 (function(){
-  var tabs=[].slice.call(document.querySelectorAll('.drv-tab'));
-  var panes={};tabs.forEach(function(t){panes[t.dataset.pane]=document.getElementById('pane-'+t.dataset.pane)});
   var loaded=false,IDX=null;
   var box=document.getElementById('drvResults'),q=document.getElementById('drvQ'),meta=document.getElementById('drvMeta');
-  function show(k){
-    tabs.forEach(function(t){var on=t.dataset.pane===k;t.classList.toggle('active',on);t.setAttribute('aria-selected',on?'true':'false')});
-    for(var p in panes)panes[p].classList.toggle('active',p===k);
-    if(k==='list'&&!loaded)load();
-  }
-  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.pane)})});
   function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function norm(s){return String(s).replace(/[\u064B-\u065F\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase()}
   var ICON='<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/></svg></span>';
   function row(f){
     var nm=f.n.replace(/\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf|wmv)$/i,'');
-    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="'+esc(f.u)+'" target="_blank" rel="noopener">'+ICON+
+    return '<a class="link-row previewable" data-preview="drive:'+esc(f.id)+'" data-title="'+esc(nm)+'" href="#file='+esc(f.id)+'">'+ICON+
       '<span class="txt"><b>'+esc(nm)+'</b><span>'+esc(f.p||'فولدر الفرقة')+'</span></span><span class="go">اعرض</span></a>';
   }
   function render(){
@@ -1671,12 +1659,7 @@ function buildDrivePage(y) {
     fetch('${base}data/drive-${y.id}.json').then(function(r){return r.json()}).then(function(j){IDX=j;render()}).catch(function(){if(box)box.innerHTML='<div class="empty">القايمة مش متاحة دلوقتي — استخدم نافذة درايف.</div>'});
   }
   if(q)q.addEventListener('input',render);
-  if(window.matchMedia('(max-width:767px)').matches){
-    var tb=document.querySelector('.drv-tabs'); if(tb&&tb.parentNode)tb.parentNode.removeChild(tb);
-    var dp=document.getElementById('pane-drive'); if(dp&&dp.parentNode)dp.parentNode.removeChild(dp);
-    var lp=document.getElementById('pane-list'); if(lp)lp.classList.add('active');
-    load();
-  }
+  load();
 })();
 </script>
 `;
@@ -1691,7 +1674,7 @@ function buildDrivePage(y) {
       body,
       ctx: { subject: y.name, page: `drive/${y.id}.html` },
     }),
-    index: JSON.stringify({ year: y.id, name: y.name, folders: folders.length, files }),
+    index: JSON.stringify({ year: y.id, name: y.name, folders: folders.length, files: files.map((f) => ({ id: f.id, n: f.n, p: f.p })) }),
   };
 }
 

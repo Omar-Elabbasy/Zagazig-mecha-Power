@@ -1288,3 +1288,7 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
   .nav-cta { padding: 9px 14px; font-size: 13.5px; justify-content: center; }
   .fb-strip-actions .btn { flex: 1 1 auto; justify-content: center; }
 }
+
+/* كروت الفيديو اللي بتفتح المعاينة جوه الصفحة (بدل iframe درايف) */
+.poster.previewable { cursor: pointer; }
+.poster.previewable:hover .play { transform: scale(1.06); }
