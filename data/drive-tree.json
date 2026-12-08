@@ -31748,6 +31748,12 @@
      "name": "د مفرح",
      "url": "https://drive.google.com/drive/folders/1lHBpix3ogW-f_ZWdpgSnJcWNZuCEHbDc",
      "kind": "folder"
+    },
+    {
+     "id": "1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+     "name": "د.برعي",
+     "url": "https://drive.google.com/drive/folders/1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+     "kind": "folder"
     }
    ],
    "files": []
@@ -54645,6 +54651,84 @@
      "id": "1FHbT3luaU-ZrCqzRYSZG_p8A0GVch2Rw/view",
      "name": "LEC2 - AC systems (Air).pdf",
      "url": "https://drive.google.com/file/d/1FHbT3luaU-ZrCqzRYSZG_p8A0GVch2Rw/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1gIoXwi2125mt3nwA8dejOYkudO7UGxKs": {
+   "id": "1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+   "name": "د.برعي",
+   "url": "https://drive.google.com/drive/folders/1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+   "parent": "11PQ4ZkQ_dhovRqbyVg-C4KiNI3PtQJlX",
+   "depth": 4,
+   "folders": [
+    {
+     "id": "1jCcn5qqMEYfQCZdbM2w4-iRkBjgeKeBp",
+     "name": "consistency",
+     "url": "https://drive.google.com/drive/folders/1jCcn5qqMEYfQCZdbM2w4-iRkBjgeKeBp",
+     "kind": "folder"
+    },
+    {
+     "id": "1qAdX1P0Ph3gujg80bSW3xcLlHZIR_Ff-",
+     "name": "stability",
+     "url": "https://drive.google.com/drive/folders/1qAdX1P0Ph3gujg80bSW3xcLlHZIR_Ff-",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "1jCcn5qqMEYfQCZdbM2w4-iRkBjgeKeBp": {
+   "id": "1jCcn5qqMEYfQCZdbM2w4-iRkBjgeKeBp",
+   "name": "consistency",
+   "url": "https://drive.google.com/drive/folders/1jCcn5qqMEYfQCZdbM2w4-iRkBjgeKeBp",
+   "parent": "1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1ubN04ivrEx7xEj55wopsQG2za8DtmmUe/view",
+     "name": "Consistency Analysis_2027.pdf",
+     "url": "https://drive.google.com/file/d/1ubN04ivrEx7xEj55wopsQG2za8DtmmUe/view",
+     "kind": "file"
+    },
+    {
+     "id": "14CKjn42Z3113d1zyXqLybAjU4MO6hXEd/view",
+     "name": "consistency part1.mp4",
+     "url": "https://drive.google.com/file/d/14CKjn42Z3113d1zyXqLybAjU4MO6hXEd/view",
+     "kind": "file"
+    },
+    {
+     "id": "1eMuWcbA3CTWStuT-UuDmK1g4QiPHv3zx/view",
+     "name": "consistency part2.mp4",
+     "url": "https://drive.google.com/file/d/1eMuWcbA3CTWStuT-UuDmK1g4QiPHv3zx/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1qAdX1P0Ph3gujg80bSW3xcLlHZIR_Ff-": {
+   "id": "1qAdX1P0Ph3gujg80bSW3xcLlHZIR_Ff-",
+   "name": "stability",
+   "url": "https://drive.google.com/drive/folders/1qAdX1P0Ph3gujg80bSW3xcLlHZIR_Ff-",
+   "parent": "1gIoXwi2125mt3nwA8dejOYkudO7UGxKs",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1_-Zsx-VnTz6tg2vpRI1X-TDwdtWnl8C9/view",
+     "name": "Stability Pr2.mp4",
+     "url": "https://drive.google.com/file/d/1_-Zsx-VnTz6tg2vpRI1X-TDwdtWnl8C9/view",
+     "kind": "file"
+    },
+    {
+     "id": "1RsHPSMPnXJxKDfDjla0UTVbn0f7GwkA3/view",
+     "name": "stability.pdf",
+     "url": "https://drive.google.com/file/d/1RsHPSMPnXJxKDfDjla0UTVbn0f7GwkA3/view",
+     "kind": "file"
+    },
+    {
+     "id": "1902TApWgG1lkabJSWV9y3UmeszAfXMIr/view",
+     "name": "ٍStability  Pr1.mp4",
+     "url": "https://drive.google.com/file/d/1902TApWgG1lkabJSWV9y3UmeszAfXMIr/view",
      "kind": "file"
     }
    ]
