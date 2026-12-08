@@ -448,6 +448,7 @@ const folderInSite = (url) => {
 // صف لينك: الملف بيتفتح جوه الصفحة (preview)، والفولدر بيفتح صفحته جوه الموقع.
 // لينك درايف بيفضل للاحتياطي بس (فولدر مش معروف أو قراءته فشلت).
 const outboundFolders = new Map();
+let NEW_ON = false; // شارة «جديد» بتظهر في صفحات المواد بس
 function driveRow(title, url, note, compact = false, kind = 'folder') {
   const isFile = kind === 'file' || /\/file\/d\//.test(String(url || ''));
   const id = driveFileId(url);
@@ -460,7 +461,7 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
     return `<a${id ? ` id="f-${esc(id)}"` : ''}${attrs} href="${id ? `#file=${esc(id)}` : esc(url)}"${id ? '' : ' target="_blank" rel="noopener"'}>
     <span class="ic">${icon(isVideo ? 'video' : 'file')}</span>
     <span class="txt"><b>${esc(String(title || '').replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b>${note ? `<span>${esc(note)}</span>` : ''}</span>
-    <span class="go">${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
+    <span class="go">${NEW_ON && id && isNewFile(id) ? '<em class="new-pill">جديد</em>' : ''}${id ? (isVideo ? 'شغّل' : 'اعرض') : 'فتح'}${icon('arrowLeft')}</span>
   </a>`;
   }
 
@@ -784,12 +785,20 @@ function posterBlock(item) {
 
 // صفحة مادة كاملة. o = { entry, pageName, option? } — الـ option بتتبعت بس لصفحات خيارات المواد الاختيارية
 function buildCoursePage(c, o) {
+  NEW_ON = true;
   const base = '../';
   CUR_BASE = base;
   const n = counts(c);
   const y = c.year;
   const t = c.term;
   const entry = o.entry || null;
+  const nf = courseNewFiles(c);
+  const nfShow = nf.slice(0, 8);
+  const newBlock = nf.length ? `<div class="wrap"><section class="new-in-course">
+    <h2>${icon('file')}الجديد في المادة<span class="cnt">${nf.length} ملف</span></h2>
+    <div class="links">${nfShow.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(fmtDate(i.date))}</span></span><span class="go"><em class="new-pill">جديد</em></span></a>`).join('')}</div>
+    ${nf.length > nfShow.length ? `<p class="new-more">+${nf.length - nfShow.length} ملف كمان في فولدرات المادة</p>` : ''}
+  </section></div>` : '';
   const pageName = o.pageName || displayName(c);
   const option = o.option || null;
 
@@ -1081,7 +1090,6 @@ ${SALAH}
         <span class="chip">${esc(y.name)} — ${esc(t.name)}</span>
         ${option ? electiveTag(c, entry) : electiveTag(c, entry)}
         ${entry ? `<span class="chip">${icon('cloud')}محتوى على درايف</span>` : ''}
-        ${NEW_BY_COURSE[courseSlug(c)] ? `<span class="chip new-chip">جديد · ${NEW_BY_COURSE[courseSlug(c)]} ملف</span>` : ''}
         ${option ? '' : `<span class="chip views-chip" id="viewsChip" data-views="c-${esc(courseSlug(c))}" hidden>${icon('eye')}<span id="viewsNum"></span></span>`}
       </div>
       <h1>${esc(pageName)}</h1>
@@ -1105,7 +1113,9 @@ ${SALAH}
   </div>
   ${gradesLine(gradeData)}
 </div>
+${newBlock}
 
+${newBlock}
 ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div></div>` : ''}
 
 <div class="wrap">
@@ -1116,6 +1126,7 @@ ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div>
   </div>
 </div>
 `;
+  NEW_ON = false;
   return layout({
     base,
     title: `${pageName} — ${y.name} — ${site.title}`,
@@ -1792,6 +1803,48 @@ const aliasOf = (n) => {
   ALLITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
 })();
 const NEW_BY_COURSE = NEWITEMS.reduce((m, i) => ((m[i.owner.slug] = (m[i.owner.slug] || 0) + 1), m), {});
+const NEW_CUT = new Date(todayCairo + 'T00:00:00Z').getTime() - NEW_DAYS * 86400000;
+function isNewFile(fid) {
+  const d = fid && firstSeen ? firstSeen[fid] : null;
+  if (!d || d === '0') return false;
+  return new Date(d + 'T00:00:00Z').getTime() >= NEW_CUT;
+}
+function countNewUnder(fid, seen = new Set()) {
+  if (!fid || seen.has(fid)) return 0;
+  seen.add(fid);
+  const f = TF[fid];
+  if (!f || f.error) return 0;
+  let n = 0;
+  (f.files || []).forEach((x) => { const id = driveFileId(x.url); if (isNewFile(id)) n++; });
+  (f.folders || []).forEach((x) => { const id = driveFileId(x.url); if (id) n += countNewUnder(id, seen); });
+  return n;
+}
+function courseNewCount(c) {
+  const e = driveEntry(c);
+  if (!e) return 0;
+  const fid = driveFileId(e.url) || e.folder;
+  return fid ? countNewUnder(fid) : 0;
+}
+function courseNewFiles(c) {
+  const e = driveEntry(c);
+  if (!e) return [];
+  const out = [];
+  const seen = new Set();
+  const walk = (fid) => {
+    if (!fid || seen.has(fid)) return;
+    seen.add(fid);
+    const f = TF[fid];
+    if (!f || f.error) return;
+    (f.files || []).forEach((x) => {
+      const id = driveFileId(x.url);
+      if (isNewFile(id)) out.push({ fid: id, name: x.name, folder: fid, date: firstSeen[id] });
+    });
+    (f.folders || []).forEach((x) => { const id = driveFileId(x.url); if (id) walk(id); });
+  };
+  walk(driveFileId(e.url) || e.folder);
+  out.sort((a, b) => (a.date < b.date ? 1 : -1));
+  return out;
+}
 const fmtDate = (d) => {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ''));
   return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || '');
@@ -1803,7 +1856,7 @@ const newStrip = (base) => {
   const isRecent = (d) => new Date(d + 'T00:00:00Z').getTime() >= recentCut;
   return `<section class="section new-strip" id="new"><div class="wrap">
   <div class="block-head"><h2><span class="ic">${icon('file')}</span>أحدث الإضافات</h2><span class="hint">آخر ${shown.length} ملف على الموقع</span></div>
-  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go">${isRecent(i.date) ? '<em class="new-pill">جديد</em>' : ''}</span></a>`).join('')}</div>
+  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go"></span></a>`).join('')}</div>
 </div></section>`;
 };
 
