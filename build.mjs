@@ -77,6 +77,15 @@ const isHidden = (url) => {
   return hide;
 };
 
+// ملفات الصور وأسماء واتساب العشوائية: مش محتوى دراسي — بتتشال من العرض (والملف نفسه بيفضل على درايف)
+const JUNK_RE = /\.(jpe?g|png|webp|heic|heif|gif|bmp|tiff?|svg)$/i;
+const JUNK_NAME = /^\s*(whatsapp\s*(image|voice|video|audio|ptt)|img[-_ ]?\d|image\s*\d|photo\s*\d|vid[-_ ]?\d|audio[-_ ]?\d)/i;
+const isJunkFile = (name) => JUNK_RE.test(String(name || '')) || JUNK_NAME.test(String(name || ''));
+const realFiles = (f) => ((f && f.files) || []).filter((x) => !isJunkFile(x.name));
+// البلوك بتاع «الجديد» للمستندات والفيديوهات بس
+const DOC_EXT_RE = /\.(pdf|pptx?|ppsx?|docx?|xlsx?|csv|mp4|m4v|mov|wmv|avi|mkv|webm|m4a|mp3)$/i;
+const isDocFile = (name) => DOC_EXT_RE.test(String(name || '')) && !isJunkFile(name);
+
 const site = data.site;
 // وين تروح طلبات "مواد ناقصة": واتساب الرقم اللي المشروع كله متبني عليه
 const WA = 'https://wa.me/201125509387?text=';
@@ -433,7 +442,7 @@ function folderHasContent(id, seen = new Set()) {
   if (contentMemo.has(id)) return contentMemo.get(id);
   if (seen.has(id)) return false;
   seen.add(id);
-  let ok = (f.files || []).length > 0;
+  let ok = realFiles(f).length > 0;
   if (!ok) ok = (f.folders || []).some((c) => folderHasContent(c.id, seen));
   contentMemo.set(id, ok);
   return ok;
@@ -451,6 +460,7 @@ const outboundFolders = new Map();
 let NEW_ON = false; // شارة «جديد» بتظهر في صفحات المواد بس
 function driveRow(title, url, note, compact = false, kind = 'folder') {
   const isFile = kind === 'file' || /\/file\/d\//.test(String(url || ''));
+  if (isFile && isJunkFile(title)) return '';
   const id = driveFileId(url);
 
   if (isFile) {
@@ -477,7 +487,7 @@ function driveRow(title, url, note, compact = false, kind = 'folder') {
     if (!folderHasContent(id)) return ''; // فولدر فاضي: مش بيتعرض خالص
     const bits = [];
     if ((f.folders || []).length) bits.push(`${f.folders.length} فولدر`);
-    if ((f.files || []).length) bits.push(`${f.files.length} ملف`);
+    if (realFiles(f).length) bits.push(`${realFiles(f).length} ملف`);
     return `<a class="link-row" href="${CUR_BASE}folders/${id}.html">
     <span class="ic">${icon('folder')}</span>
     <span class="txt"><b>${esc(title)}</b>${note ? `<span>${esc(note)}</span>` : bits.length ? `<span>${esc(bits.join(' · '))}</span>` : ''}</span>
@@ -798,7 +808,9 @@ function buildCoursePage(c, o) {
     <h2>${icon('file')}الجديد في المادة<span class="cnt">${nf.length} ملف</span></h2>
     <div class="links">${nfShow.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(fmtDate(i.date))}</span></span><span class="go"><em class="new-pill">جديد</em></span></a>`).join('')}</div>
     ${nf.length > nfShow.length ? `<p class="new-more">+${nf.length - nfShow.length} ملف كمان في فولدرات المادة</p>` : ''}
-  </section></div>` : '';
+  </section></div>` : `<div class="wrap"><section class="new-in-course is-empty">
+    <h2>${icon('file')}الجديد في المادة<span class="cnt quiet">مفيش جديد دلوقتي</span></h2>
+  </section></div>`;
   const pageName = o.pageName || displayName(c);
   const option = o.option || null;
 
@@ -1147,6 +1159,17 @@ function buildElectiveSlot(c, entry, opts) {
   const t = c.term;
   const pageName = displayName(c);
   const no = electiveNo(c.name);
+  NEW_ON = true;
+  const nf = courseNewFiles(c);
+  const nfShow = nf.slice(0, 8);
+  const newBlock = nf.length ? `<div class="wrap"><section class="new-in-course">
+    <h2>${icon('file')}الجديد في المادة<span class="cnt">${nf.length} ملف</span></h2>
+    <div class="links">${nfShow.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx?|docx?|xlsx?|csv|mp4|m4v|mov|wmv|avi|mkv|webm|m4a|mp3))+$/i, ''))}</b><span>${esc(fmtDate(i.date))}</span></span><span class="go"><em class="new-pill">جديد</em></span></a>`).join('')}</div>
+    ${nf.length > nfShow.length ? `<p class="new-more">+${nf.length - nfShow.length} ملف كمان في فولدرات المادة</p>` : ''}
+  </section></div>` : `<div class="wrap"><section class="new-in-course is-empty">
+    <h2>${icon('file')}الجديد في المادة<span class="cnt quiet">مفيش جديد دلوقتي</span></h2>
+  </section></div>`;
+  NEW_ON = false;
 
   const cards = opts.options
     .map((o) => {
@@ -1204,6 +1227,7 @@ ${SALAH}
   ${gradesLine(gradeFor(y.id, t.id, c.name))}
 </div>
 
+${newBlock}
 <div class="wrap">
   <div class="opt-cards">${cards}</div>
 </div>
@@ -1450,7 +1474,7 @@ function buildSearchIndex() {
       const ownerRow = oi >= 0 ? COURSE_BY_FOLDER[chain[oi].id] : null;
       const trail = [ownerRow ? ownerRow.name : '', ...chain.slice(oi + 1, -1).map((x) => x.name)].filter(Boolean).join(' › ');
       rows.push([4, f.name || 'فولدر', trail, `folders/${id}.html`]);
-      (f.files || []).forEach((x) => {
+      realFiles(f).forEach((x) => {
         const fid = driveFileId(x.url);
         const here = [trail, f.name].filter(Boolean).join(' › ');
         rows.push([5, x.name, here, `folders/${id}.html${fid ? '#f-' + fid : ''}`]);
@@ -1512,7 +1536,7 @@ function buildFolderPage(id) {
     .join('<span class="sep">/</span>');
 
   const subs = (f.folders || []).filter((x) => TF[x.id] && (TF[x.id].error || folderHasContent(x.id)));
-  const files = f.files || [];
+  const files = realFiles(f);
   const parent = f.parent ? TF[f.parent] : null;
   const backHref = parent && folderHasContent(parent.id) ? `${base}folders/${parent.id}.html` : owner ? `${base}courses/${owner.slug}.html` : `${base}index.html`;
 
@@ -1591,7 +1615,7 @@ function walkYear(rootId) {
       folders.push({ id: sub.id, n: sub.name, u: sub.url, p: trail });
       queue.push([sub.id, trail ? `${trail} / ${sub.name}` : sub.name]);
     }
-    for (const fl of f.files || []) {
+    for (const fl of realFiles(f)) {
       const fid = driveFileId(fl.url);
       if (!fid) continue;
       files.push({ id: fid, n: fl.name, u: fl.url, p: trail });
@@ -1758,7 +1782,7 @@ const aliasOf = (n) => {
   const seen = firstSeen || {};
   Object.entries(TF).forEach(([id, f]) => {
     if (f.error || !folderHasContent(id)) return;
-    (f.files || []).forEach((x) => {
+    realFiles(f).forEach((x) => {
       const fid = driveFileId(x.url);
       if (!fid) return;
       if (!(fid in seen)) seen[fid] = baseline ? '0' : todayCairo;
@@ -1788,7 +1812,7 @@ const aliasOf = (n) => {
       return (chain[0] || {}).name || '';
     };
     const owner = oi >= 0 ? COURSE_BY_FOLDER[chain[oi].id] : { name: labelOf(), slug: null };
-    (f.files || []).forEach((x) => {
+    realFiles(f).forEach((x) => {
       const fid = driveFileId(x.url);
       const d = fid && seen[fid];
       if (!d || d === '0') return;
@@ -1814,7 +1838,7 @@ function countNewUnder(fid, seen = new Set()) {
   const f = TF[fid];
   if (!f || f.error) return 0;
   let n = 0;
-  (f.files || []).forEach((x) => { const id = driveFileId(x.url); if (isNewFile(id)) n++; });
+  realFiles(f).forEach((x) => { const id = driveFileId(x.url); if (isNewFile(id) && isDocFile(x.name)) n++; });
   (f.folders || []).forEach((x) => { const id = driveFileId(x.url); if (id) n += countNewUnder(id, seen); });
   return n;
 }
@@ -1834,9 +1858,9 @@ function courseNewFiles(c) {
     seen.add(fid);
     const f = TF[fid];
     if (!f || f.error) return;
-    (f.files || []).forEach((x) => {
+    realFiles(f).forEach((x) => {
       const id = driveFileId(x.url);
-      if (isNewFile(id)) out.push({ fid: id, name: x.name, folder: fid, date: firstSeen[id] });
+      if (isNewFile(id) && isDocFile(x.name)) out.push({ fid: id, name: x.name, folder: fid, date: firstSeen[id] });
     });
     (f.folders || []).forEach((x) => { const id = driveFileId(x.url); if (id) walk(id); });
   };
@@ -1875,7 +1899,7 @@ function doctorOf(name) {
 const folderFileCount = (id, g = 0) => {
   const f = TF[id];
   if (!f || f.error || g > 12) return 0;
-  return (f.files || []).length + (f.folders || []).reduce((n, s) => n + folderFileCount(s.id, g + 1), 0);
+  return realFiles(f).length + (f.folders || []).reduce((n, s) => n + folderFileCount(s.id, g + 1), 0);
 };
 function collectDoctors() {
   const map = new Map();
@@ -2091,11 +2115,21 @@ allCourses().forEach((c) => {
   });
 });
 let folderPages = 0;
+const writtenFolders = new Set();
 for (const id of Object.keys(TF)) {
   if (!folderHasContent(id)) continue;
   write(`folders/${id}.html`, buildFolderPage(id));
+  writtenFolders.add(id);
   folderPages++;
 }
+// تنضيف صفحات الفولدرات القديمة اللي مابقاش ليها محتوى معروض (صور/أسماء واتساب بس)
+try {
+  for (const fn of fs.readdirSync(path.join(ROOT, 'folders'))) {
+    if (!/\.html$/.test(fn)) continue;
+    const id = fn.replace(/\.html$/, '');
+    if (!writtenFolders.has(id)) fs.unlinkSync(path.join(ROOT, 'folders', fn));
+  }
+} catch (e) {}
 write('.nojekyll', '');
 
 const linked = allCourses().filter((c) => driveEntry(c)).length;
