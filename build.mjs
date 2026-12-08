@@ -590,7 +590,7 @@ function buildHome() {
       </div>`;
 
   const body = `
-<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span><a class="badge-follow" href="${FB_PAGE}" target="_blank" rel="noopener" aria-label="تابعنا على فيسبوك">${icon('fbs')}<b>تابعنا</b></a></div></div>
+<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span><span class="views-chip home-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span><a class="badge-follow" href="${FB_PAGE}" target="_blank" rel="noopener" aria-label="تابعنا على فيسبوك">${icon('fbs')}<b>تابعنا</b></a></div></div>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
@@ -670,7 +670,6 @@ ${newStrip(base)}
     <p class="about-dua">لا تنسونا من صالح دعائكم.</p>
     <p class="about-dua">شارك الموقع مع غيرك لتعم الفائدة.</p>
     <div class="notice">${icon('info')}<div><b>الموقع مش تابع رسمي للكلية،</b> ومحتواه ملك أصحابه من أعضاء هيئة التدريس والهيئة المعاونة. الموقع بينظّم اللينكات بس.</div></div>
-    <p class="home-views"><span class="views-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span></p>
   </div>
 </section>
 `;
