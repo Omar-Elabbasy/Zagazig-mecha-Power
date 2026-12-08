@@ -1115,7 +1115,6 @@ ${SALAH}
 </div>
 ${newBlock}
 
-${newBlock}
 ${shown.length ? `<div class="section-nav"><div class="wrap">${sectionNav}</div></div>` : ''}
 
 <div class="wrap">
