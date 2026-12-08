@@ -793,3 +793,75 @@
     if(d&&d.date) el.textContent=d.date;
   }).catch(function(){ el.textContent=''; el.parentNode.style.display='none'; });
 })();
+
+/* ===== بحث جوه صفحة المادة: بيدوّر في ملفات المادة دي بس ===== */
+(function () {
+  var input = document.getElementById('courseSearchInput');
+  if (!input) return;
+  var clearBtn = document.getElementById('courseSearchClear');
+  var bar = document.getElementById('courseSearchBar');
+  var countEl = document.getElementById('courseSearchCount');
+  var emptyEl = document.getElementById('courseSearchEmpty');
+
+  var norm = function (s) {
+    return String(s || '')
+      .replace(/[\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
+      .replace(/ؤ/g, 'و')
+      .replace(/ئ/g, 'ي')
+      .replace(/[٠-٩]/g, function (d) { return String(d.charCodeAt(0) - 1632); })
+      .replace(/[۰-۹]/g, function (d) { return String(d.charCodeAt(0) - 1776); })
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
+  };
+
+  var items = [].slice.call(
+    document.querySelectorAll('.block .link-row, .block .exam-row, .block .vid-card, .block .chips-row .chip, .new-in-course .link-row')
+  );
+  if (!items.length) { if (input.parentNode) input.parentNode.style.display = 'none'; return; }
+  var secs = [].slice.call(document.querySelectorAll('.block, .new-in-course'));
+
+  items.forEach(function (el) {
+    el.__csHay = norm(el.textContent);
+    el.__csSec = el.closest ? el.closest('.block, .new-in-course') : null;
+  });
+  var total = items.length;
+
+  function apply() {
+    var q = norm(input.value);
+    var toks = q ? q.split(' ').filter(Boolean) : [];
+    var shown = 0;
+    items.forEach(function (el) {
+      var ok = true;
+      for (var i = 0; i < toks.length; i++) {
+        if (el.__csHay.indexOf(toks[i]) === -1) { ok = false; break; }
+      }
+      el.classList.toggle('cs-hide', !ok);
+      if (ok) shown++;
+    });
+    secs.forEach(function (sec) {
+      var its = items.filter(function (el) { return el.__csSec === sec; });
+      var any = its.some(function (el) { return !el.classList.contains('cs-hide'); });
+      sec.classList.toggle('cs-hide', its.length > 0 && !any);
+    });
+    var active = toks.length > 0;
+    if (clearBtn) clearBtn.hidden = !active;
+    if (bar) bar.hidden = !active;
+    if (countEl) countEl.innerHTML = active ? '<b>' + shown + '</b> نتيجة من ' + total + ' في المادة' : '';
+    if (emptyEl) emptyEl.hidden = !(active && shown === 0);
+  }
+
+  var t = null;
+  input.addEventListener('input', function () {
+    clearTimeout(t);
+    t = setTimeout(apply, 120);
+  });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { input.value = ''; apply(); }
+  });
+  if (clearBtn) clearBtn.addEventListener('click', function () { input.value = ''; input.focus(); apply(); });
+  apply();
+})();
