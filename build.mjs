@@ -81,10 +81,10 @@ const isHidden = (url) => {
 const JUNK_RE = /\.(jpe?g|png|webp|heic|heif|gif|bmp|tiff?|svg)$/i;
 const JUNK_NAME = /^\s*(whatsapp\s*(image|voice|video|audio|ptt)|img[-_ ]?\d|image\s*\d|photo\s*\d|vid[-_ ]?\d|audio[-_ ]?\d)/i;
 const isJunkFile = (name) => JUNK_RE.test(String(name || '')) || JUNK_NAME.test(String(name || ''));
-const realFiles = (f) => ((f && f.files) || []).filter((x) => !isJunkFile(x.name));
+const realFiles = (f) => ((f && f.files) || []); // كل الملفات بتتعرض زي ما هي — الصور جزء من المحتوى
 // البلوك بتاع «الجديد» للمستندات والفيديوهات بس
 const DOC_EXT_RE = /\.(pdf|pptx?|ppsx?|docx?|xlsx?|csv|mp4|m4v|mov|wmv|avi|mkv|webm|m4a|mp3)$/i;
-const isDocFile = (name) => DOC_EXT_RE.test(String(name || '')) && !isJunkFile(name);
+const isDocFile = (name) => !!String(name || '').trim();
 
 const site = data.site;
 // وين تروح طلبات "مواد ناقصة": واتساب الرقم اللي المشروع كله متبني عليه
@@ -460,7 +460,6 @@ const outboundFolders = new Map();
 let NEW_ON = false; // شارة «جديد» بتظهر في صفحات المواد بس
 function driveRow(title, url, note, compact = false, kind = 'folder') {
   const isFile = kind === 'file' || /\/file\/d\//.test(String(url || ''));
-  if (isFile && isJunkFile(title)) return '';
   const id = driveFileId(url);
 
   if (isFile) {
