@@ -639,7 +639,6 @@ function buildHome() {
   </div>
 </section>
 <script type="application/json" id="courseIndex">${JSON.stringify(allCourses().map((c) => ({ s: c.slug, n: displayName(c), u: courseUrl({ slug: c.slug }, ''), y: c.year.name, yid: c.year.id, t: c.term.name }))).replace(/</g, '\\u003c')}</script>
-${newStrip(base)}
 <section class="section" id="years">
   <div class="wrap">
     <div class="section-head">
@@ -1123,6 +1122,16 @@ ${SALAH}
     </div>
   </div>
   ${gradesLine(gradeData)}
+</div>
+
+<div class="wrap">
+  <div class="course-search">
+    <span class="cs-ic">${icon('search')}</span>
+    <input id="courseSearchInput" type="search" placeholder="دوّر في ملفات ${esc(pageName)} — اكتب اسم ملف أو محاضرة" autocomplete="off" aria-label="بحث في ملفات المادة">
+    <button type="button" class="cs-clear" id="courseSearchClear" hidden aria-label="مسح البحث">مسح</button>
+  </div>
+  <div class="cs-bar" id="courseSearchBar" hidden><span id="courseSearchCount"></span><a class="cs-all" href="${base}search.html">ابحث في الموقع كله</a></div>
+  <p class="cs-empty" id="courseSearchEmpty" hidden>مفيش نتايج للكلمة دي في ملفات المادة. جرّب كلمة أقصر، أو <a href="${base}search.html">ابحث في الموقع كله</a>.</p>
 </div>
 ${newBlock}
 
@@ -1767,7 +1776,6 @@ const FS_PATH = path.join(ROOT, 'data', 'first-seen.json');
 const todayCairo = process.env.TODAY || new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
 const firstSeen = (() => { try { return JSON.parse(fs.readFileSync(FS_PATH, 'utf8')); } catch { return null; } })();
 const NEWITEMS = [];
-const ALLITEMS = []; // كل ملف ليه تاريخ ظهور، من غير حد زمني — ده اللي بيغذي «أحدث الإضافات»
 // أسماء فولدرات درايف الإنجليزية → اسم المادة في اللائحة (data/drive-aliases.json)
 const DRIVE_ALIASES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/drive-aliases.json'), 'utf8')); } catch { return {}; } })();
 const aliasOf = (n) => {
@@ -1793,7 +1801,7 @@ const aliasOf = (n) => {
     if (f.error || !folderHasContent(id)) return;
     const chain = folderChain(id);
     const oi = chain.findIndex((x) => COURSE_BY_FOLDER[x.id]);
-    /* اسم المادة اللي بيتعرض في «أحدث الإضافات»: المادة لو الفولدر متوصل بيها،
+    /* اسم المادة اللي بيتعرض في «الجديد في المادة»: المادة لو الفولدر متوصل بيها،
        وإلا أقرب فولدر اسمه زي اسم مادة، وإلا اسم الفولدر نفسه (من غير فولدرات الدكاترة) */
     const labelOf = () => {
       for (let i = chain.length - 1; i >= 0; i--) {
@@ -1815,14 +1823,12 @@ const aliasOf = (n) => {
       const fid = driveFileId(x.url);
       const d = fid && seen[fid];
       if (!d || d === '0') return;
-      ALLITEMS.push({ fid, name: x.name, folder: id, owner, date: d });
       if (!owner.slug) return;
       if (new Date(d + 'T00:00:00Z').getTime() < cutoff) return;
       NEWITEMS.push({ fid, name: x.name, folder: id, owner, date: d });
     });
   });
   NEWITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
-  ALLITEMS.sort((a, b) => (a.date < b.date ? 1 : -1));
 })();
 const NEW_BY_COURSE = NEWITEMS.reduce((m, i) => ((m[i.owner.slug] = (m[i.owner.slug] || 0) + 1), m), {});
 const NEW_CUT = new Date(todayCairo + 'T00:00:00Z').getTime() - NEW_DAYS * 86400000;
@@ -1870,16 +1876,6 @@ function courseNewFiles(c) {
 const fmtDate = (d) => {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ''));
   return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || '');
-};
-const newStrip = (base) => {
-  const shown = ALLITEMS.slice(0, 10);
-  if (!shown.length) return '';
-  const recentCut = new Date(todayCairo + 'T00:00:00Z').getTime() - NEW_DAYS * 86400000;
-  const isRecent = (d) => new Date(d + 'T00:00:00Z').getTime() >= recentCut;
-  return `<section class="section new-strip" id="new"><div class="wrap">
-  <div class="block-head"><h2><span class="ic">${icon('file')}</span>أحدث الإضافات</h2><span class="hint">آخر ${shown.length} ملف على الموقع</span></div>
-  <div class="links">${shown.map((i) => `<a class="link-row" href="${base}folders/${i.folder}.html#f-${esc(i.fid)}"><span class="ic">${icon('file')}</span><span class="txt"><b>${esc(i.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(i.owner.name)} · ${esc(fmtDate(i.date))}</span></span><span class="go"></span></a>`).join('')}</div>
-</div></section>`;
 };
 
 // ===== صفحات الدكاترة (تجريبي: دكتور واحد بس لحد ما نراجع التجميع) =====
