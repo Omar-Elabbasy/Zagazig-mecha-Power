@@ -98,6 +98,10 @@ button { font-family: inherit; }
   box-shadow: 0 6px 16px rgba(11, 60, 77, .22);
 }
 
+.logo-badge { display: block; width: 26px; height: auto; flex: none; }
+.logo-omar { font-weight: 700; font-size: 12px; color: #0d2b2b; letter-spacing: .01em; white-space: nowrap; }
+:root[data-theme="dark"] .logo-omar { color: #E8F1F3; }
+
 .logo-name { font-weight: 800; font-size: 15.5px; line-height: 1.35; letter-spacing: -.2px; }
 .logo-sub { font-size: 11px; color: var(--muted); line-height: 1.4; }
 
@@ -186,6 +190,20 @@ button { font-family: inherit; }
   background: var(--accent);
   box-shadow: 0 0 0 4px rgba(231, 154, 46, .18);
 }
+
+.hero-top { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.hero-top .eyebrow { margin-bottom: 0; }
+.hero-follow {
+  display: inline-flex; align-items: center; gap: 6px; flex: none;
+  background: #1877F2; color: #fff;
+  font-size: 12.5px; font-weight: 700; line-height: 1;
+  padding: 6px 14px; border-radius: 999px;
+  text-decoration: none; transition: .18s;
+}
+.hero-follow svg { width: 13px; height: 13px; flex: none; }
+.hero-follow b { font-weight: 700; }
+.hero-follow:hover { background: #0F65D6; }
+@media (min-width: 641px) { .hero-follow { display: none; } }
 
 .hero h1 {
   margin: 0 0 16px;
@@ -990,6 +1008,12 @@ body > .site-footer { margin-top: auto; }
 .see-all:hover { color: var(--brand); }
 
 .views-chip { color: var(--muted); background: var(--tint-2); }
+.header-views {
+  display: inline-flex; align-items: center; gap: 5px; flex: none;
+  padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line);
+  font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap;
+}
+.header-views svg { width: 12px; height: 12px; flex: none; }
 .views-chip svg { width: 13px; height: 13px; }
 .views-chip[hidden] { display: none; }
 
@@ -1003,18 +1027,6 @@ body > .site-footer { margin-top: auto; }
 
 /* سطر الإعداد: هادي، في آخر الصفحة الرئيسية بس */
 .home-credit { margin: 26px 0 0; text-align: center; font-size: 12px; color: var(--muted); }
-
-/* عدّاد الزيارات: صغير وهادي، في شريط الاسم أعلى الرئيسية عشان يبان أول ما تدخل */
-.home-badge .home-chip {
-  display: inline-flex; align-items: center; gap: 5px; flex: none;
-  padding: 4px 10px; border-radius: 999px;
-  background: var(--tint-2); border: 1px solid var(--line);
-  font-size: 12px; font-weight: 700; line-height: 1; white-space: nowrap;
-  color: var(--muted);
-}
-.home-badge .home-chip svg { width: 12px; height: 12px; flex: none; }
-.home-badge .home-chip[hidden] { display: none; }
-@media (max-width: 480px) { .home-badge .home-chip { font-size: 11.5px; padding: 3px 8px; } }
 
 /* قائمة فيديوهات قائمة التشغيل جوه الكارت */
 .video-grid { align-items: start; }
@@ -1059,10 +1071,6 @@ body > .site-footer { margin-top: auto; }
 .pl-item { touch-action: manipulation; min-height: 52px; }
 
 /* شارة صاحب الموقع فوق الصفحة الرئيسية: صغيرة وخفيفة */
-.home-badge { background: var(--bg); }
-.home-badge .wrap { display: flex; align-items: center; gap: 9px; padding-top: 8px; padding-bottom: 8px; }
-.home-badge img { display: block; width: 30px; height: auto; opacity: .92; }
-.home-badge span { font-size: 12.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
 
 /* البحث: نتايج مقسّمة */
 .res-group { margin-bottom: 18px; }
@@ -1309,26 +1317,6 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 /* كروت الفيديو اللي بتفتح المعاينة جوه الصفحة (بدل iframe درايف) */
 .poster.previewable { cursor: pointer; }
 .poster.previewable:hover .play { transform: scale(1.06); }
-
-/* زرار المتابعة في شريط الاسم أعلى الرئيسية — CTA واضح بلون فيسبوك */
-.home-badge .wrap { flex-wrap: wrap; row-gap: 7px; }
-.home-badge .badge-follow {
-  margin-inline-start: auto; display: inline-flex; align-items: center; gap: 8px;
-  padding: 10px 17px; border-radius: 999px; background: #1877F2; color: #fff;
-  font-size: 14px; font-weight: 800; line-height: 1; white-space: nowrap;
-  letter-spacing: .01em; text-decoration: none;
-  box-shadow: 0 3px 10px rgba(24,119,242,.32);
-  transition: background .15s, box-shadow .15s, transform .12s;
-}
-.home-badge .badge-follow b { font-weight: 800; }
-.home-badge .badge-follow svg { width: 19px; height: 19px; flex: none; }
-.home-badge .badge-follow:hover { background: #0F65D6; box-shadow: 0 4px 14px rgba(24,119,242,.42); }
-.home-badge .badge-follow:active { transform: scale(.97); }
-@media (max-width: 480px) {
-  .home-badge .wrap { gap: 7px; }
-  .home-badge span { font-size: 11.5px; }
-  .home-badge .badge-follow { padding: 10px 15px; gap: 7px; }
-}
 
 /* ===== شريط التنقّل السفلي (موبايل) ===== */
 .tabbar { display: none; }
