@@ -819,7 +819,7 @@
   };
 
   var items = [].slice.call(
-    document.querySelectorAll('.block .link-row, .block .exam-row, .block .vid-card, .block .chips-row .chip, .new-in-course .link-row')
+    document.querySelectorAll('.block .link-row, .block .exam-row, .block .vid-card, .block .video-card, .block .chips-row .chip, .new-in-course .link-row')
   );
   if (!items.length) { if (input.parentNode) input.parentNode.style.display = 'none'; return; }
   var secs = [].slice.call(document.querySelectorAll('.block, .new-in-course'));
