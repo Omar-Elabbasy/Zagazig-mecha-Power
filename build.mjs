@@ -253,17 +253,15 @@ function header(base, active = '') {
 <header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
     <a class="logo" href="${base}index.html" aria-label="${esc(site.title)}">
-      <span class="logo-mark">ق</span>
-      ${VERSE && active === 'home' ? '' : `<span>
-        <span class="logo-name">${esc(site.shortTitle)}</span>
-        <span class="logo-sub">${esc(site.faculty)}</span>
-      </span>`}
+      <img class="logo-badge" src="${base}assets/img/badge.png" width="26" height="30" alt="" decoding="async">
+      <span class="logo-omar">Omar Elabbasy</span>
     </a>
     <nav class="nav" id="siteNav">
       ${nav.map(([label, href, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`).join('\n      ')}
       <a class="nav-cta" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}<span>تابعنا على فيسبوك</span></a>
     </nav>
     <div class="header-actions">
+      <span class="views-chip header-views" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span>
       <a class="search-link" href="${base}search.html">${icon('search')}<span>ابحث عن مادة</span></a>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
       <button class="nav-toggle" id="navToggle" aria-label="القائمة">${icon('menu')}</button>
@@ -600,12 +598,14 @@ function buildHome() {
       </div>`;
 
   const body = `
-<div class="home-badge"><div class="wrap"><img src="${base}assets/img/badge.png" width="30" height="35" alt="" decoding="async"><span>Omar Elabbasy</span><span class="views-chip home-chip" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span><a class="badge-follow" href="${FB_PAGE}" target="_blank" rel="noopener" aria-label="تابعنا على فيسبوك">${icon('fbs')}<b>تابعنا</b></a></div></div>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-main">
-        <span class="eyebrow"><span class="dot"></span>${esc(site.faculty)}</span>
+        <div class="hero-top">
+          <span class="eyebrow"><span class="dot"></span>${esc(site.faculty)}</span>
+          <a class="hero-follow" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fbs')}<b>تابعنا</b></a>
+        </div>
         <h1>كل مواد <span class="hl">قوى ميكانيكا</span><br>في مكان واحد</h1>
         <p class="lead">محاضرات وسكاشن بالفيديو، لينكات درايف، وامتحانات السنين اللي فاتت — مرتبة بالفرقة والترم والمادة، بدل ما تدور في درايفات وجروبات متفرقة.</p>
         <div class="hero-actions">
