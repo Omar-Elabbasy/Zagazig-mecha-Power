@@ -42,6 +42,12 @@
      "term": "الترم الأول",
      "slug": "cfd",
      "papers": "data/past-exams-papers/cfd.json"
+    },
+    {
+     "course": "آلات الموائع (2) — تربو 2",
+     "term": "الترم الأول",
+     "slug": "turbo-2",
+     "papers": "data/past-exams-papers/turbo-2.json"
     }
    ]
   }
