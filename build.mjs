@@ -1429,6 +1429,7 @@ const pastQCount = (s) => {
   const d = pastData(s);
   return d ? d.questions.length : 0;
 };
+const papersWord = (n) => (n === 1 ? 'ورقة واحدة' : n === 2 ? 'ورقتين' : `${n} أوراق`);
 const papersLine = (s) => {
   const d = pastData(s);
   if (d) return `${d.questions.length} سؤال من ${d.papers.length} أوراق`;
@@ -1484,7 +1485,7 @@ function buildPastExamPapers(y, s) {
       <span class="current">${esc(s.course)}</span>
     </nav>
     <h1>امتحانات ${esc(s.course)}</h1>
-    <p class="lede">${papers.length} ورقة · ${totalPages} صفحة، بصورها الأصلية من أوراق الامتحانات. الصفحات بتتقرا هنا جوه الموقع، ومفيش أي تحويل لموقع تاني.</p>
+    <p class="lede">${papersWord(papers.length)} · ${totalPages} صفحة، بصورها الأصلية من أوراق الامتحانات. الصفحات بتتقرا هنا جوه الموقع، ومفيش أي تحويل لموقع تاني.</p>
   </div>
 </section>
 
@@ -1687,7 +1688,7 @@ function buildPastExamQuestions(y, s) {
       <span class="current">${esc(s.course)}</span>
     </nav>
     <h1>أسئلة السنين — ${esc(s.course)}</h1>
-    <p class="lede">${qs.length} سؤال من ${papers.length} أوراق، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
+    <p class="lede">${qs.length} سؤال من ${papersWord(papers.length)}، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
   </div>
 </section>
 
