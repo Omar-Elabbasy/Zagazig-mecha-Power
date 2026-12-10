@@ -1,0 +1,20 @@
+{
+ "subject": "الطلمبات والمواسير (Pumps & Pipes)",
+ "term": "الترم الثاني",
+ "year": "fourth",
+ "note": "الورقة دي جزء من امتحان الفاينل (جزء د. محمد عميرة) بصورته الأصلية زي ما هو جوه الموقع.",
+ "papers": [
+  {
+   "id": "pumps-final-emera",
+   "title": "فاينل — جزء د. محمد عميرة",
+   "kind": "final",
+   "date": "فاينل",
+   "pages": 1,
+   "pdf": "exams/papers/pumps/pumps-final-emera.pdf",
+   "images": [
+    "exams/papers/pumps/pumps-final-emera-p-01.jpg"
+   ],
+   "note": "دي صفحة واحدة من امتحان الفاينل (جزء د. محمد عميرة). باقي أجزاء الورقة مش موجودة في الملفات."
+  }
+ ]
+}
