@@ -1,0 +1,50 @@
+{
+ "subject": "الأثر البيئي للمشروعات (EIA)",
+ "term": "الترم الثاني",
+ "year": "fourth",
+ "note": "أوراق الأثر البيئي فيها أسئلة نظرية وحسابات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وكل ورقة مكتوب فوقها حالتها.",
+ "papers": [
+  {
+   "id": "eia-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "date": "مايو ٢٠١٧",
+   "pages": 2,
+   "pdf": "exams/papers/eia/eia-final-2017.pdf",
+   "images": [
+    "exams/papers/eia/eia-final-2017-p-01.jpg",
+    "exams/papers/eia/eia-final-2017-p-02.jpg"
+   ]
+  },
+  {
+   "id": "eia-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/eia/eia-final-2024.pdf",
+   "images": [
+    "exams/papers/eia/eia-final-2024-p-01.jpg",
+    "exams/papers/eia/eia-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "eia-model1-2023-solved",
+   "title": "موديل ١ — ٢٠٢٣",
+   "kind": "final",
+   "date": "٢٠٢٣",
+   "pages": 7,
+   "pdf": "exams/papers/eia/eia-model1-2023-solved.pdf",
+   "images": [
+    "exams/papers/eia/eia-model1-2023-solved-p-01.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-02.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-03.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-04.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-05.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-06.jpg",
+    "exams/papers/eia/eia-model1-2023-solved-p-07.jpg"
+   ],
+   "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+  }
+ ]
+}
