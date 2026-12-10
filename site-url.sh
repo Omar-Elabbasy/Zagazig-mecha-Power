@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # يطبع لينك صفحة على الموقع من غير ما حد يكتب الدومين بإيده.
-# المصدر: html_url من GitHub API (الاسم الرسمي للريبو) + المسار اللي بتديه.
+# المصدر: full_name الرسمي من GitHub API (مالك/ريبو) + المسار اللي بتديه.
 # لو الـAPI مش راضي، بيرجع لـorigin بتاع الريبو.
 # الاستخدام: ./site-url.sh exams/aldynamyka-alhraryh-1.html
 set -euo pipefail
@@ -8,12 +8,12 @@ path="${1:-}"
 remote="$(git remote get-url origin)"
 repo="${remote##*/}"; repo="${repo%.git}"
 rest="${remote%/*}"; owner="${rest##*[:/]}"
-base=""
+full=""
 if command -v curl >/dev/null 2>&1; then
-  html="$(curl -fsS -m 15 "https://api.github.com/repos/$owner/$repo" 2>/dev/null | sed -n 's/.*"html_url": "\([^"]*\)".*/\1/p' | head -1 || true)"
-  [ -n "$html" ] && base="${html%/}/"
+  full="$(curl -fsS -m 15 "https://api.github.com/repos/$owner/$repo" 2>/dev/null \
+    | python3 -c 'import json,sys; print(json.load(sys.stdin).get("full_name",""))' 2>/dev/null || true)"
 fi
-if [ -z "$base" ]; then
-  base="https://$(printf '%s' "$owner" | tr '[:upper:]' '[:lower:]').github.io/$repo/"
-fi
-printf '%s%s\n' "$base" "${path#/}"
+[ -n "$full" ] || full="$owner/$repo"
+o="${full%%/*}"; r="${full##*/}"
+o="$(printf '%s' "$o" | tr '[:upper:]' '[:lower:]')"
+printf 'https://%s.github.io/%s/%s\n' "$o" "$r" "${path#/}"
