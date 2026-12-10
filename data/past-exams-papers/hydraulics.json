@@ -1,0 +1,102 @@
+{
+ "subject": "هيدروليك (Hydraulics)",
+ "term": "الترم الثاني",
+ "year": "fourth",
+ "note": "أوراق هيدروليك فيها مسائل ومخططات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
+ "papers": [
+  {
+   "id": "hyd-final-2014",
+   "title": "فاينل ٢٠١٤",
+   "kind": "final",
+   "date": "٢٠١٤",
+   "pages": 4,
+   "pdf": "exams/papers/hydraulics/hyd-final-2014.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2014-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2014-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2014-p-03.jpg",
+    "exams/papers/hydraulics/hyd-final-2014-p-04.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "date": "٢٠١٧",
+   "pages": 4,
+   "pdf": "exams/papers/hydraulics/hyd-final-2017.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2017-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2017-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2017-p-03.jpg",
+    "exams/papers/hydraulics/hyd-final-2017-p-04.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2018",
+   "title": "فاينل ٢٠١٨",
+   "kind": "final",
+   "date": "٢٠١٨",
+   "pages": 4,
+   "pdf": "exams/papers/hydraulics/hyd-final-2018.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2018-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2018-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2018-p-03.jpg",
+    "exams/papers/hydraulics/hyd-final-2018-p-04.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2021",
+   "title": "فاينل ٢٠٢١",
+   "kind": "final",
+   "date": "٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/hydraulics/hyd-final-2021.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2021-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2021-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "date": "٢٠٢٢",
+   "pages": 3,
+   "pdf": "exams/papers/hydraulics/hyd-final-2022.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2022-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2022-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2022-p-03.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2023",
+   "title": "فاينل ٢٠٢٣",
+   "kind": "final",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/hydraulics/hyd-final-2023.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2023-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2023-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2023-p-03.jpg"
+   ]
+  },
+  {
+   "id": "hyd-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/hydraulics/hyd-final-2026.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2026-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2026-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2026-p-03.jpg"
+   ]
+  }
+ ]
+}

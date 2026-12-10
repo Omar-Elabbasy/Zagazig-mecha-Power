@@ -48,6 +48,12 @@
      "term": "الترم الأول",
      "slug": "turbo-2",
      "papers": "data/past-exams-papers/turbo-2.json"
+    },
+    {
+     "course": "هيدروليك (Hydraulics)",
+     "term": "الترم الثاني",
+     "slug": "hydraulics",
+     "papers": "data/past-exams-papers/hydraulics.json"
     }
    ]
   }
