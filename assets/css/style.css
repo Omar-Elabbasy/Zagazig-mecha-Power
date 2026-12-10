@@ -1379,3 +1379,5 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
   .nav-cta { padding: 7px 9px; font-size: 11.5px; }
 }
 @media (max-width: 1000px) { .header-views { display: none; } }
+/* تحت 1100px: اسم الشعار بيتشال عشان التنقّل ياخد مكانه */
+@media (max-width: 1100px) { .logo-omar { display: none; } }
