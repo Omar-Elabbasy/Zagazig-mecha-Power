@@ -1,3 +1,4 @@
 .surge/
 .vault/
 node_modules/
+audit.mjs

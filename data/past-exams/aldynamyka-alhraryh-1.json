@@ -23,7 +23,8 @@
    "pages": 11,
    "question_count": 100,
    "source_file_id": "1ILZDrmD3BeuDrXRXlpcSHHLaJ6ukhNes",
-   "note": "100 سؤال اختيار من متعدد، 4 اختيارات"
+   "note": "100 سؤال اختيار من متعدد، 4 اختيارات",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/final-2022-dec.pdf"
   },
   {
    "id": "mid-2020-dec",
@@ -35,7 +36,8 @@
    "pages": 7,
    "question_count": 40,
    "source_file_id": "1RcdO3YgZfQNAeROrv0sTXPL2_7RuPbYZ",
-   "note": "40 سؤال اختيار من متعدد"
+   "note": "40 سؤال اختيار من متعدد",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/mid-2020-dec.pdf"
   },
   {
    "id": "final-2021-mar",
@@ -47,7 +49,8 @@
    "pages": 8,
    "question_count": 90,
    "source_file_id": "1ITa7UQMFGlp7-HbQ-1nRWuwmxZhwhmV7",
-   "note": "90 سؤال اختيار من متعدد، 5 اختيارات"
+   "note": "90 سؤال اختيار من متعدد، 5 اختيارات",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/final-2021-mar.pdf"
   },
   {
    "id": "quiz1",
@@ -59,7 +62,8 @@
    "pages": 6,
    "question_count": 25,
    "source_file_id": "1TxZlF0hkpWsUGTEZcMuiu8otnxM7wsmm",
-   "note": "كويز تدريبي من غير إجابات"
+   "note": "كويز تدريبي من غير إجابات",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/quiz1.pdf"
   },
   {
    "id": "quiz2",
@@ -71,7 +75,8 @@
    "pages": 3,
    "question_count": 18,
    "source_file_id": "1WaEwCBchc6JeEOEn_hhc6b_lIb8OHbkz",
-   "note": "كويز تدريبي من غير إجابات"
+   "note": "كويز تدريبي من غير إجابات",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/quiz2.pdf"
   }
  ],
  "questions": [
@@ -8039,5 +8044,7 @@
   "الأُسس والمحاذير: 10² تظهر كـ102 في النص المستخرج.",
   "الأسئلة اللي فيها معادلات مرسومة (كـصور) أو خياراتها رسومات متعلمة بـnote.",
   "الورقات الماسحة اللي لسه برّه الملف: فاينال 2019، فاينال 2021، ميدتيرم 2020 + فاينال 2019، ميدتيرم 2022، فاينال يناير 2022 (نموذج B)، أسئلة شفوي 2021 ونظري محلول."
- ]
+ ],
+ "all_pdf": "exams/pdf/aldynamyka-alhraryh-1/all.pdf",
+ "all_pages": 35
 }
