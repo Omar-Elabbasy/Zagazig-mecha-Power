@@ -203,7 +203,6 @@ button { font-family: inherit; }
 .hero-follow svg { width: 13px; height: 13px; flex: none; }
 .hero-follow b { font-weight: 700; }
 .hero-follow:hover { background: #0F65D6; }
-@media (min-width: 641px) { .hero-follow { display: none; } }
 
 .hero h1 {
   margin: 0 0 16px;
@@ -1362,3 +1361,11 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 /* زرار يوتيوب في الهيرو: نفس شكل زرار فيسبوك بالظبط، لون يوتيوب بس */
 .hero-follow.hero-follow-yt { background: #FF0000; }
 .hero-follow.hero-follow-yt:hover { background: #D90000; }
+
+/* زرارين المتابعة في الهيرو: جنب الشيب في نفس الصف من غير ما يتصغّر أو يتقصّ */
+@media (max-width: 900px) {
+  .hero-top { gap: 6px; flex-wrap: wrap; }
+  .hero-top .eyebrow { white-space: nowrap; flex: 0 0 auto; }
+  .hero-follow { padding: 6px 8px; font-size: 11px; gap: 4px; }
+  .hero-follow svg { width: 12px; height: 12px; }
+}
