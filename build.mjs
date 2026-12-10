@@ -1429,12 +1429,6 @@ const pastQCount = (s) => {
   const d = pastData(s);
   return d ? d.questions.length : 0;
 };
-const termKey = (s) => {
-  const t = String((s && s.term) || '');
-  if (t.indexOf('ثاني') > -1) return 'second';
-  if (t.indexOf('أول') > -1) return 'first';
-  return '';
-};
 const papersWord = (n) => (n === 1 ? 'ورقة واحدة' : n === 2 ? 'ورقتين' : `${n} أوراق`);
 const papersLine = (s) => {
   const d = pastData(s);
@@ -1462,7 +1456,7 @@ function buildPastExamPapers(y, s) {
   const secs = papers
     .map(
       (p) => `
-  <section class="q-paper" id="p-${esc(p.id)}" data-paper="${esc(p.id)}">
+  <section class="q-paper" id="p-${esc(p.id)}">
     <div class="section-head">
       <div>
         <h2>${esc(p.title)}</h2>
@@ -1497,22 +1491,6 @@ function buildPastExamPapers(y, s) {
   </div>
 </section>
 
-${
-  papers.length > 1
-    ? `<div class="term-nav q-filter">
-  <div class="wrap">
-    <span class="label">الورقة:</span>
-    <button type="button" class="pill active" data-paper="all" aria-pressed="true">كل الأوراق <span class="count">${papers.length}</span></button>
-    ${papers
-      .map(
-        (p) =>
-          `<button type="button" class="pill" data-paper="${esc(p.id)}" aria-pressed="false">${esc(String(p.title).replace(/^امتحان\s*/, ''))} <span class="count">${p.pages || 0}</span></button>`
-      )
-      .join('\n    ')}
-  </div>
-</div>`
-    : ''
-}
 <div class="wrap">
   ${d.note ? `<p class="q-hint" style="margin-top:22px">${esc(d.note)}</p>` : ''}
   <div id="qList">
@@ -1523,9 +1501,7 @@ ${
     <a href="${base}exams/${y.id}.html"><span class="k">رجوع</span><span class="v">امتحانات ${esc(y.name)}</span></a>
     <a href="${base}exams/index.html"><span class="k">الخانة</span><span class="v">امتحانات سابقة</span></a>
   </div>
-</div>
-${papers.length > 1 ? `<script src="${base}assets/js/paper-pills.js?v=${assetV('assets/js/paper-pills.js')}" defer></script>` : ''}
-`;
+</div>`;
   return layout({
     base,
     title: `امتحانات ${esc(s.course)} — ${esc(y.name)} — ${site.title}`,
@@ -1596,7 +1572,7 @@ function buildPastExamsYear(y) {
         )
         .join('');
       return `
-  <section class="section tight" data-term="${termKey(s)}">
+  <section class="section tight">
     <div class="section-head">
       <div>
         <h2>${esc(s.course)}</h2>
@@ -1644,26 +1620,13 @@ function buildPastExamsYear(y) {
     <p class="lede">${subs.length ? `${subs.length} مادة فيها أسئلة سنين.` : 'الملفات بتتجمع.'}</p>
   </div>
 </section>
-${
-  subs.length > 0
-    ? `<div class="term-nav q-filter">
-  <div class="wrap">
-    <span class="label">الترم:</span>
-    <button type="button" class="pill active" data-term="all" aria-pressed="true">الكل <span class="count">${subs.length}</span></button>
-    <button type="button" class="pill" data-term="first" aria-pressed="false">الترم الأول <span class="count">${subs.filter((x) => termKey(x) === 'first').length}</span></button>
-    <button type="button" class="pill" data-term="second" aria-pressed="false">الترم الثاني <span class="count">${subs.filter((x) => termKey(x) === 'second').length}</span></button>
-  </div>
-</div>`
-    : ''
-}
 <div class="wrap">
-  <div id="termSections">${subs.length ? blocks : empty}</div>
+  ${subs.length ? blocks : empty}
   <div class="pager">
     ${next ? `<a href="${base}exams/${next.id}.html"><span class="k">الفرقة اللي بعدها</span><span class="v">${esc(next.name)}</span></a>` : '<span></span>'}
     ${prev ? `<a href="${base}exams/${prev.id}.html" style="text-align:left"><span class="k">الفرقة اللي قبلها</span><span class="v">${esc(prev.name)}</span></a>` : '<span></span>'}
   </div>
 </div>
-<script src="${base}assets/js/year-terms.js?v=${assetV('assets/js/year-terms.js')}" defer></script>
 `;
   return layout({
     base,
