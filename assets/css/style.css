@@ -1392,3 +1392,22 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
   .q-filter .wrap { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
   .q-filter .pill { flex: 0 0 auto; }
 }
+
+/* ---------- أزرار تحميل الـPDF (صفحة الأسئلة) ---------- */
+.q-dl {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font: inherit; font-size: 13px; font-weight: 700; line-height: 1;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.q-dl svg { width: 15px; height: 15px; flex: 0 0 auto; }
+.q-dl:hover { background: var(--accent-soft); border-color: var(--sand); transform: translateY(-1px); }
+.q-dl-all { background: var(--accent); border-color: var(--accent); color: #3B2503; box-shadow: 0 6px 16px rgba(231, 154, 46, .22); }
+.q-dl-all:hover { background: #F0A93F; border-color: #F0A93F; }
+.cs-bar .q-dl-all { padding: 8px 14px; font-size: 13px; }
+@media (max-width: 600px) {
+  .q-dl { font-size: 12.5px; padding: 6px 10px; }
+  .cs-bar { flex-wrap: wrap; }
+}

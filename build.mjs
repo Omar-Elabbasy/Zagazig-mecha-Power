@@ -142,6 +142,7 @@ const icon = (name, cls = '') => {
     video: '<rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 11 5-3v8l-5-3"/>',
     folder: '<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h3.2l2 2.5h7.8A2.5 2.5 0 0 1 21 10v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7.5Z"/>',
     file: '<path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/>',
+    download: '<path d="M12 4v10.5"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/>',
     book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 1 4 18.5v-13Z"/><path d="M8 3v18"/>',
     board: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4"/><path d="M8 20h8"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/>',
@@ -1586,6 +1587,7 @@ function buildPastExamQuestions(y, s) {
         <h2>${esc(p.title)}</h2>
         <p>${[p.question_count ? `${p.question_count} سؤال` : '', p.pages ? `${p.pages} صفحة` : '', p.date || ''].filter(Boolean).join(' · ')}</p>
       </div>
+      ${p.pdf ? `<a class="q-dl" href="${base}${esc(p.pdf)}" download type="application/pdf">${icon('download')}<span>تحميل PDF</span></a>` : ''}
     </div>
     ${cards}
   </section>`;
@@ -1621,7 +1623,7 @@ function buildPastExamQuestions(y, s) {
     <input id="qSearch" type="search" placeholder="دوّر في نص السؤال أو الخيارات" autocomplete="off" aria-label="بحث في الأسئلة">
     <button type="button" class="cs-clear" id="qClear" hidden>مسح</button>
   </div>
-  <div class="cs-bar"><span id="qCount">${qs.length} سؤال</span></div>
+  <div class="cs-bar">${d.all_pdf ? `<a class="q-dl q-dl-all" href="${base}${esc(d.all_pdf)}" download type="application/pdf">${icon('download')}<span>حمّل الكل (${papers.length} أوراق)</span></a>` : ''}<span id="qCount">${qs.length} سؤال</span></div>
   ${note ? `<p class="q-hint">${esc(note)}</p>` : ''}
   <p class="cs-empty" id="qEmpty" hidden>مفيش سؤال فيه الكلمة دي. جرّب كلمة أقصر.</p>
 
