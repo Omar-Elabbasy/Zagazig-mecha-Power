@@ -24,6 +24,12 @@
    "id": "fourth",
    "subjects": [
     {
+     "course": "محطات قوى (Power Plants)",
+     "term": "الترم الأول",
+     "slug": "power-plants",
+     "data": "data/past-exams/power-plants.json"
+    },
+    {
      "course": "التكييف والتبريد (AC)",
      "term": "الترم الأول",
      "slug": "ac",
