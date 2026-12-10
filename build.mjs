@@ -1464,6 +1464,7 @@ function buildPastExamPapers(y, s) {
       </div>
       ${p.pdf ? `<a class="q-dl" href="${base}${esc(p.pdf)}" download type="application/pdf">${icon('download')}<span>تحميل PDF</span></a>` : ''}
     </div>
+    ${p.note ? `<p class="q-hint" style="margin:10px 0 0">${esc(p.note)}</p>` : ''}
     <div class="paper-imgs">
       ${(p.images || [])
         .map(

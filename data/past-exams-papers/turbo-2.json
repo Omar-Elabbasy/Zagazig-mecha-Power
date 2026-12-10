@@ -1,0 +1,118 @@
+{
+ "subject": "آلات الموائع (2) — تربو 2",
+ "term": "الترم الأول",
+ "year": "fourth",
+ "note": "أوراق تربو 2 فيها مسائل تصميم ومخططات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وبعضها أسئلة بس — وكل ورقة مكتوب فوقها حالتها.",
+ "papers": [
+  {
+   "id": "turbo-final-2018",
+   "title": "فاينل ٢٠١٨",
+   "kind": "final",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/turbo/turbo-final-2018.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2018-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2018-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2019",
+   "title": "فاينل ٢٠١٩",
+   "kind": "final",
+   "date": "يناير ٢٠١٩",
+   "pages": 4,
+   "pdf": "exams/papers/turbo/turbo-final-2019.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2019-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-03.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-04.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2020",
+   "title": "فاينل ٢٠٢٠",
+   "kind": "final",
+   "date": "٢٠٢٠",
+   "pages": 3,
+   "pdf": "exams/papers/turbo/turbo-final-2020.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2020-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2020-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2020-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2021",
+   "title": "فاينل ٢٠٢١",
+   "kind": "final",
+   "date": "يناير ٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/turbo/turbo-final-2021.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2021-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2021-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "date": "فبراير ٢٠٢٢",
+   "pages": 11,
+   "pdf": "exams/papers/turbo/turbo-final-2022.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2022-p-00.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-03.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-04.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-05.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-06.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-07.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-08.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-09.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-10.jpg"
+   ],
+   "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "turbo-final-2023",
+   "title": "فاينل ٢٠٢٣",
+   "kind": "final",
+   "date": "يناير ٢٠٢٣",
+   "pages": 12,
+   "pdf": "exams/papers/turbo/turbo-final-2023.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2023-p-00.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-03.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-04.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-05.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-06.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-07.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-08.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-09.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-10.jpg",
+    "exams/papers/turbo/turbo-final-2023-p-11.jpg"
+   ],
+   "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "turbo-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/turbo/turbo-final-2026.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2026-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2026-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2026-p-03.jpg"
+   ]
+  }
+ ]
+}
