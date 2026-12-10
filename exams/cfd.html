@@ -60,11 +60,22 @@
   </div>
 </section>
 
+<div class="term-nav q-filter">
+  <div class="wrap">
+    <span class="label">الورقة:</span>
+    <button type="button" class="pill active" data-paper="all" aria-pressed="true">كل الأوراق <span class="count">5</span></button>
+    <button type="button" class="pill" data-paper="cfd-final-2016" aria-pressed="false">فاينل ٢٠١٦ <span class="count">2</span></button>
+    <button type="button" class="pill" data-paper="cfd-final-2020" aria-pressed="false">فاينل ٢٠٢٠ <span class="count">8</span></button>
+    <button type="button" class="pill" data-paper="cfd-final-2022" aria-pressed="false">فاينل ٢٠٢٢ <span class="count">8</span></button>
+    <button type="button" class="pill" data-paper="cfd-final-2024" aria-pressed="false">فاينل ٢٠٢٤ <span class="count">2</span></button>
+    <button type="button" class="pill" data-paper="cfd-final-2025" aria-pressed="false">فاينل ٢٠٢٦ <span class="count">2</span></button>
+  </div>
+</div>
 <div class="wrap">
   <p class="q-hint" style="margin-top:22px">أوراق CFD فيها معادلات ومخططات ومسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).</p>
   <div id="qList">
     
-  <section class="q-paper" id="p-cfd-final-2016">
+  <section class="q-paper" id="p-cfd-final-2016" data-paper="cfd-final-2016">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٦</h2>
@@ -79,7 +90,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-cfd-final-2020">
+  <section class="q-paper" id="p-cfd-final-2020" data-paper="cfd-final-2020">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠٢٠</h2>
@@ -100,7 +111,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-cfd-final-2022">
+  <section class="q-paper" id="p-cfd-final-2022" data-paper="cfd-final-2022">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠٢٢</h2>
@@ -121,7 +132,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-cfd-final-2024">
+  <section class="q-paper" id="p-cfd-final-2024" data-paper="cfd-final-2024">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠٢٤</h2>
@@ -136,7 +147,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-cfd-final-2025">
+  <section class="q-paper" id="p-cfd-final-2025" data-paper="cfd-final-2025">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠٢٦</h2>
@@ -157,6 +168,8 @@
     <a href="../exams/index.html"><span class="k">الخانة</span><span class="v">امتحانات سابقة</span></a>
   </div>
 </div>
+<script src="../assets/js/paper-pills.js?v=f7b5b5c8" defer></script>
+
 
 
 <footer class="site-footer">

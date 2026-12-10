@@ -48,7 +48,11 @@
   pills.forEach(function (b) {
     b.addEventListener('click', function () {
       paper = b.getAttribute('data-paper') || 'all';
-      pills.forEach(function (x) { x.classList.toggle('active', x === b); });
+      pills.forEach(function (x) {
+        x.classList.toggle('active', x === b);
+        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+      });
+      if (b.scrollIntoView) b.scrollIntoView({ inline: 'nearest', block: 'nearest' });
       apply();
     });
   });
