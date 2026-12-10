@@ -1,8 +1,8 @@
 {
   "subject": "محطات قوى — MPE 411",
   "generated_at": "2026-12-10",
-  "question_count": 180,
-  "paper_count": 2,
+  "question_count": 442,
+  "paper_count": 5,
   "papers": [
     {
       "id": "pp-final-2022",
@@ -25,6 +25,39 @@
       "question_count": 74,
       "course": "محطات قوى — MPE 411",
       "pdf": "exams/papers/power-plants/pp-final-2023.pdf"
+    },
+    {
+      "id": "pp-final-2019",
+      "title": "امتحان الفاينل (Model 3) — يناير ٢٠١٩",
+      "date": "02/01/2019",
+      "kind": "final",
+      "kind_ar": "فاينال",
+      "pages": 7,
+      "question_count": 81,
+      "course": "محطات قوى — MPE 411",
+      "pdf": "exams/papers/power-plants/pp-final-2019.pdf"
+    },
+    {
+      "id": "pp-final-2020",
+      "title": "امتحان الفاينل (Model 1) — ديسمبر ٢٠١٩",
+      "date": "26/12/2019",
+      "kind": "final",
+      "kind_ar": "فاينال",
+      "pages": 7,
+      "question_count": 82,
+      "course": "محطات قوى — MPE 411",
+      "pdf": "exams/papers/power-plants/pp-final-2020.pdf"
+    },
+    {
+      "id": "pp-final-2021",
+      "title": "امتحان الفاينل (Model A) — فبراير ٢٠٢١",
+      "date": "28/02/2021",
+      "kind": "final",
+      "kind_ar": "فاينال",
+      "pages": 9,
+      "question_count": 99,
+      "course": "محطات قوى — MPE 411",
+      "pdf": "exams/papers/power-plants/pp-final-2021.pdf"
     }
   ],
   "questions": [
@@ -4302,6 +4335,6327 @@
       ],
       "context": [
         "Biogas has the composition of 70% Methane and the rest is CO2. The enthalpy of formation of CO2 = -8,946 kJ/kg, H2O (vapor) = -13,430 kJ/kg and Methane = -4,699 kJ/kg. The latent heat of the water vapor is 2200 kJ/kg."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 1,
+      "text": "Comparing Steam power plant with a hydraulic power plant is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Same reliability"
+        },
+        {
+          "key": "B",
+          "text": "Less reliable"
+        },
+        {
+          "key": "C",
+          "text": "Can not be compared"
+        },
+        {
+          "key": "D",
+          "text": "More reliable"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 2,
+      "text": "Which of the following is not considered a renewable energy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "wind energy"
+        },
+        {
+          "key": "B",
+          "text": "Solar energy"
+        },
+        {
+          "key": "C",
+          "text": "Hydro energy"
+        },
+        {
+          "key": "D",
+          "text": "Nuclear energy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 3,
+      "text": "Gas turbine suffers from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Affected by ambient conditions"
+        },
+        {
+          "key": "B",
+          "text": "Has high impact on the environment"
+        },
+        {
+          "key": "C",
+          "text": "Does not have a wide range of output power"
+        },
+        {
+          "key": "D",
+          "text": "Needs long installation time"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 4,
+      "text": "Fuel cells enjoy the following characteristics except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quietness"
+        },
+        {
+          "key": "B",
+          "text": "Environmentally friendly"
+        },
+        {
+          "key": "C",
+          "text": "Use different types of fuels"
+        },
+        {
+          "key": "D",
+          "text": "High efficiency"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 5,
+      "text": "The distributed power system has the advantage of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "High efficiency"
+        },
+        {
+          "key": "B",
+          "text": "Easier to control and manage"
+        },
+        {
+          "key": "C",
+          "text": "Rely on few number of large plants"
+        },
+        {
+          "key": "D",
+          "text": "Best for load management"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 6,
+      "text": "A Substation Plant is used for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Voltage reduction"
+        },
+        {
+          "key": "B",
+          "text": "Power generation from fossil fuel"
+        },
+        {
+          "key": "C",
+          "text": "Power generation from renewable energy"
+        },
+        {
+          "key": "D",
+          "text": "Current reduction"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 7,
+      "text": "Transmission lines are operated on higher voltages to ensure:",
+      "options": [
+        {
+          "key": "A",
+          "text": "To be protected against electricity theft"
+        },
+        {
+          "key": "B",
+          "text": "Less transmission losses"
+        },
+        {
+          "key": "C",
+          "text": "To be suitable for Alternating Current (AC)"
+        },
+        {
+          "key": "D",
+          "text": "High current flow"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 8,
+      "text": "Steam Power plants suffer from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Low reliability"
+        },
+        {
+          "key": "B",
+          "text": "Needs large quantity of cooling water"
+        },
+        {
+          "key": "C",
+          "text": "Affected by the ambient conditions"
+        },
+        {
+          "key": "D",
+          "text": "Cannot operate on solid fuel"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 9,
+      "text": "Solar thermal power plants can be one of the following types of plants except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Concentrated Dish"
+        },
+        {
+          "key": "B",
+          "text": "Concentrating tower"
+        },
+        {
+          "key": "C",
+          "text": "Parabolic concentrators"
+        },
+        {
+          "key": "D",
+          "text": "Concentrated Photovoltaic"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 10,
+      "text": "The following fuels are considered as low heating value fuels, except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cock oven gases"
+        },
+        {
+          "key": "B",
+          "text": "Hydrogen"
+        },
+        {
+          "key": "C",
+          "text": "Blast furnace gases"
+        },
+        {
+          "key": "D",
+          "text": "Landfill gases"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 11,
+      "text": "If the Equivalence Ratio is higher than 1, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Combustion is at Stoichiometric condition"
+        },
+        {
+          "key": "B",
+          "text": "Combustion is at rich condition"
+        },
+        {
+          "key": "C",
+          "text": "Combustion is carried at correct A/F ratio"
+        },
+        {
+          "key": "D",
+          "text": "Combustion is at lean condition"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 12,
+      "text": "In case of stoichiometric combustion of Carbon Monoxide leads to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The volume of the products is less than the volume of reactants"
+        },
+        {
+          "key": "B",
+          "text": "There is no volume change"
+        },
+        {
+          "key": "C",
+          "text": "The volume of Oxygen should be equal to the volume of CO"
+        },
+        {
+          "key": "D",
+          "text": "The volume of the products is larger than the volume of reactants"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 13,
+      "text": "The saturated chain structured Hydrocarbon can be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aromatics"
+        },
+        {
+          "key": "B",
+          "text": "Cycloparaffin"
+        },
+        {
+          "key": "C",
+          "text": "Olefin"
+        },
+        {
+          "key": "D",
+          "text": "Paraffins"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 14,
+      "text": "Oxygenated fuel is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Liquid Petroleum gas"
+        },
+        {
+          "key": "B",
+          "text": "Light Diesel Fuel"
+        },
+        {
+          "key": "C",
+          "text": "Natural gas"
+        },
+        {
+          "key": "D",
+          "text": "Alcohols"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 15,
+      "text": "Flame stability can be achieved by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Control the flame speed to be balanced with the flow of reactants"
+        },
+        {
+          "key": "B",
+          "text": "Preheating the combustion air"
+        },
+        {
+          "key": "C",
+          "text": "Increase the flow of the reactants"
+        },
+        {
+          "key": "D",
+          "text": "Increase swirl of the combustion air"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 16,
+      "text": "The following gas does not have a Greenhouse effect:",
+      "options": [
+        {
+          "key": "A",
+          "text": "CO2"
+        },
+        {
+          "key": "B",
+          "text": "Nitrogen"
+        },
+        {
+          "key": "C",
+          "text": "Unburned Hydrocarbon"
+        },
+        {
+          "key": "D",
+          "text": "NOx"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 17,
+      "text": "As the temperature of the products is higher, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lower enthalpy of formation"
+        },
+        {
+          "key": "B",
+          "text": "Lower enthalpy of reaction"
+        },
+        {
+          "key": "C",
+          "text": "Higher enthalpy of formation"
+        },
+        {
+          "key": "D",
+          "text": "Higher enthalpy of reaction"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 18,
+      "text": "The combustion will achieve the highest possible temperature if its carried under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Constant pressure conditions"
+        },
+        {
+          "key": "B",
+          "text": "Constant volume conditions"
+        },
+        {
+          "key": "C",
+          "text": "Isothermal conditions"
+        },
+        {
+          "key": "D",
+          "text": "Adiabatic conditions"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 19,
+      "text": "The H2O in the products of combustion at 25 C will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "In a Vapor state"
+        },
+        {
+          "key": "B",
+          "text": "In a Gaseous state"
+        },
+        {
+          "key": "C",
+          "text": "In liquid state"
+        },
+        {
+          "key": "D",
+          "text": "The state will depend on the H2O partial pressure"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 20,
+      "text": "If the fuel does not include Hydrogen, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has one heating value"
+        },
+        {
+          "key": "B",
+          "text": "It has only lower heating value"
+        },
+        {
+          "key": "C",
+          "text": "It has only higher heating value"
+        },
+        {
+          "key": "D",
+          "text": "The higher heating value is much higher than the lower heating value"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 21,
+      "text": "An economizer in a boiler.......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increases steam pressure"
+        },
+        {
+          "key": "B",
+          "text": "Increases steam flow"
+        },
+        {
+          "key": "C",
+          "text": "Decreases fuel consumption"
+        },
+        {
+          "key": "D",
+          "text": "Decreases steam pressure"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 22,
+      "text": "Fire tube boilers are those in which............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flue gases pass through tubes and water around it"
+        },
+        {
+          "key": "B",
+          "text": "Water passes through the tubes and flue gases around it"
+        },
+        {
+          "key": "C",
+          "text": "Work is done during adiabatic expansion"
+        },
+        {
+          "key": "D",
+          "text": "Change is enthalpy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 23,
+      "text": "Water tube boilers produces steam at a .............. pressure than that of fire tube boilers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Higher"
+        },
+        {
+          "key": "B",
+          "text": "Lower"
+        },
+        {
+          "key": "C",
+          "text": "Same"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 24,
+      "text": "The ratio of heat actually used in producing the steam to the heat liberated in the furnace is called......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Steam efficiency"
+        },
+        {
+          "key": "B",
+          "text": "Boiler efficiency"
+        },
+        {
+          "key": "C",
+          "text": "Evaporation capacity"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 25,
+      "text": "The work ratio is defined as the ratio of.........",
+      "options": [
+        {
+          "key": "A",
+          "text": "positive work output to net work output"
+        },
+        {
+          "key": "B",
+          "text": "net work output to positive work output"
+        },
+        {
+          "key": "C",
+          "text": "heat input to work output"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 26,
+      "text": "The losses in condenser are.............",
+      "options": [
+        {
+          "key": "A",
+          "text": "small"
+        },
+        {
+          "key": "B",
+          "text": "Large"
+        },
+        {
+          "key": "C",
+          "text": "always constant"
+        },
+        {
+          "key": "D",
+          "text": "none of the mentioned"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 27,
+      "text": "Using regenerator in Brayton cycle ....... the output power",
+      "options": [
+        {
+          "key": "A",
+          "text": "increases"
+        },
+        {
+          "key": "B",
+          "text": "decreases considerably"
+        },
+        {
+          "key": "C",
+          "text": "decreases a bit"
+        },
+        {
+          "key": "D",
+          "text": "fixes"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 28,
+      "text": "Gas turbine power plants have ....... environmental restrictions than other heat prime movers",
+      "options": [
+        {
+          "key": "A",
+          "text": "fewer"
+        },
+        {
+          "key": "B",
+          "text": "equal"
+        },
+        {
+          "key": "C",
+          "text": "larger"
+        },
+        {
+          "key": "D",
+          "text": "no"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 29,
+      "text": "Two-shaft gas turbine allows the load to be driven at ....... speeds",
+      "options": [
+        {
+          "key": "A",
+          "text": "constant"
+        },
+        {
+          "key": "B",
+          "text": "variable"
+        },
+        {
+          "key": "C",
+          "text": "low"
+        },
+        {
+          "key": "D",
+          "text": "High"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 30,
+      "text": "Whether primary or main coolant, the fluid that enters the nuclear reactor should have ......... cycle",
+      "options": [
+        {
+          "key": "A",
+          "text": "open"
+        },
+        {
+          "key": "B",
+          "text": "closed"
+        },
+        {
+          "key": "C",
+          "text": "both open and closed"
+        },
+        {
+          "key": "D",
+          "text": "either open or closed"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 31,
+      "text": "As number of atoms increases in the gas molecules, its molar specific heat at constant pressure .........",
+      "options": [
+        {
+          "key": "A",
+          "text": "becomes insignificant"
+        },
+        {
+          "key": "B",
+          "text": "decreases"
+        },
+        {
+          "key": "C",
+          "text": "remains the same"
+        },
+        {
+          "key": "D",
+          "text": "increases"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 32,
+      "text": "Specific heat at constant pressure (per unit mass) for He is ........ than its counterpart of air",
+      "options": [
+        {
+          "key": "A",
+          "text": "the same"
+        },
+        {
+          "key": "B",
+          "text": "smaller"
+        },
+        {
+          "key": "C",
+          "text": "larger"
+        },
+        {
+          "key": "D",
+          "text": "nearly the same"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 33,
+      "text": "The condition of optimum pressure ratio for ideal Brayton cycle is .........",
+      "options": [
+        {
+          "key": "A",
+          "text": "T2 = sqrt(T1 T3)"
+        },
+        {
+          "key": "B",
+          "text": "T2 = sqrt(T3/T1)"
+        },
+        {
+          "key": "C",
+          "text": "T2 = sqrt(T1 T4)"
+        },
+        {
+          "key": "D",
+          "text": "T2 = sqrt(T4/T1)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 34,
+      "text": "When regenerator is inserted into the gas turbine cycle, the optimum pressure ratio for its efficiency tends to .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "increase"
+        },
+        {
+          "key": "B",
+          "text": "decrease"
+        },
+        {
+          "key": "C",
+          "text": "remain the same"
+        },
+        {
+          "key": "D",
+          "text": "make a bit difference"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 35,
+      "text": "Turbine reheating ........ of Brayton cycle",
+      "options": [
+        {
+          "key": "A",
+          "text": "decreases efficiency and output power"
+        },
+        {
+          "key": "B",
+          "text": "decreases efficiency and increases output power"
+        },
+        {
+          "key": "C",
+          "text": "increases efficiency and decreases output power"
+        },
+        {
+          "key": "D",
+          "text": "increases efficiency and output power"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 36,
+      "text": "Gas temperatures above 1350 C would necessitates ......... cooling",
+      "options": [
+        {
+          "key": "A",
+          "text": "air convection"
+        },
+        {
+          "key": "B",
+          "text": "air impingement"
+        },
+        {
+          "key": "C",
+          "text": "water"
+        },
+        {
+          "key": "D",
+          "text": "hybrid"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 37,
+      "text": "With the same units of combined cycle power plant, multiple pressure steam has ......... efficiency than single steam one",
+      "options": [
+        {
+          "key": "A",
+          "text": "higher"
+        },
+        {
+          "key": "B",
+          "text": "lower"
+        },
+        {
+          "key": "C",
+          "text": "same"
+        },
+        {
+          "key": "D",
+          "text": "can't tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 38,
+      "text": "For combined cycle nuclear power plants, coupling between both cycles occurs at ..........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Regenerator"
+        },
+        {
+          "key": "B",
+          "text": "condenser of the steam power plant"
+        },
+        {
+          "key": "C",
+          "text": "both (a) and (b)"
+        },
+        {
+          "key": "D",
+          "text": "feed water heater"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 39,
+      "text": "Film cooling of turbine blades operates ......... convection cooling",
+      "options": [
+        {
+          "key": "A",
+          "text": "better than"
+        },
+        {
+          "key": "B",
+          "text": "together with"
+        },
+        {
+          "key": "C",
+          "text": "after"
+        },
+        {
+          "key": "D",
+          "text": "less than"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 40,
+      "text": "In an impulse turbine .........",
+      "options": [
+        {
+          "key": "A",
+          "text": "The steam expands in nozzles only and there is a pressure drop and enthalpy drop"
+        },
+        {
+          "key": "B",
+          "text": "The steam expands both in fixed and moving blades continuously"
+        },
+        {
+          "key": "C",
+          "text": "The steam expands in moving blades only"
+        },
+        {
+          "key": "D",
+          "text": "The pressure and enthalpy of steam remains constant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 41,
+      "text": "The ratio of work done on the blades per kg of steam to the energy supplied to the blades is called...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stage efficiency"
+        },
+        {
+          "key": "B",
+          "text": "Blade efficiency"
+        },
+        {
+          "key": "C",
+          "text": "Nozzle efficiency"
+        },
+        {
+          "key": "D",
+          "text": "Mechanical efficiency"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 42,
+      "text": "The maximum blade efficiency of a De-Laval turbine is (where theta is the nozzle angle, and Steam Velocity is Vs1) .........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sin^2 theta"
+        },
+        {
+          "key": "B",
+          "text": "Cos^2 theta"
+        },
+        {
+          "key": "C",
+          "text": "(Vs1 Sin theta)/2"
+        },
+        {
+          "key": "D",
+          "text": "(Vs1 Cos theta)/2"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 43,
+      "text": "In an ideal velocity compounded impulse turbine, when steam flows through the second row of moving blades.............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Absolute Velocity increases"
+        },
+        {
+          "key": "B",
+          "text": "Pressure decreases"
+        },
+        {
+          "key": "C",
+          "text": "Absolute Velocity decreases"
+        },
+        {
+          "key": "D",
+          "text": "Both (b) and (c)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 44,
+      "text": "In a reaction turbine, when steam flows through the fixed blades, ....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pressure and velocity both decreases"
+        },
+        {
+          "key": "B",
+          "text": "Pressure increases while velocity decreases"
+        },
+        {
+          "key": "C",
+          "text": "Pressure and velocity both increases"
+        },
+        {
+          "key": "D",
+          "text": "Pressure decreases while velocity increases"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 45,
+      "text": "If the Isentropic enthalpy drop in moving blade is two-thirds of the isentropic enthalpy drop in fixed blades, the degree of reaction will be........",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.56"
+        },
+        {
+          "key": "B",
+          "text": "0.5"
+        },
+        {
+          "key": "C",
+          "text": "0.67"
+        },
+        {
+          "key": "D",
+          "text": "0.4"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 46,
+      "text": "The biggest source of losses in the steam turbine is attributed to .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fluid friction"
+        },
+        {
+          "key": "B",
+          "text": "Super-saturation"
+        },
+        {
+          "key": "C",
+          "text": "Leakage"
+        },
+        {
+          "key": "D",
+          "text": "Heat Transfer"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 47,
+      "text": "In large multi-stage turbines at high boiler conditions, the first stages is usually of ........... type",
+      "options": [
+        {
+          "key": "A",
+          "text": "Velocity compound"
+        },
+        {
+          "key": "B",
+          "text": "pressure compound"
+        },
+        {
+          "key": "C",
+          "text": "reaction"
+        },
+        {
+          "key": "D",
+          "text": "De-Laval"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 48,
+      "text": "The main disadvantage of the reaction turbine that it is",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not suitable for large pressure drop"
+        },
+        {
+          "key": "B",
+          "text": "Low efficiency"
+        },
+        {
+          "key": "C",
+          "text": "High friction losses"
+        },
+        {
+          "key": "D",
+          "text": "All above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 49,
+      "text": "In impulse turbine, when friction is neglected, the relative velocity of steam at outlet tip of the blade is ......... the relative velocity of steam at inlet tip of the blade.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Equal to"
+        },
+        {
+          "key": "B",
+          "text": "Less than"
+        },
+        {
+          "key": "C",
+          "text": "Greater than"
+        },
+        {
+          "key": "D",
+          "text": "None of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 50,
+      "text": "The compounding of turbines is done in order to ........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reduce the speed of rotor"
+        },
+        {
+          "key": "B",
+          "text": "Improve efficiency"
+        },
+        {
+          "key": "C",
+          "text": "Reduce exit losses"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 51,
+      "text": "In reaction turbines, the axial thrust is due to ..........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pressure drop across the rotor"
+        },
+        {
+          "key": "B",
+          "text": "Change in axial momentum"
+        },
+        {
+          "key": "C",
+          "text": "Both (a) and (b)"
+        },
+        {
+          "key": "D",
+          "text": "Only (b)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 52,
+      "text": "Turbine sections that operate in a two-phase region is ......... than those operate in the superheat region.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Substantially less efficient"
+        },
+        {
+          "key": "B",
+          "text": "slightly less efficient"
+        },
+        {
+          "key": "C",
+          "text": "Slightly more efficient"
+        },
+        {
+          "key": "D",
+          "text": "substantially more efficient"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 53,
+      "text": "The quality of the steam at the turbine exit = .........",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.8099"
+        },
+        {
+          "key": "B",
+          "text": "0.815"
+        },
+        {
+          "key": "C",
+          "text": "0.836"
+        },
+        {
+          "key": "D",
+          "text": "0.857"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 54,
+      "text": "The fraction of the total steam flow extracted equals......",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1645"
+        },
+        {
+          "key": "B",
+          "text": "0.1662"
+        },
+        {
+          "key": "C",
+          "text": "0.1654"
+        },
+        {
+          "key": "D",
+          "text": "0.1671"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 55,
+      "text": "The specific enthalpy of steam at turbine exit = ............ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2145"
+        },
+        {
+          "key": "B",
+          "text": "2121"
+        },
+        {
+          "key": "C",
+          "text": "2173"
+        },
+        {
+          "key": "D",
+          "text": "2100"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 56,
+      "text": "The specific enthalpy of steam at turbine inlet = ............. [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "3181"
+        },
+        {
+          "key": "B",
+          "text": "3214"
+        },
+        {
+          "key": "C",
+          "text": "3251"
+        },
+        {
+          "key": "D",
+          "text": "3275"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 57,
+      "text": "The specific enthalpy of steam at boiler inlet = ............ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "568.8"
+        },
+        {
+          "key": "B",
+          "text": "588.7"
+        },
+        {
+          "key": "C",
+          "text": "608.6"
+        },
+        {
+          "key": "D",
+          "text": "628.9"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 58,
+      "text": "The specific enthalpy of steam at the extraction point = ............ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2616"
+        },
+        {
+          "key": "B",
+          "text": "2626"
+        },
+        {
+          "key": "C",
+          "text": "2656"
+        },
+        {
+          "key": "D",
+          "text": "2686"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 4 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or charts.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 59,
+      "text": "The specific enthalpy of steam at boiler inlet = ........... [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "996"
+        },
+        {
+          "key": "B",
+          "text": "1004"
+        },
+        {
+          "key": "C",
+          "text": "1012"
+        },
+        {
+          "key": "D",
+          "text": "1018"
+        }
+      ],
+      "context": [
+        "Now consider the regenerative Rankine cycle shown in the paper: steam leaves the boiler and enters the turbine at 8 MPa and 480 C. The pressure in the feedwater heater is 2 MPa and the water leaving it is saturated liquid at 2 MPa. The steam leaves the condenser as a saturated liquid at 8 kPa. State-point specific enthalpy (kJ/kg): 1 = 3348, 2 = 2964, 3 = 2085, 4 = 174, 5 = 182, 8 = 909, and y = 0.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 60,
+      "text": "The thermal efficiency of the cycle...........",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.3724"
+        },
+        {
+          "key": "B",
+          "text": "0.3788"
+        },
+        {
+          "key": "C",
+          "text": "0.3854"
+        },
+        {
+          "key": "D",
+          "text": "0.3964"
+        }
+      ],
+      "context": [
+        "Now consider the regenerative Rankine cycle shown in the paper: steam leaves the boiler and enters the turbine at 8 MPa and 480 C. The pressure in the feedwater heater is 2 MPa and the water leaving it is saturated liquid at 2 MPa. The steam leaves the condenser as a saturated liquid at 8 kPa. State-point specific enthalpy (kJ/kg): 1 = 3348, 2 = 2964, 3 = 2085, 4 = 174, 5 = 182, 8 = 909, and y = 0.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 61,
+      "text": "If the net power output of the cycle is 200 MW, the mass flow rate of steam entering the high pressure turbine will be ................ [kg/h]",
+      "options": [
+        {
+          "key": "A",
+          "text": "6.63 x 10^5"
+        },
+        {
+          "key": "B",
+          "text": "6.82 x 10^5"
+        },
+        {
+          "key": "C",
+          "text": "7.2 x 10^5"
+        },
+        {
+          "key": "D",
+          "text": "7.97 x 10^5"
+        }
+      ],
+      "context": [
+        "Now consider the regenerative Rankine cycle shown in the paper: steam leaves the boiler and enters the turbine at 8 MPa and 480 C. The pressure in the feedwater heater is 2 MPa and the water leaving it is saturated liquid at 2 MPa. The steam leaves the condenser as a saturated liquid at 8 kPa. State-point specific enthalpy (kJ/kg): 1 = 3348, 2 = 2964, 3 = 2085, 4 = 174, 5 = 182, 8 = 909, and y = 0.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 62,
+      "text": "If the FWH is removed, the thermal efficiency of the current cycle..........",
+      "options": [
+        {
+          "key": "A",
+          "text": "decreases by 2.9 %"
+        },
+        {
+          "key": "B",
+          "text": "decreases by 12.9 %"
+        },
+        {
+          "key": "C",
+          "text": "Increases by 2.9 %"
+        },
+        {
+          "key": "D",
+          "text": "Stay the same"
+        }
+      ],
+      "context": [
+        "Now consider the regenerative Rankine cycle shown in the paper: steam leaves the boiler and enters the turbine at 8 MPa and 480 C. The pressure in the feedwater heater is 2 MPa and the water leaving it is saturated liquid at 2 MPa. The steam leaves the condenser as a saturated liquid at 8 kPa. State-point specific enthalpy (kJ/kg): 1 = 3348, 2 = 2964, 3 = 2085, 4 = 174, 5 = 182, 8 = 909, and y = 0.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 63,
+      "text": "CO2:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.39"
+        },
+        {
+          "key": "B",
+          "text": "0.42"
+        },
+        {
+          "key": "C",
+          "text": "0.45"
+        },
+        {
+          "key": "D",
+          "text": "0.48"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C has the following volumetric analysis: CO 30%, H2 8%, CO2 12% and the rest is Nitrogen. For one mole of fuel, the number of produced mol for different products at stoichiometric combustion conditions are:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 64,
+      "text": "H2O:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.14"
+        },
+        {
+          "key": "B",
+          "text": "0.12"
+        },
+        {
+          "key": "C",
+          "text": "0.10"
+        },
+        {
+          "key": "D",
+          "text": "0.08"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C has the following volumetric analysis: CO 30%, H2 8%, CO2 12% and the rest is Nitrogen. For one mole of fuel, the number of produced mol for different products at stoichiometric combustion conditions are:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 65,
+      "text": "N2:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.9163"
+        },
+        {
+          "key": "B",
+          "text": "1.0163"
+        },
+        {
+          "key": "C",
+          "text": "1.1163"
+        },
+        {
+          "key": "D",
+          "text": "1.2163"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C has the following volumetric analysis: CO 30%, H2 8%, CO2 12% and the rest is Nitrogen. For one mole of fuel, the number of produced mol for different products at stoichiometric combustion conditions are:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 66,
+      "text": "O2:",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.23"
+        },
+        {
+          "key": "B",
+          "text": "0.19"
+        },
+        {
+          "key": "C",
+          "text": "0.15"
+        },
+        {
+          "key": "D",
+          "text": "0.12"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C has the following volumetric analysis: CO 30%, H2 8%, CO2 12% and the rest is Nitrogen. For one mole of fuel, the number of produced mol for different products at stoichiometric combustion conditions are:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 67,
+      "text": "CO2",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.96"
+        },
+        {
+          "key": "B",
+          "text": "0.76"
+        },
+        {
+          "key": "C",
+          "text": "1.16"
+        },
+        {
+          "key": "D",
+          "text": "0.56"
+        }
+      ],
+      "context": [
+        "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 68,
+      "text": "CO",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.054"
+        },
+        {
+          "key": "B",
+          "text": "1.024"
+        },
+        {
+          "key": "C",
+          "text": "1.046"
+        },
+        {
+          "key": "D",
+          "text": "0.946"
+        }
+      ],
+      "context": [
+        "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 69,
+      "text": "H2O",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.859"
+        },
+        {
+          "key": "B",
+          "text": "1.859"
+        },
+        {
+          "key": "C",
+          "text": "0.859"
+        },
+        {
+          "key": "D",
+          "text": "1.259"
+        }
+      ],
+      "context": [
+        "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 70,
+      "text": "Hp — the enthalpy of the products of combustion for one mol of fuel in kJ will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "-150299"
+        },
+        {
+          "key": "B",
+          "text": "-160299"
+        },
+        {
+          "key": "C",
+          "text": "-170299"
+        },
+        {
+          "key": "D",
+          "text": "-180299"
+        }
+      ],
+      "context": [
+        "If the fuel composition at 25 C has the following volumetric analysis: CO 35%, H2 5%, CO2 20% and the rest is Nitrogen, the corresponding numbers of moles of products for stoichiometric combustion are: CO2 = 0.55, H2O = 0.05, N2 = 1.154 and the necessary Oxygen for combustion is 0.2. The temperature of the products of combustion is 1478 C and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor)."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 71,
+      "text": "The Enthalpy of the reactants HR for one mol. of the fuel will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "-127425"
+        },
+        {
+          "key": "B",
+          "text": "-117425"
+        },
+        {
+          "key": "C",
+          "text": "-107425"
+        },
+        {
+          "key": "D",
+          "text": "-97425"
+        }
+      ],
+      "context": [
+        "If the fuel composition at 25 C has the following volumetric analysis: CO 35%, H2 5%, CO2 20% and the rest is Nitrogen, the corresponding numbers of moles of products for stoichiometric combustion are: CO2 = 0.55, H2O = 0.05, N2 = 1.154 and the necessary Oxygen for combustion is 0.2. The temperature of the products of combustion is 1478 C and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor)."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 72,
+      "text": "For aforementioned conditions the net heat release per one mol. of the fuel is -33086.4 kJ/mol. of fuel, what will be heat release per kg of fuel (kJ/kg of fuel)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1400"
+        },
+        {
+          "key": "B",
+          "text": "1300"
+        },
+        {
+          "key": "C",
+          "text": "1200"
+        },
+        {
+          "key": "D",
+          "text": "1100"
+        }
+      ],
+      "context": [
+        "If the fuel composition at 25 C has the following volumetric analysis: CO 35%, H2 5%, CO2 20% and the rest is Nitrogen, the corresponding numbers of moles of products for stoichiometric combustion are: CO2 = 0.55, H2O = 0.05, N2 = 1.154 and the necessary Oxygen for combustion is 0.2. The temperature of the products of combustion is 1478 C and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor)."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 73,
+      "text": "Blade optimum Speed is...........",
+      "options": [
+        {
+          "key": "A",
+          "text": "225.7 m/s"
+        },
+        {
+          "key": "B",
+          "text": "255.7 m/s"
+        },
+        {
+          "key": "C",
+          "text": "270.7 m/s"
+        },
+        {
+          "key": "D",
+          "text": "298.7 m/s"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 74,
+      "text": "Blade angles are ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "39.11 deg, 39.11 deg"
+        },
+        {
+          "key": "B",
+          "text": "44.94 deg, 44.94 deg"
+        },
+        {
+          "key": "C",
+          "text": "49.11 deg, 49.11 deg"
+        },
+        {
+          "key": "D",
+          "text": "54.94 deg, 54.94 deg"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 75,
+      "text": "Power developed in MW is ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "53.94 MW"
+        },
+        {
+          "key": "B",
+          "text": "74.28 MW"
+        },
+        {
+          "key": "C",
+          "text": "84.64 MW"
+        },
+        {
+          "key": "D",
+          "text": "93.44 MW"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 76,
+      "text": "Blade Efficiency is ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "69.37 %"
+        },
+        {
+          "key": "B",
+          "text": "74.67 %"
+        },
+        {
+          "key": "C",
+          "text": "78.52 %"
+        },
+        {
+          "key": "D",
+          "text": "82.27 %"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 77,
+      "text": "Stage Efficiency is .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "63.8 %"
+        },
+        {
+          "key": "B",
+          "text": "68.5 %"
+        },
+        {
+          "key": "C",
+          "text": "75.2 %"
+        },
+        {
+          "key": "D",
+          "text": "77.1 %"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 78,
+      "text": "Axial Thrust on the end bearing is ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "11466 N"
+        },
+        {
+          "key": "B",
+          "text": "13140 N"
+        },
+        {
+          "key": "C",
+          "text": "18147 N"
+        },
+        {
+          "key": "D",
+          "text": "23280 N"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 79,
+      "text": "If the friction factor is increased to 1, the axial thrust on the end bearing....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doubles"
+        },
+        {
+          "key": "B",
+          "text": "Increases by 15%"
+        },
+        {
+          "key": "C",
+          "text": "Reduces by 15 %"
+        },
+        {
+          "key": "D",
+          "text": "Cancels out"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 80,
+      "text": "What might be the correct absolute velocity distribution in that turbine stage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "الرسمة الأولى من الشمال"
+        },
+        {
+          "key": "B",
+          "text": "الرسمة التانية"
+        },
+        {
+          "key": "C",
+          "text": "الرسمة التالتة"
+        },
+        {
+          "key": "D",
+          "text": "ولا واحدة من اللي فوق"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ],
+      "note": "الاختيارات في الورقة الأصلية أربع رسمات — صفحة ٧ من الـPDF."
+    },
+    {
+      "paper_id": "pp-final-2019",
+      "number": 81,
+      "text": "To access the enthalpy of the state point (1) - at inlet of the steam nozzle - from the EES library, you can use the following syntax:",
+      "options": [
+        {
+          "key": "A",
+          "text": "h[1]=enthalpy('steam_iapws', P=P[1], T=T[1])"
+        },
+        {
+          "key": "B",
+          "text": "h[1]=enthalpy('steam_nozzle', P=P[1], T=T[1])"
+        },
+        {
+          "key": "C",
+          "text": "h[1]=enthalpy(P=P[1], T=T[1])"
+        },
+        {
+          "key": "D",
+          "text": "Enthalpy[1] = h(P=P[1], T=T[1])"
+        }
+      ],
+      "context": [
+        "450 kg/s of steam enter and leave the nozzle of a De Laval turbine stage at 40 bar and 15 bar respectively. The isentropic enthalpy drop in the nozzle is 258.6 kJ/kg, and the nozzle efficiency is 92%. The nozzle angle is 30 degrees. The blade is symmetrical, travels at optimum velocity, and has a friction factor of 0.85."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 1,
+      "text": "The heater (A) at 0.3 MPa is of type.....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Deaerating heater"
+        },
+        {
+          "key": "B",
+          "text": "Closed FWH with drain pumped forward"
+        },
+        {
+          "key": "C",
+          "text": "Steam Trap"
+        },
+        {
+          "key": "D",
+          "text": "Closed FWH with drain cascaded backward"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 2,
+      "text": "Point 6 has a typical moisture content in the range of ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "5 %"
+        },
+        {
+          "key": "B",
+          "text": "12 %"
+        },
+        {
+          "key": "C",
+          "text": "88 %"
+        },
+        {
+          "key": "D",
+          "text": "94 %"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 3,
+      "text": "If the pipe line at (3) is suddenly broken and process (3-4) is temporarily bypassed, point 6 will be...",
+      "options": [
+        {
+          "key": "A",
+          "text": "cooler"
+        },
+        {
+          "key": "B",
+          "text": "hotter"
+        },
+        {
+          "key": "C",
+          "text": "more wet"
+        },
+        {
+          "key": "D",
+          "text": "more dry"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 4,
+      "text": "Compared to a Simple Rankine Cycle working on the same conditions, efficiency of the present cycle is higher because of .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Less Heat Transfer irreversibility"
+        },
+        {
+          "key": "B",
+          "text": "Higher average heat input temperature"
+        },
+        {
+          "key": "C",
+          "text": "Less Fuel Input Requirements"
+        },
+        {
+          "key": "D",
+          "text": "All of the above"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 5,
+      "text": "Compared to a typical combined cycle power plant, efficiency of the present cycle is .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Significantly higher"
+        },
+        {
+          "key": "B",
+          "text": "slightly higher"
+        },
+        {
+          "key": "C",
+          "text": "almost the same"
+        },
+        {
+          "key": "D",
+          "text": "lower"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 6,
+      "text": "The 2-pole generator attached to this turbine produces electricity at 50 Hz. How fast should the turbine run?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2500 rpm"
+        },
+        {
+          "key": "B",
+          "text": "3000 rpm"
+        },
+        {
+          "key": "C",
+          "text": "3600 rpm"
+        },
+        {
+          "key": "D",
+          "text": "4000 rpm"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 7,
+      "text": "When the electric load on the generator is suddenly disconnected, the steam mass flow at point 1 should be..........",
+      "options": [
+        {
+          "key": "A",
+          "text": "increased"
+        },
+        {
+          "key": "B",
+          "text": "decreased"
+        },
+        {
+          "key": "C",
+          "text": "staying the same"
+        },
+        {
+          "key": "D",
+          "text": "not related"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 8,
+      "text": "Based on the pressure range, what type of boiler is more suitable to be used in the previous cycle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "water tube"
+        },
+        {
+          "key": "B",
+          "text": "fire tube"
+        },
+        {
+          "key": "C",
+          "text": "Lancashire"
+        },
+        {
+          "key": "D",
+          "text": "once-through"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 9,
+      "text": "Compared to a typical gas turbine cycle, the present cycle has ..................... back work ratio",
+      "options": [
+        {
+          "key": "A",
+          "text": "Significantly less"
+        },
+        {
+          "key": "B",
+          "text": "slightly less"
+        },
+        {
+          "key": "C",
+          "text": "almost the same"
+        },
+        {
+          "key": "D",
+          "text": "slightly bigger"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 10,
+      "text": "The fraction of the total flow diverted to the water heater (B) equals....",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1645"
+        },
+        {
+          "key": "B",
+          "text": "0.1522"
+        },
+        {
+          "key": "C",
+          "text": "0.1562"
+        },
+        {
+          "key": "D",
+          "text": "0.1671"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 11,
+      "text": "The fraction of the total flow diverted to the water heater (A) equals....",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.089"
+        },
+        {
+          "key": "B",
+          "text": "0.099"
+        },
+        {
+          "key": "C",
+          "text": "0.090"
+        },
+        {
+          "key": "D",
+          "text": "0.094"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 12,
+      "text": "The cycle thermal efficiency ........",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.40"
+        },
+        {
+          "key": "B",
+          "text": "0.46"
+        },
+        {
+          "key": "C",
+          "text": "0.43"
+        },
+        {
+          "key": "D",
+          "text": "0.52"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 13,
+      "text": "If the net power output of the cycle is 100 MW, the mass flow rate of steam entering the high pressure turbine will be .................... [kg/h]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2.4 x 10^5"
+        },
+        {
+          "key": "B",
+          "text": "2.7 x 10^5"
+        },
+        {
+          "key": "C",
+          "text": "2.1 x 10^5"
+        },
+        {
+          "key": "D",
+          "text": "2.8 x 10^5"
+        }
+      ],
+      "context": [
+        "For question points form (1) to (13), refer to the following schematic for a modified Rankine cycle. Consider a reheat-regenerative vapor power cycle with two feed water heaters. Steam enters the first turbine at 8.0 MPa, 480 C and expands to 0.7 MPa. The steam is reheated to 440 C before entering the second turbine, where it expands to the condenser pressure. Steam is extracted from the first turbine at 2 MPa and from the second turbine at 0.3 MPa to heat the feed water in two feed water heaters A and B. The working fluid experiences no irreversibilities as it passes through the cycle. State-point specific enthalpy (kJ/kg): 1 = 3348.4, 2 = 2963.5, 3 = 2741.8, 4 = 3353.3, 5 = 3101.5, 6 = 2428.5, 7 = 173.88, 8 = 174.17, 9 = 561.47, 10 = 569.73, 11 = 882.4, 13 = 908.79."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 14,
+      "text": "Fire tube boilers are those in which............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flue gases pass through tubes and water around it"
+        },
+        {
+          "key": "B",
+          "text": "Water passes through the tubes and flue gases around it"
+        },
+        {
+          "key": "C",
+          "text": "Work is done during adiabatic expansion"
+        },
+        {
+          "key": "D",
+          "text": "Change is enthalpy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 15,
+      "text": "In an ideal velocity compounded impulse turbine, when steam flows through the second row of moving blades,...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Absolute Velocity increases"
+        },
+        {
+          "key": "B",
+          "text": "Pressure decreases"
+        },
+        {
+          "key": "C",
+          "text": "Absolute Velocity decreases"
+        },
+        {
+          "key": "D",
+          "text": "Both (b) and (c)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 16,
+      "text": "In a reaction turbine, when steam flows through the fixed blades, ....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pressure and velocity both decreases"
+        },
+        {
+          "key": "B",
+          "text": "Pressure increases while velocity decreases"
+        },
+        {
+          "key": "C",
+          "text": "Pressure and velocity both increases"
+        },
+        {
+          "key": "D",
+          "text": "Pressure decreases while velocity increases"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 17,
+      "text": "The main disadvantage of the reaction turbine that it is .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not suitable for large pressure drop"
+        },
+        {
+          "key": "B",
+          "text": "Low efficiency"
+        },
+        {
+          "key": "C",
+          "text": "High friction losses"
+        },
+        {
+          "key": "D",
+          "text": "All above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 18,
+      "text": "The opposite vector velocity diagram is for a ...................",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reaction turbine"
+        },
+        {
+          "key": "B",
+          "text": "Pressure compounded impulse turbine"
+        },
+        {
+          "key": "C",
+          "text": "Velocity compounded impulse turbine"
+        },
+        {
+          "key": "D",
+          "text": "De-Laval turbine"
+        }
+      ],
+      "note": "السؤال بيشير لرسمة في الورقة الأصلية — صفحة ٢ من الـPDF."
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 19,
+      "text": "Non Condensing steam turbine can also be called as .......................",
+      "options": [
+        {
+          "key": "A",
+          "text": "Extraction steam turbine"
+        },
+        {
+          "key": "B",
+          "text": "Back pressure steam turbine"
+        },
+        {
+          "key": "C",
+          "text": "Impulse steam turbine"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 20,
+      "text": "Impulse blades are in the shape of .............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rain drop"
+        },
+        {
+          "key": "B",
+          "text": "Circular arc"
+        },
+        {
+          "key": "C",
+          "text": "Half moon"
+        },
+        {
+          "key": "D",
+          "text": "None of the mentioned"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 21,
+      "text": "Consider the following statements regarding an impulse turbine: 1. Relative velocity at the inlet and exit of the rotor blades are the same  2. Absolute velocity at the inlet and exit of the rotor blades are the same  3. Static pressure within the rotor blade channel is constant  4. Total pressure within the rotor blade channel is constant. Of these statements:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 and 4 are correct"
+        },
+        {
+          "key": "B",
+          "text": "2 and 3 are correct"
+        },
+        {
+          "key": "C",
+          "text": "1 and 3 are correct"
+        },
+        {
+          "key": "D",
+          "text": "2 and 4 are correct"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 22,
+      "text": "The opposite sketch diagram shows variation of static pressure and velocity in a .....................",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reaction turbine stage"
+        },
+        {
+          "key": "B",
+          "text": "Pressure compounded impulse turbine"
+        },
+        {
+          "key": "C",
+          "text": "Curtis stage"
+        },
+        {
+          "key": "D",
+          "text": "De-Laval turbine stage"
+        }
+      ],
+      "note": "السؤال بيشير لرسمة في الورقة الأصلية — صفحة ٣ من الـPDF."
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 23,
+      "text": "In the opposite velocity diagram and at maximum power conditions, the following is true except for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "the blade efficiency is a function of the nozzle angle only"
+        },
+        {
+          "key": "B",
+          "text": "the flow exits the stage in axial direction"
+        },
+        {
+          "key": "C",
+          "text": "the velocity friction coefficient is one"
+        },
+        {
+          "key": "D",
+          "text": "The axial thrust is maximum"
+        }
+      ],
+      "note": "السؤال بيشير لرسمة في الورقة الأصلية — صفحة ٣ من الـPDF."
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 24,
+      "text": "The following equation gives the power in the case of: ....... p = (m/2)[(V1^2 - V2^2) - (Vr2^2 - Vr1^2)]",
+      "options": [
+        {
+          "key": "A",
+          "text": "an ideal impulse blade"
+        },
+        {
+          "key": "B",
+          "text": "impulse blade with friction"
+        },
+        {
+          "key": "C",
+          "text": "a reaction stage"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 25,
+      "text": "As friction in the blade passage increases, the axial thrust on the end bearing.........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increases"
+        },
+        {
+          "key": "B",
+          "text": "cancels out"
+        },
+        {
+          "key": "C",
+          "text": "decreases"
+        },
+        {
+          "key": "D",
+          "text": "stay the same"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 26,
+      "text": "A usual practice in the design of large steam turbines at high boiler conditions is to . . . .",
+      "options": [
+        {
+          "key": "A",
+          "text": "make the later stages of reaction type"
+        },
+        {
+          "key": "B",
+          "text": "make the first stage of reaction type followed by pressure compounded impulse stages"
+        },
+        {
+          "key": "C",
+          "text": "heavily insulate the later stages only to reduce heat transfer losses"
+        },
+        {
+          "key": "D",
+          "text": "both (b) and (c)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 27,
+      "text": "The use of double flow steam turbine design achieves all of the following except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "reduces the axial thrust"
+        },
+        {
+          "key": "B",
+          "text": "reduces the leak"
+        },
+        {
+          "key": "C",
+          "text": "reduces the blade height"
+        },
+        {
+          "key": "D",
+          "text": "increases the exit velocity"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 28,
+      "text": "An impulse turbine could be considered as",
+      "options": [
+        {
+          "key": "A",
+          "text": "a reaction turbine with negligible friction effects"
+        },
+        {
+          "key": "B",
+          "text": "a reaction turbine with 50% degree of reaction"
+        },
+        {
+          "key": "C",
+          "text": "a reaction turbine with zero degree of reaction"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 29,
+      "text": "Air can leak to inside the steam turbines at ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "the diaphragm"
+        },
+        {
+          "key": "B",
+          "text": "high loads from the boiler side"
+        },
+        {
+          "key": "C",
+          "text": "low loads from condenser side"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 30,
+      "text": "Turbine sections that operate in a two-phase region are....... those operate in the superheat region.",
+      "options": [
+        {
+          "key": "A",
+          "text": "more efficient than"
+        },
+        {
+          "key": "B",
+          "text": "less efficient than"
+        },
+        {
+          "key": "C",
+          "text": "less erosion than"
+        },
+        {
+          "key": "D",
+          "text": "more heavily insulated than"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 31,
+      "text": "One advantage of gas turbines is ........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Large power output"
+        },
+        {
+          "key": "B",
+          "text": "flexibility of process needs"
+        },
+        {
+          "key": "C",
+          "text": "high efficiency"
+        },
+        {
+          "key": "D",
+          "text": "the large size"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 32,
+      "text": "Flexibility operation over a wide range of loads needs ....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gas turbine plant"
+        },
+        {
+          "key": "B",
+          "text": "steam power plant"
+        },
+        {
+          "key": "C",
+          "text": "combined power plant"
+        },
+        {
+          "key": "D",
+          "text": "nuclear power plant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 33,
+      "text": "Variable speed load would need ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Single shaft gas turbine"
+        },
+        {
+          "key": "B",
+          "text": "two-shaft gas turbine"
+        },
+        {
+          "key": "C",
+          "text": "open gas-turbine cycle"
+        },
+        {
+          "key": "D",
+          "text": "closed gas-turbine cycle"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 34,
+      "text": "Monatomic gases have specific heats ....... temperature",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dependent of"
+        },
+        {
+          "key": "B",
+          "text": "sometimes dependent of"
+        },
+        {
+          "key": "C",
+          "text": "partially dependent of"
+        },
+        {
+          "key": "D",
+          "text": "independent of"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 35,
+      "text": "The ratio of specific heats (k) is ...... for helium than that for air",
+      "options": [
+        {
+          "key": "A",
+          "text": "Larger"
+        },
+        {
+          "key": "B",
+          "text": "smaller"
+        },
+        {
+          "key": "C",
+          "text": "equal"
+        },
+        {
+          "key": "D",
+          "text": "can't tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 36,
+      "text": "For ideal Brayton cycle, the optimum work occurs when;",
+      "options": [
+        {
+          "key": "A",
+          "text": "T2 = T4"
+        },
+        {
+          "key": "B",
+          "text": "T2 = (T1 T4)^1/2"
+        },
+        {
+          "key": "C",
+          "text": "T3 = (T1 T2)^1/2"
+        },
+        {
+          "key": "D",
+          "text": "T2 = T4/T1"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 37,
+      "text": "Regeneration ....... the net work output of gas turbine",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increases"
+        },
+        {
+          "key": "B",
+          "text": "decreases a bit"
+        },
+        {
+          "key": "C",
+          "text": "increases a bit"
+        },
+        {
+          "key": "D",
+          "text": "does not change"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 38,
+      "text": "Regeneration shifts the efficiency to ...... of compression ratio",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lower value"
+        },
+        {
+          "key": "B",
+          "text": "higher value"
+        },
+        {
+          "key": "C",
+          "text": "lower or higher value"
+        },
+        {
+          "key": "D",
+          "text": "marginally higher value"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 39,
+      "text": "For no. of cooling stages Nc, the pressure ratio of each stage is given by ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nc x sqrt(rp,tot)"
+        },
+        {
+          "key": "B",
+          "text": "sqrt(rp,tot)"
+        },
+        {
+          "key": "C",
+          "text": "(T2/T1)^(n/(n-1))"
+        },
+        {
+          "key": "D",
+          "text": "(T2/T1)^(k/(k-1))"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 40,
+      "text": "For gas turbine cycle, it is preferred to inject water .....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Inside the gas compressor"
+        },
+        {
+          "key": "B",
+          "text": "inside the gas turbine"
+        },
+        {
+          "key": "C",
+          "text": "after the regenerator"
+        },
+        {
+          "key": "D",
+          "text": "before the regenerator"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 41,
+      "text": "Air cooling only of gas turbine should be used when gas temperature entering the gas turbine is",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lower than 1150 C"
+        },
+        {
+          "key": "B",
+          "text": "between 1150 C and 1300 C"
+        },
+        {
+          "key": "C",
+          "text": "higher than 1300 C"
+        },
+        {
+          "key": "D",
+          "text": "both a and b"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 42,
+      "text": "Air film cooling of turbine blades implies ....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Impingement cooling also"
+        },
+        {
+          "key": "B",
+          "text": "convection cooling also"
+        },
+        {
+          "key": "C",
+          "text": "water cooling also"
+        },
+        {
+          "key": "D",
+          "text": "none of a, b or c"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 43,
+      "text": "In combined cycle (CC) power plant with heat recovery boiler, heat rejection occurs in ....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Condenser"
+        },
+        {
+          "key": "B",
+          "text": "condenser and FWH"
+        },
+        {
+          "key": "C",
+          "text": "condenser and gas stack"
+        },
+        {
+          "key": "D",
+          "text": "FWH and deareating heater (DA)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 44,
+      "text": "Currently, CC power plant has thermal efficiency of .....",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 %"
+        },
+        {
+          "key": "B",
+          "text": "40 %"
+        },
+        {
+          "key": "C",
+          "text": "50 %"
+        },
+        {
+          "key": "D",
+          "text": "60 %"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 45,
+      "text": "For CC of nuclear power plants, gas and steam cycles are coupled in .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "FWH"
+        },
+        {
+          "key": "B",
+          "text": "FWH and deaeration unit"
+        },
+        {
+          "key": "C",
+          "text": "before regeneration"
+        },
+        {
+          "key": "D",
+          "text": "heat recovery boiler"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 46,
+      "text": "In Air the number of Nitrogen Molecules accompany each molecule of Oxygen is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1.77"
+        },
+        {
+          "key": "B",
+          "text": "2.77"
+        },
+        {
+          "key": "C",
+          "text": "3.77"
+        },
+        {
+          "key": "D",
+          "text": "4.77"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 47,
+      "text": "For a Hydrocarbon (C alpha H beta) the necessary number of Oxygen moles necessary for complete combustion is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "alpha + beta"
+        },
+        {
+          "key": "B",
+          "text": "alpha + beta/2"
+        },
+        {
+          "key": "C",
+          "text": "2 alpha + beta/2"
+        },
+        {
+          "key": "D",
+          "text": "alpha + beta/4"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 48,
+      "text": "If the Equivalence Ratio is higher than 1, this means that combustion is at:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Correct A/F ratio"
+        },
+        {
+          "key": "B",
+          "text": "Rich condition"
+        },
+        {
+          "key": "C",
+          "text": "Lean Condition"
+        },
+        {
+          "key": "D",
+          "text": "Stoichiometric Condition"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 49,
+      "text": "In case of stoichiometric combustion of Carbon Monoxide the relation between the volume of reactants and products are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "VReactants > VProducts"
+        },
+        {
+          "key": "B",
+          "text": "VReactants = VProducts"
+        },
+        {
+          "key": "C",
+          "text": "VReactants < VProducts"
+        },
+        {
+          "key": "D",
+          "text": "VReactants >= VProducts"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 50,
+      "text": "The saturated chain structured Hydrocarbon can be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paraffins"
+        },
+        {
+          "key": "B",
+          "text": "Aromatics"
+        },
+        {
+          "key": "C",
+          "text": "Olefin"
+        },
+        {
+          "key": "D",
+          "text": "DiOlefin"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 51,
+      "text": "Alcohols is type of Hydrocarbons which their molecular structure include:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nitrogen"
+        },
+        {
+          "key": "B",
+          "text": "Double Joint"
+        },
+        {
+          "key": "C",
+          "text": "Hydroxide"
+        },
+        {
+          "key": "D",
+          "text": "Triple Joint"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 52,
+      "text": "The Hydrocarbon C2H2 is known as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ethane"
+        },
+        {
+          "key": "B",
+          "text": "Ethanol"
+        },
+        {
+          "key": "C",
+          "text": "Ethene"
+        },
+        {
+          "key": "D",
+          "text": "Acetylene"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 53,
+      "text": "Enthalpy of formation for elementary molecule has:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Negative value"
+        },
+        {
+          "key": "B",
+          "text": "Zero value"
+        },
+        {
+          "key": "C",
+          "text": "Positive value"
+        },
+        {
+          "key": "D",
+          "text": "Depending of the type of the element"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 54,
+      "text": "As the temperature of the products is higher, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Higher enthalpy of reaction"
+        },
+        {
+          "key": "B",
+          "text": "Lower enthalpy of reaction"
+        },
+        {
+          "key": "C",
+          "text": "Higher enthalpy of formation"
+        },
+        {
+          "key": "D",
+          "text": "Lower enthalpy of formation"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 55,
+      "text": "The H2O in the products of combustion at 25 C will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "In a liquid state"
+        },
+        {
+          "key": "B",
+          "text": "In a Gaseous state"
+        },
+        {
+          "key": "C",
+          "text": "The state will depend on the H2O partial pressure"
+        },
+        {
+          "key": "D",
+          "text": "In a Vapor state"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 56,
+      "text": "In a combustion process of a hydrocarbon, if the air is less than the stoichiometric ratio, the products of combustion will include:",
+      "options": [
+        {
+          "key": "A",
+          "text": "O2"
+        },
+        {
+          "key": "B",
+          "text": "NO"
+        },
+        {
+          "key": "C",
+          "text": "OH"
+        },
+        {
+          "key": "D",
+          "text": "CO"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 57,
+      "text": "In Hydrocarbon combustion:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Carbon satisfies its Oxygen needs first"
+        },
+        {
+          "key": "B",
+          "text": "Both satisfy their Oxygen needs equally"
+        },
+        {
+          "key": "C",
+          "text": "Hydrogen satisfies it Oxygen needs first"
+        },
+        {
+          "key": "D",
+          "text": "Satisfaction of Oxygen need does not depend on the elements it depends on the combustion temperature"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 58,
+      "text": "If the fuel does not include Hydrogen, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has only lower heating value"
+        },
+        {
+          "key": "B",
+          "text": "It has one heating value"
+        },
+        {
+          "key": "C",
+          "text": "It has only higher heating value"
+        },
+        {
+          "key": "D",
+          "text": "The higher heating value is much higher than the lower heating value"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 59,
+      "text": "The flame temperature increases if the combustion is carried out at:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Adiabatic condition"
+        },
+        {
+          "key": "B",
+          "text": "Constant pressure condition"
+        },
+        {
+          "key": "C",
+          "text": "Isothermal condition"
+        },
+        {
+          "key": "D",
+          "text": "Constant volume condition"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 60,
+      "text": "The specific enthalpy of steam at turbine inlet = ........... [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "3181"
+        },
+        {
+          "key": "B",
+          "text": "3119"
+        },
+        {
+          "key": "C",
+          "text": "3251"
+        },
+        {
+          "key": "D",
+          "text": "3275"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 9 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or steam chart.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 61,
+      "text": "The specific enthalpy of steam at the extraction point = ........... [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2416"
+        },
+        {
+          "key": "B",
+          "text": "2485"
+        },
+        {
+          "key": "C",
+          "text": "2656"
+        },
+        {
+          "key": "D",
+          "text": "2585"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 9 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or steam chart.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 62,
+      "text": "The specific enthalpy of steam at turbine exit = ............ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "1990"
+        },
+        {
+          "key": "B",
+          "text": "1970"
+        },
+        {
+          "key": "C",
+          "text": "1950"
+        },
+        {
+          "key": "D",
+          "text": "1930"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 9 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or steam chart.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 63,
+      "text": "The specific enthalpy of steam at boiler inlet = ............ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "608.6"
+        },
+        {
+          "key": "B",
+          "text": "588.7"
+        },
+        {
+          "key": "C",
+          "text": "508.6"
+        },
+        {
+          "key": "D",
+          "text": "628.6"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 9 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or steam chart.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 64,
+      "text": "The fraction of the total steam flow extracted equals......",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1725"
+        },
+        {
+          "key": "B",
+          "text": "0.1699"
+        },
+        {
+          "key": "C",
+          "text": "0.1662"
+        },
+        {
+          "key": "D",
+          "text": "0.1799"
+        }
+      ],
+      "context": [
+        "Consider a regenerative cycle using steam as the working fluid. Steam leaves the boiler and enters the turbine at 9 MPa and 400 C. After expansion to 400 kPa, some of the steam is extracted from the turbine for purpose of heating the feedwater in an open feedwater heater. The pressure in the feedwater heater is 400 kPa and the water leaving it is saturated liquid at 400 kPa. The steam leaves the condenser as a saturated liquid. The steam not extracted expands to 10 kPa. (Use steam tables or steam chart.)"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 65,
+      "text": "Blade angles are ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "32.41 deg, 32.41 deg"
+        },
+        {
+          "key": "B",
+          "text": "28.47 deg, 28.47 deg"
+        },
+        {
+          "key": "C",
+          "text": "25.42 deg, 25.42 deg"
+        },
+        {
+          "key": "D",
+          "text": "36.94 deg, 36.94 deg"
+        }
+      ],
+      "context": [
+        "The steam from a nozzle of a single impulse turbine discharges with a velocity of 600 m/s and at 20 deg to the plane of the wheel. The blade wheel rotates at 3000 rpm and the mean blade radius is 590 mm. The axial velocity of the steam at exit from the blade is 164 m/s and the blades are symmetrical."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 66,
+      "text": "Blade velocity coefficient .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.8"
+        },
+        {
+          "key": "B",
+          "text": "0.75"
+        },
+        {
+          "key": "C",
+          "text": "0.9"
+        },
+        {
+          "key": "D",
+          "text": "0.95"
+        }
+      ],
+      "context": [
+        "The steam from a nozzle of a single impulse turbine discharges with a velocity of 600 m/s and at 20 deg to the plane of the wheel. The blade wheel rotates at 3000 rpm and the mean blade radius is 590 mm. The axial velocity of the steam at exit from the blade is 164 m/s and the blades are symmetrical."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 67,
+      "text": "Power developed per unit steam mass flow is ..... [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "126.2"
+        },
+        {
+          "key": "B",
+          "text": "82.8"
+        },
+        {
+          "key": "C",
+          "text": "64.64"
+        },
+        {
+          "key": "D",
+          "text": "173.44"
+        }
+      ],
+      "context": [
+        "The steam from a nozzle of a single impulse turbine discharges with a velocity of 600 m/s and at 20 deg to the plane of the wheel. The blade wheel rotates at 3000 rpm and the mean blade radius is 590 mm. The axial velocity of the steam at exit from the blade is 164 m/s and the blades are symmetrical."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 68,
+      "text": "Blade Efficiency is ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "70 %"
+        },
+        {
+          "key": "B",
+          "text": "74%"
+        },
+        {
+          "key": "C",
+          "text": "78 %"
+        },
+        {
+          "key": "D",
+          "text": "82 %"
+        }
+      ],
+      "context": [
+        "The steam from a nozzle of a single impulse turbine discharges with a velocity of 600 m/s and at 20 deg to the plane of the wheel. The blade wheel rotates at 3000 rpm and the mean blade radius is 590 mm. The axial velocity of the steam at exit from the blade is 164 m/s and the blades are symmetrical."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 69,
+      "text": "If the steam mass flow is 400 kg/s, the axial Thrust on the end bearing is ..... [N]",
+      "options": [
+        {
+          "key": "A",
+          "text": "12520"
+        },
+        {
+          "key": "B",
+          "text": "19230"
+        },
+        {
+          "key": "C",
+          "text": "16490"
+        },
+        {
+          "key": "D",
+          "text": "9970"
+        }
+      ],
+      "context": [
+        "The steam from a nozzle of a single impulse turbine discharges with a velocity of 600 m/s and at 20 deg to the plane of the wheel. The blade wheel rotates at 3000 rpm and the mean blade radius is 590 mm. The axial velocity of the steam at exit from the blade is 164 m/s and the blades are symmetrical."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 70,
+      "text": "Air temperature after compression is",
+      "options": [
+        {
+          "key": "A",
+          "text": "404 K"
+        },
+        {
+          "key": "B",
+          "text": "506 K"
+        },
+        {
+          "key": "C",
+          "text": "603 K"
+        },
+        {
+          "key": "D",
+          "text": "715 K"
+        }
+      ],
+      "context": [
+        "A Brayton cycle has regeneration with 80 % effectiveness. The isentropic efficiency of compressor and turbine are 0.85 and 0.92, respectively. The pressure ratio of compressor and turbine are equal to 10. One stage of reheating is used. Inlet air temperature is 15 C and the maximum temperature of the cycle is 900 C. Assume an air mass flow rate of 3 x 10^5 kg/h, and Cp = 1 kJ/kg.K and specific heats ratio as 1.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 71,
+      "text": "The actual air temperature just before reheating is",
+      "options": [
+        {
+          "key": "A",
+          "text": "500 K"
+        },
+        {
+          "key": "B",
+          "text": "597 K"
+        },
+        {
+          "key": "C",
+          "text": "697 K"
+        },
+        {
+          "key": "D",
+          "text": "397 K"
+        }
+      ],
+      "context": [
+        "A Brayton cycle has regeneration with 80 % effectiveness. The isentropic efficiency of compressor and turbine are 0.85 and 0.92, respectively. The pressure ratio of compressor and turbine are equal to 10. One stage of reheating is used. Inlet air temperature is 15 C and the maximum temperature of the cycle is 900 C. Assume an air mass flow rate of 3 x 10^5 kg/h, and Cp = 1 kJ/kg.K and specific heats ratio as 1.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 72,
+      "text": "The exhausting air after regenerator has temperature of",
+      "options": [
+        {
+          "key": "A",
+          "text": "405 K"
+        },
+        {
+          "key": "B",
+          "text": "557 K"
+        },
+        {
+          "key": "C",
+          "text": "676 K"
+        },
+        {
+          "key": "D",
+          "text": "756 K"
+        }
+      ],
+      "context": [
+        "A Brayton cycle has regeneration with 80 % effectiveness. The isentropic efficiency of compressor and turbine are 0.85 and 0.92, respectively. The pressure ratio of compressor and turbine are equal to 10. One stage of reheating is used. Inlet air temperature is 15 C and the maximum temperature of the cycle is 900 C. Assume an air mass flow rate of 3 x 10^5 kg/h, and Cp = 1 kJ/kg.K and specific heats ratio as 1.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 73,
+      "text": "The net work of the power plant is",
+      "options": [
+        {
+          "key": "A",
+          "text": "45 MW"
+        },
+        {
+          "key": "B",
+          "text": "19 MW"
+        },
+        {
+          "key": "C",
+          "text": "34 MW"
+        },
+        {
+          "key": "D",
+          "text": "24 MW"
+        }
+      ],
+      "context": [
+        "A Brayton cycle has regeneration with 80 % effectiveness. The isentropic efficiency of compressor and turbine are 0.85 and 0.92, respectively. The pressure ratio of compressor and turbine are equal to 10. One stage of reheating is used. Inlet air temperature is 15 C and the maximum temperature of the cycle is 900 C. Assume an air mass flow rate of 3 x 10^5 kg/h, and Cp = 1 kJ/kg.K and specific heats ratio as 1.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 74,
+      "text": "The cycle efficiency is equal to",
+      "options": [
+        {
+          "key": "A",
+          "text": "44 %"
+        },
+        {
+          "key": "B",
+          "text": "40 %"
+        },
+        {
+          "key": "C",
+          "text": "36 %"
+        },
+        {
+          "key": "D",
+          "text": "49 %"
+        }
+      ],
+      "context": [
+        "A Brayton cycle has regeneration with 80 % effectiveness. The isentropic efficiency of compressor and turbine are 0.85 and 0.92, respectively. The pressure ratio of compressor and turbine are equal to 10. One stage of reheating is used. Inlet air temperature is 15 C and the maximum temperature of the cycle is 900 C. Assume an air mass flow rate of 3 x 10^5 kg/h, and Cp = 1 kJ/kg.K and specific heats ratio as 1.4."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 75,
+      "text": "What is the type of the Hydrocarbon?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Olefin"
+        },
+        {
+          "key": "B",
+          "text": "Paraffin"
+        },
+        {
+          "key": "C",
+          "text": "Cycloparaffin"
+        },
+        {
+          "key": "D",
+          "text": "Aromatic"
+        }
+      ],
+      "context": [
+        "Fuel oil burned in a steam generator has a composition that is represented by C14H30. A dry basis flue gas analysis shows the following volumetric composition: CO2 11.226%, O2 4.145%, CO 0.863, N2 83.766%."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 76,
+      "text": "The stoichiometric air to fuel ratio by mass will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "16.9"
+        },
+        {
+          "key": "B",
+          "text": "15.9"
+        },
+        {
+          "key": "C",
+          "text": "14.9"
+        },
+        {
+          "key": "D",
+          "text": "13.9"
+        }
+      ],
+      "context": [
+        "Fuel oil burned in a steam generator has a composition that is represented by C14H30. A dry basis flue gas analysis shows the following volumetric composition: CO2 11.226%, O2 4.145%, CO 0.863, N2 83.766%."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 77,
+      "text": "The Actual Air to fuel Ratio is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "17.11"
+        },
+        {
+          "key": "B",
+          "text": "17.55"
+        },
+        {
+          "key": "C",
+          "text": "17.88"
+        },
+        {
+          "key": "D",
+          "text": "18.22"
+        }
+      ],
+      "context": [
+        "Fuel oil burned in a steam generator has a composition that is represented by C14H30. A dry basis flue gas analysis shows the following volumetric composition: CO2 11.226%, O2 4.145%, CO 0.863, N2 83.766%."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 78,
+      "text": "The excess air in percent is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "18.5"
+        },
+        {
+          "key": "B",
+          "text": "19.5"
+        },
+        {
+          "key": "C",
+          "text": "20.5"
+        },
+        {
+          "key": "D",
+          "text": "21.5"
+        }
+      ],
+      "context": [
+        "Fuel oil burned in a steam generator has a composition that is represented by C14H30. A dry basis flue gas analysis shows the following volumetric composition: CO2 11.226%, O2 4.145%, CO 0.863, N2 83.766%."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 79,
+      "text": "The mass of the water vapor in the flue gases per unit mass of fuel",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.65"
+        },
+        {
+          "key": "B",
+          "text": "0.68"
+        },
+        {
+          "key": "C",
+          "text": "0.71"
+        },
+        {
+          "key": "D",
+          "text": "0.74"
+        }
+      ],
+      "context": [
+        "Fuel oil burned in a steam generator has a composition that is represented by C14H30. A dry basis flue gas analysis shows the following volumetric composition: CO2 11.226%, O2 4.145%, CO 0.863, N2 83.766%."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 80,
+      "text": "The lower heating value of Methane in kJ/kg is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "45,151"
+        },
+        {
+          "key": "B",
+          "text": "50,151"
+        },
+        {
+          "key": "C",
+          "text": "55,151"
+        },
+        {
+          "key": "D",
+          "text": "60,151"
+        }
+      ],
+      "context": [
+        "Given the Enthalpies of formation of Methane, Carbon Dioxide, water vapor and liquid water as -4669.8, -8946.8, -13430 and -15875.5 kJ/kg respectively."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 81,
+      "text": "The lower heating value in kJ/m3 of Methane:",
+      "options": [
+        {
+          "key": "A",
+          "text": "32,165"
+        },
+        {
+          "key": "B",
+          "text": "34,165"
+        },
+        {
+          "key": "C",
+          "text": "36,165"
+        },
+        {
+          "key": "D",
+          "text": "38,165"
+        }
+      ],
+      "context": [
+        "Given the Enthalpies of formation of Methane, Carbon Dioxide, water vapor and liquid water as -4669.8, -8946.8, -13430 and -15875.5 kJ/kg respectively."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2020",
+      "number": 82,
+      "text": "The higher heating value of Methane in kJ/kg is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "52,654"
+        },
+        {
+          "key": "B",
+          "text": "54,876"
+        },
+        {
+          "key": "C",
+          "text": "55,653"
+        },
+        {
+          "key": "D",
+          "text": "57,789"
+        }
+      ],
+      "context": [
+        "Given the Enthalpies of formation of Methane, Carbon Dioxide, water vapor and liquid water as -4669.8, -8946.8, -13430 and -15875.5 kJ/kg respectively."
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 1,
+      "text": "Gas turbine plants have ....... initial cost per unit output compared with steam plants.",
+      "options": [
+        {
+          "key": "A",
+          "text": "small"
+        },
+        {
+          "key": "B",
+          "text": "large"
+        },
+        {
+          "key": "C",
+          "text": "equal"
+        },
+        {
+          "key": "D",
+          "text": "medium"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 2,
+      "text": "One of main disadvantage of gas turbine plant is ......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Low cycle efficiency"
+        },
+        {
+          "key": "B",
+          "text": "high fuel consumption"
+        },
+        {
+          "key": "C",
+          "text": "high cost"
+        },
+        {
+          "key": "D",
+          "text": "large size"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 3,
+      "text": "The highest cycle efficiency is attributed to .......",
+      "options": [
+        {
+          "key": "A",
+          "text": "gas plants"
+        },
+        {
+          "key": "B",
+          "text": "steam plants"
+        },
+        {
+          "key": "C",
+          "text": "combined plants"
+        },
+        {
+          "key": "D",
+          "text": "Diesel engine"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 4,
+      "text": "For gas plant, Helium is used only for.........",
+      "options": [
+        {
+          "key": "A",
+          "text": "open cycle"
+        },
+        {
+          "key": "B",
+          "text": "closed cycle"
+        },
+        {
+          "key": "C",
+          "text": "single-shaft plant"
+        },
+        {
+          "key": "D",
+          "text": "two-shaft plant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 5,
+      "text": "For direct gas cycle, heat is added ...... to the operating fluid",
+      "options": [
+        {
+          "key": "A",
+          "text": "through heat exchanger"
+        },
+        {
+          "key": "B",
+          "text": "through regenerator"
+        },
+        {
+          "key": "C",
+          "text": "through combustion chamber"
+        },
+        {
+          "key": "D",
+          "text": "all the previous"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 6,
+      "text": "For indirect gas cycle, heat is added ...... to the operating fluid",
+      "options": [
+        {
+          "key": "A",
+          "text": "through heat exchanger"
+        },
+        {
+          "key": "B",
+          "text": "through combustion chamber"
+        },
+        {
+          "key": "C",
+          "text": "through regenerator"
+        },
+        {
+          "key": "D",
+          "text": "all the previous"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 7,
+      "text": "Specific heat ratio k is ...... for monatomic gases.",
+      "options": [
+        {
+          "key": "A",
+          "text": "lowest"
+        },
+        {
+          "key": "B",
+          "text": "highest"
+        },
+        {
+          "key": "C",
+          "text": "medium"
+        },
+        {
+          "key": "D",
+          "text": "cannot tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 8,
+      "text": "Monatomic gases have ....... Cp based on unit mass than diatomic ones",
+      "options": [
+        {
+          "key": "A",
+          "text": "the same"
+        },
+        {
+          "key": "B",
+          "text": "lower"
+        },
+        {
+          "key": "C",
+          "text": "higher"
+        },
+        {
+          "key": "D",
+          "text": "cannot tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 9,
+      "text": "Optimum rp for ideal gas cycle occurs when......",
+      "options": [
+        {
+          "key": "A",
+          "text": "T2 = T4"
+        },
+        {
+          "key": "B",
+          "text": "T2 = T1 T3"
+        },
+        {
+          "key": "C",
+          "text": "T2 = T3/T1"
+        },
+        {
+          "key": "D",
+          "text": "T2 = (T1 T3)^1/2"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 10,
+      "text": "The efficiency of non-ideal Brayton cycle is ...... of the cycle temperatures",
+      "options": [
+        {
+          "key": "A",
+          "text": "much a function"
+        },
+        {
+          "key": "B",
+          "text": "less a function"
+        },
+        {
+          "key": "C",
+          "text": "not a function"
+        },
+        {
+          "key": "D",
+          "text": "cannot tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 11,
+      "text": "For nonideal Brayton cycle pressure ratio across the compressor would be ...... that across the turbine.",
+      "options": [
+        {
+          "key": "A",
+          "text": "less than"
+        },
+        {
+          "key": "B",
+          "text": "equal"
+        },
+        {
+          "key": "C",
+          "text": "greater than"
+        },
+        {
+          "key": "D",
+          "text": "cannot tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 12,
+      "text": "Regenerator tends to shift optimum pressure ratio for efficiency to ....... values.",
+      "options": [
+        {
+          "key": "A",
+          "text": "higher"
+        },
+        {
+          "key": "B",
+          "text": "lower"
+        },
+        {
+          "key": "C",
+          "text": "equal"
+        },
+        {
+          "key": "D",
+          "text": "cannot tell"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 13,
+      "text": "Regenerator tends to ....... specific power",
+      "options": [
+        {
+          "key": "A",
+          "text": "reduce somewhat"
+        },
+        {
+          "key": "B",
+          "text": "reduce greatly"
+        },
+        {
+          "key": "C",
+          "text": "have no impact"
+        },
+        {
+          "key": "D",
+          "text": "all the previous"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 14,
+      "text": "Compressor intercooler has impact on........",
+      "options": [
+        {
+          "key": "A",
+          "text": "efficiency"
+        },
+        {
+          "key": "B",
+          "text": "output power"
+        },
+        {
+          "key": "C",
+          "text": "both efficiency and output power"
+        },
+        {
+          "key": "D",
+          "text": "combustion efficiency"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 15,
+      "text": "Turbine reheating has impact on ........",
+      "options": [
+        {
+          "key": "A",
+          "text": "efficiency"
+        },
+        {
+          "key": "B",
+          "text": "output power"
+        },
+        {
+          "key": "C",
+          "text": "both efficiency and output power"
+        },
+        {
+          "key": "D",
+          "text": "combustion efficiency"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 16,
+      "text": "When number of intercooling and reheating increases indefinitely, Brayton cycle tends to become......... cycle",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ericsson"
+        },
+        {
+          "key": "B",
+          "text": "Stirling"
+        },
+        {
+          "key": "C",
+          "text": "Carnot"
+        },
+        {
+          "key": "D",
+          "text": "Diesel"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 17,
+      "text": "Water injection would ....... increase the power output",
+      "options": [
+        {
+          "key": "A",
+          "text": "marginally"
+        },
+        {
+          "key": "B",
+          "text": "materially"
+        },
+        {
+          "key": "C",
+          "text": "never"
+        },
+        {
+          "key": "D",
+          "text": "very slightly"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 18,
+      "text": "For gas plants with regenerators, water injection is more beneficial if it is injected.......",
+      "options": [
+        {
+          "key": "A",
+          "text": "before gas turbine"
+        },
+        {
+          "key": "B",
+          "text": "inside the compressor"
+        },
+        {
+          "key": "C",
+          "text": "before combustion chamber"
+        },
+        {
+          "key": "D",
+          "text": "between compressor and regenerator"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 19,
+      "text": "Quantity of injected water is to ....... saturate the compressed air after the process is completed",
+      "options": [
+        {
+          "key": "A",
+          "text": "under"
+        },
+        {
+          "key": "B",
+          "text": "over"
+        },
+        {
+          "key": "C",
+          "text": "just"
+        },
+        {
+          "key": "D",
+          "text": "far below"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 20,
+      "text": "Water injection ....... NOx of the gas plants",
+      "options": [
+        {
+          "key": "A",
+          "text": "greatly increases"
+        },
+        {
+          "key": "B",
+          "text": "increases"
+        },
+        {
+          "key": "C",
+          "text": "does not change"
+        },
+        {
+          "key": "D",
+          "text": "reduces"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 21,
+      "text": "Up to 1150 C gas temperature entering turbine blades, it is suitable to use .....",
+      "options": [
+        {
+          "key": "A",
+          "text": "Air cooling"
+        },
+        {
+          "key": "B",
+          "text": "water cooling"
+        },
+        {
+          "key": "C",
+          "text": "hybrid cooling"
+        },
+        {
+          "key": "D",
+          "text": "either air or water"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 22,
+      "text": "....... is the best air cooling scheme",
+      "options": [
+        {
+          "key": "A",
+          "text": "Convection"
+        },
+        {
+          "key": "B",
+          "text": "film"
+        },
+        {
+          "key": "C",
+          "text": "impingement"
+        },
+        {
+          "key": "D",
+          "text": "combined convection and film"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 23,
+      "text": "Combined cycle power plant has ......... starting over wide range of loads",
+      "options": [
+        {
+          "key": "A",
+          "text": "Slow"
+        },
+        {
+          "key": "B",
+          "text": "quick"
+        },
+        {
+          "key": "C",
+          "text": "very slow"
+        },
+        {
+          "key": "D",
+          "text": "moderate time"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 24,
+      "text": "Whether primary or main coolant, the fluid that enters the nuclear reactor should have ......... cycle",
+      "options": [
+        {
+          "key": "A",
+          "text": "open"
+        },
+        {
+          "key": "B",
+          "text": "closed"
+        },
+        {
+          "key": "C",
+          "text": "both open and closed"
+        },
+        {
+          "key": "D",
+          "text": "either open or closed"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 25,
+      "text": "For combined cycle nuclear power plants, coupling between both cycles occurs at ........",
+      "options": [
+        {
+          "key": "A",
+          "text": "regenerator"
+        },
+        {
+          "key": "B",
+          "text": "condenser of the steam power plant"
+        },
+        {
+          "key": "C",
+          "text": "both (a) and (b)"
+        },
+        {
+          "key": "D",
+          "text": "feed water heater"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 26,
+      "text": "Non Condensing steam turbine can also be called as ---------- steam turbine",
+      "options": [
+        {
+          "key": "A",
+          "text": "Extraction"
+        },
+        {
+          "key": "B",
+          "text": "back pressure"
+        },
+        {
+          "key": "C",
+          "text": "impulse"
+        },
+        {
+          "key": "D",
+          "text": "reaction"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 27,
+      "text": "Steam turbine is classified on basis of -----------------",
+      "options": [
+        {
+          "key": "A",
+          "text": "type of blades"
+        },
+        {
+          "key": "B",
+          "text": "exhausting condition"
+        },
+        {
+          "key": "C",
+          "text": "type of Steam flow"
+        },
+        {
+          "key": "D",
+          "text": "all of them"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 28,
+      "text": "High pressure turbine is a Non-Condensing turbine due to ----------",
+      "options": [
+        {
+          "key": "A",
+          "text": "pressure-velocity compounding"
+        },
+        {
+          "key": "B",
+          "text": "axial flow of the steam"
+        },
+        {
+          "key": "C",
+          "text": "exhaust conditions"
+        },
+        {
+          "key": "D",
+          "text": "velocity compounding"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 29,
+      "text": "In an impulse turbine.......",
+      "options": [
+        {
+          "key": "A",
+          "text": "The steam is expanded in nozzles only and there is a pressure drop and heat drop"
+        },
+        {
+          "key": "B",
+          "text": "The steam is expanded in moving blades only"
+        },
+        {
+          "key": "C",
+          "text": "The steam is expanded both in fixed and moving blades continuously"
+        },
+        {
+          "key": "D",
+          "text": "The pressure and temperature of steam remains constant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 30,
+      "text": "The person's reaction turbine has........",
+      "options": [
+        {
+          "key": "A",
+          "text": "Fixed and moving blades of different shape"
+        },
+        {
+          "key": "B",
+          "text": "Only moving blades"
+        },
+        {
+          "key": "C",
+          "text": "Only fixed blades"
+        },
+        {
+          "key": "D",
+          "text": "Identical moving and fixed blades"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 31,
+      "text": "In a reaction turbine, when the degree of reaction is zero, then there is.......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Maximum enthalpy drop in the fixed blades"
+        },
+        {
+          "key": "B",
+          "text": "No enthalpy drop in the fixed blades"
+        },
+        {
+          "key": "C",
+          "text": "Maximum enthalpy drop in the moving blades"
+        },
+        {
+          "key": "D",
+          "text": "No enthalpy drop in the moving blades"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 32,
+      "text": "The maximum efficiency of a Da-Laval turbine is ----------, (where theta = nozzle angle)",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sin^2 theta"
+        },
+        {
+          "key": "B",
+          "text": "(Cos^2 theta)/2"
+        },
+        {
+          "key": "C",
+          "text": "Cos^2 theta"
+        },
+        {
+          "key": "D",
+          "text": "(Sin^2 theta)/2"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 33,
+      "text": "Reheat factor of steam turbine is defined as -----------",
+      "options": [
+        {
+          "key": "A",
+          "text": "eta_stage/eta_turbine"
+        },
+        {
+          "key": "B",
+          "text": "eta_turbine/eta_stage"
+        },
+        {
+          "key": "C",
+          "text": "eta_stage*eta_turbine"
+        },
+        {
+          "key": "D",
+          "text": "eta_turbine+eta_stage"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 34,
+      "text": "Steam turbine friction loss approximately ---------- [%]",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "7"
+        },
+        {
+          "key": "C",
+          "text": "10"
+        },
+        {
+          "key": "D",
+          "text": "13"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 35,
+      "text": "To avoid corrosion the moisture at the turbine exit not exceed ------------ [%]",
+      "options": [
+        {
+          "key": "A",
+          "text": "15"
+        },
+        {
+          "key": "B",
+          "text": "14"
+        },
+        {
+          "key": "C",
+          "text": "13"
+        },
+        {
+          "key": "D",
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 36,
+      "text": "Wilson line is below saturation line by about --------------[kJ]",
+      "options": [
+        {
+          "key": "A",
+          "text": "60"
+        },
+        {
+          "key": "B",
+          "text": "55"
+        },
+        {
+          "key": "C",
+          "text": "50"
+        },
+        {
+          "key": "D",
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 37,
+      "text": "The maximum blade velocity of a Da-Laval turbine is (where theta = nozzle angle) equals ----------",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vs1*Sin (theta)"
+        },
+        {
+          "key": "B",
+          "text": "Vs1*Sin (theta)/2"
+        },
+        {
+          "key": "C",
+          "text": "Vs1*Cos (theta)/2"
+        },
+        {
+          "key": "D",
+          "text": "Vs1*Cos (theta)"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 38,
+      "text": "In three stage ideal velocity compound, the work ratio of the highest-to-lowest pressure stages is ------",
+      "options": [
+        {
+          "key": "A",
+          "text": "3:5:1"
+        },
+        {
+          "key": "B",
+          "text": "1:3:5"
+        },
+        {
+          "key": "C",
+          "text": "3:1:5"
+        },
+        {
+          "key": "D",
+          "text": "5:3:1"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 39,
+      "text": "Inlet relative velocity (vr1) equals ------------- [m/s]",
+      "options": [
+        {
+          "key": "A",
+          "text": "334.2"
+        },
+        {
+          "key": "B",
+          "text": "296.4"
+        },
+        {
+          "key": "C",
+          "text": "262.6"
+        },
+        {
+          "key": "D",
+          "text": "234.7"
+        }
+      ],
+      "context": [
+        "The nozzles of an impulse turbine are at 20 deg to the plane of the wheel, and the steam leaves them at 600 m/sec. The blades outlet angle is 30 deg and the friction factor is 0.9. If the blade velocity equals 300 m/s:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 40,
+      "text": "Blade inlet angle (phi) equals ----------",
+      "options": [
+        {
+          "key": "A",
+          "text": "61"
+        },
+        {
+          "key": "B",
+          "text": "37.9"
+        },
+        {
+          "key": "C",
+          "text": "43.8"
+        },
+        {
+          "key": "D",
+          "text": "51.4"
+        }
+      ],
+      "context": [
+        "The nozzles of an impulse turbine are at 20 deg to the plane of the wheel, and the steam leaves them at 600 m/sec. The blades outlet angle is 30 deg and the friction factor is 0.9. If the blade velocity equals 300 m/s:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 41,
+      "text": "whirl velocity (Vw) equals ------------ [m/s]",
+      "options": [
+        {
+          "key": "A",
+          "text": "368.5"
+        },
+        {
+          "key": "B",
+          "text": "296.7"
+        },
+        {
+          "key": "C",
+          "text": "524.3"
+        },
+        {
+          "key": "D",
+          "text": "444.8"
+        }
+      ],
+      "context": [
+        "The nozzles of an impulse turbine are at 20 deg to the plane of the wheel, and the steam leaves them at 600 m/sec. The blades outlet angle is 30 deg and the friction factor is 0.9. If the blade velocity equals 300 m/s:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 42,
+      "text": "Work done per kg of steam equals -------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "155.7"
+        },
+        {
+          "key": "B",
+          "text": "147.4"
+        },
+        {
+          "key": "C",
+          "text": "133.5"
+        },
+        {
+          "key": "D",
+          "text": "157.3"
+        }
+      ],
+      "context": [
+        "The nozzles of an impulse turbine are at 20 deg to the plane of the wheel, and the steam leaves them at 600 m/sec. The blades outlet angle is 30 deg and the friction factor is 0.9. If the blade velocity equals 300 m/s:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 43,
+      "text": "Blade efficiency equals ---------- [%]",
+      "options": [
+        {
+          "key": "A",
+          "text": "87.4"
+        },
+        {
+          "key": "B",
+          "text": "86.5"
+        },
+        {
+          "key": "C",
+          "text": "81.9"
+        },
+        {
+          "key": "D",
+          "text": "74.2"
+        }
+      ],
+      "context": [
+        "The nozzles of an impulse turbine are at 20 deg to the plane of the wheel, and the steam leaves them at 600 m/sec. The blades outlet angle is 30 deg and the friction factor is 0.9. If the blade velocity equals 300 m/s:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 44,
+      "text": "exit angle of the fixed blade (theta)",
+      "options": [
+        {
+          "key": "A",
+          "text": "22.3 deg"
+        },
+        {
+          "key": "B",
+          "text": "26 deg"
+        },
+        {
+          "key": "C",
+          "text": "29.7 deg"
+        },
+        {
+          "key": "D",
+          "text": "33.3 deg"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 45,
+      "text": "Moving blade inlet angle (phi)",
+      "options": [
+        {
+          "key": "A",
+          "text": "86.3 deg"
+        },
+        {
+          "key": "B",
+          "text": "71.8 deg"
+        },
+        {
+          "key": "C",
+          "text": "77.4 deg"
+        },
+        {
+          "key": "D",
+          "text": "82.1 deg"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 46,
+      "text": "whirl velocity (Vw = Vw1 + Vw2) equals ------------ [m/s]",
+      "options": [
+        {
+          "key": "A",
+          "text": "93.7"
+        },
+        {
+          "key": "B",
+          "text": "87.2"
+        },
+        {
+          "key": "C",
+          "text": "105"
+        },
+        {
+          "key": "D",
+          "text": "99.7"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 47,
+      "text": "inlet axial velocity (va1) equals ---------- [m/s]",
+      "options": [
+        {
+          "key": "A",
+          "text": "43.9"
+        },
+        {
+          "key": "B",
+          "text": "49.5"
+        },
+        {
+          "key": "C",
+          "text": "54.9"
+        },
+        {
+          "key": "D",
+          "text": "38"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 48,
+      "text": "stage power is ------------- [kW]",
+      "options": [
+        {
+          "key": "A",
+          "text": "63"
+        },
+        {
+          "key": "B",
+          "text": "59.8"
+        },
+        {
+          "key": "C",
+          "text": "56.3"
+        },
+        {
+          "key": "D",
+          "text": "52.3"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 49,
+      "text": "the isentropic enthalpy drop for the group equals ---------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "26.2"
+        },
+        {
+          "key": "B",
+          "text": "31.5"
+        },
+        {
+          "key": "C",
+          "text": "29.9"
+        },
+        {
+          "key": "D",
+          "text": "28.1"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 50,
+      "text": "stage efficiency if reheat factor equals 1.05",
+      "options": [
+        {
+          "key": "A",
+          "text": "75.2%"
+        },
+        {
+          "key": "B",
+          "text": "76.2%"
+        },
+        {
+          "key": "C",
+          "text": "77.2%"
+        },
+        {
+          "key": "D",
+          "text": "78.2%"
+        }
+      ],
+      "context": [
+        "A group of reaction blading consists of three fixed and three moving rings all of the same height, and the mean blade speed of the moving rings is 80 m/sec. For the mean moving ring the inlet absolute and relative velocities are 100 and 40 m/sec. respectively and the specific volume is 0.2 m^3/kg. Determine for a flow of 2.5 kg/sec:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 51,
+      "text": "Water tube boilers are those in which.............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flue gases pass through tubes and water around it"
+        },
+        {
+          "key": "B",
+          "text": "Water passes through the tubes and flue gases around it"
+        },
+        {
+          "key": "C",
+          "text": "Work is done during adiabatic expansion"
+        },
+        {
+          "key": "D",
+          "text": "Change is enthalpy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 52,
+      "text": "Fire tube boilers are those in which.............",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flue gases pass through tubes and water around it"
+        },
+        {
+          "key": "B",
+          "text": "Water passes through the tubes and flue gases around it"
+        },
+        {
+          "key": "C",
+          "text": "Work is done during adiabatic expansion"
+        },
+        {
+          "key": "D",
+          "text": "Change is enthalpy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 53,
+      "text": "Comparing Steam power plant with a hydraulic power plant is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Less reliable"
+        },
+        {
+          "key": "B",
+          "text": "Same reliability"
+        },
+        {
+          "key": "C",
+          "text": "Can not be compared"
+        },
+        {
+          "key": "D",
+          "text": "More reliable"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 54,
+      "text": "Steam Power plants suffer from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Low reliability"
+        },
+        {
+          "key": "B",
+          "text": "Cannot operate on solid fuel"
+        },
+        {
+          "key": "C",
+          "text": "Needs large quantity of cooling water"
+        },
+        {
+          "key": "D",
+          "text": "Affected by the ambient conditions"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 55,
+      "text": "Which of the following is not considered a renewable energy:",
+      "options": [
+        {
+          "key": "A",
+          "text": "wind energy"
+        },
+        {
+          "key": "B",
+          "text": "Solar energy"
+        },
+        {
+          "key": "C",
+          "text": "Nuclear energy"
+        },
+        {
+          "key": "D",
+          "text": "Hydro energy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 56,
+      "text": "An economizer in a boiler.......",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increases steam pressure"
+        },
+        {
+          "key": "B",
+          "text": "Increases steam flow"
+        },
+        {
+          "key": "C",
+          "text": "Decreases fuel consumption"
+        },
+        {
+          "key": "D",
+          "text": "Decreases steam pressure"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 57,
+      "text": "Classifications of steam boilers depends on",
+      "options": [
+        {
+          "key": "A",
+          "text": "type of foil"
+        },
+        {
+          "key": "B",
+          "text": "quantity of vapour produced"
+        },
+        {
+          "key": "C",
+          "text": "fire tube boiler and water tube boilers"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 58,
+      "text": "The methods which usually used to improve the efficiency of the steam power plant .",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increase steam boiler pressure"
+        },
+        {
+          "key": "B",
+          "text": "decrease pressure of pump"
+        },
+        {
+          "key": "C",
+          "text": "Increase temperature inlet turbine"
+        },
+        {
+          "key": "D",
+          "text": "all of the above"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 59,
+      "text": "h1 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "191.8"
+        },
+        {
+          "key": "B",
+          "text": "192.8"
+        },
+        {
+          "key": "C",
+          "text": "193.8"
+        },
+        {
+          "key": "D",
+          "text": "194.8"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 60,
+      "text": "h2 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "192"
+        },
+        {
+          "key": "B",
+          "text": "193"
+        },
+        {
+          "key": "C",
+          "text": "194"
+        },
+        {
+          "key": "D",
+          "text": "195"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 61,
+      "text": "h3 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "502.7"
+        },
+        {
+          "key": "B",
+          "text": "503.7"
+        },
+        {
+          "key": "C",
+          "text": "504.7"
+        },
+        {
+          "key": "D",
+          "text": "505.7"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 62,
+      "text": "h4 = ------------------ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "50.3.1"
+        },
+        {
+          "key": "B",
+          "text": "504.1"
+        },
+        {
+          "key": "C",
+          "text": "505.1"
+        },
+        {
+          "key": "D",
+          "text": "506.1"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 63,
+      "text": "h5 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "669.7"
+        },
+        {
+          "key": "B",
+          "text": "670.7"
+        },
+        {
+          "key": "C",
+          "text": "671.7"
+        },
+        {
+          "key": "D",
+          "text": "672.7"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 64,
+      "text": "h6 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "675.5"
+        },
+        {
+          "key": "B",
+          "text": "676.5"
+        },
+        {
+          "key": "C",
+          "text": "677.5"
+        },
+        {
+          "key": "D",
+          "text": "678.5"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 65,
+      "text": "h7 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "3399"
+        },
+        {
+          "key": "B",
+          "text": "3521"
+        },
+        {
+          "key": "C",
+          "text": "3642"
+        },
+        {
+          "key": "D",
+          "text": "3761"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 66,
+      "text": "h8 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2741"
+        },
+        {
+          "key": "B",
+          "text": "2809"
+        },
+        {
+          "key": "C",
+          "text": "2876"
+        },
+        {
+          "key": "D",
+          "text": "2942"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 67,
+      "text": "h9 = ------------------- [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2548"
+        },
+        {
+          "key": "B",
+          "text": "2608"
+        },
+        {
+          "key": "C",
+          "text": "2664"
+        },
+        {
+          "key": "D",
+          "text": "2717"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 68,
+      "text": "h10 = ------------------ [kJ/kg]",
+      "options": [
+        {
+          "key": "A",
+          "text": "2130"
+        },
+        {
+          "key": "B",
+          "text": "2179"
+        },
+        {
+          "key": "C",
+          "text": "2224"
+        },
+        {
+          "key": "D",
+          "text": "2266"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 69,
+      "text": "mass fraction of extracted steam to FWH II (at 0.6 Mpa) per unit mass of steam leaving boiler",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.07401"
+        },
+        {
+          "key": "B",
+          "text": "0.07184"
+        },
+        {
+          "key": "C",
+          "text": "0.06981"
+        },
+        {
+          "key": "D",
+          "text": "0.0679"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 70,
+      "text": "mass fraction of extracted steam to FWH I (at 0.2 Mpa) per unit mass of steam leaving boiler",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.1229"
+        },
+        {
+          "key": "B",
+          "text": "0.1201"
+        },
+        {
+          "key": "C",
+          "text": "0.1177"
+        },
+        {
+          "key": "D",
+          "text": "0.1155"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 71,
+      "text": "temperature of steam entering FWH II (at 0.6 Mpa) ; T8 = ---------- [C]",
+      "options": [
+        {
+          "key": "A",
+          "text": "158.9"
+        },
+        {
+          "key": "B",
+          "text": "181.5"
+        },
+        {
+          "key": "C",
+          "text": "212"
+        },
+        {
+          "key": "D",
+          "text": "243.3"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 72,
+      "text": "dryness faction at turbine exit (x10)",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.8101"
+        },
+        {
+          "key": "B",
+          "text": "0.8306"
+        },
+        {
+          "key": "C",
+          "text": "0.8496"
+        },
+        {
+          "key": "D",
+          "text": "0.8674"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 73,
+      "text": "the net power output of the power plant equals ------------ [kW]",
+      "options": [
+        {
+          "key": "A",
+          "text": "18642"
+        },
+        {
+          "key": "B",
+          "text": "19813"
+        },
+        {
+          "key": "C",
+          "text": "21010"
+        },
+        {
+          "key": "D",
+          "text": "22237"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 74,
+      "text": "the thermal efficiency of the cycle equals --------------",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.4284"
+        },
+        {
+          "key": "B",
+          "text": "0.4357"
+        },
+        {
+          "key": "C",
+          "text": "0.4432"
+        },
+        {
+          "key": "D",
+          "text": "0.4509"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 75,
+      "text": "mass of cooling water in condenser if cooling water temperature rise of 10 C, is -------- [kg/s].",
+      "options": [
+        {
+          "key": "A",
+          "text": "595.6"
+        },
+        {
+          "key": "B",
+          "text": "614.5"
+        },
+        {
+          "key": "C",
+          "text": "632"
+        },
+        {
+          "key": "D",
+          "text": "648.5"
+        }
+      ],
+      "context": [
+        "A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 8 MPa and 500 C and exhausts to the condenser at 10 kPa. Steam is extracted from the turbine at 0.6 and 0.2 MPa. Water leaves both feedwater heaters as a saturated liquid. The mass flow rate of steam through the boiler is 16 kg/s. Calculate the following: (Cpw = 4.18 [kJ/kg K])"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 76,
+      "text": "For a combined cycle power plant of a capacity 1200 W at ISO conditions, if the ambient temperature increases from that of the ISO conditions of 15 C to 40 C during summer. The loss in the plant output will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "105.4 MW"
+        },
+        {
+          "key": "B",
+          "text": "100.8 MW"
+        },
+        {
+          "key": "C",
+          "text": "95.8 MW"
+        },
+        {
+          "key": "D",
+          "text": "90.7 MW"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 77,
+      "text": "Base load power plants include:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Combined Cycle, Steam and Gas Turbine plants"
+        },
+        {
+          "key": "B",
+          "text": "Gas Turbine, Steam and Hydro plants"
+        },
+        {
+          "key": "C",
+          "text": "Diesel engine and Combined Cycle plants"
+        },
+        {
+          "key": "D",
+          "text": "Steam, Nuclear and combined cycle plants"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 78,
+      "text": "PV plants produce electricity through the conversion of the following energy into electricity:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Light energy"
+        },
+        {
+          "key": "B",
+          "text": "Solar heat"
+        },
+        {
+          "key": "C",
+          "text": "Solar Thermal energy"
+        },
+        {
+          "key": "D",
+          "text": "Infrared radiative energy"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 79,
+      "text": "Fuel cells efficiency compared with Carnot cycle:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Higher"
+        },
+        {
+          "key": "B",
+          "text": "Equal"
+        },
+        {
+          "key": "C",
+          "text": "Lower"
+        },
+        {
+          "key": "D",
+          "text": "Has no relation"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 80,
+      "text": "Two power plants, one is combined cycle and the other is steam power plant each has a capacity of 600 MW. The demand for the cooling water of the combined power plant compared with the steam power is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Higher"
+        },
+        {
+          "key": "B",
+          "text": "Lower"
+        },
+        {
+          "key": "C",
+          "text": "Equal"
+        },
+        {
+          "key": "D",
+          "text": "Has no relation"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 81,
+      "text": "One of the advantages of the Nuclear power plant is that:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Produces no emissions"
+        },
+        {
+          "key": "B",
+          "text": "Uses less cooling water"
+        },
+        {
+          "key": "C",
+          "text": "Higher thermal efficiency compared with equivalent steam power plant"
+        },
+        {
+          "key": "D",
+          "text": "Short time in construction compared with combined cycle power plant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 82,
+      "text": "Gas turbine power plants have advantage over Diesel energy power plants including:",
+      "options": [
+        {
+          "key": "A",
+          "text": "higher efficiency"
+        },
+        {
+          "key": "B",
+          "text": "Lower startup time"
+        },
+        {
+          "key": "C",
+          "text": "No need for cooling water"
+        },
+        {
+          "key": "D",
+          "text": "Its output does not depend on the ambient conditions"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 83,
+      "text": "Which of the following plants has the lowest startup time?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Steam Power Plant"
+        },
+        {
+          "key": "B",
+          "text": "Gas turbine Power Plant"
+        },
+        {
+          "key": "C",
+          "text": "Combined Cycle Power Plant"
+        },
+        {
+          "key": "D",
+          "text": "Nuclear Power Plant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 84,
+      "text": "Find out the annual capacity factor of a wind plant with an installed capacity of 100 MW. The plant produces 80 GWh during summer, 85 GWh during Autumn, 110 GWh during winter and 100 GWh during spring:",
+      "options": [
+        {
+          "key": "A",
+          "text": "37.8%"
+        },
+        {
+          "key": "B",
+          "text": "45.8%"
+        },
+        {
+          "key": "C",
+          "text": "42.8%"
+        },
+        {
+          "key": "D",
+          "text": "48.8%"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 85,
+      "text": "Which of the following plants has the minimum response factor?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Steam Power Plant"
+        },
+        {
+          "key": "B",
+          "text": "Hydro plant"
+        },
+        {
+          "key": "C",
+          "text": "Combined Cycle Power Plant"
+        },
+        {
+          "key": "D",
+          "text": "Nuclear Power Plant"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 86,
+      "text": "Which of the following power system has less losses per MWh consumed:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unified power system"
+        },
+        {
+          "key": "B",
+          "text": "Isolated power system"
+        },
+        {
+          "key": "C",
+          "text": "Distributed power system"
+        },
+        {
+          "key": "D",
+          "text": "All have the same losses"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 87,
+      "text": "As the share of cogeneration in the power system increases, this means that the power system is moving from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unified to distributed power system"
+        },
+        {
+          "key": "B",
+          "text": "Distributed to isolated power system"
+        },
+        {
+          "key": "C",
+          "text": "Unified to isolated power system"
+        },
+        {
+          "key": "D",
+          "text": "Distributed to unified power system"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 88,
+      "text": "The operating voltages of the transmission system in Egypt are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "500, 220, 22 kV"
+        },
+        {
+          "key": "B",
+          "text": "500, 220, 66 kV"
+        },
+        {
+          "key": "C",
+          "text": "500, 132, 11 kV"
+        },
+        {
+          "key": "D",
+          "text": "500, 66, 11 kV"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 89,
+      "text": "Which of the followings are the role of the national control center: a. Real time monitoring of the system b. Give priority in dispatch for renewable energy c. Do maintenance for the power system d. Ensure system stability and reliability of the system",
+      "options": [
+        {
+          "key": "A",
+          "text": "1, 3 and 4"
+        },
+        {
+          "key": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "key": "C",
+          "text": "1, 2 and 4"
+        },
+        {
+          "key": "D",
+          "text": "2, 3 and 4"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 90,
+      "text": "The power system of Egypt is considered:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Unified power system"
+        },
+        {
+          "key": "B",
+          "text": "Distributed power system"
+        },
+        {
+          "key": "C",
+          "text": "Isolated power system"
+        },
+        {
+          "key": "D",
+          "text": "Mix between unified and distributed power systems"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 91,
+      "text": "What is type of hydrocarbon the fuel C6H12:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paraffin"
+        },
+        {
+          "key": "B",
+          "text": "Benzene"
+        },
+        {
+          "key": "C",
+          "text": "Olefin"
+        },
+        {
+          "key": "D",
+          "text": "Aromatic"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 92,
+      "text": "The aforementioned Hydrocarbon is burned at stoichiometric condition the air to Fuel ratio will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "12.2"
+        },
+        {
+          "key": "B",
+          "text": "13.2"
+        },
+        {
+          "key": "C",
+          "text": "14.2"
+        },
+        {
+          "key": "D",
+          "text": "15.2"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 93,
+      "text": "If the Equivalence Ratio is higher than 1, this means that combustion is at:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Correct A/F ratio"
+        },
+        {
+          "key": "B",
+          "text": "Rich condition"
+        },
+        {
+          "key": "C",
+          "text": "Lean Condition"
+        },
+        {
+          "key": "D",
+          "text": "Stoichiometric Condition"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 94,
+      "text": "The flame will be stable when:",
+      "options": [
+        {
+          "key": "A",
+          "text": "VReactants > Vflame"
+        },
+        {
+          "key": "B",
+          "text": "VReactants = Vflame"
+        },
+        {
+          "key": "C",
+          "text": "VReactants < Vflame"
+        },
+        {
+          "key": "D",
+          "text": "VReactants >= Vflame"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 95,
+      "text": "Which reaction leads to an increase in the volume of the products compared with the volume of the reactants?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hydrogen oxygen reaction"
+        },
+        {
+          "key": "B",
+          "text": "Complete combustion of carbon with oxygen"
+        },
+        {
+          "key": "C",
+          "text": "Incomplete combustion of carbon with Oxygen"
+        },
+        {
+          "key": "D",
+          "text": "Combustion of Sulfur with Oxygen"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 96,
+      "text": "As the temperature of the products is higher, this means:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Higher enthalpy of reaction"
+        },
+        {
+          "key": "B",
+          "text": "Lower enthalpy of reaction"
+        },
+        {
+          "key": "C",
+          "text": "Higher enthalpy of formation"
+        },
+        {
+          "key": "D",
+          "text": "Lower enthalpy of formation"
+        }
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 97,
+      "text": "Enthalpy of Reactants",
+      "options": [
+        {
+          "key": "A",
+          "text": "-39678.4 kJ/kmol"
+        },
+        {
+          "key": "B",
+          "text": "-42637.5 kJ/kmol"
+        },
+        {
+          "key": "C",
+          "text": "-45267.3 kJ/kmol"
+        },
+        {
+          "key": "D",
+          "text": "-45423.8 kJ/kmol"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. The gas is burned in stoichiometric air and gives off 122 kJ/kg in the combustion chamber. The enthalpy of reaction of the water vapor, Carbon Dioxide and Carbon monoxide are -13,430.8 kJ/kg, -8946.8 kJ/kg and -3948.3 kJ/kg respectively. Take the specific heats of CO2, CO, H2O and N2 equal 0.761, 1.046, 1.859, and 1.046 kJ/kgK respectively. Find out:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 98,
+      "text": "Providing the temperature of the products of combustion is 1200 C, the Enthalpy of the products will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "-66077 kJ/kmol"
+        },
+        {
+          "key": "B",
+          "text": "-70007 kJ/kmol"
+        },
+        {
+          "key": "C",
+          "text": "-74047 kJ/kmol"
+        },
+        {
+          "key": "D",
+          "text": "-78087 kJ/kmol"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. The gas is burned in stoichiometric air and gives off 122 kJ/kg in the combustion chamber. The enthalpy of reaction of the water vapor, Carbon Dioxide and Carbon monoxide are -13,430.8 kJ/kg, -8946.8 kJ/kg and -3948.3 kJ/kg respectively. Take the specific heats of CO2, CO, H2O and N2 equal 0.761, 1.046, 1.859, and 1.046 kJ/kgK respectively. Find out:"
+      ]
+    },
+    {
+      "paper_id": "pp-final-2021",
+      "number": 99,
+      "text": "The actual temperature of the products will be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1720 C"
+        },
+        {
+          "key": "B",
+          "text": "1776 C"
+        },
+        {
+          "key": "C",
+          "text": "1885 C"
+        },
+        {
+          "key": "D",
+          "text": "1910 C"
+        }
+      ],
+      "context": [
+        "Low heating value gas at 25 C and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. The gas is burned in stoichiometric air and gives off 122 kJ/kg in the combustion chamber. The enthalpy of reaction of the water vapor, Carbon Dioxide and Carbon monoxide are -13,430.8 kJ/kg, -8946.8 kJ/kg and -3948.3 kJ/kg respectively. Take the specific heats of CO2, CO, H2O and N2 equal 0.761, 1.046, 1.859, and 1.046 kJ/kgK respectively. Find out:"
       ]
     }
   ],

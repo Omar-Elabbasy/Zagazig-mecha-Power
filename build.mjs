@@ -1432,10 +1432,11 @@ const pastQCount = (s) => {
 const papersWord = (n) => (n === 1 ? 'ورقة واحدة' : n === 2 ? 'ورقتين' : `${n} أوراق`);
 const papersLine = (s) => {
   const d = pastData(s);
-  if (d) return `${d.questions.length} سؤال من ${d.papers.length} أوراق`;
   const pd = pastPapersData(s);
-  if (pd) return `${pd.papers.length} ورقة بصورها الأصلية`;
-  return '';
+  const parts = [];
+  if (d) parts.push(`${d.questions.length} سؤال من ${d.papers.length} أوراق`);
+  if (pd) parts.push(`${pd.papers.length} ورقة بصورها الأصلية`);
+  return parts.join(' · ');
 };
 
 const pastPapersCache = new Map();
@@ -1577,21 +1578,24 @@ function buildPastExamsYear(y) {
         <p>${[s.term, papersLine(s)].filter(Boolean).join(' · ')}</p>
       </div>
     </div>
-    ${
+    ${[
       d && s.slug
         ? `<a class="link-row" href="${base}exams/${s.slug}.html">
       <span class="ic">${icon('file')}</span>
       <span class="txt"><b>أسئلة السنين — كل الأوراق</b><span>${[`${d.questions.length} سؤال`, `${d.papers.length} أوراق`, 'بتتقرا جوه الموقع'].join(' · ')}</span></span>
       <span class="go">افتح${icon('arrowLeft')}</span>
     </a>`
-        : pp && s.slug
-        ? `<a class="link-row" href="${base}exams/${s.slug}.html">
+        : '',
+      pp && (s.papers_slug || s.slug)
+        ? `<a class="link-row" href="${base}exams/${s.papers_slug || s.slug}.html">
       <span class="ic">${icon('file')}</span>
       <span class="txt"><b>الامتحانات — كل الأوراق</b><span>${[`${pp.papers.length} ورقة`, `${pp.papers.reduce((a, p) => a + (p.pages || 0), 0)} صفحة`, 'بصورها الأصلية جوه الموقع'].join(' · ')}</span></span>
       <span class="go">افتح${icon('arrowLeft')}</span>
     </a>`
-        : ''
-    }
+        : '',
+    ]
+      .filter(Boolean)
+      .join('\n    ')}
     ${rows ? `<div style="margin-top:12px">${rows}</div>` : ''}
   </section>`;
     })
@@ -2429,7 +2433,8 @@ years.forEach((y) => write(`exams/${y.id}.html`, buildPastExamsYear(y)));
 years.forEach((y) =>
   (pastFor(y).subjects || []).forEach((s) => {
     if (s.slug && pastData(s)) write(`exams/${s.slug}.html`, buildPastExamQuestions(y, s));
-    if (s.slug && s.papers) write(`exams/${s.slug}.html`, buildPastExamPapers(y, s));
+    const ps = s.papers_slug || s.slug;
+    if (ps && s.papers) write(`exams/${ps}.html`, buildPastExamPapers(y, s));
   })
 );
 

@@ -1,0 +1,23 @@
+{
+ "subject": "محطات قوى (Power Plants) — MPE 411",
+ "term": "الترم الأول",
+ "year": "fourth",
+ "note": "ورقة ٢٠١٨ فيها جزء اختيار من متعدد وجزء مقالي بمسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. باقي السنين (٢٠١٩–٢٠٢٣) متفَرّغة كأسئلة على صفحة الأسئلة.",
+ "papers": [
+  {
+   "id": "pp-final-2018",
+   "title": "فاينل ٢٠١٨",
+   "kind": "final",
+   "date": "٢٠١٨",
+   "pages": 5,
+   "pdf": "exams/papers/power-plants/pp-final-2018.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-final-2018-p-01.jpg",
+    "exams/papers/power-plants/pp-final-2018-p-02.jpg",
+    "exams/papers/power-plants/pp-final-2018-p-03.jpg",
+    "exams/papers/power-plants/pp-final-2018-p-04.jpg",
+    "exams/papers/power-plants/pp-final-2018-p-05.jpg"
+   ]
+  }
+ ]
+}
