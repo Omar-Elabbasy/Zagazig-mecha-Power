@@ -1358,3 +1358,14 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .cs-empty { margin-top: 16px; padding: 14px 16px; border: 1px dashed var(--line); border-radius: var(--radius-sm); background: var(--card); color: var(--ink-2); font-size: 14px; }
 .cs-empty a { color: var(--brand-2); font-weight: 600; }
 .cs-hide { display: none !important; }
+
+/* ===== شاشات وسط (لابتوب صغير/تابلت): نلزّق المسافات عشان زرارين التنقّل (فيسبوك + يوتيوب) يدخلوا في سطر واحد ===== */
+@media (max-width: 1200px) {
+  .header-inner { gap: 16px; }
+  .nav { gap: 14px; }
+  .nav-cta { padding: 8px 10px; font-size: 12px; gap: 5px; }
+  .search-link span { display: none; }
+}
+@media (max-width: 1000px) {
+  .header-views { display: none; }
+}
