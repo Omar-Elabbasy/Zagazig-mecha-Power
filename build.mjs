@@ -1416,23 +1416,34 @@ function buildVideosCourse(c) {
 
 /* ---------- خانة «امتحانات سابقة» ---------- */
 
-const papersLine = (s) => {
-  const n = (s.papers || []).length;
-  return n && s.total ? `${s.total} سؤال من ${n} أوراق` : n ? `${n} أوراق` : '';
-};
 const PAST_KIND = { final: 'فاينال', midterm: 'ميدتيرم', quiz: 'كويز' };
+const pastCache = new Map();
+// بيانات أسئلة مادة واحدة (الأوراق + الأسئلة) — بتتقري مرة واحدة وقت البناء
+function pastData(s) {
+  if (!s || !s.data) return null;
+  if (!pastCache.has(s.data)) pastCache.set(s.data, JSON.parse(fs.readFileSync(path.join(ROOT, s.data), 'utf8')));
+  return pastCache.get(s.data);
+}
+const pastQCount = (s) => {
+  const d = pastData(s);
+  return d ? d.questions.length : 0;
+};
+const papersLine = (s) => {
+  const d = pastData(s);
+  return d ? `${d.questions.length} سؤال من ${d.papers.length} أوراق` : '';
+};
 
 // كارت الفرقة في خانة «امتحانات سابقة» (بيستخدم في الصفحة الرئيسية وصفحة الخانة)
 function pastYearCard(y, base = '') {
   const subs = pastFor(y).subjects || [];
-  const q = subs.reduce((a, s) => a + (s.total || 0), 0);
+  const q = subs.reduce((a, s) => a + pastQCount(s), 0);
   const chips = subs.length
     ? `<span class="chip">${icon('file')}${subs.length} مادة</span><span class="chip">${q} سؤال</span>`
     : `<span class="chip">${icon('file')}الملفات بتتجمع</span>`;
   return `
     <article class="course-card">
       <h3><a href="${base}exams/${y.id}.html">${esc(y.name)}</a></h3>
-      <p>أسئلة السنين لمواد ${esc(y.name)}، كل مادة في ملف واحد.</p>
+      <p>أسئلة السنين لمواد ${esc(y.name)}، كل مادة في صفحة جوه الموقع.</p>
       <div class="chips">${chips}</div>
       <div class="foot"><span>افتح الفرقة</span><span>${icon('arrowLeft')}</span></div>
     </article>`;
@@ -1447,7 +1458,7 @@ function buildPastExamsIndex() {
   <div class="wrap">
     <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">امتحانات سابقة</span></nav>
     <h1>امتحانات سابقة</h1>
-    <p class="lede">أسئلة السنين لكل مادة، متفَرّغة من أوراق الامتحانات نفسها. اختار الفرقة.</p>
+    <p class="lede">أسئلة السنين لكل مادة، متفَرّغة من أوراق الامتحانات نفسها وبتتقرا جوه الموقع. اختار الفرقة.</p>
   </div>
 </section>
 <div class="wrap">
@@ -1470,13 +1481,14 @@ function buildPastExamsYear(y) {
   const subs = pastFor(y).subjects || [];
   const blocks = subs
     .map((s) => {
-      const rows = (s.papers || [])
+      const d = pastData(s);
+      const rows = ((d && d.papers) || [])
         .map(
           (pa) => `
       <div class="exam-row">
         <span class="name">${esc(pa.title)}</span>
-        <span class="type">${esc(PAST_KIND[pa.kind] || 'امتحان')}</span>
-        <span class="dl">${pa.count ? `${pa.count} سؤال` : pa.pages ? `${pa.pages} صفحة` : ''}</span>
+        <span class="type">${esc(pa.kind_ar || PAST_KIND[pa.kind] || 'امتحان')}</span>
+        <span class="dl">${pa.question_count ? `${pa.question_count} سؤال` : pa.pages ? `${pa.pages} صفحة` : ''}</span>
       </div>`
         )
         .join('');
@@ -1489,10 +1501,10 @@ function buildPastExamsYear(y) {
       </div>
     </div>
     ${
-      s.file
-        ? `<a class="link-row" href="${esc(s.file.url)}" target="_blank" rel="noopener">
+      d && s.slug
+        ? `<a class="link-row" href="${base}exams/${s.slug}.html">
       <span class="ic">${icon('file')}</span>
-      <span class="txt"><b>${esc(s.file.title)}</b><span>${[s.file.papers ? `${s.file.papers} أوراق` : '', s.total ? `${s.total} سؤال` : '', 'بيفتح في تاب جديد'].filter(Boolean).join(' · ')}</span></span>
+      <span class="txt"><b>أسئلة السنين — كل الأوراق</b><span>${[`${d.questions.length} سؤال`, `${d.papers.length} أوراق`, 'بتتقرا جوه الموقع'].join(' · ')}</span></span>
       <span class="go">افتح${icon('arrowLeft')}</span>
     </a>`
         : ''
@@ -1517,7 +1529,7 @@ function buildPastExamsYear(y) {
       <span class="current">${esc(y.name)}</span>
     </nav>
     <h1>امتحانات سابقة — ${esc(y.name)}</h1>
-    <p class="lede">${subs.length ? `${subs.length} مادة فيها ملف أسئلة سنين.` : 'الملفات بتتجمع.'}</p>
+    <p class="lede">${subs.length ? `${subs.length} مادة فيها أسئلة سنين.` : 'الملفات بتتجمع.'}</p>
   </div>
 </section>
 <div class="wrap">
@@ -1532,6 +1544,102 @@ function buildPastExamsYear(y) {
     base,
     title: `امتحانات سابقة ${y.name} — ${site.title}`,
     desc: `أسئلة السنين لمواد ${y.name} — هندسة القوى الميكانيكية جامعة الزقازيق.`,
+    active: 'exams',
+    body,
+  });
+}
+
+// صفحة أسئلة مادة واحدة جوه الموقع: الأوراق بترتيبها، وكل سؤال بسياقه وملاحظته، من غير إجابات
+function buildPastExamQuestions(y, s) {
+  const base = '../';
+  const d = pastData(s);
+  const papers = d.papers || [];
+  const qs = d.questions || [];
+
+  const pills = [
+    `<button type="button" class="pill active" data-paper="all">كل الأوراق <span class="count">${qs.length}</span></button>`,
+    ...papers.map(
+      (p) =>
+        `<button type="button" class="pill" data-paper="${esc(p.id)}">${esc(p.title.replace(/^امتحان\s*/, ''))} <span class="count">${p.question_count || 0}</span></button>`
+    ),
+  ].join('\n      ');
+
+  const sections = papers
+    .map((p) => {
+      const list = qs.filter((q) => q.paper_id === p.id);
+      const cards = list
+        .map(
+          (q) => `
+      <article class="q-card" data-p="${esc(q.paper_id)}">
+        <div class="q-head"><span class="q-num">${esc(String(q.number))}</span><span class="q-tag">${esc(p.kind_ar || PAST_KIND[p.kind] || 'سؤال')}</span></div>
+        ${(q.context || []).length ? `<div class="q-ctx">${esc(q.context.join(' '))}</div>` : ''}
+        <p class="q-text">${esc(q.text || '')}</p>
+        <ol class="q-opts">${(q.options || []).map((o) => `<li><b>${esc(o.key)}</b><span>${esc(o.text)}</span></li>`).join('')}</ol>
+        ${q.note ? `<p class="q-note">${esc(q.note)}</p>` : ''}
+      </article>`
+        )
+        .join('');
+      return `
+  <section class="q-paper" id="p-${esc(p.id)}">
+    <div class="section-head">
+      <div>
+        <h2>${esc(p.title)}</h2>
+        <p>${[p.question_count ? `${p.question_count} سؤال` : '', p.pages ? `${p.pages} صفحة` : '', p.date || ''].filter(Boolean).join(' · ')}</p>
+      </div>
+    </div>
+    ${cards}
+  </section>`;
+    })
+    .join('\n');
+
+  const note = (d.notes || [])[0] || '';
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}exams/index.html">امتحانات سابقة</a><span class="sep">/</span>
+      <a href="${base}exams/${y.id}.html">${esc(y.name)}</a><span class="sep">/</span>
+      <span class="current">${esc(s.course)}</span>
+    </nav>
+    <h1>أسئلة السنين — ${esc(s.course)}</h1>
+    <p class="lede">${qs.length} سؤال من ${papers.length} أوراق، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
+  </div>
+</section>
+
+<div class="term-nav q-filter">
+  <div class="wrap">
+    <span class="label">الورقة:</span>
+    ${pills}
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="course-search">
+    <span class="cs-ic">${icon('search')}</span>
+    <input id="qSearch" type="search" placeholder="دوّر في نص السؤال أو الخيارات" autocomplete="off" aria-label="بحث في الأسئلة">
+    <button type="button" class="cs-clear" id="qClear" hidden>مسح</button>
+  </div>
+  <div class="cs-bar"><span id="qCount">${qs.length} سؤال</span></div>
+  ${note ? `<p class="q-hint">${esc(note)}</p>` : ''}
+  <p class="cs-empty" id="qEmpty" hidden>مفيش سؤال فيه الكلمة دي. جرّب كلمة أقصر.</p>
+
+  <div id="qList">
+    ${sections}
+  </div>
+
+  <div class="pager">
+    <a href="${base}exams/${y.id}.html"><span class="k">رجوع</span><span class="v">امتحانات ${esc(y.name)}</span></a>
+    <span></span>
+  </div>
+</div>
+<script src="${base}assets/js/exams.js?v=${assetV('assets/js/exams.js')}" defer></script>
+`;
+  return layout({
+    base,
+    title: `أسئلة السنين — ${esc(s.course)} — ${site.title}`,
+    desc: `${qs.length} سؤال من أسئلة سنين ${s.course} — ${y.name} — هندسة القوى الميكانيكية جامعة الزقازيق.`,
     active: 'exams',
     body,
   });
@@ -2234,6 +2342,11 @@ years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
 // ===== خانة «امتحانات سابقة» =====
 write('exams/index.html', buildPastExamsIndex());
 years.forEach((y) => write(`exams/${y.id}.html`, buildPastExamsYear(y)));
+years.forEach((y) =>
+  (pastFor(y).subjects || []).forEach((s) => {
+    if (s.slug && pastData(s)) write(`exams/${s.slug}.html`, buildPastExamQuestions(y, s));
+  })
+);
 
 // ===== الفيديوهات (قسم منفصل) =====
 write('videos/index.html', buildVideosIndex());
