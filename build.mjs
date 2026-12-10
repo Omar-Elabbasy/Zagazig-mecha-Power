@@ -150,6 +150,7 @@ const icon = (name, cls = '') => {
     star: '<path d="m12 3.2 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6L3.2 9.6l6.1-.9L12 3.2Z"/>',
     lock: '<rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/>',
     fb: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="M15.6 8.2h-1.4c-1.1 0-1.8.7-1.8 1.8v1.5h3l-.4 2.6h-2.6V21"/>',
+    yt: '<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10.5 9 5 3-5 3z" fill="currentColor" stroke="none"/>',
     fbs: '<g transform="scale(0.046875)"><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 502.5V332.5H135.8V256H194.2V212.3C194.2 137.4 224.8 105 293.3 105C326.3 105 373.9 111.4 373.9 111.4V176H340.6C307.8 176 297.6 196.4 297.6 217.3V256H370.8L359.1 332.5H297.6V502.5C409.1 476.8 512 376 512 256z" fill="currentColor" stroke="none"/></g>',
     home: '<path d="M4 10.6 12 4l8 6.6"/><path d="M6.2 9.8V19a1.4 1.4 0 0 0 1.4 1.4h8.8A1.4 1.4 0 0 0 17.8 19V9.8"/>',
   };
@@ -263,6 +264,7 @@ function header(base, active = '') {
     <nav class="nav" id="siteNav">
       ${nav.map(([label, href, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`).join('\n      ')}
       <a class="nav-cta" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}<span>تابعنا على فيسبوك</span></a>
+      <a class="nav-cta" href="${YT_PLAYLIST}" target="_blank" rel="noopener">${icon('yt')}<span>تابعنا على يوتيوب</span></a>
     </nav>
     <div class="header-actions">
       <span class="views-chip header-views" id="viewsChip" data-views="site" hidden>${icon('eye')}<span id="viewsNum"></span></span>
@@ -635,7 +637,6 @@ function buildHome() {
 
 <section class="section fav-entry-sec"><div class="wrap">
   <div class="link-list">
-  <a class="link-row fav-entry" href="${YT_PLAYLIST}" target="_blank" rel="noopener"><span class="ic">${icon('video')}</span><span class="txt"><b>فيديوهات الشرح</b><span>بلاي ليست يوتيوب فيها شرح المواد من فريق الموقع — بتزيد أول بأول</span></span><span class="go">اتفرج${icon('arrowLeft')}</span></a>
   <a class="link-row fav-entry" href="${base}favorites.html"><span class="ic">${icon('star')}</span><span class="txt"><b>المفضلة</b><span id="favFilesCount">الملفات اللي تحط عليها نجمة بتتجمع هنا</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>
   </div>
 </div></section>
