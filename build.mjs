@@ -159,6 +159,10 @@ const icon = (name, cls = '') => {
 // ===== فيديوهات صفحة فيسبوك =====
 const FB_PAGE = 'https://www.facebook.com/zu.mech.power.tlabyt';
 const FB_SHARE = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://omar-elabbasy.github.io/Zagazig-mecha-Power/');
+
+// بلاي ليست فيديوهات الشرح بتاعتنا (مش قناة حد تاني)
+const YT_PLAYLIST = 'https://www.youtube.com/playlist?list=PLJ-CCysq9V40';
+const YT_PLAYLIST_TITLE = 'فيديوهات ميكانيكا باور — الزقازيق';
 const VIDEOS = (() => {
   try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'videos.json'), 'utf8')).videos || []; } catch { return []; }
 })();
@@ -630,7 +634,10 @@ function buildHome() {
 </section>
 
 <section class="section fav-entry-sec"><div class="wrap">
+  <div class="link-list">
+  <a class="link-row fav-entry" href="${YT_PLAYLIST}" target="_blank" rel="noopener"><span class="ic">${icon('video')}</span><span class="txt"><b>فيديوهات الشرح</b><span>بلاي ليست يوتيوب فيها شرح المواد من فريق الموقع — بتزيد أول بأول</span></span><span class="go">اتفرج${icon('arrowLeft')}</span></a>
   <a class="link-row fav-entry" href="${base}favorites.html"><span class="ic">${icon('star')}</span><span class="txt"><b>المفضلة</b><span id="favFilesCount">الملفات اللي تحط عليها نجمة بتتجمع هنا</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>
+  </div>
 </div></section>
 <section class="section" id="mycourses" hidden>
   <div class="wrap">
@@ -1304,6 +1311,12 @@ function buildVideosIndex() {
     <div class="hero-actions"><a class="btn btn-primary" href="${FB_PAGE}" target="_blank" rel="noopener">${icon('fb')}تابعنا على فيسبوك</a></div>
   </div>
 </section>
+<section class="section tight"><div class="wrap">
+  <div class="section-head"><div><h2>فيديوهات الشرح</h2><p>شرح كامل للمواد، فيديو ورا فيديو، من إعداد فريق الموقع.</p></div></div>
+  <div class="link-list">
+    <a class="link-row" href="${YT_PLAYLIST}" target="_blank" rel="noopener"><span class="ic">${icon('video')}</span><span class="txt"><b>${esc(YT_PLAYLIST_TITLE)}</b><span>البلاي ليست الكاملة على يوتيوب — بتتحدث أول بأول</span></span><span class="go">اتفرج${icon('arrowLeft')}</span></a>
+  </div>
+</div></section>
 <section class="section"><div class="wrap">
   <div class="section-head"><div><h2>بالفرقة</h2><p>اختار فرقتك تشوف فيديوهات موادها.</p></div></div>
   <div class="vyd-grid">${yearCards}</div>
