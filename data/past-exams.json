@@ -27,7 +27,9 @@
      "course": "محطات قوى (Power Plants)",
      "term": "الترم الأول",
      "slug": "power-plants",
-     "data": "data/past-exams/power-plants.json"
+     "data": "data/past-exams/power-plants.json",
+     "papers": "data/past-exams-papers/power-plants.json",
+     "papers_slug": "power-plants-papers"
     },
     {
      "course": "التكييف والتبريد (AC)",
