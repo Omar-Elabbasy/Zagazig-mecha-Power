@@ -1431,8 +1431,82 @@ const pastQCount = (s) => {
 };
 const papersLine = (s) => {
   const d = pastData(s);
-  return d ? `${d.questions.length} سؤال من ${d.papers.length} أوراق` : '';
+  if (d) return `${d.questions.length} سؤال من ${d.papers.length} أوراق`;
+  const pd = pastPapersData(s);
+  if (pd) return `${pd.papers.length} ورقة بصورها الأصلية`;
+  return '';
 };
+
+const pastPapersCache = new Map();
+// أوراق امتحان بتتعرض بصورها الأصلية (أسئلة مقالية/تصميم بمخططات) — مفيش تفريغ
+function pastPapersData(s) {
+  if (!s || !s.papers) return null;
+  if (!pastPapersCache.has(s.papers))
+    pastPapersCache.set(s.papers, JSON.parse(fs.readFileSync(path.join(ROOT, s.papers), 'utf8')));
+  return pastPapersCache.get(s.papers);
+}
+
+function buildPastExamPapers(y, s) {
+  const base = '../';
+  const d = pastPapersData(s) || { papers: [] };
+  const papers = d.papers || [];
+  const totalPages = papers.reduce((a, p) => a + (p.pages || 0), 0);
+  const secs = papers
+    .map(
+      (p) => `
+  <section class="q-paper" id="p-${esc(p.id)}">
+    <div class="section-head">
+      <div>
+        <h2>${esc(p.title)}</h2>
+        <p>${[p.kind_ar || PAST_KIND[p.kind] || 'امتحان', p.pages ? `${p.pages} صفحة` : '', p.date || ''].filter(Boolean).join(' · ')}</p>
+      </div>
+      ${p.pdf ? `<a class="q-dl" href="${base}${esc(p.pdf)}" download type="application/pdf">${icon('download')}<span>تحميل PDF</span></a>` : ''}
+    </div>
+    <div class="paper-imgs">
+      ${(p.images || [])
+        .map(
+          (im, i) =>
+            `<img src="${base}${esc(im)}" alt="${esc(p.title)} — صفحة ${i + 1}" loading="lazy" decoding="async">`
+        )
+        .join('\n      ')}
+    </div>
+  </section>`
+    )
+    .join('\n');
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}exams/index.html">امتحانات سابقة</a><span class="sep">/</span>
+      <a href="${base}exams/${y.id}.html">${esc(y.name)}</a><span class="sep">/</span>
+      <span class="current">${esc(s.course)}</span>
+    </nav>
+    <h1>امتحانات ${esc(s.course)}</h1>
+    <p class="lede">${papers.length} ورقة · ${totalPages} صفحة، بصورها الأصلية من أوراق الامتحانات. الصفحات بتتقرا هنا جوه الموقع، ومفيش أي تحويل لموقع تاني.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  ${d.note ? `<p class="q-hint" style="margin-top:22px">${esc(d.note)}</p>` : ''}
+  <div id="qList">
+    ${secs}
+  </div>
+
+  <div class="pager">
+    <a href="${base}exams/${y.id}.html"><span class="k">رجوع</span><span class="v">امتحانات ${esc(y.name)}</span></a>
+    <a href="${base}exams/index.html"><span class="k">الخانة</span><span class="v">امتحانات سابقة</span></a>
+  </div>
+</div>`;
+  return layout({
+    base,
+    title: `امتحانات ${esc(s.course)} — ${esc(y.name)} — ${site.title}`,
+    desc: `أوراق امتحانات ${esc(s.course)} — ${esc(y.name)} — بصورها الأصلية جوه الموقع.`,
+    active: 'exams',
+    body,
+  });
+}
 
 // كارت الفرقة في خانة «امتحانات سابقة» (بيستخدم في الصفحة الرئيسية وصفحة الخانة)
 function pastYearCard(y, base = '') {
@@ -1483,6 +1557,7 @@ function buildPastExamsYear(y) {
   const blocks = subs
     .map((s) => {
       const d = pastData(s);
+      const pp = pastPapersData(s);
       const rows = ((d && d.papers) || [])
         .map(
           (pa) => `
@@ -1506,6 +1581,12 @@ function buildPastExamsYear(y) {
         ? `<a class="link-row" href="${base}exams/${s.slug}.html">
       <span class="ic">${icon('file')}</span>
       <span class="txt"><b>أسئلة السنين — كل الأوراق</b><span>${[`${d.questions.length} سؤال`, `${d.papers.length} أوراق`, 'بتتقرا جوه الموقع'].join(' · ')}</span></span>
+      <span class="go">افتح${icon('arrowLeft')}</span>
+    </a>`
+        : pp && s.slug
+        ? `<a class="link-row" href="${base}exams/${s.slug}.html">
+      <span class="ic">${icon('file')}</span>
+      <span class="txt"><b>الامتحانات — كل الأوراق</b><span>${[`${pp.papers.length} ورقة`, `${pp.papers.reduce((a, p) => a + (p.pages || 0), 0)} صفحة`, 'بصورها الأصلية جوه الموقع'].join(' · ')}</span></span>
       <span class="go">افتح${icon('arrowLeft')}</span>
     </a>`
         : ''
@@ -2347,6 +2428,7 @@ years.forEach((y) => write(`exams/${y.id}.html`, buildPastExamsYear(y)));
 years.forEach((y) =>
   (pastFor(y).subjects || []).forEach((s) => {
     if (s.slug && pastData(s)) write(`exams/${s.slug}.html`, buildPastExamQuestions(y, s));
+    if (s.slug && s.papers) write(`exams/${s.slug}.html`, buildPastExamPapers(y, s));
   })
 );
 

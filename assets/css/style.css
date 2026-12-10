@@ -1411,3 +1411,12 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
   .q-dl { font-size: 12.5px; padding: 6px 10px; }
   .cs-bar { flex-wrap: wrap; }
 }
+
+/* ---------- عارض أوراق الامتحانات (صور الصفحات) ---------- */
+.paper-imgs { display: grid; gap: 14px; margin: 4px 0 34px; }
+.paper-imgs img {
+  width: 100%; height: auto; display: block;
+  border: 1px solid var(--line); border-radius: 12px; background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+@media (min-width: 900px) { .paper-imgs { max-width: 860px; margin-inline: auto; } }
