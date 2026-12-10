@@ -1,0 +1,206 @@
+{
+ "subject": "التكييف والتبريد (AC) — MPE 425",
+ "term": "الترم الأول",
+ "year": "fourth",
+ "note": "أوراق امتحانات بصورها الأصلية: أسئلة مقالية ومسائل تصميم بمخططات، فبتتعرض زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
+ "papers": [
+  {
+   "id": "ac-final-2014",
+   "title": "فاينل ٢٠١٤",
+   "kind": "final",
+   "date": "٢٠١٤",
+   "pages": 12,
+   "pdf": "exams/papers/ac/ac-final-2014.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2014-p-01.jpg",
+    "exams/papers/ac/ac-final-2014-p-02.jpg",
+    "exams/papers/ac/ac-final-2014-p-03.jpg",
+    "exams/papers/ac/ac-final-2014-p-04.jpg",
+    "exams/papers/ac/ac-final-2014-p-05.jpg",
+    "exams/papers/ac/ac-final-2014-p-06.jpg",
+    "exams/papers/ac/ac-final-2014-p-07.jpg",
+    "exams/papers/ac/ac-final-2014-p-08.jpg",
+    "exams/papers/ac/ac-final-2014-p-09.jpg",
+    "exams/papers/ac/ac-final-2014-p-10.jpg",
+    "exams/papers/ac/ac-final-2014-p-11.jpg",
+    "exams/papers/ac/ac-final-2014-p-12.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-2015",
+   "title": "فاينل ٢٠١٥",
+   "kind": "final",
+   "date": "٢٠١٥",
+   "pages": 22,
+   "pdf": "exams/papers/ac/ac-final-2015.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2015-p-01.jpg",
+    "exams/papers/ac/ac-final-2015-p-02.jpg",
+    "exams/papers/ac/ac-final-2015-p-03.jpg",
+    "exams/papers/ac/ac-final-2015-p-04.jpg",
+    "exams/papers/ac/ac-final-2015-p-05.jpg",
+    "exams/papers/ac/ac-final-2015-p-06.jpg",
+    "exams/papers/ac/ac-final-2015-p-07.jpg",
+    "exams/papers/ac/ac-final-2015-p-08.jpg",
+    "exams/papers/ac/ac-final-2015-p-09.jpg",
+    "exams/papers/ac/ac-final-2015-p-10.jpg",
+    "exams/papers/ac/ac-final-2015-p-11.jpg",
+    "exams/papers/ac/ac-final-2015-p-12.jpg",
+    "exams/papers/ac/ac-final-2015-p-13.jpg",
+    "exams/papers/ac/ac-final-2015-p-14.jpg",
+    "exams/papers/ac/ac-final-2015-p-15.jpg",
+    "exams/papers/ac/ac-final-2015-p-16.jpg",
+    "exams/papers/ac/ac-final-2015-p-17.jpg",
+    "exams/papers/ac/ac-final-2015-p-18.jpg",
+    "exams/papers/ac/ac-final-2015-p-19.jpg",
+    "exams/papers/ac/ac-final-2015-p-20.jpg",
+    "exams/papers/ac/ac-final-2015-p-21.jpg",
+    "exams/papers/ac/ac-final-2015-p-22.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-2016",
+   "title": "فاينل ٢٠١٦",
+   "kind": "final",
+   "date": "٢٠١٦",
+   "pages": 33,
+   "pdf": "exams/papers/ac/ac-final-2016.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2016-p-01.jpg",
+    "exams/papers/ac/ac-final-2016-p-02.jpg",
+    "exams/papers/ac/ac-final-2016-p-03.jpg",
+    "exams/papers/ac/ac-final-2016-p-04.jpg",
+    "exams/papers/ac/ac-final-2016-p-05.jpg",
+    "exams/papers/ac/ac-final-2016-p-06.jpg",
+    "exams/papers/ac/ac-final-2016-p-07.jpg",
+    "exams/papers/ac/ac-final-2016-p-08.jpg",
+    "exams/papers/ac/ac-final-2016-p-09.jpg",
+    "exams/papers/ac/ac-final-2016-p-10.jpg",
+    "exams/papers/ac/ac-final-2016-p-11.jpg",
+    "exams/papers/ac/ac-final-2016-p-12.jpg",
+    "exams/papers/ac/ac-final-2016-p-13.jpg",
+    "exams/papers/ac/ac-final-2016-p-14.jpg",
+    "exams/papers/ac/ac-final-2016-p-15.jpg",
+    "exams/papers/ac/ac-final-2016-p-16.jpg",
+    "exams/papers/ac/ac-final-2016-p-17.jpg",
+    "exams/papers/ac/ac-final-2016-p-18.jpg",
+    "exams/papers/ac/ac-final-2016-p-19.jpg",
+    "exams/papers/ac/ac-final-2016-p-20.jpg",
+    "exams/papers/ac/ac-final-2016-p-21.jpg",
+    "exams/papers/ac/ac-final-2016-p-22.jpg",
+    "exams/papers/ac/ac-final-2016-p-23.jpg",
+    "exams/papers/ac/ac-final-2016-p-24.jpg",
+    "exams/papers/ac/ac-final-2016-p-25.jpg",
+    "exams/papers/ac/ac-final-2016-p-26.jpg",
+    "exams/papers/ac/ac-final-2016-p-27.jpg",
+    "exams/papers/ac/ac-final-2016-p-28.jpg",
+    "exams/papers/ac/ac-final-2016-p-29.jpg",
+    "exams/papers/ac/ac-final-2016-p-30.jpg",
+    "exams/papers/ac/ac-final-2016-p-31.jpg",
+    "exams/papers/ac/ac-final-2016-p-32.jpg",
+    "exams/papers/ac/ac-final-2016-p-33.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "date": "٢٠١٧",
+   "pages": 9,
+   "pdf": "exams/papers/ac/ac-final-2017.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2017-p-1.jpg",
+    "exams/papers/ac/ac-final-2017-p-2.jpg",
+    "exams/papers/ac/ac-final-2017-p-3.jpg",
+    "exams/papers/ac/ac-final-2017-p-4.jpg",
+    "exams/papers/ac/ac-final-2017-p-5.jpg",
+    "exams/papers/ac/ac-final-2017-p-6.jpg",
+    "exams/papers/ac/ac-final-2017-p-7.jpg",
+    "exams/papers/ac/ac-final-2017-p-8.jpg",
+    "exams/papers/ac/ac-final-2017-p-9.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-2019",
+   "title": "فاينل ٢٠١٩",
+   "kind": "final",
+   "date": "٢٩/٥/٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/ac/ac-final-2019.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2019-p-1.jpg",
+    "exams/papers/ac/ac-final-2019-p-2.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-unspec",
+   "title": "فاينل — ورقة إضافية",
+   "kind": "final",
+   "date": "",
+   "pages": 6,
+   "pdf": "exams/papers/ac/ac-final-unspec.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-unspec-p-1.jpg",
+    "exams/papers/ac/ac-final-unspec-p-2.jpg",
+    "exams/papers/ac/ac-final-unspec-p-3.jpg",
+    "exams/papers/ac/ac-final-unspec-p-4.jpg",
+    "exams/papers/ac/ac-final-unspec-p-5.jpg",
+    "exams/papers/ac/ac-final-unspec-p-6.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-2019",
+   "title": "ميدتيرم ٢٠١٩",
+   "kind": "midterm",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/ac/ac-mid-2019.pdf",
+   "images": [
+    "exams/papers/ac/ac-mid-2019-p-1.jpg",
+    "exams/papers/ac/ac-mid-2019-p-2.jpg",
+    "exams/papers/ac/ac-mid-2019-p-3.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-2022",
+   "title": "ميدتيرم ٢٠٢٢",
+   "kind": "midterm",
+   "date": "٢٠٢٢",
+   "pages": 4,
+   "pdf": "exams/papers/ac/ac-mid-2022.pdf",
+   "images": [
+    "exams/papers/ac/ac-mid-2022-p-1.jpg",
+    "exams/papers/ac/ac-mid-2022-p-2.jpg",
+    "exams/papers/ac/ac-mid-2022-p-3.jpg",
+    "exams/papers/ac/ac-mid-2022-p-4.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-thisyear",
+   "title": "ميدتيرم الترم الحالي",
+   "kind": "midterm",
+   "date": "",
+   "pages": 6,
+   "pdf": "exams/papers/ac/ac-mid-thisyear.pdf",
+   "images": [
+    "exams/papers/ac/ac-mid-thisyear-p-1.jpg",
+    "exams/papers/ac/ac-mid-thisyear-p-2.jpg",
+    "exams/papers/ac/ac-mid-thisyear-p-3.jpg",
+    "exams/papers/ac/ac-mid-thisyear-p-4.jpg",
+    "exams/papers/ac/ac-mid-thisyear-p-5.jpg",
+    "exams/papers/ac/ac-mid-thisyear-p-6.jpg"
+   ]
+  },
+  {
+   "id": "ac-quiz2",
+   "title": "كويز ٢",
+   "kind": "quiz",
+   "date": "",
+   "pages": 1,
+   "pdf": "exams/papers/ac/ac-quiz2.pdf",
+   "images": [
+    "exams/papers/ac/ac-quiz2-p-1.jpg"
+   ]
+  }
+ ]
+}

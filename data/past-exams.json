@@ -1,28 +1,35 @@
 {
-  "note": "أسئلة السنين: كل مادة ليها صفحة جوه الموقع فيها أسئلتها كلها، متفَرّغة من الـPDF الأصلي.",
-  "years": [
+ "note": "أسئلة السنين: كل مادة ليها صفحة جوه الموقع فيها أسئلتها كلها، متفَرّغة من الـPDF الأصلي.",
+ "years": [
+  {
+   "id": "first",
+   "subjects": [
     {
-      "id": "first",
-      "subjects": [
-        {
-          "course": "الديناميكا الحرارية (1)",
-          "term": "الترم الأول",
-          "slug": "aldynamyka-alhraryh-1",
-          "data": "data/past-exams/aldynamyka-alhraryh-1.json"
-        }
-      ]
-    },
-    {
-      "id": "second",
-      "subjects": []
-    },
-    {
-      "id": "third",
-      "subjects": []
-    },
-    {
-      "id": "fourth",
-      "subjects": []
+     "course": "الديناميكا الحرارية (1)",
+     "term": "الترم الأول",
+     "slug": "aldynamyka-alhraryh-1",
+     "data": "data/past-exams/aldynamyka-alhraryh-1.json"
     }
-  ]
+   ]
+  },
+  {
+   "id": "second",
+   "subjects": []
+  },
+  {
+   "id": "third",
+   "subjects": []
+  },
+  {
+   "id": "fourth",
+   "subjects": [
+    {
+     "course": "التكييف والتبريد (AC)",
+     "term": "الترم الأول",
+     "slug": "ac",
+     "papers": "data/past-exams-papers/ac.json"
+    }
+   ]
+  }
+ ]
 }
