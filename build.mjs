@@ -29,6 +29,10 @@ const playlistsPath = path.join(ROOT, 'data/playlists.json');
 const playlistData = fs.existsSync(playlistsPath) ? JSON.parse(fs.readFileSync(playlistsPath, 'utf8')) : { courses: [] };
 const plVidsPath = path.join(ROOT, 'data/playlist-videos.json');
 const playlistVideos = fs.existsSync(plVidsPath) ? JSON.parse(fs.readFileSync(plVidsPath, 'utf8')) : {};
+// أسئلة السنين — خانة «امتحانات سابقة»: data/past-exams.json (فرقة > مواد > ملف كل مادة + الأوراق اللي جواه)
+const pastPath = path.join(ROOT, 'data/past-exams.json');
+const PAST = fs.existsSync(pastPath) ? JSON.parse(fs.readFileSync(pastPath, 'utf8')) : { years: [] };
+const pastFor = (y) => (PAST.years || []).find((x) => x.id === y.id) || { subjects: [] };
 // رقم نسخة للـ CSS/JS: لو الملف اتغير اللينك بيتغير والموبايل ما يفضلش على نسخة قديمة
 const assetV = (rel) => {
   try { return createHash('md5').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 8); } catch { return '0'; }
@@ -295,6 +299,7 @@ function footer(base) {
         <a href="${base}index.html">الرئيسية</a>
         <a href="${base}index.html#years">الفرق الدراسية</a>
         <a href="${base}courses/index.html">كل المواد</a>
+        <a href="${base}exams/index.html">امتحانات سابقة</a>
         <a href="${base}search.html">بحث</a>
         <a href="${esc(waLink('عندي مواد ناقصة للموقع'))}" target="_blank" rel="noopener">ابعت مواد ناقصة</a>
         <a href="${FB_PAGE}" target="_blank" rel="noopener">تابعنا على فيسبوك</a>
@@ -664,6 +669,19 @@ function buildHome() {
   </div>
 </section>
 
+<section class="section" id="exams">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>امتحانات سابقة</h2>
+        <p>أسئلة السنين لكل مادة، متفَرّغة من أوراق الامتحانات نفسها.</p>
+      </div>
+      <a class="link-more" href="${base}exams/index.html">كل الامتحانات ${icon('arrowLeft')}</a>
+    </div>
+    <div class="exams-grid">${years.map((y) => pastYearCard(y, base)).join('\n')}</div>
+  </div>
+</section>
+
 <section class="section section-alt">
   <div class="wrap">
     <div class="section-head">
@@ -761,7 +779,7 @@ function buildYear(y) {
     </nav>
     <h1>${esc(y.name)} — هندسة القوى الميكانيكية</h1>
     <p class="lede">${(y.terms || []).length} ترم، ${totalFor(y)} مادة.</p>
-    <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a></div>
+    <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a><a class="btn btn-outline" href="${base}exams/${y.id}.html">${icon('file')}امتحانات سابقة</a></div>
   </div>
 </section>
 
@@ -1394,6 +1412,129 @@ function buildVideosCourse(c) {
   </div>
 </div>`;
   return layout({ base, title: `فيديوهات ${displayName(c)} — ${site.title}`, desc: `فيديوهات ${displayName(c)} — ${c.year.name} ${c.term.name}.`, active: 'videos', bg: bgStyle(motifFor(displayName(c))), body });
+}
+
+/* ---------- خانة «امتحانات سابقة» ---------- */
+
+const papersLine = (s) => {
+  const n = (s.papers || []).length;
+  return n && s.total ? `${s.total} سؤال من ${n} أوراق` : n ? `${n} أوراق` : '';
+};
+const PAST_KIND = { final: 'فاينال', midterm: 'ميدتيرم', quiz: 'كويز' };
+
+// كارت الفرقة في خانة «امتحانات سابقة» (بيستخدم في الصفحة الرئيسية وصفحة الخانة)
+function pastYearCard(y, base = '') {
+  const subs = pastFor(y).subjects || [];
+  const q = subs.reduce((a, s) => a + (s.total || 0), 0);
+  const chips = subs.length
+    ? `<span class="chip">${icon('file')}${subs.length} مادة</span><span class="chip">${q} سؤال</span>`
+    : `<span class="chip">${icon('file')}الملفات بتتجمع</span>`;
+  return `
+    <article class="course-card">
+      <h3><a href="${base}exams/${y.id}.html">${esc(y.name)}</a></h3>
+      <p>أسئلة السنين لمواد ${esc(y.name)}، كل مادة في ملف واحد.</p>
+      <div class="chips">${chips}</div>
+      <div class="foot"><span>افتح الفرقة</span><span>${icon('arrowLeft')}</span></div>
+    </article>`;
+}
+
+function buildPastExamsIndex() {
+  const base = '../';
+  const cards = years.map((y) => pastYearCard(y, base)).join('\n');
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">امتحانات سابقة</span></nav>
+    <h1>امتحانات سابقة</h1>
+    <p class="lede">أسئلة السنين لكل مادة، متفَرّغة من أوراق الامتحانات نفسها. اختار الفرقة.</p>
+  </div>
+</section>
+<div class="wrap">
+  <section class="section tight">
+    <div class="exams-grid">${cards}</div>
+  </section>
+</div>
+`;
+  return layout({
+    base,
+    title: `امتحانات سابقة — ${site.title}`,
+    desc: 'أسئلة السنين لكل مادة في الفرق الأربعة — هندسة القوى الميكانيكية جامعة الزقازيق.',
+    active: 'exams',
+    body,
+  });
+}
+
+function buildPastExamsYear(y) {
+  const base = '../';
+  const subs = pastFor(y).subjects || [];
+  const blocks = subs
+    .map((s) => {
+      const rows = (s.papers || [])
+        .map(
+          (pa) => `
+      <div class="exam-row">
+        <span class="name">${esc(pa.title)}</span>
+        <span class="type">${esc(PAST_KIND[pa.kind] || 'امتحان')}</span>
+        <span class="dl">${pa.count ? `${pa.count} سؤال` : pa.pages ? `${pa.pages} صفحة` : ''}</span>
+      </div>`
+        )
+        .join('');
+      return `
+  <section class="section tight">
+    <div class="section-head">
+      <div>
+        <h2>${esc(s.course)}</h2>
+        <p>${[s.term, papersLine(s)].filter(Boolean).join(' · ')}</p>
+      </div>
+    </div>
+    ${
+      s.file
+        ? `<a class="link-row" href="${esc(s.file.url)}" target="_blank" rel="noopener">
+      <span class="ic">${icon('file')}</span>
+      <span class="txt"><b>${esc(s.file.title)}</b><span>${[s.file.papers ? `${s.file.papers} أوراق` : '', s.total ? `${s.total} سؤال` : '', 'بيفتح في تاب جديد'].filter(Boolean).join(' · ')}</span></span>
+      <span class="go">افتح${icon('arrowLeft')}</span>
+    </a>`
+        : ''
+    }
+    ${rows ? `<div style="margin-top:12px">${rows}</div>` : ''}
+  </section>`;
+    })
+    .join('\n');
+
+  const empty = `<div class="empty">أسئلة السنين لمواد <b>${esc(y.name)}</b> لسه بتتجمع. لو عندك أوراق امتحانات قديمة، <a href="${esc(waLink(`عندي أوراق امتحانات قديمة — ${y.name}`))}" target="_blank" rel="noopener">ابعتلنا</a> وهنفرّغها ونحطها هنا.</div>`;
+
+  const idx = years.findIndex((x) => x.id === y.id);
+  const prev = years[idx - 1];
+  const next = years[idx + 1];
+
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs">
+      <a href="${base}index.html">الرئيسية</a><span class="sep">/</span>
+      <a href="${base}exams/index.html">امتحانات سابقة</a><span class="sep">/</span>
+      <span class="current">${esc(y.name)}</span>
+    </nav>
+    <h1>امتحانات سابقة — ${esc(y.name)}</h1>
+    <p class="lede">${subs.length ? `${subs.length} مادة فيها ملف أسئلة سنين.` : 'الملفات بتتجمع.'}</p>
+  </div>
+</section>
+<div class="wrap">
+  ${subs.length ? blocks : empty}
+  <div class="pager">
+    ${next ? `<a href="${base}exams/${next.id}.html"><span class="k">الفرقة اللي بعدها</span><span class="v">${esc(next.name)}</span></a>` : '<span></span>'}
+    ${prev ? `<a href="${base}exams/${prev.id}.html" style="text-align:left"><span class="k">الفرقة اللي قبلها</span><span class="v">${esc(prev.name)}</span></a>` : '<span></span>'}
+  </div>
+</div>
+`;
+  return layout({
+    base,
+    title: `امتحانات سابقة ${y.name} — ${site.title}`,
+    desc: `أسئلة السنين لمواد ${y.name} — هندسة القوى الميكانيكية جامعة الزقازيق.`,
+    active: 'exams',
+    body,
+  });
 }
 
 function buildCoursesIndex() {
@@ -2089,6 +2230,10 @@ write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V).replace(/__CSS__/g, CSS_V)
 
 write('courses/index.html', buildCoursesIndex());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
+
+// ===== خانة «امتحانات سابقة» =====
+write('exams/index.html', buildPastExamsIndex());
+years.forEach((y) => write(`exams/${y.id}.html`, buildPastExamsYear(y)));
 
 // ===== الفيديوهات (قسم منفصل) =====
 write('videos/index.html', buildVideosIndex());

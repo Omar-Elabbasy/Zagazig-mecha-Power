@@ -1,0 +1,74 @@
+{
+  "note": "أسئلة السنين: كل مادة ليها ملف واحد فيه الأوراق كلها متفَرّغة من الـPDF الأصلي.",
+  "years": [
+    {
+      "id": "first",
+      "subjects": [
+        {
+          "course": "الديناميكا الحرارية (1)",
+          "term": "الترم الأول",
+          "total": 273,
+          "papers": [
+            {
+              "id": "final-2022-dec",
+              "title": "امتحان الفاينال — ديسمبر 2022",
+              "date": "31/12/2022",
+              "kind": "final",
+              "count": 100,
+              "pages": 11
+            },
+            {
+              "id": "mid-2020-dec",
+              "title": "امتحان الميدتيرم — ديسمبر 2020",
+              "date": "13/12/2020",
+              "kind": "midterm",
+              "count": 40,
+              "pages": 7
+            },
+            {
+              "id": "final-2021-mar",
+              "title": "امتحان الفاينال — مارس 2021",
+              "date": "6/3/2021",
+              "kind": "final",
+              "count": 90,
+              "pages": 8
+            },
+            {
+              "id": "quiz1",
+              "title": "كويز ١ — أساسيات الترموديناميكا",
+              "date": "",
+              "kind": "quiz",
+              "count": 25,
+              "pages": 6
+            },
+            {
+              "id": "quiz2",
+              "title": "كويز ٢ — أساسيات الترموديناميكا",
+              "date": "",
+              "kind": "quiz",
+              "count": 18,
+              "pages": 3
+            }
+          ],
+          "file": {
+            "title": "أسئلة السنين — كل الأوراق",
+            "url": "https://files.instinct.com/g8fua5z8j8lo-1",
+            "papers": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "subjects": []
+    },
+    {
+      "id": "third",
+      "subjects": []
+    },
+    {
+      "id": "fourth",
+      "subjects": []
+    }
+  ]
+}

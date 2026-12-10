@@ -1369,3 +1369,6 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
   .hero-follow { padding: 6px 8px; font-size: 11px; gap: 4px; }
   .hero-follow svg { width: 12px; height: 12px; }
 }
+
+/* ---------- امتحانات سابقة (خانة جديدة) ---------- */
+.exams-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(246px, 1fr)); gap: 15px; }
