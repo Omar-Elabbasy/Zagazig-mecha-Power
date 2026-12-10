@@ -1589,7 +1589,7 @@ function buildPastExamsYear(y) {
       pp && (s.papers_slug || s.slug)
         ? `<a class="link-row" href="${base}exams/${s.papers_slug || s.slug}.html">
       <span class="ic">${icon('file')}</span>
-      <span class="txt"><b>الامتحانات — كل الأوراق</b><span>${[`${pp.papers.length} ورقة`, `${pp.papers.reduce((a, p) => a + (p.pages || 0), 0)} صفحة`, 'بصورها الأصلية جوه الموقع'].join(' · ')}</span></span>
+      <span class="txt"><b>الامتحانات — كل الأوراق</b><span>${[papersWord(pp.papers.length), `${pp.papers.reduce((a, p) => a + (p.pages || 0), 0)} صفحة`, 'بصورها الأصلية جوه الموقع'].join(' · ')}</span></span>
       <span class="go">افتح${icon('arrowLeft')}</span>
     </a>`
         : '',

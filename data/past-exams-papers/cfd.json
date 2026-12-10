@@ -1,0 +1,80 @@
+{
+ "subject": "ديناميكا الموائع الحسابية (CFD) — MPE 424",
+ "term": "الترم الأول",
+ "year": "fourth",
+ "note": "أوراق CFD فيها معادلات ومخططات ومسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
+ "papers": [
+  {
+   "id": "cfd-final-2016",
+   "title": "فاينل ٢٠١٦",
+   "kind": "final",
+   "date": "١٣ يناير ٢٠١٦",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2016.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2016-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2016-p-02.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2020",
+   "title": "فاينل ٢٠٢٠",
+   "kind": "final",
+   "date": "٥ يناير ٢٠٢٠",
+   "pages": 8,
+   "pdf": "exams/papers/cfd/cfd-final-2020.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2020-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-02.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-03.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-04.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-05.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-06.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-07.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-08.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "date": "٢٦ يناير ٢٠٢٢",
+   "pages": 8,
+   "pdf": "exams/papers/cfd/cfd-final-2022.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2022-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-02.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-03.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-04.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-05.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-06.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-07.jpg",
+    "exams/papers/cfd/cfd-final-2022-p-08.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "date": "٢٩ ديسمبر ٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2024.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2024-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2025",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "date": "العام الدراسي ٢٠٢٥-٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2025.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2025-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2025-p-02.jpg"
+   ]
+  }
+ ]
+}
