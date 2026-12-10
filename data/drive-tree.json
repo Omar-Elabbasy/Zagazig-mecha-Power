@@ -33180,13 +33180,13 @@
     },
     {
      "id": "1j3Bxn5ZUe0UGfdiN_T-x7UqVeAOv7uJd",
-     "name": "Section4_ch3_ParabolicPDEs",
+     "name": "Section4_Ch3_ParabolicPDEs",
      "url": "https://drive.google.com/drive/folders/1j3Bxn5ZUe0UGfdiN_T-x7UqVeAOv7uJd",
      "kind": "folder"
     },
     {
      "id": "1JR3DDIqzY1fXqUu6lbIJakxZWZ_9ipYo",
-     "name": "Section5_ch3_ParabolicPDEs",
+     "name": "Section5_Ch3Cont._ParabolicPDEs",
      "url": "https://drive.google.com/drive/folders/1JR3DDIqzY1fXqUu6lbIJakxZWZ_9ipYo",
      "kind": "folder"
     },
@@ -33198,8 +33198,14 @@
     },
     {
      "id": "1pTFN7bJQjRwcXlLYzQZ1cIeW2Cc3GAgw",
-     "name": "Section7_23-11-2026",
+     "name": "Section7_Ch6_HyperbolicPDEs",
      "url": "https://drive.google.com/drive/folders/1pTFN7bJQjRwcXlLYzQZ1cIeW2Cc3GAgw",
+     "kind": "folder"
+    },
+    {
+     "id": "1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
+     "name": "Section8_SelectedTopics",
+     "url": "https://drive.google.com/drive/folders/1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
      "kind": "folder"
     }
    ],
@@ -45773,15 +45779,39 @@
    "folders": [],
    "files": [
     {
+     "id": "10ido-wFX8BMPJMa0zMvnImfWR3ZC5oOV/view",
+     "name": "centrifugal compressor.pdf",
+     "url": "https://drive.google.com/file/d/10ido-wFX8BMPJMa0zMvnImfWR3ZC5oOV/view",
+     "kind": "file"
+    },
+    {
      "id": "1pY5ixNzBS7QDWylVhoSAS7oqbi6EkGn2/view",
      "name": "Centrifugal_Compressor_Sheet_Solutions.pdf",
      "url": "https://drive.google.com/file/d/1pY5ixNzBS7QDWylVhoSAS7oqbi6EkGn2/view",
      "kind": "file"
     },
     {
+     "id": "1AYr8gJ2EXpXZ7oGzhpe6FtB0zOiY9WH1/view",
+     "name": "Part 1.mp4",
+     "url": "https://drive.google.com/file/d/1AYr8gJ2EXpXZ7oGzhpe6FtB0zOiY9WH1/view",
+     "kind": "file"
+    },
+    {
+     "id": "1m2yN5mcR7oYpAbE8mdumqfpZQDN0K2NU/view",
+     "name": "Part 2.mp4",
+     "url": "https://drive.google.com/file/d/1m2yN5mcR7oYpAbE8mdumqfpZQDN0K2NU/view",
+     "kind": "file"
+    },
+    {
      "id": "1PPy66rLEHz-W3U5vK_YYOOPrW39D84yM/view",
      "name": "تلخيص الشابتر كقوانين .pdf",
      "url": "https://drive.google.com/file/d/1PPy66rLEHz-W3U5vK_YYOOPrW39D84yM/view",
+     "kind": "file"
+    },
+    {
+     "id": "19O9Cues1V6H_ykYRokTmrayYC1W-wAkx/view",
+     "name": "حل مسالة 7 شيت د-جبران.mp4",
+     "url": "https://drive.google.com/file/d/19O9Cues1V6H_ykYRokTmrayYC1W-wAkx/view",
      "kind": "file"
     }
    ]
@@ -46529,6 +46559,12 @@
      "kind": "file"
     },
     {
+     "id": "1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
+     "name": "İmportant problem",
+     "url": "https://drive.google.com/file/d/1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
+     "kind": "file"
+    },
+    {
      "id": "1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
      "name": "تكييف الهواء.pdf",
      "url": "https://drive.google.com/file/d/1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
@@ -46568,12 +46604,6 @@
      "id": "1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
      "name": "مذكره دوائر التكيف  2 دعماد زيدان.pdf",
      "url": "https://drive.google.com/file/d/1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
-     "kind": "file"
-    },
-    {
-     "id": "1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
-     "name": "مسألة مهمة .pdf",
-     "url": "https://drive.google.com/file/d/1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
      "kind": "file"
     }
    ]
@@ -46987,6 +47017,12 @@
      "name": "Lec3.pdf",
      "url": "https://drive.google.com/file/d/1qVWc8vUNOi06z0a6wCTZz3u8BCxeCVdi/view",
      "kind": "file"
+    },
+    {
+     "id": "1Vwv0-fKiINeJ2IhCxlGnqCM7pV6lRc9w/view",
+     "name": "Lec4.pdf",
+     "url": "https://drive.google.com/file/d/1Vwv0-fKiINeJ2IhCxlGnqCM7pV6lRc9w/view",
+     "kind": "file"
     }
    ]
   },
@@ -47018,36 +47054,67 @@
    "url": "https://drive.google.com/drive/folders/1mb0RFhqQfSKidIH1K_bvYYMJgZGqHyQh",
    "parent": "1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
    "depth": 5,
-   "folders": [],
+   "folders": [
+    {
+     "id": "1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
+     "name": "On campus",
+     "url": "https://drive.google.com/drive/folders/1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
+     "kind": "folder"
+    }
+   ],
    "files": [
     {
-     "id": "1I06v6QTXmApG83eaL_WHdFS3GWlZaOBY/view",
-     "name": "Ch_03_Pre.pdf",
-     "url": "https://drive.google.com/file/d/1I06v6QTXmApG83eaL_WHdFS3GWlZaOBY/view",
+     "id": "1yntKMhLK3sa_9vfIEB4-OVICnan-VWHt/view",
+     "name": "01.Intro.pdf",
+     "url": "https://drive.google.com/file/d/1yntKMhLK3sa_9vfIEB4-OVICnan-VWHt/view",
      "kind": "file"
     },
     {
-     "id": "1XHd0zRCHqlntq0yk0Q4MFy3wZxUU_KYm/view",
-     "name": "Ch_04.pdf",
-     "url": "https://drive.google.com/file/d/1XHd0zRCHqlntq0yk0Q4MFy3wZxUU_KYm/view",
+     "id": "1xHC4uMZLvNIBpNGm83SJyPmVmgmo0fdZ/view",
+     "name": "02.Order_of_accuracy.pdf",
+     "url": "https://drive.google.com/file/d/1xHC4uMZLvNIBpNGm83SJyPmVmgmo0fdZ/view",
      "kind": "file"
     },
     {
-     "id": "1x04ozM60UaR6n_idakmHZuPsIQCCsva0/view",
-     "name": "Ch_04_Pre.pdf",
-     "url": "https://drive.google.com/file/d/1x04ozM60UaR6n_idakmHZuPsIQCCsva0/view",
+     "id": "1bbS4yQHOqF0iU1IrW0uoEgou0GpzL43w/view",
+     "name": "03.Ch_03_Pre.pdf",
+     "url": "https://drive.google.com/file/d/1bbS4yQHOqF0iU1IrW0uoEgou0GpzL43w/view",
      "kind": "file"
     },
     {
-     "id": "1QR10pbr5x1-eq8C6yG37Pzi8HqNJ4u1u/view",
-     "name": "FVM_01_Pre.pdf",
-     "url": "https://drive.google.com/file/d/1QR10pbr5x1-eq8C6yG37Pzi8HqNJ4u1u/view",
+     "id": "1CGKbvREzFGWbRirGjMPMmxTePmXfryOP/view",
+     "name": "04.1.Ch_04_Pre.pdf",
+     "url": "https://drive.google.com/file/d/1CGKbvREzFGWbRirGjMPMmxTePmXfryOP/view",
      "kind": "file"
     },
     {
-     "id": "14qql3IExKUx5anOflk0ZqZMgscEutckC/view",
-     "name": "WhatsApp Audio 2026-09-15 at 5.54.43 PM.ogg",
-     "url": "https://drive.google.com/file/d/14qql3IExKUx5anOflk0ZqZMgscEutckC/view",
+     "id": "1Jkbw0k7lf5F9jegsou0632u5bUwFYdPj/view",
+     "name": "04.2.Ch_04.pdf",
+     "url": "https://drive.google.com/file/d/1Jkbw0k7lf5F9jegsou0632u5bUwFYdPj/view",
+     "kind": "file"
+    },
+    {
+     "id": "13M7_1sYrcPDb6s5O3IgSfuLIpYZp9mlE/view",
+     "name": "04.3.Ch_04_.pdf",
+     "url": "https://drive.google.com/file/d/13M7_1sYrcPDb6s5O3IgSfuLIpYZp9mlE/view",
+     "kind": "file"
+    },
+    {
+     "id": "1-NiMCosTFNc9uZbbcErAtQ9OMojr39Mz/view",
+     "name": "05.1.Ch_8_Pre.pdf",
+     "url": "https://drive.google.com/file/d/1-NiMCosTFNc9uZbbcErAtQ9OMojr39Mz/view",
+     "kind": "file"
+    },
+    {
+     "id": "12hqmDOtUrLxLZGoG6Tl4OltM4vTcCW4-/view",
+     "name": "05.2.Ch_8.pdf",
+     "url": "https://drive.google.com/file/d/12hqmDOtUrLxLZGoG6Tl4OltM4vTcCW4-/view",
+     "kind": "file"
+    },
+    {
+     "id": "10vSKaxH-vAxNn7P4jy0EZUYcKGQf1E85/view",
+     "name": "Selected Topics.txt",
+     "url": "https://drive.google.com/file/d/10vSKaxH-vAxNn7P4jy0EZUYcKGQf1E85/view",
      "kind": "file"
     }
    ]
@@ -47069,19 +47136,19 @@
    "files": [
     {
      "id": "1slro8jgeY7FBOQNya0aRLQiDBCDcUTZw/view",
-     "name": "01.Ch 1 CFD 4th year .pdf",
+     "name": "01.Ch1.pdf",
      "url": "https://drive.google.com/file/d/1slro8jgeY7FBOQNya0aRLQiDBCDcUTZw/view",
      "kind": "file"
     },
     {
      "id": "1aFbP72RJuN6y9GZPmmfIOEVgxGSOVpQB/view",
-     "name": "دكتور مفرح شابتر 2.pdf",
+     "name": "02.Ch2.pdf",
      "url": "https://drive.google.com/file/d/1aFbP72RJuN6y9GZPmmfIOEVgxGSOVpQB/view",
      "kind": "file"
     },
     {
      "id": "1CJinYqoEwrFzIOUpM0F8YSoZz_zZsOC0/view",
-     "name": "ملخص ش ١ و ٢.pdf",
+     "name": "03.Ch1and2Summary.pdf",
      "url": "https://drive.google.com/file/d/1CJinYqoEwrFzIOUpM0F8YSoZz_zZsOC0/view",
      "kind": "file"
     }
@@ -52036,7 +52103,7 @@
     },
     {
      "id": "1ptdvTBcG7b29aJM1GkIQqXXyBSGt-8Hs/view",
-     "name": "Lec4 CFD .pdf",
+     "name": "Lec4.pdf",
      "url": "https://drive.google.com/file/d/1ptdvTBcG7b29aJM1GkIQqXXyBSGt-8Hs/view",
      "kind": "file"
     }
@@ -54729,6 +54796,68 @@
      "id": "1902TApWgG1lkabJSWV9y3UmeszAfXMIr/view",
      "name": "ٍStability  Pr1.mp4",
      "url": "https://drive.google.com/file/d/1902TApWgG1lkabJSWV9y3UmeszAfXMIr/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM": {
+   "id": "1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
+   "name": "Section8_SelectedTopics",
+   "url": "https://drive.google.com/drive/folders/1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
+   "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1IGltWlflDnawCtWmjgNhzcBkBZGty8YA/view",
+     "name": "1.mp4",
+     "url": "https://drive.google.com/file/d/1IGltWlflDnawCtWmjgNhzcBkBZGty8YA/view",
+     "kind": "file"
+    },
+    {
+     "id": "1bWUflMrVobivtgrYjj9QuLFLxwnxLvSk/view",
+     "name": "2.mp4",
+     "url": "https://drive.google.com/file/d/1bWUflMrVobivtgrYjj9QuLFLxwnxLvSk/view",
+     "kind": "file"
+    },
+    {
+     "id": "1fTS5xHptbwU_oKF0UHS7SnKNY76Wy_SK/view",
+     "name": "3.mp4",
+     "url": "https://drive.google.com/file/d/1fTS5xHptbwU_oKF0UHS7SnKNY76Wy_SK/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Bau78vMXDadg7Fg6rb7J0_F6N7-KXwgq/view",
+     "name": "SelectedTopics_01.pdf",
+     "url": "https://drive.google.com/file/d/1Bau78vMXDadg7Fg6rb7J0_F6N7-KXwgq/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N": {
+   "id": "1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
+   "name": "On campus",
+   "url": "https://drive.google.com/drive/folders/1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
+   "parent": "1mb0RFhqQfSKidIH1K_bvYYMJgZGqHyQh",
+   "depth": 6,
+   "folders": [],
+   "files": [
+    {
+     "id": "1kvT3CYPjfXyx7qpMk-1eMWB0BC5qjOe7/view",
+     "name": "lec1.pdf",
+     "url": "https://drive.google.com/file/d/1kvT3CYPjfXyx7qpMk-1eMWB0BC5qjOe7/view",
+     "kind": "file"
+    },
+    {
+     "id": "1PGfOVGL2LQC3pCxO8Uu7AOqNbHQBFW7K/view",
+     "name": "lec2.pdf",
+     "url": "https://drive.google.com/file/d/1PGfOVGL2LQC3pCxO8Uu7AOqNbHQBFW7K/view",
+     "kind": "file"
+    },
+    {
+     "id": "1uEt-W4Nu9tUTZwi0hCa4u02uW_poYy6R/view",
+     "name": "lec3.pdf",
+     "url": "https://drive.google.com/file/d/1uEt-W4Nu9tUTZwi0hCa4u02uW_poYy6R/view",
      "kind": "file"
     }
    ]
