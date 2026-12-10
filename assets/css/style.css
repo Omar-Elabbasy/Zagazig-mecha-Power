@@ -1372,3 +1372,23 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 
 /* ---------- امتحانات سابقة (خانة جديدة) ---------- */
 .exams-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(246px, 1fr)); gap: 15px; }
+
+/* ---------- صفحة أسئلة السنين (خانة امتحانات سابقة) ---------- */
+.q-filter .pill { cursor: pointer; font: inherit; }
+.q-paper { padding: 26px 0; border-bottom: 1px solid var(--line); }
+.q-paper:last-child { border-bottom: 0; }
+.q-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin-top: 10px; }
+.q-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.q-num { min-width: 26px; height: 26px; border-radius: 8px; background: var(--tint); color: var(--brand-2); font-size: 12.5px; font-weight: 800; display: grid; place-items: center; padding: 0 6px; }
+.q-tag { font-size: 10.5px; font-weight: 800; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-bd); padding: 2px 7px; border-radius: 5px; }
+.q-ctx { direction: ltr; text-align: left; font-size: 13px; line-height: 1.75; color: var(--ink-2); background: var(--tint-2); border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; margin: 0 0 10px; }
+.q-text { direction: ltr; text-align: left; font-size: 14.5px; font-weight: 600; line-height: 1.7; margin: 0 0 10px; color: var(--ink); }
+.q-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.q-opts li { direction: ltr; text-align: left; display: flex; gap: 9px; align-items: baseline; font-size: 13.5px; line-height: 1.7; color: var(--ink-2); background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 7px 11px; }
+.q-opts b { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: var(--brand-2); }
+.q-note { margin: 10px 0 0; font-size: 12.5px; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-bd); border-radius: 9px; padding: 7px 11px; }
+.q-hint { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 640px) {
+  .q-filter .wrap { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
+  .q-filter .pill { flex: 0 0 auto; }
+}
