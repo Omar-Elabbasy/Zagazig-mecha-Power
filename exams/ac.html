@@ -60,11 +60,27 @@
   </div>
 </section>
 
+<div class="term-nav q-filter">
+  <div class="wrap">
+    <span class="label">الورقة:</span>
+    <button type="button" class="pill active" data-paper="all" aria-pressed="true">كل الأوراق <span class="count">10</span></button>
+    <button type="button" class="pill" data-paper="ac-final-2014" aria-pressed="false">فاينل ٢٠١٤ <span class="count">12</span></button>
+    <button type="button" class="pill" data-paper="ac-final-2015" aria-pressed="false">فاينل ٢٠١٥ <span class="count">22</span></button>
+    <button type="button" class="pill" data-paper="ac-final-2016" aria-pressed="false">فاينل ٢٠١٦ <span class="count">33</span></button>
+    <button type="button" class="pill" data-paper="ac-final-2017" aria-pressed="false">فاينل ٢٠١٧ <span class="count">9</span></button>
+    <button type="button" class="pill" data-paper="ac-final-2019" aria-pressed="false">فاينل ٢٠١٩ <span class="count">2</span></button>
+    <button type="button" class="pill" data-paper="ac-final-unspec" aria-pressed="false">فاينل — ورقة إضافية <span class="count">6</span></button>
+    <button type="button" class="pill" data-paper="ac-mid-2019" aria-pressed="false">ميدتيرم ٢٠١٩ <span class="count">3</span></button>
+    <button type="button" class="pill" data-paper="ac-mid-2022" aria-pressed="false">ميدتيرم ٢٠٢٢ <span class="count">4</span></button>
+    <button type="button" class="pill" data-paper="ac-mid-thisyear" aria-pressed="false">ميدتيرم الترم الحالي <span class="count">6</span></button>
+    <button type="button" class="pill" data-paper="ac-quiz2" aria-pressed="false">كويز ٢ <span class="count">1</span></button>
+  </div>
+</div>
 <div class="wrap">
   <p class="q-hint" style="margin-top:22px">أوراق امتحانات بصورها الأصلية: أسئلة مقالية ومسائل تصميم بمخططات، فبتتعرض زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).</p>
   <div id="qList">
     
-  <section class="q-paper" id="p-ac-final-2014">
+  <section class="q-paper" id="p-ac-final-2014" data-paper="ac-final-2014">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٤</h2>
@@ -89,7 +105,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-final-2015">
+  <section class="q-paper" id="p-ac-final-2015" data-paper="ac-final-2015">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٥</h2>
@@ -124,7 +140,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-final-2016">
+  <section class="q-paper" id="p-ac-final-2016" data-paper="ac-final-2016">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٦</h2>
@@ -170,7 +186,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-final-2017">
+  <section class="q-paper" id="p-ac-final-2017" data-paper="ac-final-2017">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٧</h2>
@@ -192,7 +208,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-final-2019">
+  <section class="q-paper" id="p-ac-final-2019" data-paper="ac-final-2019">
     <div class="section-head">
       <div>
         <h2>فاينل ٢٠١٩</h2>
@@ -207,7 +223,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-final-unspec">
+  <section class="q-paper" id="p-ac-final-unspec" data-paper="ac-final-unspec">
     <div class="section-head">
       <div>
         <h2>فاينل — ورقة إضافية</h2>
@@ -226,7 +242,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-mid-2019">
+  <section class="q-paper" id="p-ac-mid-2019" data-paper="ac-mid-2019">
     <div class="section-head">
       <div>
         <h2>ميدتيرم ٢٠١٩</h2>
@@ -242,7 +258,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-mid-2022">
+  <section class="q-paper" id="p-ac-mid-2022" data-paper="ac-mid-2022">
     <div class="section-head">
       <div>
         <h2>ميدتيرم ٢٠٢٢</h2>
@@ -259,7 +275,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-mid-thisyear">
+  <section class="q-paper" id="p-ac-mid-thisyear" data-paper="ac-mid-thisyear">
     <div class="section-head">
       <div>
         <h2>ميدتيرم الترم الحالي</h2>
@@ -278,7 +294,7 @@
     </div>
   </section>
 
-  <section class="q-paper" id="p-ac-quiz2">
+  <section class="q-paper" id="p-ac-quiz2" data-paper="ac-quiz2">
     <div class="section-head">
       <div>
         <h2>كويز ٢</h2>
@@ -298,6 +314,8 @@
     <a href="../exams/index.html"><span class="k">الخانة</span><span class="v">امتحانات سابقة</span></a>
   </div>
 </div>
+<script src="../assets/js/paper-pills.js?v=f7b5b5c8" defer></script>
+
 
 
 <footer class="site-footer">
