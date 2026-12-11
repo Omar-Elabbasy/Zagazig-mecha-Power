@@ -48,6 +48,44 @@
    ]
   },
   {
+   "id": "hyd-final-2023-mech",
+   "title": "فاينل ٢٠٢٣ — ميكاترونكس",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/hydraulics/hyd-final-2023-mech.pdf",
+   "note": "ورقة قسم الميكاترونكس — نفس المادة، امتحان مختلف.",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2023-mech-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2023-mech-p-02.jpg"
+   ]
+  },
+  {
+   "id": "hyd-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/hydraulics/hyd-mid-2023.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-mid-2023-p-01.jpg"
+   ]
+  },
+  {
+   "id": "hyd-mid-2023-improve",
+   "title": "ميد ٢٠٢٣ — تحسين",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/hydraulics/hyd-mid-2023-improve.pdf",
+   "images": [
+    "exams/papers/hydraulics/hyd-mid-2023-improve-p-01.jpg"
+   ]
+  },
+  {
    "id": "hyd-final-2022",
    "title": "فاينل ٢٠٢٢",
    "kind": "final",
@@ -61,6 +99,21 @@
    ]
   },
   {
+   "id": "hyd-final-2022-mech",
+   "title": "فاينل ٢٠٢٢ — ميكاترونكس",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 3,
+   "pdf": "exams/papers/hydraulics/hyd-final-2022-mech.pdf",
+   "note": "ورقة قسم الميكاترونكس — نفس المادة، امتحان مختلف.",
+   "images": [
+    "exams/papers/hydraulics/hyd-final-2022-mech-p-01.jpg",
+    "exams/papers/hydraulics/hyd-final-2022-mech-p-02.jpg",
+    "exams/papers/hydraulics/hyd-final-2022-mech-p-03.jpg"
+   ]
+  },
+  {
    "id": "hyd-final-2021",
    "title": "فاينل ٢٠٢١",
    "kind": "final",
@@ -71,6 +124,34 @@
     "exams/papers/hydraulics/hyd-final-2021-p-01.jpg",
     "exams/papers/hydraulics/hyd-final-2021-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "hyd-mid-2019-1",
+   "title": "ميد ٢٠١٩ — نموذج ١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/hydraulics/hyd-mid-2019-1.pdf",
+   "note": "أصلها من الفرقة التالتة (دوائر هيدروليكية) — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/hydraulics/hyd-mid-2019-1-p-01.jpg",
+    "exams/papers/hydraulics/hyd-mid-2019-1-p-02.jpg"
+   ]
+  },
+  {
+   "id": "hyd-mid-2019-2",
+   "title": "ميد ٢٠١٩ — نموذج ٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/hydraulics/hyd-mid-2019-2.pdf",
+   "note": "أصلها من الفرقة التالتة (دوائر هيدروليكية) — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/hydraulics/hyd-mid-2019-2-p-01.jpg",
+    "exams/papers/hydraulics/hyd-mid-2019-2-p-02.jpg"
    ]
   },
   {
