@@ -74,6 +74,13 @@
      "slug": "control",
      "papers": "data/past-exams-papers/control.json",
      "papers_slug": "control"
+    },
+    {
+     "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+     "term": "الترم الثاني",
+     "slug": "aerodynamics",
+     "papers": "data/past-exams-papers/aerodynamics.json",
+     "papers_slug": "aerodynamics"
     }
    ]
   },
