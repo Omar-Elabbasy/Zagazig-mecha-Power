@@ -17,7 +17,8 @@
     "exams/papers/elective-1/el1-final-2025-safety-p-02.jpg",
     "exams/papers/elective-1/el1-final-2025-safety-p-03.jpg",
     "exams/papers/elective-1/el1-final-2025-safety-p-04.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "el1-final-2024-heat",
@@ -30,7 +31,8 @@
    "note": "ورقة مقرر معالجات حرارية (MTE 311) — قسم هندسة المواد — زي ما هي في الأصل.",
    "images": [
     "exams/papers/elective-1/el1-final-2024-heat-p-01.jpg"
-   ]
+   ],
+   "course": "معالجات حرارية"
   },
   {
    "id": "el1-final-2024-safety",
@@ -45,7 +47,8 @@
     "exams/papers/elective-1/el1-final-2024-safety-p-01.jpg",
     "exams/papers/elective-1/el1-final-2024-safety-p-02.jpg",
     "exams/papers/elective-1/el1-final-2024-safety-p-03.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "el1-mid-2024",
@@ -57,7 +60,8 @@
    "pdf": "exams/papers/elective-1/el1-mid-2024.pdf",
    "images": [
     "exams/papers/elective-1/el1-mid-2024-p-01.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "el1-mid-2024-ans",
@@ -71,7 +75,8 @@
    "images": [
     "exams/papers/elective-1/el1-mid-2024-ans-p-01.jpg",
     "exams/papers/elective-1/el1-mid-2024-ans-p-02.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "el1-final-2022-safety",
@@ -90,7 +95,8 @@
     "exams/papers/elective-1/el1-final-2022-safety-p-06.jpg",
     "exams/papers/elective-1/el1-final-2022-safety-p-07.jpg",
     "exams/papers/elective-1/el1-final-2022-safety-p-08.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "comp-elective-1-final",
@@ -106,7 +112,8 @@
     "exams/papers/elective-1/comp-elective-1-final-p-03.jpg",
     "exams/papers/elective-1/comp-elective-1-final-p-04.jpg",
     "exams/papers/elective-1/comp-elective-1-final-p-05.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "comp-elective-1-final-b",
@@ -120,7 +127,8 @@
     "exams/papers/elective-1/comp-elective-1-final-b-p-01.jpg",
     "exams/papers/elective-1/comp-elective-1-final-b-p-02.jpg",
     "exams/papers/elective-1/comp-elective-1-final-b-p-03.jpg"
-   ]
+   ],
+   "course": "معالجات حرارية"
   },
   {
    "id": "comp-elective-1-mid",
@@ -135,7 +143,8 @@
     "exams/papers/elective-1/comp-elective-1-mid-p-02.jpg",
     "exams/papers/elective-1/comp-elective-1-mid-p-03.jpg",
     "exams/papers/elective-1/comp-elective-1-mid-p-04.jpg"
-   ]
+   ],
+   "course": "أمان صناعي"
   },
   {
    "id": "comp-elective-1-mid-b",
@@ -149,7 +158,8 @@
     "exams/papers/elective-1/comp-elective-1-mid-b-p-01.jpg",
     "exams/papers/elective-1/comp-elective-1-mid-b-p-02.jpg",
     "exams/papers/elective-1/comp-elective-1-mid-b-p-03.jpg"
-   ]
+   ],
+   "course": "معالجات حرارية"
   }
  ]
 }

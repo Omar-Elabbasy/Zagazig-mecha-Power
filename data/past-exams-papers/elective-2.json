@@ -15,7 +15,8 @@
    "images": [
     "exams/papers/elective-2/el2-mid-2026-p-01.jpg",
     "exams/papers/elective-2/el2-mid-2026-p-02.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-final-2025",
@@ -28,7 +29,8 @@
    "images": [
     "exams/papers/elective-2/el2-final-2025-p-01.jpg",
     "exams/papers/elective-2/el2-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-final-storage-2025",
@@ -41,7 +43,8 @@
    "images": [
     "exams/papers/elective-2/el2-final-storage-2025-p-01.jpg",
     "exams/papers/elective-2/el2-final-storage-2025-p-02.jpg"
-   ]
+   ],
+   "course": "تخزين الطاقة"
   },
   {
    "id": "el2-mid-2025",
@@ -54,7 +57,8 @@
    "images": [
     "exams/papers/elective-2/el2-mid-2025-p-01.jpg",
     "exams/papers/elective-2/el2-mid-2025-p-02.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-mid-2025-ans",
@@ -72,7 +76,8 @@
     "exams/papers/elective-2/el2-mid-2025-ans-p-04.jpg",
     "exams/papers/elective-2/el2-mid-2025-ans-p-05.jpg",
     "exams/papers/elective-2/el2-mid-2025-ans-p-06.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-mid-storage-2026",
@@ -86,7 +91,8 @@
     "exams/papers/elective-2/el2-mid-storage-2026-p-01.jpg",
     "exams/papers/elective-2/el2-mid-storage-2026-p-02.jpg",
     "exams/papers/elective-2/el2-mid-storage-2026-p-03.jpg"
-   ]
+   ],
+   "course": "تخزين الطاقة"
   },
   {
    "id": "el2-mid-storage-2025-ans",
@@ -103,7 +109,8 @@
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-03.jpg",
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-04.jpg",
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-05.jpg"
-   ]
+   ],
+   "course": "تخزين الطاقة"
   },
   {
    "id": "el2-mid-2022-ans",
@@ -120,7 +127,8 @@
     "exams/papers/elective-2/el2-mid-2022-ans-p-03.jpg",
     "exams/papers/elective-2/el2-mid-2022-ans-p-04.jpg",
     "exams/papers/elective-2/el2-mid-2022-ans-p-05.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-final-2021",
@@ -138,7 +146,8 @@
     "exams/papers/elective-2/el2-final-2021-p-05.jpg",
     "exams/papers/elective-2/el2-final-2021-p-06.jpg",
     "exams/papers/elective-2/el2-final-2021-p-07.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "el2-final-2020",
@@ -157,7 +166,8 @@
     "exams/papers/elective-2/el2-final-2020-p-06.jpg",
     "exams/papers/elective-2/el2-final-2020-p-07.jpg",
     "exams/papers/elective-2/el2-final-2020-p-08.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "comp-elective-2-final",
@@ -172,7 +182,8 @@
     "exams/papers/elective-2/comp-elective-2-final-p-02.jpg",
     "exams/papers/elective-2/comp-elective-2-final-p-03.jpg",
     "exams/papers/elective-2/comp-elective-2-final-p-04.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   },
   {
    "id": "comp-elective-2-final-b",
@@ -188,7 +199,8 @@
     "exams/papers/elective-2/comp-elective-2-final-b-p-03.jpg",
     "exams/papers/elective-2/comp-elective-2-final-b-p-04.jpg",
     "exams/papers/elective-2/comp-elective-2-final-b-p-05.jpg"
-   ]
+   ],
+   "course": "تخزين الطاقة"
   },
   {
    "id": "comp-elective-2-mid",
@@ -203,7 +215,8 @@
     "exams/papers/elective-2/comp-elective-2-mid-p-02.jpg",
     "exams/papers/elective-2/comp-elective-2-mid-p-03.jpg",
     "exams/papers/elective-2/comp-elective-2-mid-p-04.jpg"
-   ]
+   ],
+   "course": "كفاءة الطاقة"
   }
  ]
 }

@@ -88,6 +88,34 @@ const isJunkFile = (name) => JUNK_RE.test(String(name || '')) || JUNK_NAME.test(
 const realFiles = (f) => ((f && f.files) || []); // كل الملفات بتتعرض زي ما هي — الصور جزء من المحتوى
 // البلوك بتاع «الجديد» للمستندات والفيديوهات بس
 const DOC_EXT_RE = /\.(pdf|pptx?|ppsx?|docx?|xlsx?|csv|mp4|m4v|mov|wmv|avi|mkv|webm|m4a|mp3)$/i;
+
+// One entry per paper: a paper can carry more than one downloadable file, e.g. a
+// second scan of the same paper or the Word original next to its PDF.
+const MIME_BY_EXT = {
+  pdf: 'application/pdf',
+  doc: 'application/msword',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+};
+function paperDlItems(papers) {
+  const out = [];
+  for (const p of papers) {
+    const list = Array.isArray(p.downloads) && p.downloads.length
+      ? p.downloads
+      : (p.pdf ? [{ label: 'تحميل PDF', file: p.pdf }] : []);
+    const multi = list.length > 1;
+    for (const d of list) {
+      const ext = String(d.file).split('.').pop().toLowerCase();
+      const lbl = d.label || (ext === 'pdf' ? 'تحميل PDF' : `تحميل ${ext.toUpperCase()}`);
+      out.push({
+        title: multi ? `${p.title} — ${d.label || ext.toUpperCase()}` : p.title,
+        label: lbl,
+        file: d.file,
+        mime: d.mime || MIME_BY_EXT[ext] || 'application/octet-stream'
+      });
+    }
+  }
+  return out;
+}
 const isDocFile = (name) => !!String(name || '').trim();
 
 const site = data.site;
@@ -1459,10 +1487,15 @@ function buildPastExamPapers(y, s) {
   const d = pastPapersData(s) || { papers: [] };
   const papers = d.papers || [];
   const totalPages = papers.reduce((a, p) => a + (p.pages || 0), 0);
+  // A subject page can carry papers from two courses (elective 1 and 2); each paper
+  // says which course it belongs to so the course strip can filter them.
+  const courses = [];
+  for (const p of papers) if (p.course && !courses.includes(p.course)) courses.push(p.course);
+  const courseCount = (c) => papers.filter((p) => p.course === c).length;
   const secs = papers
     .map(
       (p) => `
-  <section class="q-paper" id="p-${esc(p.id)}" data-paper="${esc(p.id)}">
+  <section class="q-paper" id="p-${esc(p.id)}" data-paper="${esc(p.id)}"${p.course ? ` data-course="${esc(p.course)}"` : ''}>
     ${p.note ? `<p class="q-hint" style="margin:10px 0 0">${esc(p.note)}</p>` : ''}
     <div class="paper-imgs">
       ${(p.images || [])
@@ -1491,6 +1524,22 @@ function buildPastExamPapers(y, s) {
 </section>
 
 ${
+  courses.length > 1
+    ? `<div class="term-nav q-filter q-course-filter">
+  <div class="wrap">
+    <span class="label">المقرر:</span>
+    <button type="button" class="pill active" data-course="all" aria-pressed="true">كل المقررات <span class="count">${papers.length}</span></button>
+    ${courses
+      .map(
+        (c) =>
+          `<button type="button" class="pill" data-course="${esc(c)}" aria-pressed="false">${esc(c)} <span class="count">${courseCount(c)}</span></button>`
+      )
+      .join('\n    ')}
+  </div>
+</div>`
+    : ''
+}
+${
   papers.length > 1
     ? `<div class="term-nav q-filter">
   <div class="wrap">
@@ -1499,7 +1548,7 @@ ${
     ${papers
       .map(
         (p) =>
-          `<button type="button" class="pill" data-paper="${esc(p.id)}" aria-pressed="false">${esc(String(p.title).replace(/^امتحان\s*/, ''))} <span class="count">${p.pages || 0}</span></button>`
+          `<button type="button" class="pill" data-paper="${esc(p.id)}"${p.course ? ` data-course="${esc(p.course)}"` : ''} aria-pressed="false">${esc(String(p.title).replace(/^امتحان\s*/, ''))} <span class="count">${p.pages || 0}</span></button>`
       )
       .join('\n    ')}
   </div>
@@ -1507,10 +1556,9 @@ ${
     : ''
 }
 ${
-  papers.filter((p) => p.pdf).length
-    ? `<div class="wrap"><details class="q-hint" style="margin-top:16px"><summary>تحميل PDF — ${papers.filter((p) => p.pdf).length} ورقة</summary><ul style="margin:8px 0 0;padding-inline-start:18px">${papers
-        .filter((p) => p.pdf)
-        .map((p) => `<li><a href="${base}${esc(p.pdf)}" download type="application/pdf">${esc(p.title)}</a></li>`)
+  paperDlItems(papers).length
+    ? `<div class="wrap"><details class="q-hint" style="margin-top:16px"><summary>تحميل PDF — ${papers.filter((p) => p.pdf).length} ورقة</summary><ul style="margin:8px 0 0;padding-inline-start:18px">${paperDlItems(papers)
+        .map((it) => `<li><a href="${base}${esc(it.file)}" download type="${esc(it.mime)}">${esc(it.title)}</a></li>`)
         .join('')}</ul></details></div>`
     : ''
 }
@@ -1703,7 +1751,7 @@ function buildPastExamQuestions(y, s) {
         <h2>${esc(p.title)}</h2>
         <p>${[p.question_count ? `${p.question_count} سؤال` : '', p.pages ? `${p.pages} صفحة` : '', p.date || ''].filter(Boolean).join(' · ')}</p>
       </div>
-      ${p.pdf ? `<a class="q-dl" href="${base}${esc(p.pdf)}" download type="application/pdf">${icon('download')}<span>تحميل PDF</span></a>` : ''}
+      ${paperDlItems([p]).map((it) => `<a class="q-dl" href="${base}${esc(it.file)}" download type="${esc(it.mime)}">${icon('download')}<span>${esc(it.label)}</span></a>`).join('')}
     </div>
     ${cards}
   </section>`;
