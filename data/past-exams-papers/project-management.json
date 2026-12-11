@@ -5,17 +5,57 @@
  "note": "امتحانات إدارة المشروعات الهندسية — الفرقة التالتة، الترم الثاني. التواريخ مأخوذة من رأس الورقة نفسها.",
  "papers": [
   {
-   "id": "pm-final-2016",
-   "title": "فاينل ١/٦/٢٠١٦",
+   "id": "pm-final-2025",
+   "title": "فاينل ٣/٦/٢٠٢٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٦",
-   "pages": 3,
-   "pdf": "exams/papers/project-management/pm-final-2016.pdf",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/project-management/pm-final-2025.pdf",
    "images": [
-    "exams/papers/project-management/pm-final-2016-p-01.jpg",
-    "exams/papers/project-management/pm-final-2016-p-02.jpg",
-    "exams/papers/project-management/pm-final-2016-p-03.jpg"
+    "exams/papers/project-management/pm-final-2025-p-01.jpg",
+    "exams/papers/project-management/pm-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pm-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/project-management/pm-mid-2023.pdf",
+   "note": "التاريخ في رأس الورقة مكتوب 4/4/2013 والسنة الدراسية 2022/2023 — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/project-management/pm-mid-2023-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pm-mid-2019",
+   "title": "ميد ٢/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2019.pdf",
+   "images": [
+    "exams/papers/project-management/pm-mid-2019-p-01.jpg",
+    "exams/papers/project-management/pm-mid-2019-p-02.jpg",
+    "exams/papers/project-management/pm-mid-2019-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pm-final-2018",
+   "title": "فاينل ٦/٦/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-final-2018.pdf",
+   "images": [
+    "exams/papers/project-management/pm-final-2018-p-01.jpg",
+    "exams/papers/project-management/pm-final-2018-p-02.jpg",
+    "exams/papers/project-management/pm-final-2018-p-03.jpg"
    ]
   },
   {
@@ -46,57 +86,50 @@
    ]
   },
   {
-   "id": "pm-final-2018",
-   "title": "فاينل ٦/٦/٢٠١٨",
+   "id": "pm-final-2016",
+   "title": "فاينل ١/٦/٢٠١٦",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٨",
+   "date": "٢٠١٦",
    "pages": 3,
-   "pdf": "exams/papers/project-management/pm-final-2018.pdf",
+   "pdf": "exams/papers/project-management/pm-final-2016.pdf",
    "images": [
-    "exams/papers/project-management/pm-final-2018-p-01.jpg",
-    "exams/papers/project-management/pm-final-2018-p-02.jpg",
-    "exams/papers/project-management/pm-final-2018-p-03.jpg"
+    "exams/papers/project-management/pm-final-2016-p-01.jpg",
+    "exams/papers/project-management/pm-final-2016-p-02.jpg",
+    "exams/papers/project-management/pm-final-2016-p-03.jpg"
    ]
   },
   {
-   "id": "pm-mid-2019",
-   "title": "ميد ٢/٤/٢٠١٩",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠١٩",
-   "pages": 3,
-   "pdf": "exams/papers/project-management/pm-mid-2019.pdf",
+   "id": "comp-project-management-final",
+   "title": "تجميعة فاينل — إدارة المشروعات",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/project-management/comp-project-management-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
    "images": [
-    "exams/papers/project-management/pm-mid-2019-p-01.jpg",
-    "exams/papers/project-management/pm-mid-2019-p-02.jpg",
-    "exams/papers/project-management/pm-mid-2019-p-03.jpg"
+    "exams/papers/project-management/comp-project-management-final-p-01.jpg",
+    "exams/papers/project-management/comp-project-management-final-p-02.jpg",
+    "exams/papers/project-management/comp-project-management-final-p-03.jpg",
+    "exams/papers/project-management/comp-project-management-final-p-04.jpg",
+    "exams/papers/project-management/comp-project-management-final-p-05.jpg",
+    "exams/papers/project-management/comp-project-management-final-p-06.jpg"
    ]
   },
   {
-   "id": "pm-mid-2023",
-   "title": "ميد ٢٠٢٣",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٣",
-   "pages": 1,
-   "pdf": "exams/papers/project-management/pm-mid-2023.pdf",
-   "note": "التاريخ في رأس الورقة مكتوب 4/4/2013 والسنة الدراسية 2022/2023 — زي ما هي في الأصل.",
+   "id": "comp-project-management-mid",
+   "title": "تجميعة ميد — إدارة المشروعات",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/project-management/comp-project-management-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
    "images": [
-    "exams/papers/project-management/pm-mid-2023-p-01.jpg"
-   ]
-  },
-  {
-   "id": "pm-final-2025",
-   "title": "فاينل ٣/٦/٢٠٢٥",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
-   "pages": 2,
-   "pdf": "exams/papers/project-management/pm-final-2025.pdf",
-   "images": [
-    "exams/papers/project-management/pm-final-2025-p-01.jpg",
-    "exams/papers/project-management/pm-final-2025-p-02.jpg"
+    "exams/papers/project-management/comp-project-management-mid-p-01.jpg",
+    "exams/papers/project-management/comp-project-management-mid-p-02.jpg",
+    "exams/papers/project-management/comp-project-management-mid-p-03.jpg",
+    "exams/papers/project-management/comp-project-management-mid-p-04.jpg",
+    "exams/papers/project-management/comp-project-management-mid-p-05.jpg"
    ]
   }
  ]

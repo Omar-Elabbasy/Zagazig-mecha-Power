@@ -5,19 +5,6 @@
  "note": "امتحانات مقرر الطاقة الهجينة (اختياري 3) — الفرقة التالتة، الترم الثاني. التواريخ مأخوذة من رأس الورقة نفسها.",
  "papers": [
   {
-   "id": "el3-final-2025",
-   "title": "فاينل ١٧/٦/٢٠٢٥",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
-   "pages": 2,
-   "pdf": "exams/papers/elective-3/el3-final-2025.pdf",
-   "images": [
-    "exams/papers/elective-3/el3-final-2025-p-01.jpg",
-    "exams/papers/elective-3/el3-final-2025-p-02.jpg"
-   ]
-  },
-  {
    "id": "el3-final-2026",
    "title": "فاينل ٢٣/٦/٢٠٢٦",
    "kind": "final",
@@ -41,6 +28,50 @@
    "note": "امتحان تكميلي — زي ما هو في الأصل.",
    "images": [
     "exams/papers/elective-3/el3-mid-2026-comp-p-01.jpg"
+   ]
+  },
+  {
+   "id": "el3-final-2025",
+   "title": "فاينل ١٧/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/elective-3/el3-final-2025.pdf",
+   "images": [
+    "exams/papers/elective-3/el3-final-2025-p-01.jpg",
+    "exams/papers/elective-3/el3-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "comp-elective-3-final",
+   "title": "تجميعة فاينل — الطاقة الهجينة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/elective-3/comp-elective-3-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/elective-3/comp-elective-3-final-p-01.jpg",
+    "exams/papers/elective-3/comp-elective-3-final-p-02.jpg",
+    "exams/papers/elective-3/comp-elective-3-final-p-03.jpg",
+    "exams/papers/elective-3/comp-elective-3-final-p-04.jpg",
+    "exams/papers/elective-3/comp-elective-3-final-p-05.jpg"
+   ]
+  },
+  {
+   "id": "comp-elective-3-mid",
+   "title": "تجميعة ميد — الطاقة الهجينة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/elective-3/comp-elective-3-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/elective-3/comp-elective-3-mid-p-01.jpg",
+    "exams/papers/elective-3/comp-elective-3-mid-p-02.jpg",
+    "exams/papers/elective-3/comp-elective-3-mid-p-03.jpg",
+    "exams/papers/elective-3/comp-elective-3-mid-p-04.jpg"
    ]
   }
  ]
