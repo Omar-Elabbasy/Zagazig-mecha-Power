@@ -23,6 +23,13 @@
      "slug": "math",
      "papers": "data/past-exams-papers/math.json",
      "papers_slug": "math"
+    },
+    {
+     "course": "تكنولوجيا الانتاج",
+     "term": "الترم الأول",
+     "slug": "production",
+     "papers": "data/past-exams-papers/production.json",
+     "papers_slug": "production"
     }
    ]
   },
