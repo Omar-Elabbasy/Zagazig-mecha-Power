@@ -1,0 +1,42 @@
+{
+ "subject": "محركات الاحتراق الداخلي (ICE)",
+ "term": "الترم الثاني",
+ "year": "fourth",
+ "note": "",
+ "papers": [
+  {
+   "id": "ice-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 5,
+   "pdf": "exams/papers/ice/ice-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/ice/ice-comp-final-p-01.jpg",
+    "exams/papers/ice/ice-comp-final-p-02.jpg",
+    "exams/papers/ice/ice-comp-final-p-03.jpg",
+    "exams/papers/ice/ice-comp-final-p-04.jpg",
+    "exams/papers/ice/ice-comp-final-p-05.jpg"
+   ]
+  },
+  {
+   "id": "ice-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 5,
+   "pdf": "exams/papers/ice/ice-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/ice/ice-comp-mid-p-01.jpg",
+    "exams/papers/ice/ice-comp-mid-p-02.jpg",
+    "exams/papers/ice/ice-comp-mid-p-03.jpg",
+    "exams/papers/ice/ice-comp-mid-p-04.jpg",
+    "exams/papers/ice/ice-comp-mid-p-05.jpg"
+   ]
+  }
+ ]
+}

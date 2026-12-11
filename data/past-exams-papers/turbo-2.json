@@ -5,78 +5,63 @@
  "note": "أوراق تربو 2 فيها مسائل تصميم ومخططات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وبعضها أسئلة بس — وكل ورقة مكتوب فوقها حالتها.",
  "papers": [
   {
-   "id": "turbo-final-2018",
-   "title": "فاينل ٢٠١٨",
+   "id": "turbo-final-2026",
+   "title": "فاينل ٢٠٢٦",
    "kind": "final",
-   "date": "٢٠١٨",
-   "pages": 2,
-   "pdf": "exams/papers/turbo/turbo-final-2018.pdf",
-   "images": [
-    "exams/papers/turbo/turbo-final-2018-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2018-p-02.jpg"
-   ]
-  },
-  {
-   "id": "turbo-final-2019",
-   "title": "فاينل ٢٠١٩",
-   "kind": "final",
-   "date": "يناير ٢٠١٩",
-   "pages": 4,
-   "pdf": "exams/papers/turbo/turbo-final-2019.pdf",
-   "images": [
-    "exams/papers/turbo/turbo-final-2019-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2019-p-02.jpg",
-    "exams/papers/turbo/turbo-final-2019-p-03.jpg",
-    "exams/papers/turbo/turbo-final-2019-p-04.jpg"
-   ]
-  },
-  {
-   "id": "turbo-final-2020",
-   "title": "فاينل ٢٠٢٠",
-   "kind": "final",
-   "date": "٢٠٢٠",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
    "pages": 3,
-   "pdf": "exams/papers/turbo/turbo-final-2020.pdf",
+   "pdf": "exams/papers/turbo-2/turbo-final-2026.pdf",
    "images": [
-    "exams/papers/turbo/turbo-final-2020-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2020-p-02.jpg",
-    "exams/papers/turbo/turbo-final-2020-p-03.jpg"
+    "exams/papers/turbo-2/turbo-final-2026-p-01.jpg",
+    "exams/papers/turbo-2/turbo-final-2026-p-02.jpg",
+    "exams/papers/turbo-2/turbo-final-2026-p-03.jpg"
    ]
   },
   {
-   "id": "turbo-final-2021",
-   "title": "فاينل ٢٠٢١",
-   "kind": "final",
-   "date": "يناير ٢٠٢١",
-   "pages": 3,
-   "pdf": "exams/papers/turbo/turbo-final-2021.pdf",
+   "id": "turbo-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-2/turbo-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
    "images": [
-    "exams/papers/turbo/turbo-final-2021-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2021-p-02.jpg",
-    "exams/papers/turbo/turbo-final-2021-p-03.jpg"
+    "exams/papers/turbo-2/turbo-comp-final-p-01.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-02.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-03.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-04.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-05.jpg"
    ]
   },
   {
-   "id": "turbo-final-2022",
-   "title": "فاينل ٢٠٢٢",
-   "kind": "final",
-   "date": "فبراير ٢٠٢٢",
-   "pages": 11,
-   "pdf": "exams/papers/turbo/turbo-final-2022.pdf",
+   "id": "turbo-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 1,
    "images": [
-    "exams/papers/turbo/turbo-final-2022-p-00.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-02.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-03.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-04.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-05.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-06.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-07.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-08.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-09.jpg",
-    "exams/papers/turbo/turbo-final-2022-p-10.jpg"
-   ],
-   "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+    "exams/papers/turbo-2/turbo-mid-2025-p-01.jpg"
+   ]
+  },
+  {
+   "id": "turbo-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-2/turbo-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/turbo-2/turbo-comp-mid-p-01.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-02.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-03.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-04.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-05.jpg"
+   ]
   },
   {
    "id": "turbo-final-2023",
@@ -102,16 +87,77 @@
    "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
   },
   {
-   "id": "turbo-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "id": "turbo-final-2022",
+   "title": "فاينل ٢٠٢٢",
    "kind": "final",
-   "date": "٢٠٢٦",
-   "pages": 3,
-   "pdf": "exams/papers/turbo/turbo-final-2026.pdf",
+   "date": "فبراير ٢٠٢٢",
+   "pages": 11,
+   "pdf": "exams/papers/turbo/turbo-final-2022.pdf",
    "images": [
-    "exams/papers/turbo/turbo-final-2026-p-01.jpg",
-    "exams/papers/turbo/turbo-final-2026-p-02.jpg",
-    "exams/papers/turbo/turbo-final-2026-p-03.jpg"
+    "exams/papers/turbo/turbo-final-2022-p-00.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-03.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-04.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-05.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-06.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-07.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-08.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-09.jpg",
+    "exams/papers/turbo/turbo-final-2022-p-10.jpg"
+   ],
+   "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "turbo-final-2021",
+   "title": "فاينل ٢٠٢١",
+   "kind": "final",
+   "date": "يناير ٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/turbo/turbo-final-2021.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2021-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2021-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2020",
+   "title": "فاينل ٢٠٢٠",
+   "kind": "final",
+   "date": "٢٠٢٠",
+   "pages": 3,
+   "pdf": "exams/papers/turbo/turbo-final-2020.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2020-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2020-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2020-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2019",
+   "title": "فاينل ٢٠١٩",
+   "kind": "final",
+   "date": "يناير ٢٠١٩",
+   "pages": 4,
+   "pdf": "exams/papers/turbo/turbo-final-2019.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2019-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-02.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-03.jpg",
+    "exams/papers/turbo/turbo-final-2019-p-04.jpg"
+   ]
+  },
+  {
+   "id": "turbo-final-2018",
+   "title": "فاينل ٢٠١٨",
+   "kind": "final",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/turbo/turbo-final-2018.pdf",
+   "images": [
+    "exams/papers/turbo/turbo-final-2018-p-01.jpg",
+    "exams/papers/turbo/turbo-final-2018-p-02.jpg"
    ]
   }
  ]

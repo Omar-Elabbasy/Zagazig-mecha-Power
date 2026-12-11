@@ -1,0 +1,48 @@
+{
+ "subject": "القضايا المعاصرة",
+ "term": "الترم الأول",
+ "year": "fourth",
+ "note": "",
+ "papers": [
+  {
+   "id": "qadaya-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/qadaya/qadaya-final-2026.pdf",
+   "images": [
+    "exams/papers/qadaya/qadaya-final-2026-p-01.jpg"
+   ]
+  },
+  {
+   "id": "qadaya-final-2026-img",
+   "title": "فاينل ٢٠٢٦ — صورة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/qadaya/qadaya-final-2026-img-p-01.jpg"
+   ]
+  },
+  {
+   "id": "qadaya-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 5,
+   "pdf": "exams/papers/qadaya/qadaya-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/qadaya/qadaya-comp-final-p-01.jpg",
+    "exams/papers/qadaya/qadaya-comp-final-p-02.jpg",
+    "exams/papers/qadaya/qadaya-comp-final-p-03.jpg",
+    "exams/papers/qadaya/qadaya-comp-final-p-04.jpg",
+    "exams/papers/qadaya/qadaya-comp-final-p-05.jpg"
+   ]
+  }
+ ]
+}

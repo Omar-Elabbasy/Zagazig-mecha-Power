@@ -5,33 +5,114 @@
  "note": "أوراق CFD فيها معادلات ومخططات ومسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
  "papers": [
   {
-   "id": "cfd-final-2016",
-   "title": "فاينل ٢٠١٦",
+   "id": "cfd-final-2026",
+   "title": "فاينل ٢٠٢٦",
    "kind": "final",
-   "date": "١٣ يناير ٢٠١٦",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
    "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2016.pdf",
+   "pdf": "exams/papers/cfd/cfd-final-2026.pdf",
    "images": [
-    "exams/papers/cfd/cfd-final-2016-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2016-p-02.jpg"
+    "exams/papers/cfd/cfd-final-2026-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2026-p-02.jpg"
    ]
   },
   {
-   "id": "cfd-final-2020",
-   "title": "فاينل ٢٠٢٠",
-   "kind": "final",
-   "date": "٥ يناير ٢٠٢٠",
-   "pages": 8,
-   "pdf": "exams/papers/cfd/cfd-final-2020.pdf",
+   "id": "cfd-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 10,
+   "pdf": "exams/papers/cfd/cfd-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
    "images": [
-    "exams/papers/cfd/cfd-final-2020-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-02.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-03.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-04.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-05.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-06.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-07.jpg",
-    "exams/papers/cfd/cfd-final-2020-p-08.jpg"
+    "exams/papers/cfd/cfd-comp-final-p-01.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-02.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-03.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-04.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-05.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-06.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-07.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-08.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-09.jpg",
+    "exams/papers/cfd/cfd-comp-final-p-10.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2025",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "date": "العام الدراسي ٢٠٢٥-٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2025.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2025-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "cfd-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "pdf": "exams/papers/cfd/cfd-mid-2025.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2025-p-01.jpg"
+   ]
+  },
+  {
+   "id": "cfd-mid-2025-sol",
+   "title": "ميد ٢٠٢٥ — الحل بخط اليد",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 9,
+   "pdf": "exams/papers/cfd/cfd-mid-2025-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2025-sol-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-02.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-03.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-04.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-05.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-06.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-07.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-08.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-09.jpg"
+   ]
+  },
+  {
+   "id": "cfd-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٥",
+   "pages": 7,
+   "pdf": "exams/papers/cfd/cfd-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/cfd/cfd-comp-mid-p-01.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-02.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-03.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-04.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-05.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-06.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-07.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "date": "٢٩ ديسمبر ٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2024.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2024-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2024-p-02.jpg"
    ]
   },
   {
@@ -53,27 +134,33 @@
    ]
   },
   {
-   "id": "cfd-final-2024",
-   "title": "فاينل ٢٠٢٤",
+   "id": "cfd-final-2020",
+   "title": "فاينل ٢٠٢٠",
    "kind": "final",
-   "date": "٢٩ ديسمبر ٢٠٢٤",
-   "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2024.pdf",
+   "date": "٥ يناير ٢٠٢٠",
+   "pages": 8,
+   "pdf": "exams/papers/cfd/cfd-final-2020.pdf",
    "images": [
-    "exams/papers/cfd/cfd-final-2024-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2024-p-02.jpg"
+    "exams/papers/cfd/cfd-final-2020-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-02.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-03.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-04.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-05.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-06.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-07.jpg",
+    "exams/papers/cfd/cfd-final-2020-p-08.jpg"
    ]
   },
   {
-   "id": "cfd-final-2025",
-   "title": "فاينل ٢٠٢٦",
+   "id": "cfd-final-2016",
+   "title": "فاينل ٢٠١٦",
    "kind": "final",
-   "date": "العام الدراسي ٢٠٢٥-٢٠٢٦",
+   "date": "١٣ يناير ٢٠١٦",
    "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2025.pdf",
+   "pdf": "exams/papers/cfd/cfd-final-2016.pdf",
    "images": [
-    "exams/papers/cfd/cfd-final-2025-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2025-p-02.jpg"
+    "exams/papers/cfd/cfd-final-2016-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2016-p-02.jpg"
    ]
   }
  ]

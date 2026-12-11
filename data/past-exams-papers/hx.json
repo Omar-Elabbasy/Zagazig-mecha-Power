@@ -1,0 +1,43 @@
+{
+ "subject": "تصميم المبادلات الحرارية (Heat Exchanger Design)",
+ "term": "الترم الثاني",
+ "year": "fourth",
+ "note": "",
+ "papers": [
+  {
+   "id": "hx-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 7,
+   "pdf": "exams/papers/hx/hx-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/hx/hx-comp-final-p-01.jpg",
+    "exams/papers/hx/hx-comp-final-p-02.jpg",
+    "exams/papers/hx/hx-comp-final-p-03.jpg",
+    "exams/papers/hx/hx-comp-final-p-04.jpg",
+    "exams/papers/hx/hx-comp-final-p-05.jpg",
+    "exams/papers/hx/hx-comp-final-p-06.jpg",
+    "exams/papers/hx/hx-comp-final-p-07.jpg"
+   ]
+  },
+  {
+   "id": "hx-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 4,
+   "pdf": "exams/papers/hx/hx-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/hx/hx-comp-mid-p-01.jpg",
+    "exams/papers/hx/hx-comp-mid-p-02.jpg",
+    "exams/papers/hx/hx-comp-mid-p-03.jpg",
+    "exams/papers/hx/hx-comp-mid-p-04.jpg"
+   ]
+  }
+ ]
+}
