@@ -86,6 +86,27 @@
    ]
   },
   {
+   "id": "cfd-mid-2026-model2-sol",
+   "title": "ميد — نموذج تاني: الحل بخط اليد",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٦",
+   "pages": 9,
+   "pdf": "exams/papers/cfd/cfd-mid-2026-model2-sol.pdf",
+   "note": "حل النموذج التاني بخط اليد — زي ما هو في الأصل، مش من عندنا.",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-02.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-03.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-04.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-05.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-06.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-07.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-08.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-09.jpg"
+   ]
+  },
+  {
    "id": "cfd-comp-mid",
    "title": "تجميعة ميد — مراجعة ZigZag",
    "kind": "compilation",
