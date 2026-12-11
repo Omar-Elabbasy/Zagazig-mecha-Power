@@ -5,20 +5,6 @@
  "note": "أوراق تربو 2 فيها مسائل تصميم ومخططات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وبعضها أسئلة بس — وكل ورقة مكتوب فوقها حالتها.",
  "papers": [
   {
-   "id": "turbo-final-2026",
-   "title": "فاينل ٢٠٢٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 3,
-   "pdf": "exams/papers/turbo-2/turbo-final-2026.pdf",
-   "images": [
-    "exams/papers/turbo-2/turbo-final-2026-p-01.jpg",
-    "exams/papers/turbo-2/turbo-final-2026-p-02.jpg",
-    "exams/papers/turbo-2/turbo-final-2026-p-03.jpg"
-   ]
-  },
-  {
    "id": "turbo-comp-final",
    "title": "تجميعة فاينل — مراجعة ZigZag",
    "kind": "compilation",
@@ -36,14 +22,17 @@
    ]
   },
   {
-   "id": "turbo-mid-2025",
-   "title": "ميد ٢٠٢٥",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
-   "pages": 1,
+   "id": "turbo-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-2/turbo-final-2026.pdf",
    "images": [
-    "exams/papers/turbo-2/turbo-mid-2025-p-01.jpg"
+    "exams/papers/turbo-2/turbo-final-2026-p-01.jpg",
+    "exams/papers/turbo-2/turbo-final-2026-p-02.jpg",
+    "exams/papers/turbo-2/turbo-final-2026-p-03.jpg"
    ]
   },
   {
@@ -61,6 +50,17 @@
     "exams/papers/turbo-2/turbo-comp-mid-p-03.jpg",
     "exams/papers/turbo-2/turbo-comp-mid-p-04.jpg",
     "exams/papers/turbo-2/turbo-comp-mid-p-05.jpg"
+   ]
+  },
+  {
+   "id": "turbo-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2025-p-01.jpg"
    ]
   },
   {

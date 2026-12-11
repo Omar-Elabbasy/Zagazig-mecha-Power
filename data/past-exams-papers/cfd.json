@@ -5,19 +5,6 @@
  "note": "أوراق CFD فيها معادلات ومخططات ومسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
  "papers": [
   {
-   "id": "cfd-final-2026",
-   "title": "فاينل ٢٠٢٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2026.pdf",
-   "images": [
-    "exams/papers/cfd/cfd-final-2026-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2026-p-02.jpg"
-   ]
-  },
-  {
    "id": "cfd-comp-final",
    "title": "تجميعة فاينل — مراجعة ZigZag",
    "kind": "compilation",
@@ -37,6 +24,38 @@
     "exams/papers/cfd/cfd-comp-final-p-08.jpg",
     "exams/papers/cfd/cfd-comp-final-p-09.jpg",
     "exams/papers/cfd/cfd-comp-final-p-10.jpg"
+   ]
+  },
+  {
+   "id": "cfd-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-final-2026.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-final-2026-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "cfd-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٥",
+   "pages": 7,
+   "pdf": "exams/papers/cfd/cfd-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/cfd/cfd-comp-mid-p-01.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-02.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-03.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-04.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-05.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-06.jpg",
+    "exams/papers/cfd/cfd-comp-mid-p-07.jpg"
    ]
   },
   {
@@ -82,25 +101,6 @@
     "exams/papers/cfd/cfd-mid-2025-sol-p-07.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-08.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-09.jpg"
-   ]
-  },
-  {
-   "id": "cfd-comp-mid",
-   "title": "تجميعة ميد — مراجعة ZigZag",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "date": "٢٠٢٥",
-   "pages": 7,
-   "pdf": "exams/papers/cfd/cfd-comp-mid.pdf",
-   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
-   "images": [
-    "exams/papers/cfd/cfd-comp-mid-p-01.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-02.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-03.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-04.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-05.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-06.jpg",
-    "exams/papers/cfd/cfd-comp-mid-p-07.jpg"
    ]
   },
   {
