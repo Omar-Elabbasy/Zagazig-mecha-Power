@@ -1463,13 +1463,6 @@ function buildPastExamPapers(y, s) {
     .map(
       (p) => `
   <section class="q-paper" id="p-${esc(p.id)}" data-paper="${esc(p.id)}">
-    <div class="section-head">
-      <div>
-        <h2>${esc(p.title)}</h2>
-        <p>${[p.kind_ar || PAST_KIND[p.kind] || 'امتحان', p.pages ? `${p.pages} صفحة` : '', p.date || ''].filter(Boolean).join(' · ')}</p>
-      </div>
-      ${p.pdf ? `<a class="q-dl" href="${base}${esc(p.pdf)}" download type="application/pdf">${icon('download')}<span>تحميل PDF</span></a>` : ''}
-    </div>
     ${p.note ? `<p class="q-hint" style="margin:10px 0 0">${esc(p.note)}</p>` : ''}
     <div class="paper-imgs">
       ${(p.images || [])
@@ -1511,6 +1504,14 @@ ${
       .join('\n    ')}
   </div>
 </div>`
+    : ''
+}
+${
+  papers.filter((p) => p.pdf).length
+    ? `<div class="wrap"><details class="q-hint" style="margin-top:16px"><summary>تحميل PDF — ${papers.filter((p) => p.pdf).length} ورقة</summary><ul style="margin:8px 0 0;padding-inline-start:18px">${papers
+        .filter((p) => p.pdf)
+        .map((p) => `<li><a href="${base}${esc(p.pdf)}" download type="application/pdf">${esc(p.title)}</a></li>`)
+        .join('')}</ul></details></div>`
     : ''
 }
 <div class="wrap">
@@ -1585,19 +1586,7 @@ function buildPastExamsYear(y) {
     .map((s) => {
       const d = pastData(s);
       const pp = pastPapersData(s);
-      const rows = [
-        ...((d && d.papers) || []).map((pa) => ({ ...pa, _t: pa.question_count ? `${pa.question_count} سؤال` : pa.pages ? `${pa.pages} صفحة` : '' })),
-        ...((pp && pp.papers) || []).map((pa) => ({ ...pa, _t: pa.pages ? `${pa.pages} صفحة` : '' })),
-      ]
-        .map(
-          (pa) => `
-      <div class="exam-row">
-        <span class="name">${esc(pa.title)}</span>
-        <span class="type">${esc(pa.kind_ar || PAST_KIND[pa.kind] || 'امتحان')}</span>
-        <span class="dl">${pa._t || ''}</span>
-      </div>`
-        )
-        .join('');
+      const rows = '';
       return `
   <section class="section tight" data-term="${termKey(s)}">
     <div class="section-head">
