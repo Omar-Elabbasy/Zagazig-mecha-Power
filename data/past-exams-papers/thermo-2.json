@@ -1,0 +1,135 @@
+{
+ "subject": "ديناميكا حرارية (2) — Thermodynamics 2",
+ "term": "الترم الأول",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "thermo2-final-2025",
+   "title": "فاينل ١٢/١/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/thermo-2/thermo2-final-2025.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-final-2025-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-final-2025-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-final-2025-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-final-2025-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-final-2025-p-05.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-final-2024b",
+   "title": "فاينل ١٤/١/٢٠٢٤ — نموذج B",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 11,
+   "pdf": "exams/papers/thermo-2/thermo2-final-2024b.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-final-2024b-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-05.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-06.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-07.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-08.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-09.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-10.jpg",
+    "exams/papers/thermo-2/thermo2-final-2024b-p-11.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-mid-2024",
+   "title": "ميد ٢١/١١/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 6,
+   "pdf": "exams/papers/thermo-2/thermo2-mid-2024.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-mid-2024-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2024-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2024-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2024-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2024-p-05.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2024-p-06.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-final-2023a",
+   "title": "فاينل ٤/٦/٢٠٢٣ — نموذج A",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 8,
+   "pdf": "exams/papers/thermo-2/thermo2-final-2023a.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-final-2023a-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-05.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-06.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-07.jpg",
+    "exams/papers/thermo-2/thermo2-final-2023a-p-08.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-mid-2023-sol",
+   "title": "ميد أبريل ٢٠٢٣ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٣",
+   "pages": 7,
+   "pdf": "exams/papers/thermo-2/thermo2-mid-2023-sol.pdf",
+   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-05.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-06.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2023-sol-p-07.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-final-2022c",
+   "title": "فاينل ١٩/٦/٢٠٢٢ — نموذج C",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 9,
+   "pdf": "exams/papers/thermo-2/thermo2-final-2022c.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-final-2022c-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-03.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-04.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-05.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-06.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-07.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-08.jpg",
+    "exams/papers/thermo-2/thermo2-final-2022c-p-09.jpg"
+   ]
+  },
+  {
+   "id": "thermo2-mid-2021",
+   "title": "ميد ٢١/٥/٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/thermo-2/thermo2-mid-2021.pdf",
+   "images": [
+    "exams/papers/thermo-2/thermo2-mid-2021-p-01.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2021-p-02.jpg",
+    "exams/papers/thermo-2/thermo2-mid-2021-p-03.jpg"
+   ]
+  }
+ ]
+}
