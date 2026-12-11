@@ -42,6 +42,13 @@
      "slug": "thermo-2",
      "papers": "data/past-exams-papers/thermo-2.json",
      "papers_slug": "thermo-2"
+    },
+    {
+     "course": "رياضيات واحصاء",
+     "term": "الترم الثاني",
+     "slug": "maths",
+     "papers": "data/past-exams-papers/maths.json",
+     "papers_slug": "maths"
     }
    ]
   },
