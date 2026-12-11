@@ -1,0 +1,98 @@
+{
+ "subject": "رياضيات هندسية (3) — Engineering Mathematics",
+ "term": "الترم الأول",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "math-mid-2023",
+   "title": "ميد ٢٢/١١/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/math/math-mid-2023.pdf",
+   "images": [
+    "exams/papers/math/math-mid-2023-p-01.jpg",
+    "exams/papers/math/math-mid-2023-p-02.jpg",
+    "exams/papers/math/math-mid-2023-p-03.jpg"
+   ]
+  },
+  {
+   "id": "math-final-2021",
+   "title": "فاينل ٢٧/٢/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 5,
+   "pdf": "exams/papers/math/math-final-2021.pdf",
+   "note": "ورقة قسم الهندسة المدنية — نفس المقرر — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/math/math-final-2021-p-01.jpg",
+    "exams/papers/math/math-final-2021-p-02.jpg",
+    "exams/papers/math/math-final-2021-p-03.jpg",
+    "exams/papers/math/math-final-2021-p-04.jpg",
+    "exams/papers/math/math-final-2021-p-05.jpg"
+   ]
+  },
+  {
+   "id": "math-final-2019",
+   "title": "فاينل ٢٨/١٢/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 7,
+   "pdf": "exams/papers/math/math-final-2019.pdf",
+   "note": "ورقة قسم الهندسة الكهربية — نفس المقرر — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/math/math-final-2019-p-01.jpg",
+    "exams/papers/math/math-final-2019-p-02.jpg",
+    "exams/papers/math/math-final-2019-p-03.jpg",
+    "exams/papers/math/math-final-2019-p-04.jpg",
+    "exams/papers/math/math-final-2019-p-05.jpg",
+    "exams/papers/math/math-final-2019-p-06.jpg",
+    "exams/papers/math/math-final-2019-p-07.jpg"
+   ]
+  },
+  {
+   "id": "math-final-2018",
+   "title": "فاينل ٢٩/١٢/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 12,
+   "pdf": "exams/papers/math/math-final-2018.pdf",
+   "images": [
+    "exams/papers/math/math-final-2018-p-01.jpg",
+    "exams/papers/math/math-final-2018-p-02.jpg",
+    "exams/papers/math/math-final-2018-p-03.jpg",
+    "exams/papers/math/math-final-2018-p-04.jpg",
+    "exams/papers/math/math-final-2018-p-05.jpg",
+    "exams/papers/math/math-final-2018-p-06.jpg",
+    "exams/papers/math/math-final-2018-p-07.jpg",
+    "exams/papers/math/math-final-2018-p-08.jpg",
+    "exams/papers/math/math-final-2018-p-09.jpg",
+    "exams/papers/math/math-final-2018-p-10.jpg",
+    "exams/papers/math/math-final-2018-p-11.jpg",
+    "exams/papers/math/math-final-2018-p-12.jpg"
+   ]
+  },
+  {
+   "id": "math-mid-2018",
+   "title": "ميد ١٠/١١/٢٠١٨",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 6,
+   "pdf": "exams/papers/math/math-mid-2018.pdf",
+   "images": [
+    "exams/papers/math/math-mid-2018-p-01.jpg",
+    "exams/papers/math/math-mid-2018-p-02.jpg",
+    "exams/papers/math/math-mid-2018-p-03.jpg",
+    "exams/papers/math/math-mid-2018-p-04.jpg",
+    "exams/papers/math/math-mid-2018-p-05.jpg",
+    "exams/papers/math/math-mid-2018-p-06.jpg"
+   ]
+  }
+ ]
+}

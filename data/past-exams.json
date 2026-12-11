@@ -16,6 +16,13 @@
      "slug": "thermo-1",
      "papers": "data/past-exams-papers/thermo-1.json",
      "papers_slug": "thermo-1"
+    },
+    {
+     "course": "رياضيات هندسية (3)",
+     "term": "الترم الأول",
+     "slug": "math",
+     "papers": "data/past-exams-papers/math.json",
+     "papers_slug": "math"
     }
    ]
   },
