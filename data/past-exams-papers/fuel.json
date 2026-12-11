@@ -1,0 +1,73 @@
+{
+ "subject": "الوقود والاحتراق (Fuel & Combustion)",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات الوقود والاحتراق — الفرقة التالتة، الترم الأول.",
+ "papers": [
+  {
+   "id": "fuel-final-2026",
+   "title": "فاينل ١٤/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 4,
+   "pdf": "exams/papers/fuel/fuel-final-2026.pdf",
+   "images": [
+    "exams/papers/fuel/fuel-final-2026-p-01.jpg",
+    "exams/papers/fuel/fuel-final-2026-p-02.jpg",
+    "exams/papers/fuel/fuel-final-2026-p-03.jpg",
+    "exams/papers/fuel/fuel-final-2026-p-04.jpg"
+   ]
+  },
+  {
+   "id": "fuel-final-2025",
+   "title": "فاينل ١٤/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/fuel/fuel-final-2025.pdf",
+   "images": [
+    "exams/papers/fuel/fuel-final-2025-p-01.jpg",
+    "exams/papers/fuel/fuel-final-2025-p-02.jpg",
+    "exams/papers/fuel/fuel-final-2025-p-03.jpg",
+    "exams/papers/fuel/fuel-final-2025-p-04.jpg",
+    "exams/papers/fuel/fuel-final-2025-p-05.jpg",
+    "exams/papers/fuel/fuel-final-2025-p-06.jpg"
+   ]
+  },
+  {
+   "id": "fuel-mid-2025",
+   "title": "ميد ٢٩/٤/٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/fuel/fuel-mid-2025.pdf",
+   "images": [
+    "exams/papers/fuel/fuel-mid-2025-p-01.jpg",
+    "exams/papers/fuel/fuel-mid-2025-p-02.jpg",
+    "exams/papers/fuel/fuel-mid-2025-p-03.jpg",
+    "exams/papers/fuel/fuel-mid-2025-p-04.jpg",
+    "exams/papers/fuel/fuel-mid-2025-p-05.jpg"
+   ]
+  },
+  {
+   "id": "fuel-mid-2025-ans",
+   "title": "ميد ٢٩/٤/٢٠٢٥ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/fuel/fuel-mid-2025-ans.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/fuel/fuel-mid-2025-ans-p-01.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-02.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-03.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-04.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-05.jpg"
+   ]
+  }
+ ]
+}
