@@ -1,0 +1,95 @@
+{
+ "subject": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+ "term": "الترم الأول",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "met-final-2025",
+   "title": "فاينل ١/١/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/metallurgy/met-final-2025.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-final-2025-p-01.jpg",
+    "exams/papers/metallurgy/met-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "met-mid-2024",
+   "title": "ميد ٢٠/١١/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/metallurgy/met-mid-2024.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-mid-2024-p-01.jpg",
+    "exams/papers/metallurgy/met-mid-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "met-final-2021",
+   "title": "فاينل ٢٠/٦/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 6,
+   "pdf": "exams/papers/metallurgy/met-final-2021.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-final-2021-p-01.jpg",
+    "exams/papers/metallurgy/met-final-2021-p-02.jpg",
+    "exams/papers/metallurgy/met-final-2021-p-03.jpg",
+    "exams/papers/metallurgy/met-final-2021-p-04.jpg",
+    "exams/papers/metallurgy/met-final-2021-p-05.jpg",
+    "exams/papers/metallurgy/met-final-2021-p-06.jpg"
+   ]
+  },
+  {
+   "id": "met-mid-2019",
+   "title": "ميد ١/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/metallurgy/met-mid-2019.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-mid-2019-p-01.jpg",
+    "exams/papers/metallurgy/met-mid-2019-p-02.jpg",
+    "exams/papers/metallurgy/met-mid-2019-p-03.jpg"
+   ]
+  },
+  {
+   "id": "met-final-2018",
+   "title": "فاينل ٣٠/٥/٢٠١٨ — نموذج ١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 5,
+   "pdf": "exams/papers/metallurgy/met-final-2018.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-final-2018-p-01.jpg",
+    "exams/papers/metallurgy/met-final-2018-p-02.jpg",
+    "exams/papers/metallurgy/met-final-2018-p-03.jpg",
+    "exams/papers/metallurgy/met-final-2018-p-04.jpg",
+    "exams/papers/metallurgy/met-final-2018-p-05.jpg"
+   ]
+  },
+  {
+   "id": "met-mid-2017",
+   "title": "ميد أبريل ٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/metallurgy/met-mid-2017.pdf",
+   "images": [
+    "exams/papers/metallurgy/met-mid-2017-p-01.jpg",
+    "exams/papers/metallurgy/met-mid-2017-p-02.jpg",
+    "exams/papers/metallurgy/met-mid-2017-p-03.jpg"
+   ]
+  }
+ ]
+}
