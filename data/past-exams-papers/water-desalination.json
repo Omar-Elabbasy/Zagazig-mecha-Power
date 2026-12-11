@@ -102,6 +102,22 @@
     "exams/papers/water-desalination/wd-final-2018-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2018-p-02.jpg"
    ]
+  },
+  {
+   "id": "comp-water-desalination-final",
+   "title": "تجميعة فاينل — تحلية المياه",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/water-desalination/comp-water-desalination-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/water-desalination/comp-water-desalination-final-p-01.jpg",
+    "exams/papers/water-desalination/comp-water-desalination-final-p-02.jpg",
+    "exams/papers/water-desalination/comp-water-desalination-final-p-03.jpg",
+    "exams/papers/water-desalination/comp-water-desalination-final-p-04.jpg",
+    "exams/papers/water-desalination/comp-water-desalination-final-p-05.jpg"
+   ]
   }
  ]
 }

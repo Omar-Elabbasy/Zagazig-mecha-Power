@@ -5,6 +5,95 @@
  "note": "امتحانات مقرر الديناميكا الهوائية (اختياري ٤) — الفرقة التالتة، الترم الثاني. التواريخ مأخوذة من رأس الورقة نفسها.",
  "papers": [
   {
+   "id": "aero-final-2026",
+   "title": "فاينل ٢/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-final-2026.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-final-2026-p-01.jpg",
+    "exams/papers/aerodynamics/aero-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "aero-mid-2026",
+   "title": "ميد ٩/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-mid-2026.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-mid-2026-p-01.jpg",
+    "exams/papers/aerodynamics/aero-mid-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "aero-final-2025",
+   "title": "فاينل ٢٧/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "pdf": "exams/papers/aerodynamics/aero-final-2025.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-final-2025-p-01.jpg"
+   ]
+  },
+  {
+   "id": "aero-final-2023",
+   "title": "فاينل ١٨/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 9,
+   "pdf": "exams/papers/aerodynamics/aero-final-2023.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-final-2023-p-01.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-02.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-03.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-04.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-05.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-06.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-07.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-08.jpg",
+    "exams/papers/aerodynamics/aero-final-2023-p-09.jpg"
+   ]
+  },
+  {
+   "id": "aero-final-2022",
+   "title": "فاينل ٩/٦/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 7,
+   "pdf": "exams/papers/aerodynamics/aero-final-2022.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-final-2022-p-01.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-02.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-03.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-04.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-05.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-06.jpg",
+    "exams/papers/aerodynamics/aero-final-2022-p-07.jpg"
+   ]
+  },
+  {
+   "id": "aero-mid-2021",
+   "title": "ميد ٢٣/٦/٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-mid-2021.pdf",
+   "images": [
+    "exams/papers/aerodynamics/aero-mid-2021-p-01.jpg",
+    "exams/papers/aerodynamics/aero-mid-2021-p-02.jpg"
+   ]
+  },
+  {
    "id": "aero-final-2019",
    "title": "فاينل ٢٦/٥/٢٠١٩",
    "kind": "final",
@@ -40,92 +129,32 @@
    ]
   },
   {
-   "id": "aero-mid-2021",
-   "title": "ميد ٢٣/٦/٢٠٢١",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢١",
-   "pages": 2,
-   "pdf": "exams/papers/aerodynamics/aero-mid-2021.pdf",
+   "id": "comp-aerodynamics-final",
+   "title": "تجميعة فاينل — الديناميكا الهوائية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/aerodynamics/comp-aerodynamics-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
    "images": [
-    "exams/papers/aerodynamics/aero-mid-2021-p-01.jpg",
-    "exams/papers/aerodynamics/aero-mid-2021-p-02.jpg"
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-01.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-02.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-03.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-04.jpg"
    ]
   },
   {
-   "id": "aero-final-2022",
-   "title": "فاينل ٩/٦/٢٠٢٢",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٢",
-   "pages": 7,
-   "pdf": "exams/papers/aerodynamics/aero-final-2022.pdf",
+   "id": "comp-aerodynamics-final-2",
+   "title": "تجميعة مراجعة — الديناميكا الهوائية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 3,
+   "pdf": "exams/papers/aerodynamics/comp-aerodynamics-final-2.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
    "images": [
-    "exams/papers/aerodynamics/aero-final-2022-p-01.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-02.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-03.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-04.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-05.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-06.jpg",
-    "exams/papers/aerodynamics/aero-final-2022-p-07.jpg"
-   ]
-  },
-  {
-   "id": "aero-final-2023",
-   "title": "فاينل ١٨/٦/٢٠٢٣",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٣",
-   "pages": 9,
-   "pdf": "exams/papers/aerodynamics/aero-final-2023.pdf",
-   "images": [
-    "exams/papers/aerodynamics/aero-final-2023-p-01.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-02.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-03.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-04.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-05.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-06.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-07.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-08.jpg",
-    "exams/papers/aerodynamics/aero-final-2023-p-09.jpg"
-   ]
-  },
-  {
-   "id": "aero-final-2025",
-   "title": "فاينل ٢٧/٥/٢٠٢٥",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
-   "pages": 1,
-   "pdf": "exams/papers/aerodynamics/aero-final-2025.pdf",
-   "images": [
-    "exams/papers/aerodynamics/aero-final-2025-p-01.jpg"
-   ]
-  },
-  {
-   "id": "aero-final-2026",
-   "title": "فاينل ٢/٦/٢٠٢٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/aerodynamics/aero-final-2026.pdf",
-   "images": [
-    "exams/papers/aerodynamics/aero-final-2026-p-01.jpg",
-    "exams/papers/aerodynamics/aero-final-2026-p-02.jpg"
-   ]
-  },
-  {
-   "id": "aero-mid-2026",
-   "title": "ميد ٩/٤/٢٠٢٦",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/aerodynamics/aero-mid-2026.pdf",
-   "images": [
-    "exams/papers/aerodynamics/aero-mid-2026-p-01.jpg",
-    "exams/papers/aerodynamics/aero-mid-2026-p-02.jpg"
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-01.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-02.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-03.jpg"
    ]
   }
  ]

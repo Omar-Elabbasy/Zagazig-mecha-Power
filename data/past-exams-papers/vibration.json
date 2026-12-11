@@ -218,6 +218,23 @@
    ]
   },
   {
+   "id": "comp-vibration-final",
+   "title": "تجميعة فاينل — الاهتزازات",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/vibration/comp-vibration-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/vibration/comp-vibration-final-p-01.jpg",
+    "exams/papers/vibration/comp-vibration-final-p-02.jpg",
+    "exams/papers/vibration/comp-vibration-final-p-03.jpg",
+    "exams/papers/vibration/comp-vibration-final-p-04.jpg",
+    "exams/papers/vibration/comp-vibration-final-p-05.jpg",
+    "exams/papers/vibration/comp-vibration-final-p-06.jpg"
+   ]
+  },
+  {
    "id": "vib-mids-2019-2022",
    "title": "تجميعة ميدات ٢٠١٩–٢٠٢٢",
    "kind": "compilation",

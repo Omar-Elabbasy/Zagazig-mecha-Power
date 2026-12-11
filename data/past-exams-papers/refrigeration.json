@@ -388,6 +388,38 @@
     "exams/papers/refrigeration/refrig-final-2011-p-22.jpg",
     "exams/papers/refrigeration/refrig-final-2011-p-23.jpg"
    ]
+  },
+  {
+   "id": "comp-refrigeration-final",
+   "title": "تجميعة فاينل — التبريد",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/refrigeration/comp-refrigeration-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/refrigeration/comp-refrigeration-final-p-01.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-final-p-02.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-final-p-03.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-final-p-04.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-final-p-05.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-final-p-06.jpg"
+   ]
+  },
+  {
+   "id": "comp-refrigeration-mid",
+   "title": "تجميعة ميد — التبريد",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/refrigeration/comp-refrigeration-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/refrigeration/comp-refrigeration-mid-p-01.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-mid-p-02.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-mid-p-03.jpg",
+    "exams/papers/refrigeration/comp-refrigeration-mid-p-04.jpg"
+   ]
   }
  ]
 }
