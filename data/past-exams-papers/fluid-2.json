@@ -5,61 +5,44 @@
  "note": "امتحانات ميكانيكا الموائع (2) — الفرقة التانية، الترم الأول. التواريخ مأخوذة من رأس الورقة نفسها.",
  "papers": [
   {
-   "id": "fluid2-final-2017",
-   "title": "فاينل ١٠/١/٢٠١٧",
+   "id": "fluid2-final-2024",
+   "title": "فاينل ٢٩/١٢/٢٠٢٤",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٧",
+   "date": "٢٠٢٤",
    "pages": 3,
-   "pdf": "exams/papers/fluid-2/fluid2-final-2017.pdf",
+   "pdf": "exams/papers/fluid-2/fluid2-final-2024.pdf",
    "images": [
-    "exams/papers/fluid-2/fluid2-final-2017-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-final-2017-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-final-2017-p-03.jpg"
+    "exams/papers/fluid-2/fluid2-final-2024-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2024-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2024-p-03.jpg"
    ]
   },
   {
-   "id": "fluid2-final-2018",
-   "title": "فاينل ٩/١/٢٠١٨",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠١٨",
-   "pages": 4,
-   "pdf": "exams/papers/fluid-2/fluid2-final-2018.pdf",
-   "images": [
-    "exams/papers/fluid-2/fluid2-final-2018-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-p-03.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-p-04.jpg"
-   ]
-  },
-  {
-   "id": "fluid2-final-2021",
-   "title": "فاينل ٢٧/٢/٢٠٢١",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢١",
-   "pages": 4,
-   "pdf": "exams/papers/fluid-2/fluid2-final-2021.pdf",
-   "images": [
-    "exams/papers/fluid-2/fluid2-final-2021-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-final-2021-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-final-2021-p-03.jpg",
-    "exams/papers/fluid-2/fluid2-final-2021-p-04.jpg"
-   ]
-  },
-  {
-   "id": "fluid2-mid-2021",
-   "title": "ميد ٢٨/١١/٢٠٢١",
+   "id": "fluid2-mid-2024",
+   "title": "ميد ١٦/١١/٢٠٢٤",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢١",
-   "pages": 3,
-   "pdf": "exams/papers/fluid-2/fluid2-mid-2021.pdf",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2024.pdf",
    "images": [
-    "exams/papers/fluid-2/fluid2-mid-2021-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2021-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2021-p-03.jpg"
+    "exams/papers/fluid-2/fluid2-mid-2024-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-mid-2023",
+   "title": "ميد ٢٢/١١/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2023.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-mid-2023-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2023-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2023-p-03.jpg"
    ]
   },
   {
@@ -105,44 +88,143 @@
    ]
   },
   {
-   "id": "fluid2-mid-2023",
-   "title": "ميد ٢٢/١١/٢٠٢٣",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٣",
-   "pages": 3,
-   "pdf": "exams/papers/fluid-2/fluid2-mid-2023.pdf",
-   "images": [
-    "exams/papers/fluid-2/fluid2-mid-2023-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2023-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2023-p-03.jpg"
-   ]
-  },
-  {
-   "id": "fluid2-final-2024",
-   "title": "فاينل ٢٩/١٢/٢٠٢٤",
+   "id": "fluid2-final-2022-mcq",
+   "title": "فاينل ٣١/١٢/٢٠٢٢ — ١٠٠ سؤال MCQ",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٤",
-   "pages": 3,
-   "pdf": "exams/papers/fluid-2/fluid2-final-2024.pdf",
+   "date": "٢٠٢٢",
+   "pages": 10,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2022-mcq.pdf",
    "images": [
-    "exams/papers/fluid-2/fluid2-final-2024-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-final-2024-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-final-2024-p-03.jpg"
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-03.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-04.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-05.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-06.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-07.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-08.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-09.jpg",
+    "exams/papers/fluid-2/fluid2-final-2022-mcq-p-10.jpg"
    ]
   },
   {
-   "id": "fluid2-mid-2024",
-   "title": "ميد ١٦/١١/٢٠٢٤",
+   "id": "fluid2-final-2021",
+   "title": "فاينل ٢٧/٢/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 4,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2021.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-final-2021-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2021-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2021-p-03.jpg",
+    "exams/papers/fluid-2/fluid2-final-2021-p-04.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-mid-2021",
+   "title": "ميد ٢٨/١١/٢٠٢١",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٤",
-   "pages": 2,
-   "pdf": "exams/papers/fluid-2/fluid2-mid-2024.pdf",
+   "date": "٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2021.pdf",
    "images": [
-    "exams/papers/fluid-2/fluid2-mid-2024-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2024-p-02.jpg"
+    "exams/papers/fluid-2/fluid2-mid-2021-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2021-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-mid-2020",
+   "title": "ميد ٥/١٢/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 2,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2020.pdf",
+   "note": "الورقة دي نسخة مصححة عليها درجات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/fluid-2/fluid2-mid-2020-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2020-p-02.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-mid-2020-b",
+   "title": "ميد ٥/١٢/٢٠٢٠ — نسخة تانية",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 2,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2020-b.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-mid-2020-b-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-mid-2020-b-p-02.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-final-2018",
+   "title": "فاينل ٩/١/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 4,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2018.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-final-2018-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-p-03.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-p-04.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-final-2018-b",
+   "title": "فاينل ٩/١/٢٠١٨ — نسخة تانية",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 5,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2018-b.pdf",
+   "note": "الملف اسمه 2019 لكن تاريخ الورقة نفسها 9/1/2018 — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/fluid-2/fluid2-final-2018-b-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-b-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-b-p-03.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-b-p-04.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-b-p-05.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-final-2018-c",
+   "title": "فاينل ٩/١/٢٠١٨ — نسخة تالتة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 6,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2018-c.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-03.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-04.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-05.jpg",
+    "exams/papers/fluid-2/fluid2-final-2018-c-p-06.jpg"
+   ]
+  },
+  {
+   "id": "fluid2-final-2017",
+   "title": "فاينل ١٠/١/٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/fluid-2/fluid2-final-2017.pdf",
+   "images": [
+    "exams/papers/fluid-2/fluid2-final-2017-p-01.jpg",
+    "exams/papers/fluid-2/fluid2-final-2017-p-02.jpg",
+    "exams/papers/fluid-2/fluid2-final-2017-p-03.jpg"
    ]
   }
  ]
