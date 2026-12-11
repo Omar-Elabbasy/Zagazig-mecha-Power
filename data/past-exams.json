@@ -28,6 +28,13 @@
      "slug": "measure",
      "papers": "data/past-exams-papers/measure.json",
      "papers_slug": "measure"
+    },
+    {
+     "course": "تحليل الاجهادات",
+     "term": "الترم الأول",
+     "slug": "stress",
+     "papers": "data/past-exams-papers/stress.json",
+     "papers_slug": "stress"
     }
    ]
   },
