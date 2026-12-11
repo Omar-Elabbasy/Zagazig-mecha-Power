@@ -58,6 +58,35 @@
     "exams/papers/energy-resources/er-mid-2024-sol-p-03.jpg",
     "exams/papers/energy-resources/er-mid-2024-sol-p-04.jpg"
    ]
+  },
+  {
+   "id": "comp-er-final",
+   "title": "تجميعة فاينل — مصادر الطاقة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/energy-resources/comp-er-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/energy-resources/comp-er-final-p-01.jpg",
+    "exams/papers/energy-resources/comp-er-final-p-02.jpg",
+    "exams/papers/energy-resources/comp-er-final-p-03.jpg",
+    "exams/papers/energy-resources/comp-er-final-p-04.jpg"
+   ]
+  },
+  {
+   "id": "comp-er-mid",
+   "title": "تجميعة ميد — مصادر الطاقة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 3,
+   "pdf": "exams/papers/energy-resources/comp-er-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/energy-resources/comp-er-mid-p-01.jpg",
+    "exams/papers/energy-resources/comp-er-mid-p-02.jpg",
+    "exams/papers/energy-resources/comp-er-mid-p-03.jpg"
+   ]
   }
  ]
 }
