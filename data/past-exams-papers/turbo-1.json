@@ -1,0 +1,201 @@
+{
+ "subject": "التربومشينري (1) — Turbo Machinery (1)",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات التربومشينري (1) — الفرقة التالتة، الترم الأول.",
+ "papers": [
+  {
+   "id": "turbo1-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2026.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2026-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2026-p-02.jpg",
+    "exams/papers/turbo-1/turbo1-final-2026-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2026",
+   "title": "ميد ٥/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2026.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2026-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2026-ans",
+   "title": "ميد ٥/٤/٢٠٢٦ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2026-ans.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2026-ans-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2026-ans-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2026-sol",
+   "title": "حل ميد ٥/٤/٢٠٢٦",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2026-sol.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-02.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2025",
+   "title": "فاينل ٢٤/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2025.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2025-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2025.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2025-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2024.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2024-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2024-p-02.jpg",
+    "exams/papers/turbo-1/turbo1-final-2024-p-03.jpg",
+    "exams/papers/turbo-1/turbo1-final-2024-p-04.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2023",
+   "title": "فاينل ٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2023.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2023-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2023-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2023.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2023-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2023-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2023-sol",
+   "title": "حل ميد ٢٠٢٣",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٣",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2023-sol.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-02.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-03.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-04.jpg",
+    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-05.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2022.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2022-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2022-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-mid-2022",
+   "title": "ميد ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2022.pdf",
+   "note": "الورقة دي فيها كتابة بخط اليد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/turbo-1/turbo1-mid-2022-p-01.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2021",
+   "title": "فاينل ٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2021.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2021-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2021-p-02.jpg"
+   ]
+  },
+  {
+   "id": "turbo1-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2017.pdf",
+   "images": [
+    "exams/papers/turbo-1/turbo1-final-2017-p-01.jpg",
+    "exams/papers/turbo-1/turbo1-final-2017-p-02.jpg",
+    "exams/papers/turbo-1/turbo1-final-2017-p-03.jpg"
+   ]
+  }
+ ]
+}
