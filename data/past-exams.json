@@ -63,6 +63,13 @@
      "slug": "design",
      "papers": "data/past-exams-papers/design.json",
      "papers_slug": "design"
+    },
+    {
+     "course": "الطرق العددية",
+     "term": "الترم الثاني",
+     "slug": "numerical",
+     "papers": "data/past-exams-papers/numerical.json",
+     "papers_slug": "numerical"
     }
    ]
   },

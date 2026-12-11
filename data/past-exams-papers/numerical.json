@@ -1,0 +1,65 @@
+{
+ "subject": "الطرق العددية — Numerical Methods (MPE 225)",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "num-final-2026",
+   "title": "فاينل ٢١/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2026.pdf",
+   "images": [
+    "exams/papers/numerical/num-final-2026-p-01.jpg",
+    "exams/papers/numerical/num-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "num-final-2025",
+   "title": "فاينل ٢٢/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2025.pdf",
+   "images": [
+    "exams/papers/numerical/num-final-2025-p-01.jpg",
+    "exams/papers/numerical/num-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "num-final-2024",
+   "title": "فاينل ٢٩/٥/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2024.pdf",
+   "images": [
+    "exams/papers/numerical/num-final-2024-p-01.jpg",
+    "exams/papers/numerical/num-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "num-comp-final",
+   "title": "تجميعة فاينل — الطرق العددية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 7,
+   "pdf": "exams/papers/numerical/num-comp-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/numerical/num-comp-final-p-01.jpg",
+    "exams/papers/numerical/num-comp-final-p-02.jpg",
+    "exams/papers/numerical/num-comp-final-p-03.jpg",
+    "exams/papers/numerical/num-comp-final-p-04.jpg",
+    "exams/papers/numerical/num-comp-final-p-05.jpg",
+    "exams/papers/numerical/num-comp-final-p-06.jpg",
+    "exams/papers/numerical/num-comp-final-p-07.jpg"
+   ]
+  }
+ ]
+}
