@@ -14,7 +14,15 @@
   },
   {
    "id": "second",
-   "subjects": []
+   "subjects": [
+    {
+     "course": "ميكانيكا الموائع (2) — Fluid Mechanics 2",
+     "term": "الترم الأول",
+     "slug": "fluid-2",
+     "papers": "data/past-exams-papers/fluid-2.json",
+     "papers_slug": "fluid-2"
+    }
+   ]
   },
   {
    "id": "third",
