@@ -32,6 +32,13 @@
      "slug": "heat-2",
      "papers": "data/past-exams-papers/heat-2.json",
      "papers_slug": "heat-2"
+    },
+    {
+     "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+     "term": "الترم الأول",
+     "slug": "vibration",
+     "papers": "data/past-exams-papers/vibration.json",
+     "papers_slug": "vibration"
     }
    ]
   },

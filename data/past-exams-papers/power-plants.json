@@ -5,18 +5,6 @@
  "note": "ورقة ٢٠١٨ فيها جزء اختيار من متعدد وجزء مقالي بمسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. باقي السنين (٢٠١٩–٢٠٢٣) متفَرّغة كأسئلة على صفحة الأسئلة.",
  "papers": [
   {
-   "id": "pp-mid-2027",
-   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ (٩/١١/٢٠٢٦)",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٩/١١/٢٠٢٦",
-   "pages": 1,
-   "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
-   "images": [
-    "exams/papers/power-plants/pp-mid-2027-p-01.jpg"
-   ]
-  },
-  {
    "id": "pp-comp-final",
    "title": "تجميعة فاينل — مراجعة ZigZag",
    "kind": "compilation",
@@ -60,17 +48,16 @@
    "note": "الأصل ٣ صفحات؛ الصفحة ٣ مش موجودة في الدرايف."
   },
   {
-   "id": "pp-mid-2026",
-   "title": "ميد خريف ٢٠٢٥/٢٠٢٦ (١١/١١/٢٠٢٥)",
+   "id": "pp-mid-2027",
+   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ (٩/١١/٢٠٢٦)",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "١١/١١/٢٠٢٥",
-   "pages": 2,
+   "date": "٩/١١/٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
    "images": [
-    "exams/papers/power-plants/pp-mid-2026-p-01.jpg",
-    "exams/papers/power-plants/pp-mid-2026-p-02.jpg"
-   ],
-   "note": "الورقة صفحتين: صفحة الأسئلة وصفحة الاختيار من متعدد (Model 3)."
+    "exams/papers/power-plants/pp-mid-2027-p-01.jpg"
+   ]
   },
   {
    "id": "pp-comp-mid",
@@ -88,6 +75,19 @@
     "exams/papers/power-plants/pp-comp-mid-p-04.jpg",
     "exams/papers/power-plants/pp-comp-mid-p-05.jpg"
    ]
+  },
+  {
+   "id": "pp-mid-2026",
+   "title": "ميد خريف ٢٠٢٥/٢٠٢٦ (١١/١١/٢٠٢٥)",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "١١/١١/٢٠٢٥",
+   "pages": 2,
+   "images": [
+    "exams/papers/power-plants/pp-mid-2026-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2026-p-02.jpg"
+   ],
+   "note": "الورقة صفحتين: صفحة الأسئلة وصفحة الاختيار من متعدد (Model 3)."
   },
   {
    "id": "pp-mid-2024",
