@@ -142,6 +142,21 @@
     "exams/papers/stress/stress-final-2018-p-07.jpg",
     "exams/papers/stress/stress-final-2018-p-08.jpg"
    ]
+  },
+  {
+   "id": "comp-stress-mid",
+   "title": "تجميعة ميد — الاستريس",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/stress/comp-stress-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/stress/comp-stress-mid-p-01.jpg",
+    "exams/papers/stress/comp-stress-mid-p-02.jpg",
+    "exams/papers/stress/comp-stress-mid-p-03.jpg",
+    "exams/papers/stress/comp-stress-mid-p-04.jpg"
+   ]
   }
  ]
 }

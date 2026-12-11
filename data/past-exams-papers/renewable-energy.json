@@ -66,6 +66,22 @@
     "exams/papers/renewable-energy/re-mid-2023-p-02.jpg",
     "exams/papers/renewable-energy/re-mid-2023-p-03.jpg"
    ]
+  },
+  {
+   "id": "comp-re-mid-25",
+   "title": "تجميعة ميد ٢٥ — الطاقة المتجددة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/renewable-energy/comp-re-mid-25.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/renewable-energy/comp-re-mid-25-p-01.jpg",
+    "exams/papers/renewable-energy/comp-re-mid-25-p-02.jpg",
+    "exams/papers/renewable-energy/comp-re-mid-25-p-03.jpg",
+    "exams/papers/renewable-energy/comp-re-mid-25-p-04.jpg",
+    "exams/papers/renewable-energy/comp-re-mid-25-p-05.jpg"
+   ]
   }
  ]
 }

@@ -130,6 +130,39 @@
     "exams/papers/thermo-2/thermo2-mid-2021-p-02.jpg",
     "exams/papers/thermo-2/thermo2-mid-2021-p-03.jpg"
    ]
+  },
+  {
+   "id": "comp-thermo2-mid",
+   "title": "تجميعة ميد — ثرمو",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/thermo-2/comp-thermo2-mid.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/thermo-2/comp-thermo2-mid-p-01.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-p-02.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-p-03.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-p-04.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-p-05.jpg"
+   ]
+  },
+  {
+   "id": "comp-thermo2-mid-25",
+   "title": "تجميعة ميد ٢٥ — ثرمو",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/thermo-2/comp-thermo2-mid-25.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-01.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-02.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-03.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-04.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-05.jpg",
+    "exams/papers/thermo-2/comp-thermo2-mid-25-p-06.jpg"
+   ]
   }
  ]
 }

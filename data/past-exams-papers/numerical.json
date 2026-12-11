@@ -44,6 +44,23 @@
    ]
   },
   {
+   "id": "comp-num-final",
+   "title": "تجميعة فاينل — نيوميريكال",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/numerical/comp-num-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/numerical/comp-num-final-p-01.jpg",
+    "exams/papers/numerical/comp-num-final-p-02.jpg",
+    "exams/papers/numerical/comp-num-final-p-03.jpg",
+    "exams/papers/numerical/comp-num-final-p-04.jpg",
+    "exams/papers/numerical/comp-num-final-p-05.jpg",
+    "exams/papers/numerical/comp-num-final-p-06.jpg"
+   ]
+  },
+  {
    "id": "num-comp-final",
    "title": "تجميعة فاينل — الطرق العددية",
    "kind": "compilation",
