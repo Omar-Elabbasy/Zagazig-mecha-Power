@@ -1,0 +1,109 @@
+{
+ "subject": "ديناميكا حرارية (1) — Basic Thermodynamics (MPE 121)",
+ "term": "الترم الأول",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "thermo1-final-2022-dec",
+   "title": "فاينل ٣١/١٢/٢٠٢٢ — نموذج A",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 11,
+   "pdf": "exams/papers/thermo-1/thermo1-final-2022-dec.pdf",
+   "images": [
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-01.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-02.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-03.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-04.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-05.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-06.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-07.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-08.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-09.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-10.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-dec-p-11.jpg"
+   ]
+  },
+  {
+   "id": "thermo1-final-2022-jan",
+   "title": "فاينل ٢٢/١/٢٠٢٢ — نموذج A",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 9,
+   "pdf": "exams/papers/thermo-1/thermo1-final-2022-jan.pdf",
+   "images": [
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-01.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-02.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-03.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-04.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-05.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-06.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-07.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-08.jpg",
+    "exams/papers/thermo-1/thermo1-final-2022-jan-p-09.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/thermo-1/thermo1-final-2022-jan.pdf"
+    },
+    {
+     "label": "نموذج الحل",
+     "file": "exams/papers/thermo-1/thermo1-final-2022-jan-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نموذج الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "thermo1-final-2021",
+   "title": "فاينل ٦/٣/٢٠٢١ — نموذج A",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 8,
+   "pdf": "exams/papers/thermo-1/thermo1-final-2021.pdf",
+   "images": [
+    "exams/papers/thermo-1/thermo1-final-2021-p-01.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-02.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-03.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-04.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-05.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-06.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-07.jpg",
+    "exams/papers/thermo-1/thermo1-final-2021-p-08.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/thermo-1/thermo1-final-2021.pdf"
+    },
+    {
+     "label": "نموذج الحل",
+     "file": "exams/papers/thermo-1/thermo1-final-2021-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نموذج الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "thermo1-mid-2020",
+   "title": "ميد ١٣/١٢/٢٠٢٠ — نموذج A",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 7,
+   "pdf": "exams/papers/thermo-1/thermo1-mid-2020.pdf",
+   "images": [
+    "exams/papers/thermo-1/thermo1-mid-2020-p-01.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-02.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-03.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-04.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-05.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-06.jpg",
+    "exams/papers/thermo-1/thermo1-mid-2020-p-07.jpg"
+   ]
+  }
+ ]
+}
