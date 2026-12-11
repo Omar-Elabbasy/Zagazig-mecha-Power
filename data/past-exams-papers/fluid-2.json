@@ -149,24 +149,21 @@
    "images": [
     "exams/papers/fluid-2/fluid2-mid-2020-p-01.jpg",
     "exams/papers/fluid-2/fluid2-mid-2020-p-02.jpg"
-   ]
-  },
-  {
-   "id": "fluid2-mid-2020-b",
-   "title": "ميد ٥/١٢/٢٠٢٠ — نسخة تانية",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٠",
-   "pages": 2,
-   "pdf": "exams/papers/fluid-2/fluid2-mid-2020-b.pdf",
-   "images": [
-    "exams/papers/fluid-2/fluid2-mid-2020-b-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-mid-2020-b-p-02.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020.pdf"
+    },
+    {
+     "label": "نسخة تانية (سكان)",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020-b.pdf"
+    }
    ]
   },
   {
    "id": "fluid2-final-2018",
-   "title": "فاينل ٩/١/٢٠١٨",
+   "title": "فاينل ٩/١/٢٠١٨ — نموذج ١",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠١٨",
@@ -181,7 +178,7 @@
   },
   {
    "id": "fluid2-final-2018-b",
-   "title": "فاينل ٩/١/٢٠١٨ — نسخة تانية",
+   "title": "فاينل ٩/١/٢٠١٨ — نموذج ٢",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠١٨",
@@ -194,23 +191,16 @@
     "exams/papers/fluid-2/fluid2-final-2018-b-p-03.jpg",
     "exams/papers/fluid-2/fluid2-final-2018-b-p-04.jpg",
     "exams/papers/fluid-2/fluid2-final-2018-b-p-05.jpg"
-   ]
-  },
-  {
-   "id": "fluid2-final-2018-c",
-   "title": "فاينل ٩/١/٢٠١٨ — نسخة تالتة",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠١٨",
-   "pages": 6,
-   "pdf": "exams/papers/fluid-2/fluid2-final-2018-c.pdf",
-   "images": [
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-01.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-02.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-03.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-04.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-05.jpg",
-    "exams/papers/fluid-2/fluid2-final-2018-c-p-06.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/fluid-2/fluid2-final-2018-b.pdf"
+    },
+    {
+     "label": "نسخة تانية (سكان)",
+     "file": "exams/papers/fluid-2/fluid2-final-2018-c.pdf"
+    }
    ]
   },
   {
