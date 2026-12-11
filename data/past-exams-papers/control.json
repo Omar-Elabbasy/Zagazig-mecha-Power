@@ -1,0 +1,87 @@
+{
+ "subject": "التحكم في منظومات القوى الميكانيكية — Control",
+ "term": "الترم الثاني",
+ "year": "third",
+ "note": "امتحانات التحكم في منظومات القوى الميكانيكية — الفرقة التالتة، الترم الثاني. التواريخ مأخوذة من رأس الورقة نفسها.",
+ "papers": [
+  {
+   "id": "ctrl-oral-2026",
+   "title": "شفوي ١٩/٥/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/control/ctrl-oral-2026.pdf",
+   "images": [
+    "exams/papers/control/ctrl-oral-2026-p-01.jpg"
+   ]
+  },
+  {
+   "id": "ctrl-oral-2025",
+   "title": "شفوي ١٩/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "pdf": "exams/papers/control/ctrl-oral-2025.pdf",
+   "images": [
+    "exams/papers/control/ctrl-oral-2025-p-01.jpg"
+   ]
+  },
+  {
+   "id": "ctrl-final-2023-mecha",
+   "title": "فاينل ١٥/١/٢٠٢٣ — ميكاترونكس",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-final-2023-mecha.pdf",
+   "note": "ورقة برنامج الميكاترونكس — نفس مادة التحكم، زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/control/ctrl-final-2023-mecha-p-01.jpg",
+    "exams/papers/control/ctrl-final-2023-mecha-p-02.jpg"
+   ]
+  },
+  {
+   "id": "ctrl-final-2022-sol",
+   "title": "حل فاينل ١١/٤/٢٠٢٢",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-final-2022-sol.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/control/ctrl-final-2022-sol-p-01.jpg",
+    "exams/papers/control/ctrl-final-2022-sol-p-02.jpg"
+   ]
+  },
+  {
+   "id": "ctrl-mid-2021-sol",
+   "title": "حل ميد ٦/١٢/٢٠٢١",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-mid-2021-sol.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/control/ctrl-mid-2021-sol-p-01.jpg",
+    "exams/papers/control/ctrl-mid-2021-sol-p-02.jpg"
+   ]
+  },
+  {
+   "id": "ctrl-mid-2019",
+   "title": "ميد ٣٠/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-mid-2019.pdf",
+   "images": [
+    "exams/papers/control/ctrl-mid-2019-p-01.jpg",
+    "exams/papers/control/ctrl-mid-2019-p-02.jpg"
+   ]
+  }
+ ]
+}
