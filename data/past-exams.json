@@ -53,6 +53,13 @@
      "slug": "fuel",
      "papers": "data/past-exams-papers/fuel.json",
      "papers_slug": "fuel"
+    },
+    {
+     "course": "تحلية المياه — Water Desalination",
+     "term": "الترم الأول",
+     "slug": "water-desalination",
+     "papers": "data/past-exams-papers/water-desalination.json",
+     "papers_slug": "water-desalination"
     }
    ]
   },

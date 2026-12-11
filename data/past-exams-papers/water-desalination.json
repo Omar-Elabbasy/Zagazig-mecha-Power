@@ -1,0 +1,107 @@
+{
+ "subject": "تحلية المياه — Water Desalination",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات تحلية المياه — الفرقة التالتة، الترم الأول. التواريخ مأخوذة من رأس الورقة نفسها.",
+ "papers": [
+  {
+   "id": "wd-final-2025",
+   "title": "فاينل ٢١/١/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2025.pdf",
+   "images": [
+    "exams/papers/water-desalination/wd-final-2025-p-01.jpg",
+    "exams/papers/water-desalination/wd-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "wd-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 4,
+   "pdf": "exams/papers/water-desalination/wd-mid-2025.pdf",
+   "images": [
+    "exams/papers/water-desalination/wd-mid-2025-p-01.jpg",
+    "exams/papers/water-desalination/wd-mid-2025-p-02.jpg",
+    "exams/papers/water-desalination/wd-mid-2025-p-03.jpg",
+    "exams/papers/water-desalination/wd-mid-2025-p-04.jpg"
+   ]
+  },
+  {
+   "id": "wd-mid-2024",
+   "title": "ميد نوفمبر ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 6,
+   "pdf": "exams/papers/water-desalination/wd-mid-2024.pdf",
+   "note": "الورقة دي نسخة مصححة فيها درجات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/water-desalination/wd-mid-2024-p-01.jpg",
+    "exams/papers/water-desalination/wd-mid-2024-p-02.jpg",
+    "exams/papers/water-desalination/wd-mid-2024-p-03.jpg",
+    "exams/papers/water-desalination/wd-mid-2024-p-04.jpg",
+    "exams/papers/water-desalination/wd-mid-2024-p-05.jpg",
+    "exams/papers/water-desalination/wd-mid-2024-p-06.jpg"
+   ]
+  },
+  {
+   "id": "wd-final-2022",
+   "title": "فاينل ٥/٧/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2022.pdf",
+   "images": [
+    "exams/papers/water-desalination/wd-final-2022-p-01.jpg",
+    "exams/papers/water-desalination/wd-final-2022-p-02.jpg"
+   ]
+  },
+  {
+   "id": "wd-final-2021",
+   "title": "فاينل ١٤/١/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2021.pdf",
+   "images": [
+    "exams/papers/water-desalination/wd-final-2021-p-01.jpg",
+    "exams/papers/water-desalination/wd-final-2021-p-02.jpg"
+   ]
+  },
+  {
+   "id": "wd-final-2019",
+   "title": "فاينل ١١/٦/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2019.pdf",
+   "note": "الورقة دي نسخة مصححة فيها درجات وعلامات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/water-desalination/wd-final-2019-p-01.jpg",
+    "exams/papers/water-desalination/wd-final-2019-p-02.jpg"
+   ]
+  },
+  {
+   "id": "wd-final-2018",
+   "title": "فاينل مارس ٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2018.pdf",
+   "images": [
+    "exams/papers/water-desalination/wd-final-2018-p-01.jpg",
+    "exams/papers/water-desalination/wd-final-2018-p-02.jpg"
+   ]
+  }
+ ]
+}
