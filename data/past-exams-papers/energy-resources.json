@@ -1,0 +1,63 @@
+{
+ "subject": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "er-final-2026",
+   "title": "فاينل ١٠/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-final-2026.pdf",
+   "images": [
+    "exams/papers/energy-resources/er-final-2026-p-01.jpg",
+    "exams/papers/energy-resources/er-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "er-final-2025",
+   "title": "فاينل ٤/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-final-2025.pdf",
+   "images": [
+    "exams/papers/energy-resources/er-final-2025-p-01.jpg",
+    "exams/papers/energy-resources/er-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "er-mid-2025",
+   "title": "ميد ٨/٤/٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-mid-2025.pdf",
+   "images": [
+    "exams/papers/energy-resources/er-mid-2025-p-01.jpg",
+    "exams/papers/energy-resources/er-mid-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "er-mid-2024-sol",
+   "title": "ميد ٣/٤/٢٠٢٤ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/energy-resources/er-mid-2024-sol.pdf",
+   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/energy-resources/er-mid-2024-sol-p-01.jpg",
+    "exams/papers/energy-resources/er-mid-2024-sol-p-02.jpg",
+    "exams/papers/energy-resources/er-mid-2024-sol-p-03.jpg",
+    "exams/papers/energy-resources/er-mid-2024-sol-p-04.jpg"
+   ]
+  }
+ ]
+}
