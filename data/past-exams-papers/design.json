@@ -1,0 +1,46 @@
+{
+ "subject": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "design-final-2026",
+   "title": "فاينل ٧/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/design/design-final-2026.pdf",
+   "images": [
+    "exams/papers/design/design-final-2026-p-01.jpg",
+    "exams/papers/design/design-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "design-final-2024",
+   "title": "فاينل ٩/٦/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/design/design-final-2024.pdf",
+   "images": [
+    "exams/papers/design/design-final-2024-p-01.jpg",
+    "exams/papers/design/design-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "design-mid-2024",
+   "title": "ميد ٥/٤/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/design/design-mid-2024.pdf",
+   "images": [
+    "exams/papers/design/design-mid-2024-p-01.jpg"
+   ]
+  }
+ ]
+}

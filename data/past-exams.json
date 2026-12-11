@@ -56,6 +56,13 @@
      "slug": "metallurgy",
      "papers": "data/past-exams-papers/metallurgy.json",
      "papers_slug": "metallurgy"
+    },
+    {
+     "course": "أسس التصميم",
+     "term": "الترم الثاني",
+     "slug": "design",
+     "papers": "data/past-exams-papers/design.json",
+     "papers_slug": "design"
     }
    ]
   },
