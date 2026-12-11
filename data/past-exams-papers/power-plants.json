@@ -6,10 +6,10 @@
  "papers": [
   {
    "id": "pp-mid-2027",
-   "title": "ميد ٢٠٢٧",
+   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ (٩/١١/٢٠٢٦)",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٧",
+   "date": "٩/١١/٢٠٢٦",
    "pages": 1,
    "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
    "images": [
@@ -37,47 +37,40 @@
   },
   {
    "id": "pp-final-2026-img1",
-   "title": "فاينل ٢٠٢٦ — صورة ١",
+   "title": "فاينل ٢٠٢٦ — صفحة ١ من ٣",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٦",
    "pages": 1,
    "images": [
     "exams/papers/power-plants/pp-final-2026-img1-p-01.jpg"
-   ]
+   ],
+   "note": "الأصل ٣ صفحات؛ الصفحة ٣ مش موجودة في الدرايف."
   },
   {
    "id": "pp-final-2026-img2",
-   "title": "فاينل ٢٠٢٦ — صورة ٢",
+   "title": "فاينل ٢٠٢٦ — صفحة ٢ من ٣",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٦",
    "pages": 1,
    "images": [
     "exams/papers/power-plants/pp-final-2026-img2-p-01.jpg"
-   ]
+   ],
+   "note": "الأصل ٣ صفحات؛ الصفحة ٣ مش موجودة في الدرايف."
   },
   {
    "id": "pp-mid-2026",
-   "title": "ميد ٢٠٢٦",
+   "title": "ميد خريف ٢٠٢٥/٢٠٢٦ (١١/١١/٢٠٢٥)",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٦",
-   "pages": 1,
+   "date": "١١/١١/٢٠٢٥",
+   "pages": 2,
    "images": [
-    "exams/papers/power-plants/pp-mid-2026-p-01.jpg"
-   ]
-  },
-  {
-   "id": "pp-mid-2026-model3",
-   "title": "ميد ٢٠٢٦ — نموذج ٣ (صورة)",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٦",
-   "pages": 1,
-   "images": [
-    "exams/papers/power-plants/pp-mid-2026-model3-p-01.jpg"
-   ]
+    "exams/papers/power-plants/pp-mid-2026-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2026-p-02.jpg"
+   ],
+   "note": "الورقة صفحتين: صفحة الأسئلة وصفحة الاختيار من متعدد (Model 3)."
   },
   {
    "id": "pp-comp-mid",
