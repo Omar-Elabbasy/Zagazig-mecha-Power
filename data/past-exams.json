@@ -21,6 +21,13 @@
      "slug": "fluid-2",
      "papers": "data/past-exams-papers/fluid-2.json",
      "papers_slug": "fluid-2"
+    },
+    {
+     "course": "نظرية القياس والمعايرة",
+     "term": "الترم الثاني",
+     "slug": "measure",
+     "papers": "data/past-exams-papers/measure.json",
+     "papers_slug": "measure"
     }
    ]
   },

@@ -1,0 +1,75 @@
+{
+ "subject": "نظرية القياس والمعايرة — Theory of Measurements & Calibration",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "meas-final-2026",
+   "title": "فاينل ٣١/٥/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/measure/meas-final-2026.pdf",
+   "images": [
+    "exams/papers/measure/meas-final-2026-p-01.jpg",
+    "exams/papers/measure/meas-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "meas-mid-2026",
+   "title": "ميد ٥/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/measure/meas-mid-2026.pdf",
+   "images": [
+    "exams/papers/measure/meas-mid-2026-p-01.jpg"
+   ]
+  },
+  {
+   "id": "meas-final-2025",
+   "title": "فاينل ٢٥/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/measure/meas-final-2025.pdf",
+   "images": [
+    "exams/papers/measure/meas-final-2025-p-01.jpg",
+    "exams/papers/measure/meas-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "meas-final-2024",
+   "title": "فاينل ٢٦/٥/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/measure/meas-final-2024.pdf",
+   "images": [
+    "exams/papers/measure/meas-final-2024-p-01.jpg",
+    "exams/papers/measure/meas-final-2024-p-02.jpg",
+    "exams/papers/measure/meas-final-2024-p-03.jpg",
+    "exams/papers/measure/meas-final-2024-p-04.jpg"
+   ]
+  },
+  {
+   "id": "meas-mid-2024",
+   "title": "ميد ٣١/٣/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/measure/meas-mid-2024.pdf",
+   "images": [
+    "exams/papers/measure/meas-mid-2024-p-01.jpg",
+    "exams/papers/measure/meas-mid-2024-p-02.jpg",
+    "exams/papers/measure/meas-mid-2024-p-03.jpg"
+   ]
+  }
+ ]
+}
