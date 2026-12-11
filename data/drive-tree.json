@@ -12353,6 +12353,18 @@
    "depth": 3,
    "folders": [
     {
+     "id": "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+     "name": "Axial Compressor م عبدالهادي",
+     "url": "https://drive.google.com/drive/folders/1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+     "kind": "folder"
+    },
+    {
+     "id": "1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+     "name": "Axial Turbine م عبدالهادي",
+     "url": "https://drive.google.com/drive/folders/1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+     "kind": "folder"
+    },
+    {
      "id": "1gBMpQzlbMB7FLzuhvsLgLsUFye39oO2l",
      "name": "Radial Turbine",
      "url": "https://drive.google.com/drive/folders/1gBMpQzlbMB7FLzuhvsLgLsUFye39oO2l",
@@ -32214,6 +32226,12 @@
      "id": "15-h-ZxlNxd8Hqeb00_9tdRMKStEPwq0_",
      "name": "د.الشحات",
      "url": "https://drive.google.com/drive/folders/15-h-ZxlNxd8Hqeb00_9tdRMKStEPwq0_",
+     "kind": "folder"
+    },
+    {
+     "id": "1zliWao5oMuNyyyuC7D378j5p0kVX_n1y",
+     "name": "د.هشام",
+     "url": "https://drive.google.com/drive/folders/1zliWao5oMuNyyyuC7D378j5p0kVX_n1y",
      "kind": "folder"
     }
    ],
@@ -53038,7 +53056,7 @@
    "folders": [
     {
      "id": "1NdbIJtrG3i9NRB9XOpHUbdOu4hT8VgAX",
-     "name": "4th Mech Power 2027",
+     "name": "4th Mech Power 2027 طلبة",
      "url": "https://drive.google.com/drive/folders/1NdbIJtrG3i9NRB9XOpHUbdOu4hT8VgAX",
      "kind": "folder"
     },
@@ -54858,6 +54876,194 @@
      "id": "1uEt-W4Nu9tUTZwi0hCa4u02uW_poYy6R/view",
      "name": "lec3.pdf",
      "url": "https://drive.google.com/file/d/1uEt-W4Nu9tUTZwi0hCa4u02uW_poYy6R/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6": {
+   "id": "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+   "name": "Axial Compressor م عبدالهادي",
+   "url": "https://drive.google.com/drive/folders/1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+   "parent": "1l2VBF4odlIeV2MiLw5M0ZUpu0ztxLg5E",
+   "depth": 4,
+   "folders": [
+    {
+     "id": "1sdqxzTj6BBsj_VrFHFwgIQRtUhhhLhtf",
+     "name": "Part -1",
+     "url": "https://drive.google.com/drive/folders/1sdqxzTj6BBsj_VrFHFwgIQRtUhhhLhtf",
+     "kind": "folder"
+    },
+    {
+     "id": "1-yOJADPNjUK4kjsYaKZsMJHpKP2tDiTX",
+     "name": "Part -2",
+     "url": "https://drive.google.com/drive/folders/1-yOJADPNjUK4kjsYaKZsMJHpKP2tDiTX",
+     "kind": "folder"
+    },
+    {
+     "id": "1pK7WCmlt-IkDMqAKwF_9sppOQiZhJFVd",
+     "name": "Part -3",
+     "url": "https://drive.google.com/drive/folders/1pK7WCmlt-IkDMqAKwF_9sppOQiZhJFVd",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "1nrh2r90fc2139FN0rilIXTjvoK173o6i": {
+   "id": "1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+   "name": "Axial Turbine م عبدالهادي",
+   "url": "https://drive.google.com/drive/folders/1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+   "parent": "1l2VBF4odlIeV2MiLw5M0ZUpu0ztxLg5E",
+   "depth": 4,
+   "folders": [
+    {
+     "id": "1UHvI0wqiFG0KDOZv3GfQE90CrO1H9pYM",
+     "name": "Part 1",
+     "url": "https://drive.google.com/drive/folders/1UHvI0wqiFG0KDOZv3GfQE90CrO1H9pYM",
+     "kind": "folder"
+    },
+    {
+     "id": "1mWnkKsW2onM47TlD9AoArHJMldbygFvZ",
+     "name": "Part 2",
+     "url": "https://drive.google.com/drive/folders/1mWnkKsW2onM47TlD9AoArHJMldbygFvZ",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "1zliWao5oMuNyyyuC7D378j5p0kVX_n1y": {
+   "id": "1zliWao5oMuNyyyuC7D378j5p0kVX_n1y",
+   "name": "د.هشام",
+   "url": "https://drive.google.com/drive/folders/1zliWao5oMuNyyyuC7D378j5p0kVX_n1y",
+   "parent": "1OhJJ-hQ7l4xaX5sQ2-f6Kxu4kjy6ZCPu",
+   "depth": 4,
+   "folders": [],
+   "files": [
+    {
+     "id": "11BCsK9_WSA48A620ZdiSbR_MJV9osfad/view",
+     "name": "Gas Turbine_2026.pdf",
+     "url": "https://drive.google.com/file/d/11BCsK9_WSA48A620ZdiSbR_MJV9osfad/view",
+     "kind": "file"
+    },
+    {
+     "id": "12EWGVmOwGjSSsCzSKc-oidQOiBtgadu5/view",
+     "name": "Part 1.mp4",
+     "url": "https://drive.google.com/file/d/12EWGVmOwGjSSsCzSKc-oidQOiBtgadu5/view",
+     "kind": "file"
+    },
+    {
+     "id": "1ctquNmDT_bYWv4saGhLJCEB_h5lBISSe/view",
+     "name": "Part 2.mp4",
+     "url": "https://drive.google.com/file/d/1ctquNmDT_bYWv4saGhLJCEB_h5lBISSe/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1UHvI0wqiFG0KDOZv3GfQE90CrO1H9pYM": {
+   "id": "1UHvI0wqiFG0KDOZv3GfQE90CrO1H9pYM",
+   "name": "Part 1",
+   "url": "https://drive.google.com/drive/folders/1UHvI0wqiFG0KDOZv3GfQE90CrO1H9pYM",
+   "parent": "1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1S59d6KwErX_5WRz4wImjRnHZ9qeRIDwl/view",
+     "name": "Axial Turbine Part - 1.mp4",
+     "url": "https://drive.google.com/file/d/1S59d6KwErX_5WRz4wImjRnHZ9qeRIDwl/view",
+     "kind": "file"
+    },
+    {
+     "id": "1dWGndKrjb4VYzhuuWytSeqOSKKwjpI9-/view",
+     "name": "Axial Turbine Part -1.pdf",
+     "url": "https://drive.google.com/file/d/1dWGndKrjb4VYzhuuWytSeqOSKKwjpI9-/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1-yOJADPNjUK4kjsYaKZsMJHpKP2tDiTX": {
+   "id": "1-yOJADPNjUK4kjsYaKZsMJHpKP2tDiTX",
+   "name": "Part -2",
+   "url": "https://drive.google.com/drive/folders/1-yOJADPNjUK4kjsYaKZsMJHpKP2tDiTX",
+   "parent": "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1t7wKEjQTufnygX2EwK1t30x4C6AAAk6A/view",
+     "name": "Axial Compressor - Part 2.mp4",
+     "url": "https://drive.google.com/file/d/1t7wKEjQTufnygX2EwK1t30x4C6AAAk6A/view",
+     "kind": "file"
+    },
+    {
+     "id": "1_ZmB952v0OdC9B9DvbH3ab_cHLODSsaM/view",
+     "name": "Axial Compressor - Part 2.pdf",
+     "url": "https://drive.google.com/file/d/1_ZmB952v0OdC9B9DvbH3ab_cHLODSsaM/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1pK7WCmlt-IkDMqAKwF_9sppOQiZhJFVd": {
+   "id": "1pK7WCmlt-IkDMqAKwF_9sppOQiZhJFVd",
+   "name": "Part -3",
+   "url": "https://drive.google.com/drive/folders/1pK7WCmlt-IkDMqAKwF_9sppOQiZhJFVd",
+   "parent": "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1I1wwj9PnknSf-SPitZHxH8-31KYS6L1A/view",
+     "name": "Axial Compressor Sheet - Part 3.mp4",
+     "url": "https://drive.google.com/file/d/1I1wwj9PnknSf-SPitZHxH8-31KYS6L1A/view",
+     "kind": "file"
+    },
+    {
+     "id": "1lc_Yjx3cMCngIag8RFV7OoxkvGUVrUp0/view",
+     "name": "Axial Compressor Sheet - Part 3.pdf",
+     "url": "https://drive.google.com/file/d/1lc_Yjx3cMCngIag8RFV7OoxkvGUVrUp0/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1mWnkKsW2onM47TlD9AoArHJMldbygFvZ": {
+   "id": "1mWnkKsW2onM47TlD9AoArHJMldbygFvZ",
+   "name": "Part 2",
+   "url": "https://drive.google.com/drive/folders/1mWnkKsW2onM47TlD9AoArHJMldbygFvZ",
+   "parent": "1nrh2r90fc2139FN0rilIXTjvoK173o6i",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "18lB6IygL1hZM2MeFKhTUoLm1eGmqGu11/view",
+     "name": "Axial Turbine - Part 2.mp4",
+     "url": "https://drive.google.com/file/d/18lB6IygL1hZM2MeFKhTUoLm1eGmqGu11/view",
+     "kind": "file"
+    },
+    {
+     "id": "1_lERhLLyRkUpyea4DKaHbPPUfD-uSjqv/view",
+     "name": "Axial Turbine - Part 2.pdf",
+     "url": "https://drive.google.com/file/d/1_lERhLLyRkUpyea4DKaHbPPUfD-uSjqv/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1sdqxzTj6BBsj_VrFHFwgIQRtUhhhLhtf": {
+   "id": "1sdqxzTj6BBsj_VrFHFwgIQRtUhhhLhtf",
+   "name": "Part -1",
+   "url": "https://drive.google.com/drive/folders/1sdqxzTj6BBsj_VrFHFwgIQRtUhhhLhtf",
+   "parent": "1M31bDPuhpKN8ytbD-OHmSFJfhrSBecr6",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "11xN3BbULYegkH2qTzFqSvVTn778_gQ_Y/view",
+     "name": "Axial Compressor Part 1.mp4",
+     "url": "https://drive.google.com/file/d/11xN3BbULYegkH2qTzFqSvVTn778_gQ_Y/view",
+     "kind": "file"
+    },
+    {
+     "id": "17oajfbe1thJMwC9sY_Sa45HXOQB-iQGS/view",
+     "name": "Axial Compressor Part 1.pdf",
+     "url": "https://drive.google.com/file/d/17oajfbe1thJMwC9sY_Sa45HXOQB-iQGS/view",
      "kind": "file"
     }
    ]
