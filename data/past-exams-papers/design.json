@@ -41,6 +41,21 @@
    "images": [
     "exams/papers/design/design-mid-2024-p-01.jpg"
    ]
+  },
+  {
+   "id": "comp-design-final",
+   "title": "تجميعة فاينل — ديزاين",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/design/comp-design-final.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/design/comp-design-final-p-01.jpg",
+    "exams/papers/design/comp-design-final-p-02.jpg",
+    "exams/papers/design/comp-design-final-p-03.jpg",
+    "exams/papers/design/comp-design-final-p-04.jpg"
+   ]
   }
  ]
 }

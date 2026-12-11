@@ -90,6 +90,19 @@
     "exams/papers/metallurgy/met-mid-2017-p-02.jpg",
     "exams/papers/metallurgy/met-mid-2017-p-03.jpg"
    ]
+  },
+  {
+   "id": "comp-met-mid",
+   "title": "تجميعة ميد — ميتالورجي",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 2,
+   "pdf": "exams/papers/metallurgy/comp-met-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/metallurgy/comp-met-mid-p-01.jpg",
+    "exams/papers/metallurgy/comp-met-mid-p-02.jpg"
+   ]
   }
  ]
 }
