@@ -1,0 +1,66 @@
+{
+ "subject": "رياضيات وإحصاء — Mathematics & Engineering Statistics",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "maths-final-2026",
+   "title": "فاينل ٣/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/maths/maths-final-2026.pdf",
+   "images": [
+    "exams/papers/maths/maths-final-2026-p-01.jpg",
+    "exams/papers/maths/maths-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "maths-final-2025",
+   "title": "فاينل ٢٨/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/maths/maths-final-2025.pdf",
+   "images": [
+    "exams/papers/maths/maths-final-2025-p-01.jpg",
+    "exams/papers/maths/maths-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "maths-final-2024",
+   "title": "فاينل ٢/٦/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 6,
+   "pdf": "exams/papers/maths/maths-final-2024.pdf",
+   "images": [
+    "exams/papers/maths/maths-final-2024-p-01.jpg",
+    "exams/papers/maths/maths-final-2024-p-02.jpg",
+    "exams/papers/maths/maths-final-2024-p-03.jpg",
+    "exams/papers/maths/maths-final-2024-p-04.jpg",
+    "exams/papers/maths/maths-final-2024-p-05.jpg",
+    "exams/papers/maths/maths-final-2024-p-06.jpg"
+   ]
+  },
+  {
+   "id": "maths-mid-2024",
+   "title": "ميد ٣٠/٣/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/maths/maths-mid-2024.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/maths/maths-mid-2024-p-01.jpg",
+    "exams/papers/maths/maths-mid-2024-p-02.jpg",
+    "exams/papers/maths/maths-mid-2024-p-03.jpg"
+   ]
+  }
+ ]
+}
