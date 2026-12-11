@@ -49,6 +49,13 @@
      "slug": "maths",
      "papers": "data/past-exams-papers/maths.json",
      "papers_slug": "maths"
+    },
+    {
+     "course": "مبادئ علم الفلزات",
+     "term": "الترم الأول",
+     "slug": "metallurgy",
+     "papers": "data/past-exams-papers/metallurgy.json",
+     "papers_slug": "metallurgy"
     }
    ]
   },
