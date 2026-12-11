@@ -70,6 +70,63 @@
     "exams/papers/measure/meas-mid-2024-p-02.jpg",
     "exams/papers/measure/meas-mid-2024-p-03.jpg"
    ]
+  },
+  {
+   "id": "comp-measure-rev-1",
+   "title": "مراجعة — قياس (AlFares جزء ١)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 18,
+   "pdf": "exams/papers/measure/comp-measure-rev-1.pdf",
+   "note": "تجميعة مراجعة — مراجعة AlFares، فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/measure/comp-measure-rev-1-p-01.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-02.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-03.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-04.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-05.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-06.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-07.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-08.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-09.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-10.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-11.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-12.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-13.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-14.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-15.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-16.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-17.jpg",
+    "exams/papers/measure/comp-measure-rev-1-p-18.jpg"
+   ]
+  },
+  {
+   "id": "comp-measure-rev-2",
+   "title": "مراجعة — قياس (AlFares جزء ٢)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 17,
+   "pdf": "exams/papers/measure/comp-measure-rev-2.pdf",
+   "note": "تجميعة مراجعة — مراجعة AlFares، فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/measure/comp-measure-rev-2-p-01.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-02.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-03.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-04.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-05.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-06.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-07.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-08.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-09.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-10.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-11.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-12.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-13.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-14.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-15.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-16.jpg",
+    "exams/papers/measure/comp-measure-rev-2-p-17.jpg"
+   ]
   }
  ]
 }
