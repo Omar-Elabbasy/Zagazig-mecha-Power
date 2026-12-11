@@ -18,6 +18,32 @@
    ]
   },
   {
+   "id": "el2-final-2025",
+   "title": "فاينل ٢٣/١٢/٢٠٢٥ — كفاءة الطاقة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/elective-2/el2-final-2025.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-final-2025-p-01.jpg",
+    "exams/papers/elective-2/el2-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "el2-final-storage-2025",
+   "title": "فاينل ٢٣/١٢/٢٠٢٥ — تخزين الطاقة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/elective-2/el2-final-storage-2025.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-final-storage-2025-p-01.jpg",
+    "exams/papers/elective-2/el2-final-storage-2025-p-02.jpg"
+   ]
+  },
+  {
    "id": "el2-mid-2025",
    "title": "ميد ١٢/١١/٢٠٢٥ — كفاءة الطاقة",
    "kind": "mid",
