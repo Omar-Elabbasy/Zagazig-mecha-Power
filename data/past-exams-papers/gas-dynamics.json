@@ -1,0 +1,82 @@
+{
+ "subject": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "gd-final-2026",
+   "title": "فاينل يونيو ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/gas-dynamics/gd-final-2026.pdf",
+   "images": [
+    "exams/papers/gas-dynamics/gd-final-2026-p-01.jpg",
+    "exams/papers/gas-dynamics/gd-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "gd-mid-2026",
+   "title": "ميد ٨/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 4,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2026.pdf",
+   "images": [
+    "exams/papers/gas-dynamics/gd-mid-2026-p-01.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2026-p-02.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2026-p-03.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2026-p-04.jpg"
+   ]
+  },
+  {
+   "id": "gd-final-2025",
+   "title": "فاينل مايو ٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/gas-dynamics/gd-final-2025.pdf",
+   "images": [
+    "exams/papers/gas-dynamics/gd-final-2025-p-01.jpg",
+    "exams/papers/gas-dynamics/gd-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "gd-mid-2025-sol",
+   "title": "ميد ٩/٤/٢٠٢٥ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2025-sol.pdf",
+   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-01.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-02.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-03.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-04.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-05.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2025-sol-p-06.jpg"
+   ]
+  },
+  {
+   "id": "gd-mid-2024",
+   "title": "ميد ٢/٤/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2024.pdf",
+   "images": [
+    "exams/papers/gas-dynamics/gd-mid-2024-p-01.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2024-p-02.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2024-p-03.jpg",
+    "exams/papers/gas-dynamics/gd-mid-2024-p-04.jpg"
+   ]
+  }
+ ]
+}

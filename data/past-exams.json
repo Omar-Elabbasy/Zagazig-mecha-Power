@@ -70,6 +70,13 @@
      "slug": "numerical",
      "papers": "data/past-exams-papers/numerical.json",
      "papers_slug": "numerical"
+    },
+    {
+     "course": "ديناميكا الغازات",
+     "term": "الترم الثاني",
+     "slug": "gas-dynamics",
+     "papers": "data/past-exams-papers/gas-dynamics.json",
+     "papers_slug": "gas-dynamics"
     }
    ]
   },
