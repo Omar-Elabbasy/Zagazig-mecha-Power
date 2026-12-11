@@ -1,0 +1,137 @@
+{
+ "subject": "اختياري ٢ — كفاءة الطاقة (Energy Efficiency) / تخزين الطاقة (Energy Storage)",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات المقرر الاختياري (2) — الفرقة التالتة، الترم الأول. المقرر بيتبدل بين «كفاءة الطاقة» و«تخزين الطاقة»، فكل ورقة مكتوب على عنوانها المقرر. التواريخ من رأس الورقة نفسها.",
+ "papers": [
+  {
+   "id": "el2-final-2020",
+   "title": "فاينل ١٦/٧/٢٠٢٠ — كفاءة الطاقة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٠",
+   "pages": 8,
+   "pdf": "exams/papers/elective-2/el2-final-2020.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-final-2020-p-01.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-02.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-03.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-04.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-05.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-06.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-07.jpg",
+    "exams/papers/elective-2/el2-final-2020-p-08.jpg"
+   ]
+  },
+  {
+   "id": "el2-final-2021",
+   "title": "فاينل ٢٣/٦/٢٠٢١ — كفاءة الطاقة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 7,
+   "pdf": "exams/papers/elective-2/el2-final-2021.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-final-2021-p-01.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-02.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-03.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-04.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-05.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-06.jpg",
+    "exams/papers/elective-2/el2-final-2021-p-07.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-2022-ans",
+   "title": "ميد ١٣/٤/٢٠٢٢ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 5,
+   "pdf": "exams/papers/elective-2/el2-mid-2022-ans.pdf",
+   "note": "أصلها من الفرقة الرابعة (مقرر Energy Conservation) — زي ما هي في الأصل، وفيها الحل.",
+   "images": [
+    "exams/papers/elective-2/el2-mid-2022-ans-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-2022-ans-p-02.jpg",
+    "exams/papers/elective-2/el2-mid-2022-ans-p-03.jpg",
+    "exams/papers/elective-2/el2-mid-2022-ans-p-04.jpg",
+    "exams/papers/elective-2/el2-mid-2022-ans-p-05.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-storage-2025-ans",
+   "title": "ميد تخزين الطاقة ٢٠٢٤/٢٠٢٥ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 5,
+   "pdf": "exams/papers/elective-2/el2-mid-storage-2025-ans.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/elective-2/el2-mid-storage-2025-ans-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2025-ans-p-02.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2025-ans-p-03.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2025-ans-p-04.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2025-ans-p-05.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-2025",
+   "title": "ميد ١٢/١١/٢٠٢٥ — كفاءة الطاقة",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/elective-2/el2-mid-2025.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-mid-2025-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-2025-ans",
+   "title": "ميد ١٢/١١/٢٠٢٥ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/elective-2/el2-mid-2025-ans.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/elective-2/el2-mid-2025-ans-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-02.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-03.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-04.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-05.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-06.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-storage-2026",
+   "title": "ميد تخزين الطاقة ٢٠٢٥/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 3,
+   "pdf": "exams/papers/elective-2/el2-mid-storage-2026.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-mid-storage-2026-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2026-p-02.jpg",
+    "exams/papers/elective-2/el2-mid-storage-2026-p-03.jpg"
+   ]
+  },
+  {
+   "id": "el2-mid-2026",
+   "title": "ميد ١٢/١١/٢٠٢٦ — كفاءة الطاقة",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/elective-2/el2-mid-2026.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-mid-2026-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-2026-p-02.jpg"
+   ]
+  }
+ ]
+}
