@@ -95,6 +95,13 @@
      "slug": "elective-2",
      "papers": "data/past-exams-papers/elective-2.json",
      "papers_slug": "elective-2"
+    },
+    {
+     "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+     "term": "الترم الثاني",
+     "slug": "elective-3",
+     "papers": "data/past-exams-papers/elective-3.json",
+     "papers_slug": "elective-3"
     }
    ]
   },
