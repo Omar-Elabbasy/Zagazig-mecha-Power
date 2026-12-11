@@ -1,0 +1,97 @@
+{
+ "subject": "تكنولوجيا الانتاج — Production Technology (1)",
+ "term": "الترم الأول",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "prod-mid-2023-a1",
+   "title": "ميد ٣/١/٢٠٢٣ — نموذج A1",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 7,
+   "pdf": "exams/papers/production/prod-mid-2023-a1.pdf",
+   "images": [
+    "exams/papers/production/prod-mid-2023-a1-p-01.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-02.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-03.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-04.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-05.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-06.jpg",
+    "exams/papers/production/prod-mid-2023-a1-p-07.jpg"
+   ]
+  },
+  {
+   "id": "prod-mid-2023-c",
+   "title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 8,
+   "pdf": "exams/papers/production/prod-mid-2023-c.pdf",
+   "images": [
+    "exams/papers/production/prod-mid-2023-c-p-01.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-02.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-03.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-04.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-05.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-06.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-07.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-08.jpg"
+   ]
+  },
+  {
+   "id": "prod-final-makeup-2022",
+   "title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/production/prod-final-makeup-2022.pdf",
+   "images": [
+    "exams/papers/production/prod-final-makeup-2022-p-01.jpg",
+    "exams/papers/production/prod-final-makeup-2022-p-02.jpg"
+   ]
+  },
+  {
+   "id": "prod-final-2019",
+   "title": "فاينل ٩/١/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/production/prod-final-2019.pdf",
+   "images": [
+    "exams/papers/production/prod-final-2019-p-01.jpg",
+    "exams/papers/production/prod-final-2019-p-02.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/production/prod-final-2019.pdf"
+    },
+    {
+     "label": "نموذج الحل",
+     "file": "exams/papers/production/prod-final-2019-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "prod-mid-2019",
+   "title": "ميد ١٣/١١/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 4,
+   "pdf": "exams/papers/production/prod-mid-2019.pdf",
+   "images": [
+    "exams/papers/production/prod-mid-2019-p-01.jpg",
+    "exams/papers/production/prod-mid-2019-p-02.jpg",
+    "exams/papers/production/prod-mid-2019-p-03.jpg",
+    "exams/papers/production/prod-mid-2019-p-04.jpg"
+   ]
+  }
+ ]
+}
