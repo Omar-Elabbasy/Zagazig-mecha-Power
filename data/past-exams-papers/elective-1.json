@@ -1,0 +1,96 @@
+{
+ "subject": "اختياري ١ — أمان صناعي (Industrial Safety) / معالجات حرارية",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات المقرر الاختياري (1) — الفرقة التالتة، الترم الأول. المقرر بيتبدل بين «أمان صناعي» و«معالجات حرارية»، فكل ورقة مكتوب على عنوانها اسم المقرر. التواريخ من رأس الورقة نفسها.",
+ "papers": [
+  {
+   "id": "el1-final-2022-safety",
+   "title": "فاينل ١/٢/٢٠٢٢ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 8,
+   "pdf": "exams/papers/elective-1/el1-final-2022-safety.pdf",
+   "images": [
+    "exams/papers/elective-1/el1-final-2022-safety-p-01.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-02.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-03.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-04.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-05.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-06.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-07.jpg",
+    "exams/papers/elective-1/el1-final-2022-safety-p-08.jpg"
+   ]
+  },
+  {
+   "id": "el1-final-2024-heat",
+   "title": "فاينل ٣١/١٢/٢٠٢٤ — معالجات حرارية",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/elective-1/el1-final-2024-heat.pdf",
+   "note": "ورقة مقرر معالجات حرارية (MTE 311) — قسم هندسة المواد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/elective-1/el1-final-2024-heat-p-01.jpg"
+   ]
+  },
+  {
+   "id": "el1-final-2024-safety",
+   "title": "فاينل ٣١/١٢/٢٠٢٤ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/elective-1/el1-final-2024-safety.pdf",
+   "note": "الورقة دي نسخة عليها علامات اختيار بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/elective-1/el1-final-2024-safety-p-01.jpg",
+    "exams/papers/elective-1/el1-final-2024-safety-p-02.jpg",
+    "exams/papers/elective-1/el1-final-2024-safety-p-03.jpg"
+   ]
+  },
+  {
+   "id": "el1-mid-2024",
+   "title": "ميد ٢٠/١١/٢٠٢٤ — أمان صناعي",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/elective-1/el1-mid-2024.pdf",
+   "images": [
+    "exams/papers/elective-1/el1-mid-2024-p-01.jpg"
+   ]
+  },
+  {
+   "id": "el1-mid-2024-ans",
+   "title": "ميد ١٢/١١/٢٠٢٤ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/elective-1/el1-mid-2024-ans.pdf",
+   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/elective-1/el1-mid-2024-ans-p-01.jpg",
+    "exams/papers/elective-1/el1-mid-2024-ans-p-02.jpg"
+   ]
+  },
+  {
+   "id": "el1-final-2025-safety",
+   "title": "فاينل ٢٧/١٢/٢٠٢٥ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 4,
+   "pdf": "exams/papers/elective-1/el1-final-2025-safety.pdf",
+   "images": [
+    "exams/papers/elective-1/el1-final-2025-safety-p-01.jpg",
+    "exams/papers/elective-1/el1-final-2025-safety-p-02.jpg",
+    "exams/papers/elective-1/el1-final-2025-safety-p-03.jpg",
+    "exams/papers/elective-1/el1-final-2025-safety-p-04.jpg"
+   ]
+  }
+ ]
+}
