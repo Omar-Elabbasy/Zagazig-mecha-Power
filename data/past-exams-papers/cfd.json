@@ -40,6 +40,40 @@
    ]
   },
   {
+   "id": "cfd-mid-2025",
+   "title": "ميد خريف ٢٠٢٦/٢٠٢٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/cfd/cfd-mid-2025.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2025-p-01.jpg"
+   ],
+   "note": "الورقة دي هي نفس ورقة ميد ٢٠٢٦/٢٠٢٧ الرسمية (مطبوعة)."
+  },
+  {
+   "id": "cfd-mid-2025-sol",
+   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ — الحل بخط اليد",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٦",
+   "pages": 9,
+   "pdf": "exams/papers/cfd/cfd-mid-2025-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2025-sol-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-02.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-03.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-04.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-05.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-06.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-07.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-08.jpg",
+    "exams/papers/cfd/cfd-mid-2025-sol-p-09.jpg"
+   ]
+  },
+  {
    "id": "cfd-comp-mid",
    "title": "تجميعة ميد — مراجعة ZigZag",
    "kind": "compilation",
@@ -68,39 +102,6 @@
    "images": [
     "exams/papers/cfd/cfd-final-2025-p-01.jpg",
     "exams/papers/cfd/cfd-final-2025-p-02.jpg"
-   ]
-  },
-  {
-   "id": "cfd-mid-2025",
-   "title": "ميد ٢٠٢٥",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
-   "pages": 1,
-   "pdf": "exams/papers/cfd/cfd-mid-2025.pdf",
-   "images": [
-    "exams/papers/cfd/cfd-mid-2025-p-01.jpg"
-   ]
-  },
-  {
-   "id": "cfd-mid-2025-sol",
-   "title": "ميد ٢٠٢٥ — الحل بخط اليد",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٥",
-   "pages": 9,
-   "pdf": "exams/papers/cfd/cfd-mid-2025-sol.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/cfd/cfd-mid-2025-sol-p-01.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-02.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-03.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-04.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-05.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-06.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-07.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-08.jpg",
-    "exams/papers/cfd/cfd-mid-2025-sol-p-09.jpg"
    ]
   },
   {
@@ -134,6 +135,19 @@
    ]
   },
   {
+   "id": "cfd-mid-2021",
+   "title": "ميد خريف ٢٠٢١/٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-mid-2021.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2021-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2021-p-02.jpg"
+   ]
+  },
+  {
    "id": "cfd-final-2020",
    "title": "فاينل ٢٠٢٠",
    "kind": "final",
@@ -149,6 +163,45 @@
     "exams/papers/cfd/cfd-final-2020-p-06.jpg",
     "exams/papers/cfd/cfd-final-2020-p-07.jpg",
     "exams/papers/cfd/cfd-final-2020-p-08.jpg"
+   ]
+  },
+  {
+   "id": "cfd-mid-2019",
+   "title": "ميد خريف ٢٠١٩/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/cfd/cfd-mid-2019.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2019-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2019-p-02.jpg"
+   ]
+  },
+  {
+   "id": "cfd-mid-2018",
+   "title": "ميد خريف ٢٠١٨/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 3,
+   "pdf": "exams/papers/cfd/cfd-mid-2018.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2018-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2018-p-02.jpg",
+    "exams/papers/cfd/cfd-mid-2018-p-03.jpg"
+   ]
+  },
+  {
+   "id": "cfd-mid-2017",
+   "title": "ميد خريف ٢٠١٧/٢٠١٨",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 1,
+   "pdf": "exams/papers/cfd/cfd-mid-2017.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2017-p-01.jpg"
    ]
   },
   {
