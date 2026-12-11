@@ -5,6 +5,86 @@
  "note": "ورقة ٢٠١٨ فيها جزء اختيار من متعدد وجزء مقالي بمسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. باقي السنين (٢٠١٩–٢٠٢٣) متفَرّغة كأسئلة على صفحة الأسئلة.",
  "papers": [
   {
+   "id": "pp-final-2026-img1",
+   "title": "فاينل ٢٠٢٦ — صورة ١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-final-2026-img1-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-final-2026-img2",
+   "title": "فاينل ٢٠٢٦ — صورة ٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-final-2026-img2-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2026",
+   "title": "ميد ٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-mid-2026-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2026-model3",
+   "title": "ميد ٢٠٢٦ — نموذج ٣ (صورة)",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-mid-2026-model3-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/power-plants/pp-comp-final-p-01.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-02.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-03.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-04.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-05.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-06.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-07.jpg"
+   ]
+  },
+  {
+   "id": "pp-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/power-plants/pp-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/power-plants/pp-comp-mid-p-01.jpg",
+    "exams/papers/power-plants/pp-comp-mid-p-02.jpg",
+    "exams/papers/power-plants/pp-comp-mid-p-03.jpg",
+    "exams/papers/power-plants/pp-comp-mid-p-04.jpg",
+    "exams/papers/power-plants/pp-comp-mid-p-05.jpg"
+   ]
+  },
+  {
    "id": "pp-final-2018",
    "title": "فاينل ٢٠١٨",
    "kind": "final",

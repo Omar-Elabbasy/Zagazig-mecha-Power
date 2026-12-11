@@ -5,17 +5,19 @@
  "note": "أوراق الأثر البيئي فيها أسئلة نظرية وحسابات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وكل ورقة مكتوب فوقها حالتها.",
  "papers": [
   {
-   "id": "eia-final-2017",
-   "title": "فاينل ٢٠١٧",
-   "kind": "final",
-   "date": "مايو ٢٠١٧",
-   "pages": 2,
-   "pdf": "exams/papers/eia/eia-final-2017.pdf",
+   "id": "eia-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/eia/eia-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
    "images": [
-    "exams/papers/eia/eia-final-2017-p-01.jpg",
-    "exams/papers/eia/eia-final-2017-p-02.jpg"
-   ],
-   "note": "الورقة دي أصلها من قسم التصميم الميكانيكي (كود 402) — موجودة هنا لأنها في ملفات رابعة."
+    "exams/papers/eia/eia-comp-final-p-01.jpg",
+    "exams/papers/eia/eia-comp-final-p-02.jpg",
+    "exams/papers/eia/eia-comp-final-p-03.jpg"
+   ]
   },
   {
    "id": "eia-final-2024",
@@ -46,6 +48,19 @@
     "exams/papers/eia/eia-model1-2023-solved-p-07.jpg"
    ],
    "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "eia-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "date": "مايو ٢٠١٧",
+   "pages": 2,
+   "pdf": "exams/papers/eia/eia-final-2017.pdf",
+   "images": [
+    "exams/papers/eia/eia-final-2017-p-01.jpg",
+    "exams/papers/eia/eia-final-2017-p-02.jpg"
+   ],
+   "note": "الورقة دي أصلها من قسم التصميم الميكانيكي (كود 402) — موجودة هنا لأنها في ملفات رابعة."
   }
  ]
 }

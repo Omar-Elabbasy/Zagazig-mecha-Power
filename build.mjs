@@ -1585,13 +1585,16 @@ function buildPastExamsYear(y) {
     .map((s) => {
       const d = pastData(s);
       const pp = pastPapersData(s);
-      const rows = ((d && d.papers) || [])
+      const rows = [
+        ...((d && d.papers) || []).map((pa) => ({ ...pa, _t: pa.question_count ? `${pa.question_count} سؤال` : pa.pages ? `${pa.pages} صفحة` : '' })),
+        ...((pp && pp.papers) || []).map((pa) => ({ ...pa, _t: pa.pages ? `${pa.pages} صفحة` : '' })),
+      ]
         .map(
           (pa) => `
       <div class="exam-row">
         <span class="name">${esc(pa.title)}</span>
         <span class="type">${esc(pa.kind_ar || PAST_KIND[pa.kind] || 'امتحان')}</span>
-        <span class="dl">${pa.question_count ? `${pa.question_count} سؤال` : pa.pages ? `${pa.pages} صفحة` : ''}</span>
+        <span class="dl">${pa._t || ''}</span>
       </div>`
         )
         .join('');

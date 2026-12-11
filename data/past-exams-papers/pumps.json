@@ -5,6 +5,44 @@
  "note": "الورقة دي جزء من امتحان الفاينل (جزء د. محمد عميرة) بصورته الأصلية زي ما هو جوه الموقع.",
  "papers": [
   {
+   "id": "pumps-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 7,
+   "pdf": "exams/papers/pumps/pumps-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/pumps/pumps-comp-final-p-01.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-02.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-03.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-04.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-05.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-06.jpg",
+    "exams/papers/pumps/pumps-comp-final-p-07.jpg"
+   ]
+  },
+  {
+   "id": "pumps-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 7,
+   "pdf": "exams/papers/pumps/pumps-comp-mid.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/pumps/pumps-comp-mid-p-01.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-02.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-03.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-04.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-05.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-06.jpg",
+    "exams/papers/pumps/pumps-comp-mid-p-07.jpg"
+   ]
+  },
+  {
    "id": "pumps-final-emera",
    "title": "فاينل — جزء د. محمد عميرة",
    "kind": "final",

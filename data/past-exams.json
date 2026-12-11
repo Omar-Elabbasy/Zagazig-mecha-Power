@@ -29,43 +29,70 @@
      "slug": "power-plants",
      "data": "data/past-exams/power-plants.json",
      "papers": "data/past-exams-papers/power-plants.json",
-     "papers_slug": "power-plants-papers"
+     "papers_slug": "power-plants"
     },
     {
      "course": "التكييف والتبريد (AC)",
      "term": "الترم الأول",
      "slug": "ac",
-     "papers": "data/past-exams-papers/ac.json"
+     "papers": "data/past-exams-papers/ac.json",
+     "papers_slug": "ac"
     },
     {
      "course": "ديناميكا الموائع الحسابية (CFD)",
      "term": "الترم الأول",
      "slug": "cfd",
-     "papers": "data/past-exams-papers/cfd.json"
+     "papers": "data/past-exams-papers/cfd.json",
+     "papers_slug": "cfd"
     },
     {
      "course": "آلات الموائع (2) — تربو 2",
      "term": "الترم الأول",
      "slug": "turbo-2",
-     "papers": "data/past-exams-papers/turbo-2.json"
+     "papers": "data/past-exams-papers/turbo-2.json",
+     "papers_slug": "turbo-2"
     },
     {
      "course": "هيدروليك (Hydraulics)",
      "term": "الترم الثاني",
      "slug": "hydraulics",
-     "papers": "data/past-exams-papers/hydraulics.json"
+     "papers": "data/past-exams-papers/hydraulics.json",
+     "papers_slug": "hydraulics"
     },
     {
      "course": "الأثر البيئي للمشروعات (EIA)",
      "term": "الترم الثاني",
      "slug": "eia",
-     "papers": "data/past-exams-papers/eia.json"
+     "papers": "data/past-exams-papers/eia.json",
+     "papers_slug": "eia"
     },
     {
      "course": "الطلمبات والمواسير (Pumps & Pipes)",
      "term": "الترم الثاني",
      "slug": "pumps",
-     "papers": "data/past-exams-papers/pumps.json"
+     "papers": "data/past-exams-papers/pumps.json",
+     "papers_slug": "pumps"
+    },
+    {
+     "course": "القضايا المعاصرة",
+     "term": "الترم الأول",
+     "slug": "qadaya",
+     "papers": "data/past-exams-papers/qadaya.json",
+     "papers_slug": "qadaya"
+    },
+    {
+     "course": "تصميم المبادلات الحرارية (Heat Exchanger Design)",
+     "term": "الترم الثاني",
+     "slug": "hx",
+     "papers": "data/past-exams-papers/hx.json",
+     "papers_slug": "hx"
+    },
+    {
+     "course": "محركات الاحتراق الداخلي (ICE)",
+     "term": "الترم الثاني",
+     "slug": "ice",
+     "papers": "data/past-exams-papers/ice.json",
+     "papers_slug": "ice"
     }
    ]
   }
