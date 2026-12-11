@@ -15,7 +15,8 @@
    "images": [
     "exams/papers/measure/meas-final-2026-p-01.jpg",
     "exams/papers/measure/meas-final-2026-p-02.jpg"
-   ]
+   ],
+   "course": "قياس (MPE 224)"
   },
   {
    "id": "meas-mid-2026",
@@ -27,7 +28,8 @@
    "pdf": "exams/papers/measure/meas-mid-2026.pdf",
    "images": [
     "exams/papers/measure/meas-mid-2026-p-01.jpg"
-   ]
+   ],
+   "course": "قياس (MPE 224)"
   },
   {
    "id": "meas-final-2025",
@@ -40,7 +42,8 @@
    "images": [
     "exams/papers/measure/meas-final-2025-p-01.jpg",
     "exams/papers/measure/meas-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "قياس (MPE 224)"
   },
   {
    "id": "meas-final-2024",
@@ -55,7 +58,8 @@
     "exams/papers/measure/meas-final-2024-p-02.jpg",
     "exams/papers/measure/meas-final-2024-p-03.jpg",
     "exams/papers/measure/meas-final-2024-p-04.jpg"
-   ]
+   ],
+   "course": "قياس (MPE 224)"
   },
   {
    "id": "meas-mid-2024",
@@ -69,7 +73,147 @@
     "exams/papers/measure/meas-mid-2024-p-01.jpg",
     "exams/papers/measure/meas-mid-2024-p-02.jpg",
     "exams/papers/measure/meas-mid-2024-p-03.jpg"
-   ]
+   ],
+   "course": "قياس (MPE 224)"
+  },
+  {
+   "id": "meas-old-final-2023",
+   "title": "فاينل ٢١/١/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 6,
+   "pdf": "exams/papers/measure/meas-old-final-2023.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-final-2023-p-01.jpg",
+    "exams/papers/measure/meas-old-final-2023-p-02.jpg",
+    "exams/papers/measure/meas-old-final-2023-p-03.jpg",
+    "exams/papers/measure/meas-old-final-2023-p-04.jpg",
+    "exams/papers/measure/meas-old-final-2023-p-05.jpg",
+    "exams/papers/measure/meas-old-final-2023-p-06.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-final-2022",
+   "title": "فاينل ١٥/١/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 4,
+   "pdf": "exams/papers/measure/meas-old-final-2022.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-final-2022-p-01.jpg",
+    "exams/papers/measure/meas-old-final-2022-p-02.jpg",
+    "exams/papers/measure/meas-old-final-2022-p-03.jpg",
+    "exams/papers/measure/meas-old-final-2022-p-04.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-mid-2022-mecha",
+   "title": "ميد ٢١/١١/٢٠٢٢ — ميكاترونكس، بالحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 4,
+   "pdf": "exams/papers/measure/meas-old-mid-2022-mecha.pdf",
+   "note": "الورقة دي من برنامج الميكاترونكس (نفس المقرر) وفيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/measure/meas-old-mid-2022-mecha-p-01.jpg",
+    "exams/papers/measure/meas-old-mid-2022-mecha-p-02.jpg",
+    "exams/papers/measure/meas-old-mid-2022-mecha-p-03.jpg",
+    "exams/papers/measure/meas-old-mid-2022-mecha-p-04.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-mid-2022-sol",
+   "title": "ميد ٥/١/٢٠٢٢ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 3,
+   "pdf": "exams/papers/measure/meas-old-mid-2022-sol.pdf",
+   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/measure/meas-old-mid-2022-sol-p-01.jpg",
+    "exams/papers/measure/meas-old-mid-2022-sol-p-02.jpg",
+    "exams/papers/measure/meas-old-mid-2022-sol-p-03.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-oral-2022-1",
+   "title": "شفوي ٢٤/١/٢٠٢٢ — ورقة ١",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/measure/meas-old-oral-2022-1.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-oral-2022-1-p-01.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-oral-2022-2",
+   "title": "شفوي ٢٤/١/٢٠٢٢ — ورقة ٢",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/measure/meas-old-oral-2022-2.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-oral-2022-2-p-01.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-oral-2022-3",
+   "title": "شفوي ٢٤/١/٢٠٢٢ — ورقة ٣",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/measure/meas-old-oral-2022-3.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-oral-2022-3-p-01.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-final-2021",
+   "title": "فاينل ٦/٣/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/measure/meas-old-final-2021.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-final-2021-p-01.jpg",
+    "exams/papers/measure/meas-old-final-2021-p-02.jpg",
+    "exams/papers/measure/meas-old-final-2021-p-03.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
+  },
+  {
+   "id": "meas-old-final-2019",
+   "title": "فاينل ٢٤/١/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 6,
+   "pdf": "exams/papers/measure/meas-old-final-2019.pdf",
+   "images": [
+    "exams/papers/measure/meas-old-final-2019-p-01.jpg",
+    "exams/papers/measure/meas-old-final-2019-p-02.jpg",
+    "exams/papers/measure/meas-old-final-2019-p-03.jpg",
+    "exams/papers/measure/meas-old-final-2019-p-04.jpg",
+    "exams/papers/measure/meas-old-final-2019-p-05.jpg",
+    "exams/papers/measure/meas-old-final-2019-p-06.jpg"
+   ],
+   "course": "قياس — خطة قديمة"
   },
   {
    "id": "comp-measure-rev-1",
@@ -98,7 +242,8 @@
     "exams/papers/measure/comp-measure-rev-1-p-16.jpg",
     "exams/papers/measure/comp-measure-rev-1-p-17.jpg",
     "exams/papers/measure/comp-measure-rev-1-p-18.jpg"
-   ]
+   ],
+   "course": "قياس — خطة قديمة"
   },
   {
    "id": "comp-measure-rev-2",
@@ -126,7 +271,8 @@
     "exams/papers/measure/comp-measure-rev-2-p-15.jpg",
     "exams/papers/measure/comp-measure-rev-2-p-16.jpg",
     "exams/papers/measure/comp-measure-rev-2-p-17.jpg"
-   ]
+   ],
+   "course": "قياس — خطة قديمة"
   }
  ]
 }
