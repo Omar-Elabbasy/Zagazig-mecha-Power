@@ -5,19 +5,6 @@
  "note": "أوراق امتحانات بصورها الأصلية: أسئلة مقالية ومسائل تصميم بمخططات، فبتتعرض زي ما هي جوه الموقع (مفيش تفريغ ولا تعديل).",
  "papers": [
   {
-   "id": "ac-final-2026",
-   "title": "فاينل ٢٠٢٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/ac/ac-final-2026.pdf",
-   "images": [
-    "exams/papers/ac/ac-final-2026-p-01.jpg",
-    "exams/papers/ac/ac-final-2026-p-02.jpg"
-   ]
-  },
-  {
    "id": "ac-comp-final",
    "title": "تجميعة فاينل — مراجعة ZigZag",
    "kind": "compilation",
@@ -36,14 +23,16 @@
    ]
   },
   {
-   "id": "ac-mid-2025",
-   "title": "ميد ٢٠٢٥",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
-   "pages": 1,
+   "id": "ac-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/ac/ac-final-2026.pdf",
    "images": [
-    "exams/papers/ac/ac-mid-2025-p-01.jpg"
+    "exams/papers/ac/ac-final-2026-p-01.jpg",
+    "exams/papers/ac/ac-final-2026-p-02.jpg"
    ]
   },
   {
@@ -62,6 +51,17 @@
     "exams/papers/ac/ac-comp-mid-p-04.jpg",
     "exams/papers/ac/ac-comp-mid-p-05.jpg",
     "exams/papers/ac/ac-comp-mid-p-06.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "images": [
+    "exams/papers/ac/ac-mid-2025-p-01.jpg"
    ]
   },
   {
@@ -236,17 +236,6 @@
    ]
   },
   {
-   "id": "ac-quiz2",
-   "title": "كويز ٢",
-   "kind": "quiz",
-   "date": "",
-   "pages": 1,
-   "pdf": "exams/papers/ac/ac-quiz2.pdf",
-   "images": [
-    "exams/papers/ac/ac-quiz2-p-1.jpg"
-   ]
-  },
-  {
    "id": "ac-mid-thisyear",
    "title": "ميدتيرم الترم الحالي",
    "kind": "midterm",
@@ -260,6 +249,17 @@
     "exams/papers/ac/ac-mid-thisyear-p-4.jpg",
     "exams/papers/ac/ac-mid-thisyear-p-5.jpg",
     "exams/papers/ac/ac-mid-thisyear-p-6.jpg"
+   ]
+  },
+  {
+   "id": "ac-quiz2",
+   "title": "كويز ٢",
+   "kind": "quiz",
+   "date": "",
+   "pages": 1,
+   "pdf": "exams/papers/ac/ac-quiz2.pdf",
+   "images": [
+    "exams/papers/ac/ac-quiz2-p-1.jpg"
    ]
   }
  ]

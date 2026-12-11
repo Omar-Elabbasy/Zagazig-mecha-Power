@@ -5,6 +5,37 @@
  "note": "ورقة ٢٠١٨ فيها جزء اختيار من متعدد وجزء مقالي بمسائل تصميم، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. باقي السنين (٢٠١٩–٢٠٢٣) متفَرّغة كأسئلة على صفحة الأسئلة.",
  "papers": [
   {
+   "id": "pp-mid-2027",
+   "title": "ميد ٢٠٢٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٧",
+   "pages": 1,
+   "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2027-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-comp-final.pdf",
+   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
+   "images": [
+    "exams/papers/power-plants/pp-comp-final-p-01.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-02.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-03.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-04.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-05.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-06.jpg",
+    "exams/papers/power-plants/pp-comp-final-p-07.jpg"
+   ]
+  },
+  {
    "id": "pp-final-2026-img1",
    "title": "فاينل ٢٠٢٦ — صورة ١",
    "kind": "final",
@@ -49,25 +80,6 @@
    ]
   },
   {
-   "id": "pp-comp-final",
-   "title": "تجميعة فاينل — مراجعة ZigZag",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "date": "٢٠٢٦",
-   "pages": 7,
-   "pdf": "exams/papers/power-plants/pp-comp-final.pdf",
-   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
-   "images": [
-    "exams/papers/power-plants/pp-comp-final-p-01.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-02.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-03.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-04.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-05.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-06.jpg",
-    "exams/papers/power-plants/pp-comp-final-p-07.jpg"
-   ]
-  },
-  {
    "id": "pp-comp-mid",
    "title": "تجميعة ميد — مراجعة ZigZag",
    "kind": "compilation",
@@ -85,6 +97,82 @@
    ]
   },
   {
+   "id": "pp-mid-2024",
+   "title": "ميد ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/power-plants/pp-mid-2024.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2024-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2024-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2024-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/power-plants/pp-mid-2023.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2023-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2023-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2022",
+   "title": "ميد ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 5,
+   "pdf": "exams/papers/power-plants/pp-mid-2022.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2022-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2022-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2022-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2022-p-04.jpg",
+    "exams/papers/power-plants/pp-mid-2022-p-05.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2021",
+   "title": "ميد ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 4,
+   "pdf": "exams/papers/power-plants/pp-mid-2021.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2021-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2021-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2021-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2021-p-04.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2019",
+   "title": "ميد ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-mid-2019.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2019-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-04.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-05.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-06.jpg",
+    "exams/papers/power-plants/pp-mid-2019-p-07.jpg"
+   ]
+  },
+  {
    "id": "pp-final-2018",
    "title": "فاينل ٢٠١٨",
    "kind": "final",
@@ -97,6 +185,128 @@
     "exams/papers/power-plants/pp-final-2018-p-03.jpg",
     "exams/papers/power-plants/pp-final-2018-p-04.jpg",
     "exams/papers/power-plants/pp-final-2018-p-05.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2018-m2",
+   "title": "ميد ٢٠١٨ — نموذج ٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-mid-2018-m2.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2018-m2-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-04.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-05.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-06.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m2-p-07.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2018-m3",
+   "title": "ميد ٢٠١٨ — نموذج ٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-mid-2018-m3.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2018-m3-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-04.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-05.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-06.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m3-p-07.jpg"
+   ]
+  },
+  {
+   "id": "pp-mid-2018-m4",
+   "title": "ميد ٢٠١٨ — نموذج ٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 7,
+   "pdf": "exams/papers/power-plants/pp-mid-2018-m4.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-mid-2018-m4-p-01.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-02.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-03.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-04.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-05.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-06.jpg",
+    "exams/papers/power-plants/pp-mid-2018-m4-p-07.jpg"
+   ]
+  },
+  {
+   "id": "pp-quiz-2018-m1",
+   "title": "كويز ٢٠١٨ — نموذج ١",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/power-plants/pp-quiz-2018-m1.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-quiz-2018-m1-p-01.jpg",
+    "exams/papers/power-plants/pp-quiz-2018-m1-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pp-quiz-2018-m2",
+   "title": "كويز ٢٠١٨ — نموذج ٢",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/power-plants/pp-quiz-2018-m2.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-quiz-2018-m2-p-01.jpg",
+    "exams/papers/power-plants/pp-quiz-2018-m2-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pp-quiz-2018-m3",
+   "title": "كويز ٢٠١٨ — نموذج ٣",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/power-plants/pp-quiz-2018-m3.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-quiz-2018-m3-p-01.jpg",
+    "exams/papers/power-plants/pp-quiz-2018-m3-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pp-quiz1",
+   "title": "كويز ١ — محطة بخارية",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "pages": 6,
+   "pdf": "exams/papers/power-plants/pp-quiz1.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-quiz1-p-01.jpg",
+    "exams/papers/power-plants/pp-quiz1-p-02.jpg",
+    "exams/papers/power-plants/pp-quiz1-p-03.jpg",
+    "exams/papers/power-plants/pp-quiz1-p-04.jpg",
+    "exams/papers/power-plants/pp-quiz1-p-05.jpg",
+    "exams/papers/power-plants/pp-quiz1-p-06.jpg"
+   ]
+  },
+  {
+   "id": "pp-quiz2",
+   "title": "كويز ٢ — تربينة اندفاعية",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "pages": 3,
+   "pdf": "exams/papers/power-plants/pp-quiz2.pdf",
+   "images": [
+    "exams/papers/power-plants/pp-quiz2-p-01.jpg",
+    "exams/papers/power-plants/pp-quiz2-p-02.jpg",
+    "exams/papers/power-plants/pp-quiz2-p-03.jpg"
    ]
   }
  ]
