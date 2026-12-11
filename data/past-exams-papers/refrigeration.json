@@ -1,0 +1,393 @@
+{
+ "subject": "التبريد (Refrigeration)",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات التبريد — الفرقة التالتة، الترم الأول.",
+ "papers": [
+  {
+   "id": "refrig-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/refrigeration/refrig-final-2026.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2026-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "refrig-mid-2026",
+   "title": "ميد ٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/refrigeration/refrig-mid-2026-p-01.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2025",
+   "title": "فاينل ٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/refrigeration/refrig-final-2025.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2025-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "refrig-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/refrigeration/refrig-mid-2025.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-mid-2025-p-01.jpg",
+    "exams/papers/refrigeration/refrig-mid-2025-p-02.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2023",
+   "title": "فاينل ٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 8,
+   "pdf": "exams/papers/refrigeration/refrig-final-2023.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2023-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2023-p-08.jpg"
+   ]
+  },
+  {
+   "id": "refrig-mid-2021",
+   "title": "ميد ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 4,
+   "pdf": "exams/papers/refrigeration/refrig-mid-2021.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-mid-2021-p-01.jpg",
+    "exams/papers/refrigeration/refrig-mid-2021-p-02.jpg",
+    "exams/papers/refrigeration/refrig-mid-2021-p-03.jpg",
+    "exams/papers/refrigeration/refrig-mid-2021-p-04.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2020-2021",
+   "title": "فاينل ٢٠٢٠/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٠",
+   "pages": 6,
+   "pdf": "exams/papers/refrigeration/refrig-final-2020-2021.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-p-06.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2020-2021-b",
+   "title": "فاينل ٢٠٢٠/٢٠٢١ — نسخة تانية",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٠",
+   "pages": 6,
+   "pdf": "exams/papers/refrigeration/refrig-final-2020-2021-b.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2020-2021-b-p-06.jpg"
+   ]
+  },
+  {
+   "id": "refrig-mid-2020",
+   "title": "ميد ٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 5,
+   "pdf": "exams/papers/refrigeration/refrig-mid-2020.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-mid-2020-p-01.jpg",
+    "exams/papers/refrigeration/refrig-mid-2020-p-02.jpg",
+    "exams/papers/refrigeration/refrig-mid-2020-p-03.jpg",
+    "exams/papers/refrigeration/refrig-mid-2020-p-04.jpg",
+    "exams/papers/refrigeration/refrig-mid-2020-p-05.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2019-2020",
+   "title": "فاينل ٢٠١٩/٢٠٢٠",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 14,
+   "pdf": "exams/papers/refrigeration/refrig-final-2019-2020.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2019-2020-p-14.jpg"
+   ]
+  },
+  {
+   "id": "refrig-mid-2019",
+   "title": "ميد ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 5,
+   "pdf": "exams/papers/refrigeration/refrig-mid-2019.pdf",
+   "images": [
+    "exams/papers/refrigeration/refrig-mid-2019-p-01.jpg",
+    "exams/papers/refrigeration/refrig-mid-2019-p-02.jpg",
+    "exams/papers/refrigeration/refrig-mid-2019-p-03.jpg",
+    "exams/papers/refrigeration/refrig-mid-2019-p-04.jpg",
+    "exams/papers/refrigeration/refrig-mid-2019-p-05.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2018-2019",
+   "title": "فاينل ٢٠١٨/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 16,
+   "pdf": "exams/papers/refrigeration/refrig-final-2018-2019.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-15.jpg",
+    "exams/papers/refrigeration/refrig-final-2018-2019-p-16.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2017",
+   "title": "فاينل ٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 19,
+   "pdf": "exams/papers/refrigeration/refrig-final-2017.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2017-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-15.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-16.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-17.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-18.jpg",
+    "exams/papers/refrigeration/refrig-final-2017-p-19.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2016-2017",
+   "title": "فاينل ٢٠١٦/٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٦",
+   "pages": 15,
+   "pdf": "exams/papers/refrigeration/refrig-final-2016-2017.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2016-2017-p-15.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2015",
+   "title": "فاينل ٢٠١٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٥",
+   "pages": 20,
+   "pdf": "exams/papers/refrigeration/refrig-final-2015.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2015-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-15.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-16.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-17.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-18.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-19.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-p-20.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2015-2016",
+   "title": "فاينل ٢٠١٥/٢٠١٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٥",
+   "pages": 13,
+   "pdf": "exams/papers/refrigeration/refrig-final-2015-2016.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2015-2016-p-13.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2014",
+   "title": "فاينل ٢٠١٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٤",
+   "pages": 19,
+   "pdf": "exams/papers/refrigeration/refrig-final-2014.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2014-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-15.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-16.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-17.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-18.jpg",
+    "exams/papers/refrigeration/refrig-final-2014-p-19.jpg"
+   ]
+  },
+  {
+   "id": "refrig-final-2011",
+   "title": "فاينل ٢٠١١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١١",
+   "pages": 23,
+   "pdf": "exams/papers/refrigeration/refrig-final-2011.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/refrigeration/refrig-final-2011-p-01.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-02.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-03.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-04.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-05.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-06.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-07.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-08.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-09.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-10.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-11.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-12.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-13.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-14.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-15.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-16.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-17.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-18.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-19.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-20.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-21.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-22.jpg",
+    "exams/papers/refrigeration/refrig-final-2011-p-23.jpg"
+   ]
+  }
+ ]
+}

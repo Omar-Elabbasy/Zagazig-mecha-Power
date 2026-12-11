@@ -18,7 +18,15 @@
   },
   {
    "id": "third",
-   "subjects": []
+   "subjects": [
+    {
+     "course": "التبريد (Refrigeration)",
+     "term": "الترم الأول",
+     "slug": "refrigeration",
+     "papers": "data/past-exams-papers/refrigeration.json",
+     "papers_slug": "refrigeration"
+    }
+   ]
   },
   {
    "id": "fourth",
