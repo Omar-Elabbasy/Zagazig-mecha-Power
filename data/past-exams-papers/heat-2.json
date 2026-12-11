@@ -1,0 +1,289 @@
+{
+ "subject": "انتقال الحرارة (2) — Heat 2",
+ "term": "الترم الأول",
+ "year": "third",
+ "note": "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول.",
+ "papers": [
+  {
+   "id": "heat2-final-2026",
+   "title": "فاينل ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/heat-2/heat2-final-2026.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2026-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2025",
+   "title": "فاينل ٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 3,
+   "pdf": "exams/papers/heat-2/heat2-final-2025.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2025-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2025-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2025-p-03.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 3,
+   "pdf": "exams/papers/heat-2/heat2-mid-2025.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2025-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2025-p-02.jpg",
+    "exams/papers/heat-2/heat2-mid-2025-p-03.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2025-sol",
+   "title": "حل ميد ٢٠٢٥",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 4,
+   "pdf": "exams/papers/heat-2/heat2-mid-2025-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2025-sol-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2025-sol-p-02.jpg",
+    "exams/papers/heat-2/heat2-mid-2025-sol-p-03.jpg",
+    "exams/papers/heat-2/heat2-mid-2025-sol-p-04.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2026",
+   "title": "ميد ٨/١١/٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/heat-2/heat2-mid-2026.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2026-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2026-p-02.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2026-answered",
+   "title": "ميد ٨/١١/٢٠٢٥ — نسخة عليها الحل بخط اليد",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/heat-2/heat2-mid-2026-answered.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2026-answered-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2026-answered-p-02.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 7,
+   "pdf": "exams/papers/heat-2/heat2-final-2024.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2024-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-07.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2023",
+   "title": "فاينل ٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 7,
+   "pdf": "exams/papers/heat-2/heat2-final-2023.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2023-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2023-p-07.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2023-takh",
+   "title": "فاينل ٢٠٢٣ — تخلفات",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 6,
+   "pdf": "exams/papers/heat-2/heat2-final-2023-takh.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2023-takh-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-06.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2023-takh-sol",
+   "title": "حل فاينل ٢٠٢٣ — تخلفات",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٣",
+   "pages": 12,
+   "pdf": "exams/papers/heat-2/heat2-final-2023-takh-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-07.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-08.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-09.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-10.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-11.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-12.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 7,
+   "pdf": "exams/papers/heat-2/heat2-final-2022.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2022-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2022-p-07.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2022",
+   "title": "ميد ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 3,
+   "pdf": "exams/papers/heat-2/heat2-mid-2022.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2022-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2022-p-02.jpg",
+    "exams/papers/heat-2/heat2-mid-2022-p-03.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2021",
+   "title": "فاينل ٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 5,
+   "pdf": "exams/papers/heat-2/heat2-final-2021.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2021-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-05.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2021-sol",
+   "title": "حل فاينل ٢٠٢١",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢١",
+   "pages": 13,
+   "pdf": "exams/papers/heat-2/heat2-final-2021-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2021-sol-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-07.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-08.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-09.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-10.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-11.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-12.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-13.jpg"
+   ]
+  },
+  {
+   "id": "heat2-final-2019",
+   "title": "فاينل ٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 6,
+   "pdf": "exams/papers/heat-2/heat2-final-2019.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2019-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2019-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2019-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2019-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2019-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2019-p-06.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2019-1",
+   "title": "ميد ٢٠١٩ — نموذج ١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 4,
+   "pdf": "exams/papers/heat-2/heat2-mid-2019-1.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2019-1-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-1-p-02.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-1-p-03.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-1-p-04.jpg"
+   ]
+  },
+  {
+   "id": "heat2-mid-2019-2",
+   "title": "ميد ٢٠١٩ — نموذج ٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 4,
+   "pdf": "exams/papers/heat-2/heat2-mid-2019-2.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-mid-2019-2-p-01.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-2-p-02.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-2-p-03.jpg",
+    "exams/papers/heat-2/heat2-mid-2019-2-p-04.jpg"
+   ]
+  }
+ ]
+}

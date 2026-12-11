@@ -25,6 +25,13 @@
      "slug": "refrigeration",
      "papers": "data/past-exams-papers/refrigeration.json",
      "papers_slug": "refrigeration"
+    },
+    {
+     "course": "انتقال الحرارة (2) — Heat 2",
+     "term": "الترم الأول",
+     "slug": "heat-2",
+     "papers": "data/past-exams-papers/heat-2.json",
+     "papers_slug": "heat-2"
     }
    ]
   },
