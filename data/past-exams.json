@@ -9,6 +9,13 @@
      "term": "الترم الأول",
      "slug": "aldynamyka-alhraryh-1",
      "data": "data/past-exams/aldynamyka-alhraryh-1.json"
+    },
+    {
+     "course": "ديناميكا حرارية (1)",
+     "term": "الترم الأول",
+     "slug": "thermo-1",
+     "papers": "data/past-exams-papers/thermo-1.json",
+     "papers_slug": "thermo-1"
     }
    ]
   },
