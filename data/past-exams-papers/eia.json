@@ -20,6 +20,20 @@
    ]
   },
   {
+   "id": "eia-final-2025-civil",
+   "title": "فاينل ٢٠٢٤/٢٠٢٥ — قسم مدني",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/eia/eia-final-2025-civil.pdf",
+   "note": "ورقة قسم الهندسة المدنية — نفس المادة (EIA 402)، امتحان مختلف.",
+   "images": [
+    "exams/papers/eia/eia-final-2025-civil-p-01.jpg",
+    "exams/papers/eia/eia-final-2025-civil-p-02.jpg"
+   ]
+  },
+  {
    "id": "eia-final-2024",
    "title": "فاينل ٢٠٢٤",
    "kind": "final",
@@ -29,6 +43,35 @@
    "images": [
     "exams/papers/eia/eia-final-2024-p-01.jpg",
     "exams/papers/eia/eia-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "eia-final-2024-answer",
+   "title": "فاينل ٢٠٢٣/٢٠٢٤ — نموذج الإجابة",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/eia/eia-final-2024-answer.pdf",
+   "images": [
+    "exams/papers/eia/eia-final-2024-answer-p-01.jpg",
+    "exams/papers/eia/eia-final-2024-answer-p-02.jpg",
+    "exams/papers/eia/eia-final-2024-answer-p-03.jpg",
+    "exams/papers/eia/eia-final-2024-answer-p-04.jpg"
+   ]
+  },
+  {
+   "id": "eia-final-2024-civil",
+   "title": "فاينل ٢٠٢٣/٢٠٢٤ — قسم مدني",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/eia/eia-final-2024-civil.pdf",
+   "note": "ورقة قسم الهندسة المدنية — نفس المادة (EIA 402)، امتحان مختلف.",
+   "images": [
+    "exams/papers/eia/eia-final-2024-civil-p-01.jpg",
+    "exams/papers/eia/eia-final-2024-civil-p-02.jpg"
    ]
   },
   {
