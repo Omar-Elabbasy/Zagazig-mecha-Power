@@ -60,6 +60,13 @@
      "slug": "water-desalination",
      "papers": "data/past-exams-papers/water-desalination.json",
      "papers_slug": "water-desalination"
+    },
+    {
+     "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+     "term": "الترم الثاني",
+     "slug": "project-management",
+     "papers": "data/past-exams-papers/project-management.json",
+     "papers_slug": "project-management"
     }
    ]
   },

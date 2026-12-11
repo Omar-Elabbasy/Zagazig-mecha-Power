@@ -1,0 +1,103 @@
+{
+ "subject": "إدارة المشروعات الهندسية — Engineering Project Management",
+ "term": "الترم الثاني",
+ "year": "third",
+ "note": "امتحانات إدارة المشروعات الهندسية — الفرقة التالتة، الترم الثاني. التواريخ مأخوذة من رأس الورقة نفسها.",
+ "papers": [
+  {
+   "id": "pm-final-2016",
+   "title": "فاينل ١/٦/٢٠١٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٦",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-final-2016.pdf",
+   "images": [
+    "exams/papers/project-management/pm-final-2016-p-01.jpg",
+    "exams/papers/project-management/pm-final-2016-p-02.jpg",
+    "exams/papers/project-management/pm-final-2016-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pm-final-2017",
+   "title": "فاينل ٣/٦/٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 2,
+   "pdf": "exams/papers/project-management/pm-final-2017.pdf",
+   "images": [
+    "exams/papers/project-management/pm-final-2017-p-01.jpg",
+    "exams/papers/project-management/pm-final-2017-p-02.jpg"
+   ]
+  },
+  {
+   "id": "pm-mid-2017",
+   "title": "ميد ٤/٤/٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2017.pdf",
+   "images": [
+    "exams/papers/project-management/pm-mid-2017-p-01.jpg",
+    "exams/papers/project-management/pm-mid-2017-p-02.jpg",
+    "exams/papers/project-management/pm-mid-2017-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pm-final-2018",
+   "title": "فاينل ٦/٦/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-final-2018.pdf",
+   "images": [
+    "exams/papers/project-management/pm-final-2018-p-01.jpg",
+    "exams/papers/project-management/pm-final-2018-p-02.jpg",
+    "exams/papers/project-management/pm-final-2018-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pm-mid-2019",
+   "title": "ميد ٢/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2019.pdf",
+   "images": [
+    "exams/papers/project-management/pm-mid-2019-p-01.jpg",
+    "exams/papers/project-management/pm-mid-2019-p-02.jpg",
+    "exams/papers/project-management/pm-mid-2019-p-03.jpg"
+   ]
+  },
+  {
+   "id": "pm-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/project-management/pm-mid-2023.pdf",
+   "note": "التاريخ في رأس الورقة مكتوب 4/4/2013 والسنة الدراسية 2022/2023 — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/project-management/pm-mid-2023-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pm-final-2025",
+   "title": "فاينل ٣/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/project-management/pm-final-2025.pdf",
+   "images": [
+    "exams/papers/project-management/pm-final-2025-p-01.jpg",
+    "exams/papers/project-management/pm-final-2025-p-02.jpg"
+   ]
+  }
+ ]
+}
