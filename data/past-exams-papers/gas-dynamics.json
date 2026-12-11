@@ -77,6 +77,43 @@
     "exams/papers/gas-dynamics/gd-mid-2024-p-03.jpg",
     "exams/papers/gas-dynamics/gd-mid-2024-p-04.jpg"
    ]
+  },
+  {
+   "id": "comp-gd-final",
+   "title": "تجميعة فاينل — ديناميكا الغازات",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 10,
+   "pdf": "exams/papers/gas-dynamics/comp-gd-final.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/gas-dynamics/comp-gd-final-p-01.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-02.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-03.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-04.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-05.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-06.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-07.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-08.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-09.jpg",
+    "exams/papers/gas-dynamics/comp-gd-final-p-10.jpg"
+   ]
+  },
+  {
+   "id": "comp-gd-mid",
+   "title": "تجميعة ميد — ديناميكا الغازات",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/gas-dynamics/comp-gd-mid.pdf",
+   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "images": [
+    "exams/papers/gas-dynamics/comp-gd-mid-p-01.jpg",
+    "exams/papers/gas-dynamics/comp-gd-mid-p-02.jpg",
+    "exams/papers/gas-dynamics/comp-gd-mid-p-03.jpg",
+    "exams/papers/gas-dynamics/comp-gd-mid-p-04.jpg",
+    "exams/papers/gas-dynamics/comp-gd-mid-p-05.jpg"
+   ]
   }
  ]
 }
