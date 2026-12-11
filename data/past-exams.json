@@ -77,6 +77,13 @@
      "slug": "gas-dynamics",
      "papers": "data/past-exams-papers/gas-dynamics.json",
      "papers_slug": "gas-dynamics"
+    },
+    {
+     "course": "انتقال حرارة (1)",
+     "term": "الترم الأول",
+     "slug": "heat",
+     "papers": "data/past-exams-papers/heat.json",
+     "papers_slug": "heat"
     }
    ]
   },
