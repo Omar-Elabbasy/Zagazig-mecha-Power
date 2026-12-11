@@ -1,0 +1,147 @@
+{
+ "subject": "تحليل الاجهادات — Stress Analysis",
+ "term": "الترم الأول",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "stress-final-2024",
+   "title": "فاينل ٣١/١٢/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2024.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2024-p-01.jpg",
+    "exams/papers/stress/stress-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-mid-2024",
+   "title": "ميد ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-mid-2024.pdf",
+   "images": [
+    "exams/papers/stress/stress-mid-2024-p-01.jpg",
+    "exams/papers/stress/stress-mid-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-mid-2023-sol",
+   "title": "ميد ٢٠٢٣ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-mid-2023-sol.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/stress/stress-mid-2023-sol-p-01.jpg",
+    "exams/papers/stress/stress-mid-2023-sol-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-final-2022",
+   "title": "فاينل ٢/٢/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2022.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2022-p-01.jpg",
+    "exams/papers/stress/stress-final-2022-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-final-2021",
+   "title": "فاينل ١٤/٣/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2021.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2021-p-01.jpg",
+    "exams/papers/stress/stress-final-2021-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-final-makeup-2021",
+   "title": "فاينل تخلفات ٢٠٢٠/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 6,
+   "pdf": "exams/papers/stress/stress-final-makeup-2021.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-makeup-2021-p-01.jpg",
+    "exams/papers/stress/stress-final-makeup-2021-p-02.jpg",
+    "exams/papers/stress/stress-final-makeup-2021-p-03.jpg",
+    "exams/papers/stress/stress-final-makeup-2021-p-04.jpg",
+    "exams/papers/stress/stress-final-makeup-2021-p-05.jpg",
+    "exams/papers/stress/stress-final-makeup-2021-p-06.jpg"
+   ]
+  },
+  {
+   "id": "stress-final-2020",
+   "title": "فاينل ٢٠١٩/٢٠٢٠",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٠",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2020.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2020-p-01.jpg",
+    "exams/papers/stress/stress-final-2020-p-02.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/stress/stress-final-2020.pdf"
+    },
+    {
+     "label": "نموذج الحل",
+     "file": "exams/papers/stress/stress-final-2020-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نموذج الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "stress-final-2019",
+   "title": "فاينل ٢٣/١/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2019.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2019-p-01.jpg",
+    "exams/papers/stress/stress-final-2019-p-02.jpg"
+   ]
+  },
+  {
+   "id": "stress-final-2018",
+   "title": "فاينل ١٧/١/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 8,
+   "pdf": "exams/papers/stress/stress-final-2018.pdf",
+   "images": [
+    "exams/papers/stress/stress-final-2018-p-01.jpg",
+    "exams/papers/stress/stress-final-2018-p-02.jpg",
+    "exams/papers/stress/stress-final-2018-p-03.jpg",
+    "exams/papers/stress/stress-final-2018-p-04.jpg",
+    "exams/papers/stress/stress-final-2018-p-05.jpg",
+    "exams/papers/stress/stress-final-2018-p-06.jpg",
+    "exams/papers/stress/stress-final-2018-p-07.jpg",
+    "exams/papers/stress/stress-final-2018-p-08.jpg"
+   ]
+  }
+ ]
+}
