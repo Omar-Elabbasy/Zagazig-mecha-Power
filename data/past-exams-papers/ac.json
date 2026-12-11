@@ -65,6 +65,62 @@
    ]
   },
   {
+   "id": "ac-mid-2025-nov",
+   "title": "ميد ٩/١١/٢٠٢٥ (الورقة الرسمية)",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٩/١١/٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/ac/ac-mid-2025-nov.pdf",
+   "note": "اسم الملف في الدرايف AC Mid 2027، بس المكتوب في هيدر الورقة نفسها إن تاريخها ٩/١١/٢٠٢٥ — الورقة هي الحكم.",
+   "images": [
+    "exams/papers/ac/ac-mid-2025-nov-p-01.jpg",
+    "exams/papers/ac/ac-mid-2025-nov-p-02.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-2023-platform",
+   "title": "ميد ٢٠٢٣ — المنصة",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 12,
+   "pdf": "exams/papers/ac/ac-mid-2023-platform.pdf",
+   "note": "ده أسئلة الميد من على المنصة (Google Forms) مطبوعة زي ما هي.",
+   "images": [
+    "exams/papers/ac/ac-mid-2023-platform-p-01.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-02.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-03.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-04.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-05.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-06.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-07.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-08.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-09.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-10.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-11.jpg",
+    "exams/papers/ac/ac-mid-2023-platform-p-12.jpg"
+   ]
+  },
+  {
+   "id": "ac-final-2022",
+   "title": "فاينل ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٨/٦/٢٠٢٢",
+   "pages": 7,
+   "pdf": "exams/papers/ac/ac-final-2022.pdf",
+   "images": [
+    "exams/papers/ac/ac-final-2022-p-01.jpg",
+    "exams/papers/ac/ac-final-2022-p-02.jpg",
+    "exams/papers/ac/ac-final-2022-p-03.jpg",
+    "exams/papers/ac/ac-final-2022-p-04.jpg",
+    "exams/papers/ac/ac-final-2022-p-05.jpg",
+    "exams/papers/ac/ac-final-2022-p-06.jpg",
+    "exams/papers/ac/ac-final-2022-p-07.jpg"
+   ]
+  },
+  {
    "id": "ac-mid-2022",
    "title": "ميدتيرم ٢٠٢٢",
    "kind": "midterm",
@@ -166,6 +222,26 @@
    ]
   },
   {
+   "id": "ac-mid-2016",
+   "title": "ميدتيرم ٢٠١٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٦",
+   "pages": 9,
+   "pdf": "exams/papers/ac/ac-mid-2016.pdf",
+   "images": [
+    "exams/papers/ac/ac-mid-2016-p-01.jpg",
+    "exams/papers/ac/ac-mid-2016-p-02.jpg",
+    "exams/papers/ac/ac-mid-2016-p-03.jpg",
+    "exams/papers/ac/ac-mid-2016-p-04.jpg",
+    "exams/papers/ac/ac-mid-2016-p-05.jpg",
+    "exams/papers/ac/ac-mid-2016-p-06.jpg",
+    "exams/papers/ac/ac-mid-2016-p-07.jpg",
+    "exams/papers/ac/ac-mid-2016-p-08.jpg",
+    "exams/papers/ac/ac-mid-2016-p-09.jpg"
+   ]
+  },
+  {
    "id": "ac-final-2015",
    "title": "فاينل ٢٠١٥",
    "kind": "final",
@@ -195,6 +271,23 @@
     "exams/papers/ac/ac-final-2015-p-20.jpg",
     "exams/papers/ac/ac-final-2015-p-21.jpg",
     "exams/papers/ac/ac-final-2015-p-22.jpg"
+   ]
+  },
+  {
+   "id": "ac-mid-2015",
+   "title": "ميدتيرم ٢٠١٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٥",
+   "pages": 6,
+   "pdf": "exams/papers/ac/ac-mid-2015.pdf",
+   "images": [
+    "exams/papers/ac/ac-mid-2015-p-01.jpg",
+    "exams/papers/ac/ac-mid-2015-p-02.jpg",
+    "exams/papers/ac/ac-mid-2015-p-03.jpg",
+    "exams/papers/ac/ac-mid-2015-p-04.jpg",
+    "exams/papers/ac/ac-mid-2015-p-05.jpg",
+    "exams/papers/ac/ac-mid-2015-p-06.jpg"
    ]
   },
   {
