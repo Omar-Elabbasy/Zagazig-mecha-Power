@@ -35,6 +35,13 @@
      "slug": "stress",
      "papers": "data/past-exams-papers/stress.json",
      "papers_slug": "stress"
+    },
+    {
+     "course": "ديناميكا حرارية (2)",
+     "term": "الترم الأول",
+     "slug": "thermo-2",
+     "papers": "data/past-exams-papers/thermo-2.json",
+     "papers_slug": "thermo-2"
     }
    ]
   },
