@@ -1,0 +1,71 @@
+{
+ "subject": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+ "term": "الترم الثاني",
+ "year": "second",
+ "note": "",
+ "papers": [
+  {
+   "id": "re-final-2024-answers",
+   "title": "فاينل ١٧/١/٢٠٢٤ — نموذج ٠١ بالإجابات",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 5,
+   "pdf": "exams/papers/renewable-energy/re-final-2024-answers.pdf",
+   "note": "الورقة دي فيها الإجابات — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/renewable-energy/re-final-2024-answers-p-01.jpg",
+    "exams/papers/renewable-energy/re-final-2024-answers-p-02.jpg",
+    "exams/papers/renewable-energy/re-final-2024-answers-p-03.jpg",
+    "exams/papers/renewable-energy/re-final-2024-answers-p-04.jpg",
+    "exams/papers/renewable-energy/re-final-2024-answers-p-05.jpg"
+   ]
+  },
+  {
+   "id": "re-final-2024-student-sol",
+   "title": "فاينل ٢٥/١٢/٢٠٢٤ — حل طالب",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 7,
+   "pdf": "exams/papers/renewable-energy/re-final-2024-student-sol.pdf",
+   "note": "الورقة دي فيها حل طالب، مش نموذج الإجابة الرسمي — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-01.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-02.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-03.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-04.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-05.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-06.jpg",
+    "exams/papers/renewable-energy/re-final-2024-student-sol-p-07.jpg"
+   ]
+  },
+  {
+   "id": "re-mid-2024",
+   "title": "ميد ١٨/١١/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/renewable-energy/re-mid-2024.pdf",
+   "images": [
+    "exams/papers/renewable-energy/re-mid-2024-p-01.jpg",
+    "exams/papers/renewable-energy/re-mid-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "re-mid-2023",
+   "title": "ميد ٢٠/١١/٢٠٢٣ — نموذج ١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/renewable-energy/re-mid-2023.pdf",
+   "images": [
+    "exams/papers/renewable-energy/re-mid-2023-p-01.jpg",
+    "exams/papers/renewable-energy/re-mid-2023-p-02.jpg",
+    "exams/papers/renewable-energy/re-mid-2023-p-03.jpg"
+   ]
+  }
+ ]
+}

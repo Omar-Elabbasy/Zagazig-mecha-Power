@@ -84,6 +84,20 @@
      "slug": "heat",
      "papers": "data/past-exams-papers/heat.json",
      "papers_slug": "heat"
+    },
+    {
+     "course": "مصادر الطاقة",
+     "term": "الترم الثاني",
+     "slug": "energy-resources",
+     "papers": "data/past-exams-papers/energy-resources.json",
+     "papers_slug": "energy-resources"
+    },
+    {
+     "course": "الطاقة المتجددة",
+     "term": "الترم الثاني",
+     "slug": "renewable-energy",
+     "papers": "data/past-exams-papers/renewable-energy.json",
+     "papers_slug": "renewable-energy"
     }
    ]
   },
