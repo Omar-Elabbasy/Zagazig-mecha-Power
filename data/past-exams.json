@@ -81,6 +81,13 @@
      "slug": "aerodynamics",
      "papers": "data/past-exams-papers/aerodynamics.json",
      "papers_slug": "aerodynamics"
+    },
+    {
+     "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+     "term": "الترم الأول",
+     "slug": "elective-1",
+     "papers": "data/past-exams-papers/elective-1.json",
+     "papers_slug": "elective-1"
     }
    ]
   },
