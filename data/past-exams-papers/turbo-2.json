@@ -5,6 +5,18 @@
  "note": "أوراق تربو 2 فيها مسائل تصميم ومخططات، فبتتعرض بصورها الأصلية زي ما هي جوه الموقع. بعض الأوراق فيها حلول أصلية من الورقة نفسها، وبعضها أسئلة بس — وكل ورقة مكتوب فوقها حالتها.",
  "papers": [
   {
+   "id": "turbo-mid-2027",
+   "title": "ميد ٢٠٢٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٧",
+   "pages": 1,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2027.pdf",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2027-p-01.jpg"
+   ]
+  },
+  {
    "id": "turbo-comp-final",
    "title": "تجميعة فاينل — مراجعة ZigZag",
    "kind": "compilation",
@@ -87,6 +99,34 @@
    "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
   },
   {
+   "id": "turbo-mid-2023",
+   "title": "ميد ٢٠٢٣ — الحل بخط اليد",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 4,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2023.pdf",
+   "note": "الورقة دي فيها حل بخط اليد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2023-p-01.jpg",
+    "exams/papers/turbo-2/turbo-mid-2023-p-02.jpg",
+    "exams/papers/turbo-2/turbo-mid-2023-p-03.jpg",
+    "exams/papers/turbo-2/turbo-mid-2023-p-04.jpg"
+   ]
+  },
+  {
+   "id": "turbo-mid-2024",
+   "title": "ميد خريف ٢٠٢٣/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2024.pdf",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2024-p-01.jpg"
+   ]
+  },
+  {
    "id": "turbo-final-2022",
    "title": "فاينل ٢٠٢٢",
    "kind": "final",
@@ -109,6 +149,34 @@
    "note": "الورقة دي فيها حلول في آخرها — زي ما هي في الأصل، ومش من عندنا."
   },
   {
+   "id": "turbo-mid-2022",
+   "title": "ميد نوفمبر ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 4,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2022.pdf",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2022-p-01.jpg",
+    "exams/papers/turbo-2/turbo-mid-2022-p-02.jpg",
+    "exams/papers/turbo-2/turbo-mid-2022-p-03.jpg",
+    "exams/papers/turbo-2/turbo-mid-2022-p-04.jpg"
+   ]
+  },
+  {
+   "id": "turbo-mid-2022-dec",
+   "title": "ميد ديسمبر ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2022-dec.pdf",
+   "note": "الورقة دي فيها حل بخط اليد — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2022-dec-p-01.jpg"
+   ]
+  },
+  {
    "id": "turbo-final-2021",
    "title": "فاينل ٢٠٢١",
    "kind": "final",
@@ -119,6 +187,22 @@
     "exams/papers/turbo/turbo-final-2021-p-01.jpg",
     "exams/papers/turbo/turbo-final-2021-p-02.jpg",
     "exams/papers/turbo/turbo-final-2021-p-03.jpg"
+   ]
+  },
+  {
+   "id": "turbo-mid-2021",
+   "title": "ميد نوفمبر ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-2/turbo-mid-2021.pdf",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2021-p-01.jpg",
+    "exams/papers/turbo-2/turbo-mid-2021-p-02.jpg",
+    "exams/papers/turbo-2/turbo-mid-2021-p-03.jpg",
+    "exams/papers/turbo-2/turbo-mid-2021-p-04.jpg",
+    "exams/papers/turbo-2/turbo-mid-2021-p-05.jpg"
    ]
   },
   {
