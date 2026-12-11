@@ -67,6 +67,13 @@
      "slug": "project-management",
      "papers": "data/past-exams-papers/project-management.json",
      "papers_slug": "project-management"
+    },
+    {
+     "course": "التحكم في منظومات القوى الميكانيكية — Control",
+     "term": "الترم الثاني",
+     "slug": "control",
+     "papers": "data/past-exams-papers/control.json",
+     "papers_slug": "control"
     }
    ]
   },
