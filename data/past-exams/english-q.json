@@ -1,0 +1,1023 @@
+{
+ "subject": {
+  "name_ar": "اللغة الانجليزية الفنية (2)",
+  "name_en": "Technical English",
+  "code": "101",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/english.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 35,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "final-2023",
+   "title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "date": "21/1/2023",
+   "kind": "final",
+   "kind_ar": "فاينل (الترم الأول)",
+   "course": "Technical English — 101",
+   "pages": 4,
+   "question_count": 35,
+   "read_from": "image",
+   "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتساب بره لأن مواضع الحروف تحت الكلمات مش مقروءة بثقة.",
+   "pdf": "exams/papers/english/final-2023.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-1",
+   "text": "What is the main topic of the passage?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Deserts are dry, flat areas with few plants."
+    },
+    {
+     "key": "b",
+     "text": "There is little rainfall in the desert."
+    },
+    {
+     "key": "c",
+     "text": "Many kinds of vegetation can survive with little water."
+    },
+    {
+     "key": "d",
+     "text": "Deserts are not really flat areas with little plants life."
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-2",
+   "text": "The passage implies that :",
+   "options": [
+    {
+     "key": "a",
+     "text": "the typical conception of a desert is incorrect"
+    },
+    {
+     "key": "b",
+     "text": "all deserts are dry, flat areas"
+    },
+    {
+     "key": "c",
+     "text": "most people are well informed about deserts"
+    },
+    {
+     "key": "d",
+     "text": "the lack of rainfall in deserts causes the lack of vegetation"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-3",
+   "text": "The passage describes the geography of desert as :",
+   "options": [
+    {
+     "key": "a",
+     "text": "flat"
+    },
+    {
+     "key": "b",
+     "text": "sandy"
+    },
+    {
+     "key": "c",
+     "text": "varied"
+    },
+    {
+     "key": "d",
+     "text": "void of vegetation"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-4",
+   "text": "The word \"source\" in line 3 means :",
+   "options": [
+    {
+     "key": "a",
+     "text": "supply"
+    },
+    {
+     "key": "b",
+     "text": "storage space"
+    },
+    {
+     "key": "c",
+     "text": "need"
+    },
+    {
+     "key": "d",
+     "text": "lack"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-5",
+   "text": "According to the passage, what causes an area to be classified as a desert?",
+   "options": [
+    {
+     "key": "a",
+     "text": "The type of plants"
+    },
+    {
+     "key": "b",
+     "text": "The geographical formations"
+    },
+    {
+     "key": "c",
+     "text": "The amount of precipitation"
+    },
+    {
+     "key": "d",
+     "text": "The source of water"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-6",
+   "text": "The word \"thrive\" in line 5 means :",
+   "options": [
+    {
+     "key": "a",
+     "text": "suffer"
+    },
+    {
+     "key": "b",
+     "text": "grow well"
+    },
+    {
+     "key": "c",
+     "text": "minimally survive"
+    },
+    {
+     "key": "d",
+     "text": "decay"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-7",
+   "text": "Which of the following is mentioned in the passage about cacti?",
+   "options": [
+    {
+     "key": "a",
+     "text": "They have deep root systems."
+    },
+    {
+     "key": "b",
+     "text": "They retain water from one rainfall to the next."
+    },
+    {
+     "key": "c",
+     "text": "They survive in the desert because they do not need water."
+    },
+    {
+     "key": "d",
+     "text": "They get water from deep below the surface of the desert."
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-8",
+   "text": "\"Mesquite\" in line 9 is probably",
+   "options": [
+    {
+     "key": "a",
+     "text": "A type of a tree"
+    },
+    {
+     "key": "b",
+     "text": "a desert animal"
+    },
+    {
+     "key": "c",
+     "text": "A type of a cactus"
+    },
+    {
+     "key": "d",
+     "text": "a geographical formation in the desert"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-9",
+   "text": "The word \"arid\" in line 10 means",
+   "options": [
+    {
+     "key": "a",
+     "text": "deep"
+    },
+    {
+     "key": "b",
+     "text": "dry"
+    },
+    {
+     "key": "c",
+     "text": "sandy"
+    },
+    {
+     "key": "d",
+     "text": "superficial"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q1-10",
+   "text": "Where in the passage does the author describe desert vegetation that keeps water in its leaves?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Lines 1-2"
+    },
+    {
+     "key": "b",
+     "text": "Lines 3-6"
+    },
+    {
+     "key": "c",
+     "text": "Lines 7-9"
+    },
+    {
+     "key": "d",
+     "text": "Lines 9-11"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension (10 Marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2A-1",
+   "text": "Plastic could be made to conduct electricity in ways that metals could not.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — A: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2A-2",
+   "text": "If the surfaces in contact are highly polished no friction arises.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — A: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2A-3",
+   "text": "The harder the surfaces are forced together the less is the friction.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — A: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2A-4",
+   "text": "Mining includes excavations in underground mines and surface excavation in open-pit, or open-cut mines.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — A: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2A-5",
+   "text": "Successful mining is the one which recovers the costs of mining and processing only.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — A: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-1",
+   "text": "The substance that in certain conditions has electrical conductivity intermediate between of insulators and materials known as :",
+   "options": [
+    {
+     "key": "a",
+     "text": "a circuit"
+    },
+    {
+     "key": "b",
+     "text": "A semiconductor"
+    },
+    {
+     "key": "c",
+     "text": "a composite"
+    },
+    {
+     "key": "d",
+     "text": "metallurgy"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-2",
+   "text": "........... is the application of oil or grease on solid objects to make them slippery.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Viscosity"
+    },
+    {
+     "key": "b",
+     "text": "Tribology"
+    },
+    {
+     "key": "c",
+     "text": "Lubrication"
+    },
+    {
+     "key": "d",
+     "text": "Bearing"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-3",
+   "text": "The operation that involves the physical removal of rock and earth is called:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Mining"
+    },
+    {
+     "key": "b",
+     "text": "Primarily drilling"
+    },
+    {
+     "key": "c",
+     "text": "viscosity"
+    },
+    {
+     "key": "d",
+     "text": "intervals"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-4",
+   "text": "........... describes an average temperature increase of the Earth overtime due to greenhouse effect.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Climate"
+    },
+    {
+     "key": "b",
+     "text": "Weather"
+    },
+    {
+     "key": "c",
+     "text": "Global warming"
+    },
+    {
+     "key": "d",
+     "text": "Climate change"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-5",
+   "text": "The smallest particle of a chemical element that can take part in a chemical reaction is called :",
+   "options": [
+    {
+     "key": "a",
+     "text": "An atom"
+    },
+    {
+     "key": "b",
+     "text": "A nucleus"
+    },
+    {
+     "key": "c",
+     "text": "A substance"
+    },
+    {
+     "key": "d",
+     "text": "An element"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-6",
+   "text": "........... is a machine for manipulating data according to a list of instructions.",
+   "options": [
+    {
+     "key": "a",
+     "text": "An application"
+    },
+    {
+     "key": "b",
+     "text": "A computer"
+    },
+    {
+     "key": "c",
+     "text": "A payroll"
+    },
+    {
+     "key": "d",
+     "text": "A pay slip"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-7",
+   "text": "The scientific study of structures and uses of metals is called:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Mining"
+    },
+    {
+     "key": "b",
+     "text": "Metallurgy"
+    },
+    {
+     "key": "c",
+     "text": "geology"
+    },
+    {
+     "key": "d",
+     "text": "archaeology"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-8",
+   "text": "........... is the study of materials, nonmetallic, as well as metallic and how they can be adapted and fabricated to meet the needs of modern technology.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Materials Science"
+    },
+    {
+     "key": "b",
+     "text": "Materials Science and Technology"
+    },
+    {
+     "key": "c",
+     "text": "Materials Technology"
+    },
+    {
+     "key": "d",
+     "text": "Metallic Technology"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-9",
+   "text": "Computers used by airlines to :",
+   "options": [
+    {
+     "key": "a",
+     "text": "Control seat reservation"
+    },
+    {
+     "key": "b",
+     "text": "Provide information about flights"
+    },
+    {
+     "key": "c",
+     "text": "Store a consonant record of details of every flight including the number of seats available and the names of passengers"
+    },
+    {
+     "key": "d",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q2B-10",
+   "text": "What would be the consequences of the global warming?",
+   "options": [
+    {
+     "key": "a",
+     "text": "The ice at the Arctic and the Antarctic would be melted."
+    },
+    {
+     "key": "b",
+     "text": "The average temperature of the Earth's surface may increase"
+    },
+    {
+     "key": "c",
+     "text": "All countries burn fossil fuels"
+    },
+    {
+     "key": "d",
+     "text": "A and B"
+    }
+   ],
+   "context": [
+    "Question No.2 Content Focus — B: Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-1",
+   "text": "...........show the relations among neurons, they do not preclude the possibility that other aspects are important.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Neural theories"
+    },
+    {
+     "key": "b",
+     "text": "A neural theory"
+    },
+    {
+     "key": "c",
+     "text": "Although neural theories"
+    },
+    {
+     "key": "d",
+     "text": "However neural theories"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-2",
+   "text": "The character for Louisiana lottery was coming up for renewal, ............ spread no expense in the fight to win renewal.",
+   "options": [
+    {
+     "key": "a",
+     "text": "the lottery committee"
+    },
+    {
+     "key": "b",
+     "text": "So the lottery committee and"
+    },
+    {
+     "key": "c",
+     "text": "so the lottery committee"
+    },
+    {
+     "key": "d",
+     "text": "the lottery committee made"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-3",
+   "text": "............behind government secrecy for nearly half a century, the Hanford plant in central Washington produced plutonium for the nuclear weapons of the Cold War.",
+   "options": [
+    {
+     "key": "a",
+     "text": "It is hidden"
+    },
+    {
+     "key": "b",
+     "text": "Hidden"
+    },
+    {
+     "key": "c",
+     "text": "Which is hidden"
+    },
+    {
+     "key": "d",
+     "text": "The plant is hiding"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-4",
+   "text": "........... test positive for antibiotics when tanker trucks arrive at a milk processing plant, according to federal law, the entire truckload must be discarded.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Should milk"
+    },
+    {
+     "key": "b",
+     "text": "If milk"
+    },
+    {
+     "key": "c",
+     "text": "If milk is"
+    },
+    {
+     "key": "d",
+     "text": "Milk should"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-5",
+   "text": "Only for a short period of time ........... runs a top speed.",
+   "options": [
+    {
+     "key": "a",
+     "text": "cheetahs"
+    },
+    {
+     "key": "b",
+     "text": "do cheetahs"
+    },
+    {
+     "key": "c",
+     "text": "that a cheetah can"
+    },
+    {
+     "key": "d",
+     "text": "can"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-6",
+   "text": "If water ........... to 100 c, it turns to steam.",
+   "options": [
+    {
+     "key": "a",
+     "text": "is heated"
+    },
+    {
+     "key": "b",
+     "text": "was heated"
+    },
+    {
+     "key": "c",
+     "text": "heated"
+    },
+    {
+     "key": "d",
+     "text": "heat"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-7",
+   "text": "The method T car, introduced in 1908, ........... $ 850.",
+   "options": [
+    {
+     "key": "a",
+     "text": "price was"
+    },
+    {
+     "key": "b",
+     "text": "to be priced at"
+    },
+    {
+     "key": "c",
+     "text": "a price of"
+    },
+    {
+     "key": "d",
+     "text": "was priced at"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-8",
+   "text": "...........squeezed, the orange juice in a one-cup serving provides twice the minimum daily requirement for vitamin C.",
+   "options": [
+    {
+     "key": "a",
+     "text": "It is freshly"
+    },
+    {
+     "key": "b",
+     "text": "If freshly"
+    },
+    {
+     "key": "c",
+     "text": "You freshly"
+    },
+    {
+     "key": "d",
+     "text": "If it freshly"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-9",
+   "text": "The fire ........... to have stared in the furnace under the house.",
+   "options": [
+    {
+     "key": "a",
+     "text": "that they believe"
+    },
+    {
+     "key": "b",
+     "text": "they believe"
+    },
+    {
+     "key": "c",
+     "text": "that is believed"
+    },
+    {
+     "key": "d",
+     "text": "is believed"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3A-10",
+   "text": "........... discussed by the board of directors when it was proposed again by supervisors.",
+   "options": [
+    {
+     "key": "a",
+     "text": "The problem had already"
+    },
+    {
+     "key": "b",
+     "text": "The problem is already"
+    },
+    {
+     "key": "c",
+     "text": "The problem had already been"
+    },
+    {
+     "key": "d",
+     "text": "The problem had already"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — A: Choose the best answer"
+   ]
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ورقتين على صفحة المادة: امتحان ٢١/١/٢٠٢٣ (٣٥ سؤال من ٤٥). ورقة فاينال ٢٠٢١ لسه متفَرّغتش.",
+  "الأسئلة متفَرّغة بالحرف من صور الورقة الأصلية، من غير تعديل، ومفيش إجابات لأنها مش موجودة في الورقة.",
+  "اللي اتساب بره: قسم Language Focus — B (Find the mistake، ١٠ أسئلة) لأن مواضع الحروف A/B/C/D تحت الكلمات مش واضحة في السكان بما يكفي."
+ ],
+ "all_pages": 4
+}
