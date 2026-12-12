@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 23,
- "paper_count": 5,
+ "question_count": 25,
+ "paper_count": 6,
  "papers": [
   {
    "id": "m1-01",
@@ -51,6 +51,19 @@
    "read_from": "صور صفحات الورقة الأصلية",
    "note": "الشيت ده مش مطبوع عليه هيدر جامعة ولا تاريخ ولا مادة — دي ورقة حلول مطبوعة (اسم الكاتب Muhammad I. Azeez على الصفحات)، والتاريخ اللي في اسم الملف مش مطبوع على الورقة نفسها، فمسيبتوش في خانة التاريخ. الورقة فيها تلات أسئلة (ميكانيزم ديناميكا، سلك منحني، بندول) وحلولهم — الحلول مش منقولة، الأسئلة بس. الاسم في الملف بيقول Mid-term 2024.",
    "pdf": "exams/papers/mechanics-1/m1-03.pdf"
+  },
+  {
+   "id": "m1-04",
+   "title": "فاينل ٢٠٢٢ — سؤال ١ وسؤال ٤ (بالحل)",
+   "date": "",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Mechanics (1)",
+   "pages": 4,
+   "question_count": 2,
+   "read_from": "صور صفحات الورقة الأصلية (٤ صفحات من ١٢)",
+   "note": "الملف ده مش الورقة كاملة: هو ٤ صفحات متاخدين من ورقة حلول من ١٢ صفحة (صفحات ١ و٦ و٧ و٨)، وفيهم سؤال ١ وسؤال ٤ بس — سؤال ٢ و٣ مش موجودين في الملف ده. ومفيش هيدر جامعة ولا تاريخ مطبوع على الصفحات، والاسم في الملف بيقول Final 2022، فمسيبتوش في خانة التاريخ. الحلول مش منقولة، الأسئلة بس.",
+   "pdf": "exams/papers/mechanics-1/m1-04.pdf"
   },
   {
    "id": "quiz1",
@@ -348,6 +361,28 @@
    "options": [],
    "context": [],
    "note": "الرسم في الورقة: قضيب طوله 2 m معلّق من النقطة O، وفي آخره بلاطة عرضها 1 m وارتفاعها 0.5 m."
+  },
+  {
+   "paper_id": "m1-04",
+   "paper_title": "فاينل ٢٠٢٢ — سؤال ١ وسؤال ٤ (بالحل)",
+   "paper_date": "",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Rod AB for the linkage shown has a constant counterclockwise angular velocity of 3 rad/sec,. At the instant shown (AB is vertical), determine the followings: a) Angular velocity of rod BC. b) Velocity of the slider block at C. c) Angular acceleration of rod BC. d) Acceleration of the slider block at C.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: وصلة A-B-C، AB رأسي طوله 175 mm، المسافة الأفقية من B لـ C = 150 mm، والمسافة الرأسية بين A و C = 125 mm."
+  },
+  {
+   "paper_id": "m1-04",
+   "paper_title": "فاينل ٢٠٢٢ — سؤال ١ وسؤال ٤ (بالحل)",
+   "paper_date": "",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "The composite shape shown in figure P4 is homogeneous. It is required to: a) Locate the centroid of the composite line ABCDE. b) Locate the centroid of the composite area ABCDE. c) Use the Pappus-Guldinus theorem to determine: I. The surface area formed due to a complete revolution of the line ABCDE about the x-axis. II. The volume of the body produced from a complete revolution of the area ABCDE about the x-axis. d) Locate the centroid of the volume of the produced body.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة (Figure P4): ربع دايرة نصف قطرها R = 1 m عند A، وخط أفقي طوله 1.5 m، وارتفاع 0.5 m."
   }
  ],
  "notes": [
@@ -355,5 +390,5 @@
   "الأسئلة متفَرّغة بالحرف من صور الورقتين، والأرقام اللي مكتوبة جنب كل سؤال في الورقة هي إجابات طالب على النموذج، فمسيبتها بره الملف.",
   "كل سؤال محتاج شكل الورقة (الرسم والبيانات) — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 16
+ "all_pages": 20
 }
