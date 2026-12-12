@@ -1,0 +1,168 @@
+{
+ "subject": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+ "generated_at": "2026-12-12",
+ "paper_count": 3,
+ "question_count": 13,
+ "notes": [
+  "امتحانات أسس التصميم — أساسيات تصميم الماكينات (DPE 202) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي إجابات أو شخبطة أو علامات بخط اليد مش منقولة، وأي جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "الأسئلة كلها مسائل وبتشاور على أشكال (شافت، كلامب، براكيت، لحام، برشام) — الأشكال موجودة في صور الورقة نفسها."
+ ],
+ "papers": [
+  {
+   "id": "design-final-2026",
+   "title": "فاينل ٧/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/design/design-final-2026.pdf",
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "فاينل ٧/٦/٢٠٢٦ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — 2nd term — Fundamentals of Machine Design — DPE 202 — Academic year 2nd year — Specialization Mech. Power Eng. — Date 7/6/2026 — Exam Time 3 hrs — No. of parts One — No. of pages 2 — No. of Questions 6 — Full Mark 80 — Examiners Examination Committee. الورقة عليها شخبطة وأرقام حلول بالقلم (أقطار وعزوم) — مش منقولة. كل سؤال معاه شكله في الورقة، والشكل موجود في صورة الصفحة.",
+   "question_count": 6
+  },
+  {
+   "id": "design-final-2024",
+   "title": "فاينل ٩/٦/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/design/design-final-2024.pdf",
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "فاينل ٩/٦/٢٠٢٤ — ٤ أسئلة (٨٠ درجة)، ٦٠ دقيقة، صفحتين. الهيدر المطبوع: Final-Term Exam — Mechanical Design Fundament. — DPE 202 — 2nd term 2023-2024 — Total Marks 80 Marks — Date 9-6-2024 — Time 60 minutes — No of ques.: 4 (two Pages). مطلوب حل السؤال الأول + سؤالين من ٢ و٣ و٤. الورقة عليها شخبطة وحلول بخط اليد — مش منقولة. الأشكال (١-٤) موجودة في صور الصفحات.",
+   "question_count": 4
+  },
+  {
+   "id": "design-mid-2024",
+   "title": "ميد ٥/٤/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/design/design-mid-2024.pdf",
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "ميد ٥/٤/٢٠٢٤ — ٣ أسئلة (٢٠ درجة)، ٦٠ دقيقة، صفحة واحدة. الهيدر المطبوع: Mid-Term Exam — Mechanical Design Fundament. — DPE 202 — 2nd term 2023-2024 — Total Marks 20 Marks — Exam Date 5-4-2024 — Time 60 minutes — No of ques.: 3 (one Page). مطلوب حل السؤال الأول + سؤال من ٢ أو ٣. الورقة عليها علامات صح بالقلم على اختيارات السؤال الأول — الإجابات مش منقولة.",
+   "question_count": 3
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "design-final-2026",
+   "number": 1,
+   "text": "QUESTION NO. 1: (15 POINTS) — The geared rotating circular machined shaft shown in Figure carries a 600 mm spur gear at A and a 300 mm overhanging pinion at B. The total gear force acting on Gear A is FA = 11 kN, and the pressure angle is 20°. The shaft is made of C45 steel (ductile) with Sy = 380 MPa and Sut = 620 MPa. The bearings are located at O and C, with dimensions as shown. For fatigue analyses use and R = 95%. It is required: a) Determine the minimum safe shaft diameter using the ASME Code Equation for ductile materials. b) Draw the shaft construction showing gears, bearings, and shaft shoulders. c) Determine the fatigue factor of safety using the Modified Goodman fatigue criterion. Assume the shaft weight is negligible.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2026",
+   "number": 2,
+   "text": "QUESTION NO. 2: (15 POINTS) — If the shown shaft has 20 mm diameter, (E = 207,000 N/mm²). 1. Calculate the maximum deflection on this shaft. 2. If Gear A has mass of 10 kg and gear B has mass of 15 kg, estimate the first critical speed of the shaft according to Rayleigh-Ritz Method. Neglect the weight of the shaft.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2026",
+   "number": 3,
+   "text": "QUESTION NO. 3: (10 POINTS) — The C-clamp shown in Figure with a force capacity F = 15 KN uses square thread normal series. The frictional coefficient is 0.14 for both the thread and the collar. The collar has a mean friction diameter of 28 mm. If the screw material is AISI 1045 HR with yield strength and ultimate strength of 310 MPa and 570 MPa, respectively. It is required to: a) Calculate the minimum safe diameter of the screw. Check your design against static failure using the distortion energy criteria. b) Calculate the height of nut if the permissible bearing pressure is 10 MPa. c) Specify the length and circular diameter of the handle (dh and Lh, respectively), such that it will not bend unless the rated capacity of the clamp is exceeded. Use an acting force of 250 N and allowable bending stress of handle material is 100 MPa.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2026",
+   "number": 4,
+   "text": "QUESTION NO. 4: (12 POINTS) — A 42 mm diameter bracket is fixed to a wall as shown in the figure and carries the given horizontal and vertical loads. Calculate the principal stresses and maximum shear stress at points A and B on the upper surface of circular part.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2026",
+   "number": 5,
+   "text": "QUESTION NO. 5: (15 POINTS) — A rectangular steel plate is welded as a cantilever to a vertical column and supports a single concentrated load P, as shown in the figure. Determine the weld size if shear stress in the same is not to exceed 180 MPa.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2026",
+   "number": 6,
+   "text": "QUESTION NO. 6: (18 POINTS) — The following riveted connection shown in the figure is to support a steady load of P. If all rivets have the same diameter of 20 mm, it is required to (a) Calculate the thickness of the plate if F = 100 kN and the bearing stress is not exceeding 160 MPa (b) If the two middle rivets are removed, compute the force P, which will cause a maximum rivet load of 24 kN.",
+   "options": [],
+   "context": [
+    "Final Exam — 2nd term، Fundamentals of Machine Design (DPE 202)، Faculty of Engineering، Academic year 2nd year، Specialization Mech. Power Eng.، Date 7/6/2026، Exam Time 3 hrs، No. of parts One، No. of pages 2، No. of Questions 6، Full Mark 80، Examiners Examination Committee. تعليمات مطبوعة: يسمح للطلاب باستخدام الكتاب المقرر وكراسة تلخيص المحاضرات والتمارين — Assume any missing data when necessarily required and justify this assumption."
+   ]
+  },
+  {
+   "paper_id": "design-final-2024",
+   "number": 1,
+   "text": "Question #1: [20 marks] — A lever, shown in Fig.1, is subjected to a downward force of 2.13 kN. It is keyed to a 25 mm round bar. It is required to: (a) Find the critical stresses in the round bar. (b) If the material of the bar is steel having a yield strength of 1400 MPa. Find the factor of safety by using the distortion energy theory.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 80 Marks، Date 9-6-2024، Time 60 minutes، No of ques.: 4 (two Pages). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solve question # 1 + two questions from questions # 2, #3 and #4."
+   ]
+  },
+  {
+   "paper_id": "design-final-2024",
+   "number": 2,
+   "text": "Question #2: [30 marks] — The machine element shown in Fig. 2. It is loaded by completely reversed axial force F = 48 kN. It is made of steel having both ultimate and yield strengths of 720 MPa and 620 MPa, respectively. Find the fatigue factor of safety.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 80 Marks، Date 9-6-2024، Time 60 minutes، No of ques.: 4 (two Pages). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solve question # 1 + two questions from questions # 2, #3 and #4."
+   ]
+  },
+  {
+   "paper_id": "design-final-2024",
+   "number": 3,
+   "text": "Question #3: [30 marks] — The riveted connection shown in Fig. 3 is to support a steady load of F. If all rivets have the same diameter of 22 mm, it is required to (a) Calculate the thickness of the plate if F = 120 kN and the bearing stress is not exceeding 190 MPa (b) If the middle right rivet is removed, compute the force F, which will cause a maximum rivet load of 28 kN.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 80 Marks، Date 9-6-2024، Time 60 minutes، No of ques.: 4 (two Pages). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solve question # 1 + two questions from questions # 2, #3 and #4."
+   ]
+  },
+  {
+   "paper_id": "design-final-2024",
+   "number": 4,
+   "text": "Question #4: [30 marks] — A force F of 3.4 kN, is applied to the bracket shown in Fig.4. Failure of bracket is usually caused by bearing pressure of the hole along the load line of action and the failure of either the weld metal or the parent material. The bracket thickness is 9 mm and it made from steel have Sy = 320 MPa. Determine factor of safety.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 80 Marks، Date 9-6-2024، Time 60 minutes، No of ques.: 4 (two Pages). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solve question # 1 + two questions from questions # 2, #3 and #4."
+   ]
+  },
+  {
+   "paper_id": "design-mid-2024",
+   "number": 1,
+   "text": "Question # 1: [7 marks] — 1. Is it important that the selected material, for a designed member, must be expensive (a. yes، b. no، c. each of a and b are right) explain briefly if necessary 2. If there is, a relative motion and mutual loads between parts, the wear resistance must be (a. low، b. high، c. each of a and b is the same) explain briefly if necessary 3. May the selected material have a high corrosion resistance? In which cases if yes? 4. Is the rigidity of the designed element important? Why? 5. Is the installation (structure), operation and maintenance are considered during design and assembly of a machine? (a. yes، b. no، c. not necessary) 6. What are the main drawing types required during a machine manufacturing and assembly? 7. What are the benefits of the Redundant supports?",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 20 Marks، Exam Date 5-4-2024، Time 60 minutes، No of ques.: 3 (one Page). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solution of question # 1 is indispensable + select question # 2 or #3."
+   ]
+  },
+  {
+   "paper_id": "design-mid-2024",
+   "number": 2,
+   "text": "Question # 2: [13 marks] — A Yoke joint (fork, pin and blade connection) is loaded in tension as shown in the against figure. A tension load, F = 6 kN, do (for each of fork and blade) = 80 mm, D (for each of fork and blade) = 26 mm and d ((for, pin) = 16 mm. Find: 1. Normal tensile stresses for fork and blade. [4] 2. Shear stresses for (fork, blade and pin). [5] 3. Bearing stresses for (fork, blade and pin). [4]",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 20 Marks، Exam Date 5-4-2024، Time 60 minutes، No of ques.: 3 (one Page). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solution of question # 1 is indispensable + select question # 2 or #3."
+   ]
+  },
+  {
+   "paper_id": "design-mid-2024",
+   "number": 3,
+   "text": "Question # 3: [13 marks] — A rod shown is made of cold drawn steel (that has Sy = 380 MPa and 15 mm diameter) is loaded by: i. a shear force, F = 650 N, ii. a normal force, P = 4800 N, and iii. a twisting moment (torque), T = 28 N.m. Calculate factor of safety using: i. Distortion energy theory, [3] ii. Maximum shear stress theory [3] , and iii. Maximum normal stress theory. [3] Give comments if found. [4]",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Mechanical Design Fundament. (DPE 202)، Zagazig University — Faculty of Engineering، Mech. Design and Prod. Eng. Dept.، 2nd Year Mech. Power Eng. Dept.، Term No. 2nd term 2023-2024، Total Marks 20 Marks، Exam Date 5-4-2024، Time 60 minutes، No of ques.: 3 (one Page). Open Book Exam — Lectures and tutorials notes are allowed. Copied materials are not allowed — Final results are essentially required and should be clarified. Solution of question # 1 is indispensable + select question # 2 or #3."
+   ]
+  }
+ ]
+}

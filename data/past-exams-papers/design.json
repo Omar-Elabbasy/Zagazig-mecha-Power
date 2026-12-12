@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/design/design-final-2026-p-01.jpg",
     "exams/papers/design/design-final-2026-p-02.jpg"
-   ]
+   ],
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "فاينل ٧/٦/٢٠٢٦ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — 2nd term — Fundamentals of Machine Design — DPE 202 — Academic year 2nd year — Specialization Mech. Power Eng. — Date 7/6/2026 — Exam Time 3 hrs — No. of parts One — No. of pages 2 — No. of Questions 6 — Full Mark 80 — Examiners Examination Committee. الورقة عليها شخبطة وأرقام حلول بالقلم (أقطار وعزوم) — مش منقولة. كل سؤال معاه شكله في الورقة، والشكل موجود في صورة الصفحة.",
+   "question_count": 6
   },
   {
    "id": "design-final-2024",
@@ -28,7 +31,10 @@
    "images": [
     "exams/papers/design/design-final-2024-p-01.jpg",
     "exams/papers/design/design-final-2024-p-02.jpg"
-   ]
+   ],
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "فاينل ٩/٦/٢٠٢٤ — ٤ أسئلة (٨٠ درجة)، ٦٠ دقيقة، صفحتين. الهيدر المطبوع: Final-Term Exam — Mechanical Design Fundament. — DPE 202 — 2nd term 2023-2024 — Total Marks 80 Marks — Date 9-6-2024 — Time 60 minutes — No of ques.: 4 (two Pages). مطلوب حل السؤال الأول + سؤالين من ٢ و٣ و٤. الورقة عليها شخبطة وحلول بخط اليد — مش منقولة. الأشكال (١-٤) موجودة في صور الصفحات.",
+   "question_count": 4
   },
   {
    "id": "design-mid-2024",
@@ -40,7 +46,10 @@
    "pdf": "exams/papers/design/design-mid-2024.pdf",
    "images": [
     "exams/papers/design/design-mid-2024-p-01.jpg"
-   ]
+   ],
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)",
+   "note": "ميد ٥/٤/٢٠٢٤ — ٣ أسئلة (٢٠ درجة)، ٦٠ دقيقة، صفحة واحدة. الهيدر المطبوع: Mid-Term Exam — Mechanical Design Fundament. — DPE 202 — 2nd term 2023-2024 — Total Marks 20 Marks — Exam Date 5-4-2024 — Time 60 minutes — No of ques.: 3 (one Page). مطلوب حل السؤال الأول + سؤال من ٢ أو ٣. الورقة عليها علامات صح بالقلم على اختيارات السؤال الأول — الإجابات مش منقولة.",
+   "question_count": 3
   },
   {
    "id": "comp-design-final",
@@ -49,13 +58,14 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 4,
    "pdf": "exams/papers/design/comp-design-final.pdf",
-   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "note": "تجميعة فاينل — ديزاين — ٤ صفحات. دي مش ورقة امتحان: صفحة غلاف عليها «نظام الامتحان» و«الامتحان ريتن و اوبن بوك»، وبعدها فهرس لينكات (tinyurl) لمحاضرات و PDFs على مواقع خارجية لعناوين زي Stress analysis, Failure. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/design/comp-design-final-p-01.jpg",
     "exams/papers/design/comp-design-final-p-02.jpg",
     "exams/papers/design/comp-design-final-p-03.jpg",
     "exams/papers/design/comp-design-final-p-04.jpg"
-   ]
+   ],
+   "course": "أسس التصميم — Fundamentals of Machine Design (DPE 202)"
   }
  ]
 }
