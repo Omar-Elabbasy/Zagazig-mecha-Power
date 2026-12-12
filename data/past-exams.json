@@ -183,9 +183,10 @@
     {
      "course": "نظرية القياس والمعايرة",
      "term": "الترم الثاني",
-     "slug": "measure",
+     "slug": "measure-q",
      "papers": "data/past-exams-papers/measure.json",
-     "papers_slug": "measure"
+     "papers_slug": "measure",
+     "data": "data/past-exams/measure-q.json"
     },
     {
      "course": "تحليل الاجهادات",
