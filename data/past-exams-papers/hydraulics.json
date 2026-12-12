@@ -115,16 +115,17 @@
   },
   {
    "id": "hyd-final-2021",
-   "title": "فاينل ٢٠٢١",
+   "title": "فاينل يونيو ٢٠٢١",
    "kind": "final",
-   "date": "٢٠٢١",
+   "date": "يونيو ٢٠٢١",
    "pages": 3,
    "pdf": "exams/papers/hydraulics/hyd-final-2021.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-final-2021-p-01.jpg",
     "exams/papers/hydraulics/hyd-final-2021-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2021-p-03.jpg"
-   ]
+   ],
+   "note": "٥ أسئلة، سكان صور، والشخبطة مش متنقلة. الأسئلة كلها متنقلة في صفحة الأسئلة."
   },
   {
    "id": "hyd-mid-2019-1",

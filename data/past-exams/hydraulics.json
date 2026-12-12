@@ -1,8 +1,8 @@
 {
  "subject": "هيدروليك (Hydraulics)",
  "generated_at": "2026-12-12",
- "paper_count": 5,
- "question_count": 33,
+ "paper_count": 6,
+ "question_count": 38,
  "papers": [
   {
    "id": "hyd-final-2014",
@@ -63,6 +63,18 @@
    "course": "هيدروليك (Hydraulics)",
    "pdf": "exams/papers/hydraulics/hyd-mid-2019-2.pdf",
    "note": "ميد ٢٠١٩ (نموذج ٢) — ٣ أسئلة، ٣٠ درجة، ٦٠ دقيقة. تناقض في الورقة: سطر الامتحان مطبوع «Mid Term Exam, 2018» وخانة التاريخ 15/5/2019 — الاتنين متسجلين. ومفيش سطر Academic year أصلاً، لكنها من نفس مادة وفولدر الهيدروليك (Hydraulic circuits). الأسئلة ١ و٢ و٣ مسائل بأنظمة مرسومة، ومعطياتها المطبوعة اتنقلت، والرسومات في صور الورقة."
+  },
+  {
+   "id": "hyd-final-2021",
+   "title": "فاينل يونيو ٢٠٢١ — Hydraulic circuits",
+   "date": "يونيو ٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 3,
+   "question_count": 5,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-final-2021.pdf",
+   "note": "فاينل يونيو ٢٠٢١ — ٥ أسئلة من غير درجات مطبوعة لكل سؤال. الورقة سكان صور (مفيش طبقة نص)، والقراءة من الصور. عليها شخبطة طالب بالقلم (صحّات وأرقام) مش متنقلة. السؤال ٣ فيه معادلة حجم الـaccumulator مطبوعة: V1 = ΔV / (P1/P3 − P1/P2)، والسؤال ٥ فيه رسم أسطوانة تلسكوبية ثلاث مراحل بأقطار 60 و80 و100 mm — اتنقلوا زي ما هما."
   }
  ],
  "questions": [
@@ -565,6 +577,60 @@
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2018 — Date: 15/5/2019 — Time: 60 minutes — No. of Pages: 3 — No. of Questions: 3 — Full Mark: 30 Mark. (الورقة فيها خانتَي الاسم والفصل فاضيتين، ومفيش سطر Academic year.)",
     "[3] — أسطوانة بميل، وجدول مقاسات أسطوانات مطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2021",
+   "number": 1,
+   "text": "A press cylinder having a bore of 140 mm and 100 mm diameter rod is to have an initial approach speed of 5 m/min and a final pressing speed of 0.5 m/min. The system pressure for rapid approach is 40 bar and for final pressing 350 bar. A two pump, high–low system is to be used; both pumps may be assumed to have volumetric and overall efficiencies of 0.95 and 0.85 respectively. Determine: (a) The flows to the cylinder for rapid approach and final pressing. (b) Suitable delivers for each pump. (c) The displacement for each pump. (d) The pump power required during rapid approach and during final pressing.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Hydraulic circuit Exam-3 rd year mechanical power-June 2021 — Mechanical Power Engineering — Third year Mechanical power — Hydraulic circuit — Examiner M H Gobran — June 2021, Second semester — Final exam (June,22,2021) — Time: 3-hr — Closed book exam.",
+    "Question 1."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2021",
+   "number": 2,
+   "text": "(a) A Vehicle weighting 3 tones is to be driven along the horizontal plane at a maximum velocity of 36 km/hr. The coefficient of rolling resistance may be taken as 0.25. The vehicle is driven hydraulically by two fixed displacement motors, fitted in the rear wheels which have an effective diameter of 900 mm. The maximum pressure drop across the motor is 200 bar, ηm = 0.95. Determine: (1) The required motor displacement. (2) The pump flow at maximum speed. (3) The pump displacement. (4) The power required to drive the pump. (5) The system overall efficiency. (b) The vehicle is then driven up a slope of 1 in 10 (1 vertical in 10 measured along the slop) and the motor output power is the same. Calculate: (1) The speed of the vehicle in the incline. (2) The pressure drop across the motor. (3) The power required to drive the pump.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Hydraulic circuit Exam-3 rd year mechanical power-June 2021 — Mechanical Power Engineering — Third year Mechanical power — Hydraulic circuit — Examiner M H Gobran — June 2021, Second semester — Final exam (June,22,2021) — Time: 3-hr — Closed book exam.",
+    "Question 2.",
+    "معطيات مطبوعة جوه رسم السؤال ٢: ηm = 0.95 و ηm = 0.92 (طلمبة)، Pressure losses between pump and motor = 10 bar، و1750 rpm."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2021",
+   "number": 3,
+   "text": "A pump/accumulator power pack is to supply the fluid flow demand by the system as shown in figure. The system working pressure is 125 bar, the maximum pressure at accumulator is 200 bar and the accumulator pre-charge pressure is 90% of the working pressure. The charging and discharging processes are considered isothermal (V1 = ΔV / (P1/P3 − P1/P2)). Calculate: (a) The actual pump delivers. (b) The maximum volume of fluid to be stored in the accumulator. (c) The accumulator volume.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Hydraulic circuit Exam-3 rd year mechanical power-June 2021 — Mechanical Power Engineering — Third year Mechanical power — Hydraulic circuit — Examiner M H Gobran — June 2021, Second semester — Final exam (June,22,2021) — Time: 3-hr — Closed book exam.",
+    "Question 3.",
+    "الرسم المطبوع: منحنى Discharge (L/min) مع Time (sec) بقيم 45 و30 و15 لتر/دقيقة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2021",
+   "number": 4,
+   "text": "The Circuit shows three identical parallel cylinders driving a force of 1500 kN. Fluid from the pump is delivered to the blank of cylinders (1), (2) and (3), and the fluid from the rod end of each cylinder is delivered to the directional control valve, returning to the tank. Each cylinder has a piston diameter of 20 cm and rod diameter of 10 cm. Determine: 1) The pressure P1. (2) The pressure at the pump exit. (3) The pump flow rate if the extend velocity is 3 m/min. (4) The pump displacement if the speed of motor is 1750 rpm and ηv = 0.93. (5) The retract speed assuming fixed displacement pump. (6) The power required to drive the pump (during the extension) with pump ηo = 0.9. (7) The system efficiency during the extension. (8) The relief valve setting, if the system is designed such that the hydraulic system capable to drive the force using two cylinders only when one of the cylinders is failed.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Hydraulic circuit Exam-3 rd year mechanical power-June 2021 — Mechanical Power Engineering — Third year Mechanical power — Hydraulic circuit — Examiner M H Gobran — June 2021, Second semester — Final exam (June,22,2021) — Time: 3-hr — Closed book exam.",
+    "Question 4.",
+    "الرسم المطبوع: ΔP = 5 bar على الاتجاهين، Cylinder 1/2/3 بـP1، والقوة F = 1500 kN."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2021",
+   "number": 5,
+   "text": "A three–stage displacement-type telescopic cylinder is used to tilt the body of a lorry as shown in figure. When the lorry is fully laden, the cylinder has to exert a force equivalent to 4000 kg at all points in its stroke. The outside diameters of the tubes forming the three stages are 60, 80 and 100 mm. If the pump powering the cylinder delivers 10 L/min, calculate the extend speed and pressure required for each stage of the cylinder when tilting a fully laden lorry.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Hydraulic circuit Exam-3 rd year mechanical power-June 2021 — Mechanical Power Engineering — Third year Mechanical power — Hydraulic circuit — Examiner M H Gobran — June 2021, Second semester — Final exam (June,22,2021) — Time: 3-hr — Closed book exam.",
+    "Question 5.",
+    "الرسم المطبوع: أسطوانة تلسكوبية بأقطار dia 100 و dia 90 و dia 80."
    ]
   }
  ],
