@@ -6,40 +6,46 @@
  "papers": [
   {
    "id": "refrig-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل ٣ يناير ٢٠٢٦",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
+   "date": "٣ يناير ٢٠٢٦",
    "pages": 2,
    "pdf": "exams/papers/refrigeration/refrig-final-2026.pdf",
    "images": [
     "exams/papers/refrigeration/refrig-final-2026-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2026-p-02.jpg"
-   ]
+   ],
+   "question_count": 5,
+   "note": "٥ أسئلة، سكان صور. الترويسة مطبوع فيها ٤ أسئلة والورقة فيها ٥. الأسئلة كلها متنقلة."
   },
   {
    "id": "refrig-mid-2026",
-   "title": "ميد ٢٠٢٦",
+   "title": "ميد ٩ نوفمبر ٢٠٢٥",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٦",
+   "date": "٩ نوفمبر ٢٠٢٥",
    "pages": 1,
    "images": [
     "exams/papers/refrigeration/refrig-mid-2026-p-01.jpg"
-   ]
+   ],
+   "question_count": 3,
+   "note": "٣ أسئلة، صورة موبايل، والتاريخ المطبوع 9/11/2025 مش ٢٠٢٦. الأسئلة كلها متنقلة."
   },
   {
    "id": "refrig-final-2025",
-   "title": "فاينل ٢٠٢٥",
+   "title": "فاينل ١١ يناير ٢٠٢٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
+   "date": "١١ يناير ٢٠٢٥",
    "pages": 2,
    "pdf": "exams/papers/refrigeration/refrig-final-2025.pdf",
    "images": [
     "exams/papers/refrigeration/refrig-final-2025-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2025-p-02.jpg"
-   ]
+   ],
+   "question_count": 4,
+   "note": "٤ أسئلة، سكان صور ناقص من الآخر (الملف صفحتين والورقة بتقول ٣ أو ٤ صفحات). الأسئلة الموجودة كلها متنقلة."
   },
   {
    "id": "refrig-mid-2025",
