@@ -81,10 +81,10 @@
   },
   {
    "id": "heat2-final-2023",
-   "title": "فاينل ٢٠٢٣",
+   "title": "فاينل ٣ يونيو ٢٠٢٣ (نموذج ٤)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٣",
+   "date": "٣ يونيو ٢٠٢٣",
    "pages": 7,
    "pdf": "exams/papers/heat-2/heat2-final-2023.pdf",
    "images": [
@@ -95,7 +95,9 @@
     "exams/papers/heat-2/heat2-final-2023-p-05.jpg",
     "exams/papers/heat-2/heat2-final-2023-p-06.jpg",
     "exams/papers/heat-2/heat2-final-2023-p-07.jpg"
-   ]
+   ],
+   "question_count": 72,
+   "note": "٧٢ بند على ٧ صفحات، ٣ ساعات، EMP، Mechanical Power Engineering، ٣/٦/٢٠٢٣، نموذج ٤. الورقة الأصلية محلولة بالقلم — الأسئلة بس هي المتنقلة، والإجابات والشخبطة مش متنقلة. البند [32] مطبوع في الأصل «12-» وهو تكملة مسألة التكثّف، ونقلته برقمه في الترقيم المتصل [32]. في Q5-A وحدة μ مطبوعة m²/s زي الأصل. جداول معادلات الغليان والتكثّف والرسومات في صور الورقة."
   },
   {
    "id": "heat2-final-2023-takh",
