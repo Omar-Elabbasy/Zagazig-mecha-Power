@@ -72,6 +72,20 @@
      "slug": "structure",
      "papers": "data/past-exams-papers/structure.json",
      "papers_slug": "structure"
+    },
+    {
+     "course": "الرسم الهندسي",
+     "term": "الترم الثاني",
+     "slug": "engineering-drawing",
+     "papers": "data/past-exams-papers/engineering-drawing.json",
+     "papers_slug": "engineering-drawing"
+    },
+    {
+     "course": "الآلات الكهربية والتحكم",
+     "term": "الترم الثاني",
+     "slug": "control",
+     "papers": "data/past-exams-papers/control-1.json",
+     "papers_slug": "control-1"
     }
    ]
   },

@@ -1,0 +1,146 @@
+{
+ "subject": "الرسم الهندسي — Mechanical Drawing (DPE 102)",
+ "term": "الترم الثاني",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "drw-final-2024",
+   "title": "فاينل ٢٣/٥/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/engineering-drawing/drw-final-2024.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-final-2024-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-final-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "drw-final-2024-mech",
+   "title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/engineering-drawing/drw-final-2024-mech.pdf",
+   "note": "ورقة قسم الميكاترونكس — نفس كود المقرر DPE 102 — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/engineering-drawing/drw-final-2024-mech-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-final-2024-mech-p-02.jpg"
+   ]
+  },
+  {
+   "id": "drw-mid-2024",
+   "title": "ميد ٣٠/٣/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2024.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-mid-2024-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-mid-2024-p-02.jpg"
+   ]
+  },
+  {
+   "id": "drw-final-2023",
+   "title": "فاينل ٦/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/engineering-drawing/drw-final-2023.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-final-2023-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-final-2023-p-02.jpg",
+    "exams/papers/engineering-drawing/drw-final-2023-p-03.jpg"
+   ]
+  },
+  {
+   "id": "drw-mid-2023",
+   "title": "ميد ٣/٤/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2023.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-mid-2023-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-mid-2023-p-02.jpg"
+   ]
+  },
+  {
+   "id": "drw-final-2022",
+   "title": "فاينل ٢/٧/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 4,
+   "pdf": "exams/papers/engineering-drawing/drw-final-2022.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-final-2022-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-final-2022-p-02.jpg",
+    "exams/papers/engineering-drawing/drw-final-2022-p-03.jpg",
+    "exams/papers/engineering-drawing/drw-final-2022-p-04.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/engineering-drawing/drw-final-2022.pdf"
+    },
+    {
+     "label": "نسخة تانية (سكان)",
+     "file": "exams/papers/engineering-drawing/drw-final-2022-b.pdf"
+    }
+   ]
+  },
+  {
+   "id": "drw-mid-2022",
+   "title": "ميد أبريل ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2022.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-mid-2022-p-01.jpg",
+    "exams/papers/engineering-drawing/drw-mid-2022-p-02.jpg"
+   ]
+  },
+  {
+   "id": "drw-term-2021",
+   "title": "فاينل ٢٢/٦/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 1,
+   "pdf": "exams/papers/engineering-drawing/drw-term-2021.pdf",
+   "images": [
+    "exams/papers/engineering-drawing/drw-term-2021-p-01.jpg"
+   ]
+  },
+  {
+   "id": "comp-drw-finals",
+   "title": "تجميعة — امتحانات رسم",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 10,
+   "pdf": "exams/papers/engineering-drawing/comp-drw-finals.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/engineering-drawing/comp-drw-finals-p-01.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-02.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-03.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-04.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-05.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-06.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-07.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-08.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-09.jpg",
+    "exams/papers/engineering-drawing/comp-drw-finals-p-10.jpg"
+   ]
+  }
+ ]
+}
