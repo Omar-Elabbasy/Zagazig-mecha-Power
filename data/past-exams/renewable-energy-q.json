@@ -1,0 +1,2807 @@
+{
+ "subject": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+ "generated_at": "2026-12-12",
+ "paper_count": 3,
+ "question_count": 106,
+ "notes": [
+  "امتحانات الطاقة المتجددة (MPE 227) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي حلول أو شخبطة أو علامات بخط اليد مش منقولة، وأي جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "الصيغ الرياضية منقولة على سطر واحد، والجداول والرسومات المرفقة بالأسئلة موجودة زي ما هي في ملفات الـPDF."
+ ],
+ "papers": [
+  {
+   "id": "re-final-2024-answers",
+   "title": "فاينل ١٧/١/٢٠٢٤ — نموذج ٠١ بالإجابات",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 5,
+   "pdf": "exams/papers/renewable-energy/re-final-2024-answers.pdf",
+   "note": "فاينل ١٧/١/٢٠٢٤ — نموذج (A) — ٥ صفحات + ورقة إجابات. الهيدر المطبوع: Final Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 17/1/2024 — Time 3 hrs — No. of Pages (5) + Answer Sheet — No. of Questions 1، Model (A). الفولدر على درايف مسمّيه «نموذج ٠١»، والورقة نفسها مكتوب عليها Model (A). الورقة كلها ٥٢ سؤال اختيار من متعدد (٦٠ درجة)، وآخر ٨ أسئلة (45–52) مسائل حسابية. بعض الأسئلة بتشاور على رسم (سؤال 25 توصيل ألواح، 29 منظومة شبكة، 30–32 رسم محطة CSTP) والرسم موجود في الـPDF. في السؤال 8 الاختيار الرابع مطبوع «a. Transesterification» غلط بدل d، منقول زي ما هو.",
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "question_count": 52
+  },
+  {
+   "id": "re-mid-2024",
+   "title": "ميد ١٨/١١/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/renewable-energy/re-mid-2024.pdf",
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "note": "ميد ١٨/١١/٢٠٢٤ — نموذج (3) — ٤٥ دقيقة. الهيدر المطبوع: Mid Term Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 18-11-2024 — Time 45 min — No. of Pages (3) — No. of Questions 2 — Model (3). الملف فيه صفحتين بس من ٣: السؤال الأول كامل (٣٠ سؤال اختيار من متعدد، ٣٠ درجة)، وصفحة ٣ اللي فيها السؤال التاني مش موجودة في الاسكان. الأسئلة اللي بتشاور على رسم (سؤال 28) الرسم موجود في الـPDF.",
+   "question_count": 30
+  },
+  {
+   "id": "re-mid-2023",
+   "title": "ميد ٢٠/١١/٢٠٢٣ — نموذج ١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/renewable-energy/re-mid-2023.pdf",
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "note": "ميد ٢٠/١١/٢٠٢٣ — نموذج (1) — ٦٠ دقيقة. الهيدر المطبوع: Mid Term Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 20-11-2023 — Time 60 min — No. of Pages (3) + Answer Sheet — No. of Questions 2 — Model (1). خد بالك: النسخة دي نسخة إجابات — الاختيارات الصحيحة متعلّمة بالأحمر، وعليها ووترمارك ZigZag_Club. الإجابات الحمرا مش منقولة، الأسئلة بس، والووترمارك سايبينه زي ما هو. الملف فيه ٣ صفحات من ٤: السؤال الأول (٢٤ سؤال اختيار من متعدد، ٢٥ درجة) وبعده «End of Exam»، وصفحة ٤ (السؤال التاني / ورقة الإجابات) مش موجودة في الاسكان. في آخر الورقة الصيغ بتاعة زاوية السقوط مطبوعة، ونفس السؤال (٢٤) موجود في الفاينل ١٧/١/٢٠٢٤.",
+   "question_count": 24
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 1,
+   "text": "1. The characteristic of solar and wind renewable energy include: 1. Low cost, 2. Indigenous resource, 3. Nonpolluting, 4. Steady supply 5. Easy to integrated with the grid, choose the right characteristics:……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "c",
+     "text": "1,3 and 5"
+    },
+    {
+     "key": "d",
+     "text": "3,4 and 5"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 2,
+   "text": "2. Solar PV plant can be characterized as:…..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dispatchable"
+    },
+    {
+     "key": "b",
+     "text": "Non-dispatchable"
+    },
+    {
+     "key": "c",
+     "text": "Low emission plant"
+    },
+    {
+     "key": "d",
+     "text": "High cost per unit energy"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 3,
+   "text": "3. Dispatchable renewable energy plants include:……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wind"
+    },
+    {
+     "key": "b",
+     "text": "Solar"
+    },
+    {
+     "key": "c",
+     "text": "Biomass"
+    },
+    {
+     "key": "d",
+     "text": "Tidal"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 4,
+   "text": "4. Which of the following sources: 1. Wind, 2. Solar, 3. Hydro, 4. Geothermal, 5. Biomass, 6. Wave is considered low polluting resources:…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "1 and 2"
+    },
+    {
+     "key": "b",
+     "text": "3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "5 and 6"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 5,
+   "text": "5. Parabolic trough is used to generate energy from:…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wind"
+    },
+    {
+     "key": "b",
+     "text": "Solar"
+    },
+    {
+     "key": "c",
+     "text": "Biomass"
+    },
+    {
+     "key": "d",
+     "text": "Geothermal"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 6,
+   "text": "6. Which of the following renewable energy conversion techniques has the highest efficiency?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wind mill"
+    },
+    {
+     "key": "b",
+     "text": "Hydraulic Turbine"
+    },
+    {
+     "key": "c",
+     "text": "Solar PV"
+    },
+    {
+     "key": "d",
+     "text": "CSP"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 7,
+   "text": "7. Capacity Factor of a renewable plant is defined as:………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Output energy/input energy"
+    },
+    {
+     "key": "b",
+     "text": "Maximum output/ Install capacity"
+    },
+    {
+     "key": "c",
+     "text": "Average output/Installed capacity"
+    },
+    {
+     "key": "d",
+     "text": "None of the before"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 8,
+   "text": "8. Biomethane can be produced from Bagasse using the following technique:……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fermentation"
+    },
+    {
+     "key": "b",
+     "text": "Pyrolysis"
+    },
+    {
+     "key": "c",
+     "text": "Digestion"
+    },
+    {
+     "key": "d",
+     "text": "Transesterification"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 9,
+   "text": "9. Geothermal energy can be characterized as:………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dispatchable and low emission"
+    },
+    {
+     "key": "b",
+     "text": "Non-dispatchable and low emission"
+    },
+    {
+     "key": "c",
+     "text": "Non-site specific and low emission"
+    },
+    {
+     "key": "d",
+     "text": "Dispatchable and no emissions"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 10,
+   "text": "10. Egypt enjoys a high potential of:………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hydro energy"
+    },
+    {
+     "key": "b",
+     "text": "Wind energy"
+    },
+    {
+     "key": "c",
+     "text": "Geothermal energy"
+    },
+    {
+     "key": "d",
+     "text": "Biomass energy"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 11,
+   "text": "11. Benban solar PV plant in Egypt has an installed capacity of:……………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "1265 MW"
+    },
+    {
+     "key": "b",
+     "text": "1365 MW"
+    },
+    {
+     "key": "c",
+     "text": "1465 MW"
+    },
+    {
+     "key": "d",
+     "text": "1565 MW"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 12,
+   "text": "12. The planetary wind at the lower atmosphere moves from:……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "The pole to the equator"
+    },
+    {
+     "key": "b",
+     "text": "The equator to the poles"
+    },
+    {
+     "key": "c",
+     "text": "The poles to the equator with turn to west"
+    },
+    {
+     "key": "d",
+     "text": "The equator to the poles with turn to the east"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 13,
+   "text": "13. Wind Rose diagram is used to describe:…………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wind direction"
+    },
+    {
+     "key": "b",
+     "text": "Wind power intensity"
+    },
+    {
+     "key": "c",
+     "text": "Change of wind speed with time"
+    },
+    {
+     "key": "d",
+     "text": "Mean wind power density"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 14,
+   "text": "14. Vertical axis wind turbine has the advantages of; 1. Does not affected by wind direction, 2. Less turbine spacing distance, 3. Lower cut-on wind speed, 4. High output power 5. Higher efficiency compared with horizontal axis wind turbine.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "2, 3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "3, 4, and 5"
+    },
+    {
+     "key": "d",
+     "text": "2, 3 and 5"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 15,
+   "text": "15. Hybrid plant between wind and solar has the advantages:………………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Increase the plant peak power"
+    },
+    {
+     "key": "b",
+     "text": "Increase supply stability"
+    },
+    {
+     "key": "c",
+     "text": "Reduce maintenance cost"
+    },
+    {
+     "key": "d",
+     "text": "Reduce the total plant cost"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 16,
+   "text": "16. The power per unit area received from the Sun in the form of electromagnetic radiation ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "solar irradiation"
+    },
+    {
+     "key": "b",
+     "text": "solar exposure"
+    },
+    {
+     "key": "c",
+     "text": "solar irradiance"
+    },
+    {
+     "key": "d",
+     "text": "solar insolation"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 17,
+   "text": "17. An instrument used for measuring the direct solar radiation ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hygrometer"
+    },
+    {
+     "key": "b",
+     "text": "Pyranometer"
+    },
+    {
+     "key": "c",
+     "text": "Anemometer"
+    },
+    {
+     "key": "d",
+     "text": "Pyrheliometer"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 18,
+   "text": "18. The daily insolation varies with ………....",
+   "options": [
+    {
+     "key": "a",
+     "text": "Latitude"
+    },
+    {
+     "key": "b",
+     "text": "season"
+    },
+    {
+     "key": "c",
+     "text": "orientation of the surface"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 19,
+   "text": "19. For a flat surface facing towards the Equator, the surface slope is always.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Less than 90°"
+    },
+    {
+     "key": "b",
+     "text": "Greater than 90°"
+    },
+    {
+     "key": "c",
+     "text": "Between 90° and 180°"
+    },
+    {
+     "key": "d",
+     "text": "Equals 120°"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 20,
+   "text": "20. The optimum direction of a Parabolic Trough Collector (PTC) is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Towards the direction of the solar beam"
+    },
+    {
+     "key": "b",
+     "text": "towards north direction"
+    },
+    {
+     "key": "c",
+     "text": "towards the diffuse radiation"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 21,
+   "text": "21. Photovoltaic generation has the following characteristics EXCEPT:",
+   "options": [
+    {
+     "key": "a",
+     "text": "The fastest-growing energy technologies"
+    },
+    {
+     "key": "b",
+     "text": "Produce electricity from the absorption of electromagnetic radiation"
+    },
+    {
+     "key": "c",
+     "text": "Lack of noise and emissions"
+    },
+    {
+     "key": "d",
+     "text": "Produce electricity from solar thermal effect"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 22,
+   "text": "22. Most commercial PV cells have efficiencies in the range of ……. [%]",
+   "options": [
+    {
+     "key": "a",
+     "text": "25"
+    },
+    {
+     "key": "b",
+     "text": "50"
+    },
+    {
+     "key": "c",
+     "text": "65"
+    },
+    {
+     "key": "d",
+     "text": "85"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 23,
+   "text": "23. The current from the PV cells is …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Inherently Alternating Current (AC)"
+    },
+    {
+     "key": "b",
+     "text": "Alternating current (AC) and inverters change it to Direct Current (DC)"
+    },
+    {
+     "key": "c",
+     "text": "Alternating current (AC) and inverters change its frequency"
+    },
+    {
+     "key": "d",
+     "text": "Inherently Direct Current (DC)"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 24,
+   "text": "24. Tracking devices are used in PV power plants to …..…..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Increase the output of the PV panels"
+    },
+    {
+     "key": "b",
+     "text": "Convert the generated DC to AC"
+    },
+    {
+     "key": "c",
+     "text": "Change the output frequency of the PV panels"
+    },
+    {
+     "key": "d",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 25,
+   "text": "25. The output voltage of the opposite PV connection is ……. [V] (three 0.6 V cells in series, as drawn in the figure)",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.6"
+    },
+    {
+     "key": "b",
+     "text": "1.8"
+    },
+    {
+     "key": "c",
+     "text": "Zero"
+    },
+    {
+     "key": "d",
+     "text": "3"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 26,
+   "text": "26. N-type TOPCon solar panels have a temperature coefficient of -0.29 % / °C. The output at 55 °C reduces by ……….. % from the nominal design output.",
+   "options": [
+    {
+     "key": "a",
+     "text": "5.3"
+    },
+    {
+     "key": "b",
+     "text": "8.7"
+    },
+    {
+     "key": "c",
+     "text": "12.5 %"
+    },
+    {
+     "key": "d",
+     "text": "16.4"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 27,
+   "text": "27. ………………. PV systems are best suited for isolated desert areas.",
+   "options": [
+    {
+     "key": "a",
+     "text": "grid-connected"
+    },
+    {
+     "key": "b",
+     "text": "on-grid"
+    },
+    {
+     "key": "c",
+     "text": "autonomous"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 28,
+   "text": "28. In grid-connected PV systems, the …………… is an optional component",
+   "options": [
+    {
+     "key": "a",
+     "text": "inverter"
+    },
+    {
+     "key": "b",
+     "text": "module"
+    },
+    {
+     "key": "c",
+     "text": "battery"
+    },
+    {
+     "key": "d",
+     "text": "two-way meter"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 29,
+   "text": "29. In the opposite grid-tied PV system, the missing device is a ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "DC-DC converter"
+    },
+    {
+     "key": "b",
+     "text": "Battery"
+    },
+    {
+     "key": "c",
+     "text": "AC-DC converter"
+    },
+    {
+     "key": "d",
+     "text": "DC-AC inverter"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 30,
+   "text": "30. The opposite figure shows a CSTP electricity generation system. The block number 1 is called ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "PV Farm"
+    },
+    {
+     "key": "b",
+     "text": "Solar Field"
+    },
+    {
+     "key": "c",
+     "text": "Power Block"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 31,
+   "text": "31. In the same CSTP figure, the block number 2 is called ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "PV Farm"
+    },
+    {
+     "key": "b",
+     "text": "Solar Field"
+    },
+    {
+     "key": "c",
+     "text": "Power Block"
+    },
+    {
+     "key": "d",
+     "text": "Thermal Storage"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 32,
+   "text": "32. In the same CSTP figure, the component number 3 is a ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "steam turbine"
+    },
+    {
+     "key": "b",
+     "text": "gas turbine"
+    },
+    {
+     "key": "c",
+     "text": "electric generator"
+    },
+    {
+     "key": "d",
+     "text": "condenser"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 33,
+   "text": "33. Thermochemical closed-loop storage systems use ……… as a storage medium",
+   "options": [
+    {
+     "key": "a",
+     "text": "dissociated ammonia"
+    },
+    {
+     "key": "b",
+     "text": "hydrogen"
+    },
+    {
+     "key": "c",
+     "text": "molten salt"
+    },
+    {
+     "key": "d",
+     "text": "nitrogen"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 34,
+   "text": "34. Hybrid PV-CSP systems has the advantage of ……………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Balanced power generation"
+    },
+    {
+     "key": "b",
+     "text": "Optimized land utilization"
+    },
+    {
+     "key": "c",
+     "text": "Enhanced energy storage and flexibility"
+    },
+    {
+     "key": "d",
+     "text": "All of the above."
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 35,
+   "text": "35. Energy storage is used in renewable energy systems because renewable energy resources are ….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Intermittent"
+    },
+    {
+     "key": "b",
+     "text": "Dependent on weather"
+    },
+    {
+     "key": "c",
+     "text": "Both (a) and (b)"
+    },
+    {
+     "key": "d",
+     "text": "Load dependent"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 36,
+   "text": "36. Energy storage systems do not include ……… energy storage systems",
+   "options": [
+    {
+     "key": "a",
+     "text": "Electrical"
+    },
+    {
+     "key": "b",
+     "text": "Nuclear"
+    },
+    {
+     "key": "c",
+     "text": "Mechanical"
+    },
+    {
+     "key": "d",
+     "text": "Thermal"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 37,
+   "text": "37. Thermal energy storage systems stores energy in the form of ……. heat.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Sensible"
+    },
+    {
+     "key": "b",
+     "text": "Latent"
+    },
+    {
+     "key": "c",
+     "text": "Both (a) and (b)"
+    },
+    {
+     "key": "d",
+     "text": "dissipation"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 38,
+   "text": "38. Pumped hydro energy storage system stores energy in …….. form.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Mechanical"
+    },
+    {
+     "key": "b",
+     "text": "Electrical"
+    },
+    {
+     "key": "c",
+     "text": "Nuclear"
+    },
+    {
+     "key": "d",
+     "text": "Dynamic"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 39,
+   "text": "39. Gravel water energy storage system is one of the …. energy storage system",
+   "options": [
+    {
+     "key": "a",
+     "text": "Thermal"
+    },
+    {
+     "key": "b",
+     "text": "Mechanical"
+    },
+    {
+     "key": "c",
+     "text": "Latent heat"
+    },
+    {
+     "key": "d",
+     "text": "Gravitational"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 40,
+   "text": "40. CAES energy storage systems do not include ……… CAES systems",
+   "options": [
+    {
+     "key": "a",
+     "text": "Diabatic"
+    },
+    {
+     "key": "b",
+     "text": "Isothermal"
+    },
+    {
+     "key": "c",
+     "text": "adiabatic"
+    },
+    {
+     "key": "d",
+     "text": "Polytropic"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 41,
+   "text": "41. Sensible heat energy storage systems do not include ……...",
+   "options": [
+    {
+     "key": "a",
+     "text": "Aquifer TES"
+    },
+    {
+     "key": "b",
+     "text": "Hot water TES"
+    },
+    {
+     "key": "c",
+     "text": "Petrol TES"
+    },
+    {
+     "key": "d",
+     "text": "Gravel water"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 42,
+   "text": "42. Flywheel are used in electrical grid as energy storage system which stores energy in …….. form.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Mechanical"
+    },
+    {
+     "key": "b",
+     "text": "Electrical"
+    },
+    {
+     "key": "c",
+     "text": "Nuclear"
+    },
+    {
+     "key": "d",
+     "text": "latent"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 43,
+   "text": "43. ……… hydrogen storage has good storage capacity on both volumetric and mass basis.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Compressed gas"
+    },
+    {
+     "key": "b",
+     "text": "Liquid"
+    },
+    {
+     "key": "c",
+     "text": "Metal hydride"
+    },
+    {
+     "key": "d",
+     "text": "Solid state"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 44,
+   "text": "44. Supercapacitors are valid only for ……… discharge time.",
+   "options": [
+    {
+     "key": "a",
+     "text": "long"
+    },
+    {
+     "key": "b",
+     "text": "Medium"
+    },
+    {
+     "key": "c",
+     "text": "short"
+    },
+    {
+     "key": "d",
+     "text": "Very Short"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 45,
+   "text": "45. (Questions 45-52 worth 2 Marks each) A dairy farmer wants to build an anaerobic digester to treat the manure produced from 500 cows. Each cow produces 68 kg of manure per day (TS). The volatile solid (VS) of the manure is 11%. The digester is to be operated at an organic loading rate OLR of 4 kg [VS]/(m³.day) and a temperature of 35 °C. Biogas yield from manure is 288 L/kg [VS] and the methane content is 65%. — The volume of the digester required equals: …………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "1030 m³"
+    },
+    {
+     "key": "b",
+     "text": "4120 m³"
+    },
+    {
+     "key": "c",
+     "text": "2060 m³"
+    },
+    {
+     "key": "d",
+     "text": "7480 m³"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 46,
+   "text": "46. For the same digester problem — The daily energy production if the methane has a calorific value of 36 MJ/m³ equals: ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "50400 MJ/day"
+    },
+    {
+     "key": "b",
+     "text": "12600 MJ/day"
+    },
+    {
+     "key": "c",
+     "text": "25200 MJ/day"
+    },
+    {
+     "key": "d",
+     "text": "1400 MJ/day"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 47,
+   "text": "47. The primary products from Biomass Pyrolysis process mainly include:…………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Biochar"
+    },
+    {
+     "key": "b",
+     "text": "Pyrolysis oil"
+    },
+    {
+     "key": "c",
+     "text": "Synthesis gas"
+    },
+    {
+     "key": "d",
+     "text": "all the above"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 48,
+   "text": "48. All the following are biochemical processes involved on the anaerobic digestion Except:……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Acidogenesis"
+    },
+    {
+     "key": "b",
+     "text": "Transesterification"
+    },
+    {
+     "key": "c",
+     "text": "Acetogenesis"
+    },
+    {
+     "key": "d",
+     "text": "Hydrolysis"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 49,
+   "text": "49. For beam radiation on a surface located at Madison, Wisconsin, at 10:30 (solar time) on February 13, if the surface is tilted 45° from the horizontal and pointed 15° west of south. For Madison, take the latitude as 43° N and the declination angle as -14°. — The angle of incidence is ………….. degrees",
+   "options": [
+    {
+     "key": "a",
+     "text": "25"
+    },
+    {
+     "key": "b",
+     "text": "30"
+    },
+    {
+     "key": "c",
+     "text": "35"
+    },
+    {
+     "key": "d",
+     "text": "40"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 50,
+   "text": "50. In a site where the average wind speed is 8 m/sec, the air density is 1 kg/m³ and the rotor diameter of the wind turbine is 80 m, what will be the highest possible output power of the wind turbine?",
+   "options": [
+    {
+     "key": "a",
+     "text": "3050 MW"
+    },
+    {
+     "key": "b",
+     "text": "3240 MW"
+    },
+    {
+     "key": "c",
+     "text": "3430 MW"
+    },
+    {
+     "key": "d",
+     "text": "3620 MW"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 51,
+   "text": "51. The wind turbine has 100 m rotor diameter and the recommended inter-distance between wind turbines in the perpendicular direction to the wind speed is 4 rotor diameter and in the direction of the wind speed is 10 rotor diameters between wind turbines rows. For an area has 10 km front facing the wind direction and extend 5 km in the direction of the wind and consider staggered setting of the wind turbine. Find out the maximum number of wind turbines, which can be installed in the site",
+   "options": [
+    {
+     "key": "a",
+     "text": "150 unit"
+    },
+    {
+     "key": "b",
+     "text": "153 unit"
+    },
+    {
+     "key": "c",
+     "text": "156 unit"
+    },
+    {
+     "key": "d",
+     "text": "130 unit"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-final-2024-answers",
+   "number": 52,
+   "text": "52. If the height of a wind turbine hub is increased from 60 m to 80 m and the turbine rotor diameter increased from 60 m to 80 and the relation between the wind speed with height takes the form U2/U1 = (Z2/Z1)^(1/7). What will be the output of the second turbine will be compared to the first turbine?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.5"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "2.5"
+    },
+    {
+     "key": "d",
+     "text": "3"
+    }
+   ],
+   "context": [
+    "Final Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 17/1/2024، Time: 3 hrs، No. of Pages: (5) + Answer Sheet، No. of Questions: 1، Model (A)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 1,
+   "text": "1. Dispatchable renewable plant does not include: …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hydro"
+    },
+    {
+     "key": "b",
+     "text": "Geothermal"
+    },
+    {
+     "key": "c",
+     "text": "Solar PV"
+    },
+    {
+     "key": "d",
+     "text": "Biomass"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 2,
+   "text": "2. Tracking system is normally used with: …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Biomass system"
+    },
+    {
+     "key": "b",
+     "text": "Hydro system"
+    },
+    {
+     "key": "c",
+     "text": "Solar system"
+    },
+    {
+     "key": "d",
+     "text": "Geothermal system"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 3,
+   "text": "3. Importance of renewable energy comes from: ….. 1. Its lower cost compared with fossil fuels sources, 2. Stability of supply, 3. Price predictability, 4. Environmentally friendly. Which of the above is not relevant?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 4,
+   "text": "4. Which is considered free of emission renewable energy plant ….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Geothermal plant"
+    },
+    {
+     "key": "b",
+     "text": "Biomass plant"
+    },
+    {
+     "key": "c",
+     "text": "CSP plant with storage"
+    },
+    {
+     "key": "d",
+     "text": "Combined wind with biomass plant"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 5,
+   "text": "5. The capacity factor for wind is higher than: …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "CSP plant with storage"
+    },
+    {
+     "key": "b",
+     "text": "PV plant"
+    },
+    {
+     "key": "c",
+     "text": "Hydro plant"
+    },
+    {
+     "key": "d",
+     "text": "Plant operates on biogas"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 6,
+   "text": "6. Which conversion process takes place in PV plant",
+   "options": [
+    {
+     "key": "a",
+     "text": "Potential energy to mechanical energy"
+    },
+    {
+     "key": "b",
+     "text": "Kinetic energy to mechanical work"
+    },
+    {
+     "key": "c",
+     "text": "Chemical energy to electricity"
+    },
+    {
+     "key": "d",
+     "text": "Light energy to electricity"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 7,
+   "text": "7. Which of the following parameters does not have an impact on increasing the wind plant capacity factor",
+   "options": [
+    {
+     "key": "a",
+     "text": "Increase the turbine height"
+    },
+    {
+     "key": "b",
+     "text": "Use a turbine with higher cut-on speed"
+    },
+    {
+     "key": "c",
+     "text": "Increase the turbine diameter"
+    },
+    {
+     "key": "d",
+     "text": "Site with higher wind speed"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 8,
+   "text": "8. Biomass fuels do not include: …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Liquid fuel produced from Jatropha plants"
+    },
+    {
+     "key": "b",
+     "text": "Oil shale"
+    },
+    {
+     "key": "c",
+     "text": "Land fill gas"
+    },
+    {
+     "key": "d",
+     "text": "Waste briquettes"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 9,
+   "text": "9. Which of the following renewable energy technologies is considered to be less matured: ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Off shore wind"
+    },
+    {
+     "key": "b",
+     "text": "Sea wave plants"
+    },
+    {
+     "key": "c",
+     "text": "Hydroelectric"
+    },
+    {
+     "key": "d",
+     "text": "Solar PV"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 10,
+   "text": "10. The following process is used to produce biogas ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fermentation"
+    },
+    {
+     "key": "b",
+     "text": "Pyrolysis"
+    },
+    {
+     "key": "c",
+     "text": "Digestion"
+    },
+    {
+     "key": "d",
+     "text": "Transesterification"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 11,
+   "text": "11. The characteristic of solar and wind renewable energy include: 1. Low cost, 2. Indigenous resource, 3. Nonpolluting, 4. Steady supply 5. Easy to integrated with the grid, choose the right characteristics:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "c",
+     "text": "1,3 and 5"
+    },
+    {
+     "key": "d",
+     "text": "3,4 and 5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 12,
+   "text": "12. Which is the most common method to generate electricity from Hydro energy?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Recovery from a head of water by using dams"
+    },
+    {
+     "key": "b",
+     "text": "Recovery from sea wave motion"
+    },
+    {
+     "key": "c",
+     "text": "Recovery from Tidal motion"
+    },
+    {
+     "key": "d",
+     "text": "Recovery from on stream flow of water"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 13,
+   "text": "13. Dispatchable renewable energy plants include: …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wind"
+    },
+    {
+     "key": "b",
+     "text": "Biomass"
+    },
+    {
+     "key": "c",
+     "text": "Solar"
+    },
+    {
+     "key": "d",
+     "text": "Tidal"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 14,
+   "text": "14. Which of the following is sources: 1. Wind, 2. Solar, 3. Hydro, 4. Geothermal, 5. Biomass, 6. Wave; is considered low polluting resources: ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "1 and 2"
+    },
+    {
+     "key": "b",
+     "text": "3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "5 and 6"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 15,
+   "text": "15. Solar PV plant can be characterized as: …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dispatchable"
+    },
+    {
+     "key": "b",
+     "text": "Low emission plant"
+    },
+    {
+     "key": "c",
+     "text": "Non-dispatchable"
+    },
+    {
+     "key": "d",
+     "text": "High cost per unit energy"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 16,
+   "text": "16. Which of the following plants can achieve higher plant capacity: ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solar CSP plant"
+    },
+    {
+     "key": "b",
+     "text": "Concentrated Dish plant Solar"
+    },
+    {
+     "key": "c",
+     "text": "PV plant"
+    },
+    {
+     "key": "d",
+     "text": "Concentrated Tower Plant"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 17,
+   "text": "17. Geothermal energy can be characterized as: …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dispatchable and low emissions"
+    },
+    {
+     "key": "b",
+     "text": "Non-dispatchable and low emission"
+    },
+    {
+     "key": "c",
+     "text": "Non-site specific and low emission"
+    },
+    {
+     "key": "d",
+     "text": "Dispatchable and no emissions"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 18,
+   "text": "18. Biomethane can be produced from Bagasse using the following technique",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fermentation"
+    },
+    {
+     "key": "b",
+     "text": "Pyrolysis"
+    },
+    {
+     "key": "c",
+     "text": "Digestion"
+    },
+    {
+     "key": "d",
+     "text": "Transesterification"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 19,
+   "text": "19. Capacity Factor of a renewable plant is defined as: ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Output energy/input energy"
+    },
+    {
+     "key": "b",
+     "text": "Maximum output/ Install capacity"
+    },
+    {
+     "key": "c",
+     "text": "None of the before"
+    },
+    {
+     "key": "d",
+     "text": "Average output/Installed capacity"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 20,
+   "text": "20. Which of the following renewable energy conversion techniques has the highest efficiency?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hydraulic Turbine"
+    },
+    {
+     "key": "b",
+     "text": "Wind mill"
+    },
+    {
+     "key": "c",
+     "text": "Solar PV"
+    },
+    {
+     "key": "d",
+     "text": "CSP"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 21,
+   "text": "21. The power per unit area received from the Sun in the form of electromagnetic radiation …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "solar irradiation"
+    },
+    {
+     "key": "b",
+     "text": "solar exposure"
+    },
+    {
+     "key": "c",
+     "text": "solar irradiance"
+    },
+    {
+     "key": "d",
+     "text": "solar insolation"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 22,
+   "text": "22. The angle between solar beam and surface normal is known as ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Surface Azimuth"
+    },
+    {
+     "key": "b",
+     "text": "Solar Azimuth"
+    },
+    {
+     "key": "c",
+     "text": "Incidence"
+    },
+    {
+     "key": "d",
+     "text": "Zenith"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 23,
+   "text": "23. The complement to the solar zenith angle is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Surface Azimuth"
+    },
+    {
+     "key": "b",
+     "text": "Solar Azimuth"
+    },
+    {
+     "key": "c",
+     "text": "Solar Incidence"
+    },
+    {
+     "key": "d",
+     "text": "Solar altitude"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 24,
+   "text": "24. The optimum direction of a fixed flat plate collector is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Towards the direction of the solar beam"
+    },
+    {
+     "key": "b",
+     "text": "towards north direction"
+    },
+    {
+     "key": "c",
+     "text": "towards the diffuse radiation"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 25,
+   "text": "25. The operating temperature of a central receiver power tower of a solar plant is ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "500 – 1000 °C"
+    },
+    {
+     "key": "b",
+     "text": "100 – 200 °C"
+    },
+    {
+     "key": "c",
+     "text": "5000 – 10000 °C"
+    },
+    {
+     "key": "d",
+     "text": "1000 – 5000 °C"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 26,
+   "text": "26. The sun-radiated solar energy on the surface of earth in a normal sunny day is approximately …",
+   "options": [
+    {
+     "key": "a",
+     "text": "1320 W/m²"
+    },
+    {
+     "key": "b",
+     "text": "100 W/m²"
+    },
+    {
+     "key": "c",
+     "text": "1500 W/m²"
+    },
+    {
+     "key": "d",
+     "text": "1 kW/m²"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 27,
+   "text": "27. An instrument used for measuring total solar radiation …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hygrometer"
+    },
+    {
+     "key": "b",
+     "text": "Pyranometer"
+    },
+    {
+     "key": "c",
+     "text": "Anemometer"
+    },
+    {
+     "key": "d",
+     "text": "Pyrheliometer"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 28,
+   "text": "28. The opposite figure shows a ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "parabolic trough CSP"
+    },
+    {
+     "key": "b",
+     "text": "Linear Fresnel CSP"
+    },
+    {
+     "key": "c",
+     "text": "Central receiver (power tower) CSP"
+    },
+    {
+     "key": "d",
+     "text": "Dish CSP"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 29,
+   "text": "29. The clear sky solar radiation on a horizontal plane varies with ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "The length of the day"
+    },
+    {
+     "key": "b",
+     "text": "the orientation of the surface"
+    },
+    {
+     "key": "c",
+     "text": "Variation in atmospheric absorption"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2024",
+   "number": 30,
+   "text": "30. An inverter is a device used to convert …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "AC/DC"
+    },
+    {
+     "key": "b",
+     "text": "DC/AC"
+    },
+    {
+     "key": "c",
+     "text": "DC/DC"
+    },
+    {
+     "key": "d",
+     "text": "AC/AC"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 18-11-2024، Time: 45 min، No. of Pages: (3)، No. of Questions: 2، Model (3)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 1,
+   "text": "1. Importance of renewable energy comes from: 1. It lower cost compared with fossil fuels sources, 2. Stability of supply, 3. Price predictability, 4. Environmentally friendly. Which of the above is not relevant?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 2,
+   "text": "2. Dispatchable renewable plant does not include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hydro"
+    },
+    {
+     "key": "b",
+     "text": "Geothermal"
+    },
+    {
+     "key": "c",
+     "text": "Wind"
+    },
+    {
+     "key": "d",
+     "text": "Biomass"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 3,
+   "text": "3. Which is considered free of emission renewable energy plant",
+   "options": [
+    {
+     "key": "a",
+     "text": "Geothermal plant"
+    },
+    {
+     "key": "b",
+     "text": "Biomass plant"
+    },
+    {
+     "key": "c",
+     "text": "Combined wind with biomass plant"
+    },
+    {
+     "key": "d",
+     "text": "CSP plant with storage"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 4,
+   "text": "4. Which of the following is considered as Tertiary energy source",
+   "options": [
+    {
+     "key": "a",
+     "text": "Natural gas"
+    },
+    {
+     "key": "b",
+     "text": "Hydrogen"
+    },
+    {
+     "key": "c",
+     "text": "Electricity"
+    },
+    {
+     "key": "d",
+     "text": "Heavy fuel"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 5,
+   "text": "5. Which conversion process takes place in PV plant",
+   "options": [
+    {
+     "key": "a",
+     "text": "Potential energy to mechanical energy"
+    },
+    {
+     "key": "b",
+     "text": "Kinetic energy to mechanical work"
+    },
+    {
+     "key": "c",
+     "text": "Chemical energy to electricity"
+    },
+    {
+     "key": "d",
+     "text": "Light energy to electricity"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 6,
+   "text": "6. The capacity factor for wind in higher than:",
+   "options": [
+    {
+     "key": "a",
+     "text": "CSP plant with storage"
+    },
+    {
+     "key": "b",
+     "text": "Hydro plant"
+    },
+    {
+     "key": "c",
+     "text": "PV plant"
+    },
+    {
+     "key": "d",
+     "text": "Plant operates on biogas"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 7,
+   "text": "7. Biomass fuels do not include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Waste briquettes"
+    },
+    {
+     "key": "b",
+     "text": "Land fill gas"
+    },
+    {
+     "key": "c",
+     "text": "Liquid fuel produced from Jatropha plants"
+    },
+    {
+     "key": "d",
+     "text": "Oil shale"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 8,
+   "text": "8. The following process is used to produce biogas",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fermentation"
+    },
+    {
+     "key": "b",
+     "text": "Pyrolysis"
+    },
+    {
+     "key": "c",
+     "text": "Digestion"
+    },
+    {
+     "key": "d",
+     "text": "Transesterification"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 9,
+   "text": "9. Which is the most common method to generate electricity from Hydro energy?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Recovery from Tidal motion"
+    },
+    {
+     "key": "b",
+     "text": "Recovery from sea wave motion"
+    },
+    {
+     "key": "c",
+     "text": "Recovery from on stream flow of water"
+    },
+    {
+     "key": "d",
+     "text": "Recovery from a head of water by using dams"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 10,
+   "text": "10. By 2040 it is expected that electricity generated in Egypt from renewable energy will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher than the electricity generated from fossil fuels"
+    },
+    {
+     "key": "b",
+     "text": "Lower than electricity generated from fossil fuels"
+    },
+    {
+     "key": "c",
+     "text": "Equal to electricity generated from fossil fuels"
+    },
+    {
+     "key": "d",
+     "text": "40% of the total electricity generated"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 11,
+   "text": "11. The power per unit area received from the Sun in the form of electromagnetic radiation …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "solar irradiation"
+    },
+    {
+     "key": "b",
+     "text": "solar exposure"
+    },
+    {
+     "key": "c",
+     "text": "solar irradiance"
+    },
+    {
+     "key": "d",
+     "text": "solar insolation"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 12,
+   "text": "12. The clear sky solar radiation on a horizontal plane varies with ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "The length of the day"
+    },
+    {
+     "key": "b",
+     "text": "the orientation of the surface"
+    },
+    {
+     "key": "c",
+     "text": "Variation in atmospheric absorption"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 13,
+   "text": "13. The formula N = (2/15) cos⁻¹(−tan φ tan δ) is used to calculate ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "The number of days in the year, N"
+    },
+    {
+     "key": "b",
+     "text": "The number of hours in the day, N"
+    },
+    {
+     "key": "c",
+     "text": "The order of the day in the year (the day number), N"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 14,
+   "text": "14. The angle between solar beam and surface normal is known as ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Surface Azimuth"
+    },
+    {
+     "key": "b",
+     "text": "Solar Azimuth"
+    },
+    {
+     "key": "c",
+     "text": "Incidence"
+    },
+    {
+     "key": "d",
+     "text": "Zenith"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 15,
+   "text": "15. The complement to the solar zenith angle is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Surface Azimuth"
+    },
+    {
+     "key": "b",
+     "text": "Solar Azimuth"
+    },
+    {
+     "key": "c",
+     "text": "Solar Incidence"
+    },
+    {
+     "key": "d",
+     "text": "Solar altitude"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 16,
+   "text": "16. The optimum direction of a fixed flat plate collector is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Towards the direction of the solar beam"
+    },
+    {
+     "key": "b",
+     "text": "towards north direction"
+    },
+    {
+     "key": "c",
+     "text": "towards the diffuse radiation"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 17,
+   "text": "17. A Solar Thermal Collector …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Collects solar energy and reflects it back"
+    },
+    {
+     "key": "b",
+     "text": "Absorbs the solar radiation and dissipates it into the ambient"
+    },
+    {
+     "key": "c",
+     "text": "Collects and directly converts solar energy into electrical energy"
+    },
+    {
+     "key": "d",
+     "text": "Collects and converts solar energy into thermal energy"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 18,
+   "text": "18. The operating temperature of a central receiver power tower of a solar plant is ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "500 – 1000 °C"
+    },
+    {
+     "key": "b",
+     "text": "100 – 200 °C"
+    },
+    {
+     "key": "c",
+     "text": "5000 – 10000 °C"
+    },
+    {
+     "key": "d",
+     "text": "1000 – 5000 °C"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 19,
+   "text": "19. The sun-radiated solar energy on the surface of earth in a normal sunny day is approximately …",
+   "options": [
+    {
+     "key": "a",
+     "text": "1320 W/m²"
+    },
+    {
+     "key": "b",
+     "text": "100 W/m²"
+    },
+    {
+     "key": "c",
+     "text": "1500 W/m²"
+    },
+    {
+     "key": "d",
+     "text": "1 kW/m²"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 20,
+   "text": "20. An instrument used for measuring total solar radiation …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hygrometer"
+    },
+    {
+     "key": "b",
+     "text": "Pyranometer"
+    },
+    {
+     "key": "c",
+     "text": "Anemometer"
+    },
+    {
+     "key": "d",
+     "text": "Pyrheliometer"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 21,
+   "text": "21. The opposite figure shows a ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "parabolic trough CSP"
+    },
+    {
+     "key": "b",
+     "text": "Linear Fresnel CSP"
+    },
+    {
+     "key": "c",
+     "text": "Central receiver (power tower) CSP"
+    },
+    {
+     "key": "d",
+     "text": "Dish CSP"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 22,
+   "text": "22. CSP has the advantage of …….. over PV",
+   "options": [
+    {
+     "key": "a",
+     "text": "Lower capital and operational cost"
+    },
+    {
+     "key": "b",
+     "text": "Extreme higher efficiency"
+    },
+    {
+     "key": "c",
+     "text": "Inherent thermal storage capability"
+    },
+    {
+     "key": "d",
+     "text": "Low maintenance rates"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 23,
+   "text": "23. The following are types of CSP plants Except ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Linear Fresnel"
+    },
+    {
+     "key": "b",
+     "text": "Central receiver (power tower)"
+    },
+    {
+     "key": "c",
+     "text": "Concentrated photovoltaic power"
+    },
+    {
+     "key": "d",
+     "text": "Parabolic trough"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  },
+  {
+   "paper_id": "re-mid-2023",
+   "number": 24,
+   "text": "24. [2 degrees] For beam radiation on a surface located at Madison, Wisconsin, at 10:30 (solar time) on February 13, if the surface is tilted 45° from the horizontal and pointed 15° west of south, take the latitude as 43° N and the declination angle as -14°. — The angle of incidence is ……………degrees",
+   "options": [
+    {
+     "key": "a",
+     "text": "25"
+    },
+    {
+     "key": "b",
+     "text": "30"
+    },
+    {
+     "key": "c",
+     "text": "35"
+    },
+    {
+     "key": "d",
+     "text": "40"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Renewable Energy (MPE 227)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 20-11-2023، Time: 60 min، No. of Pages: (3) + Answer Sheet، No. of Questions: 2، Model (1)."
+   ]
+  }
+ ]
+}

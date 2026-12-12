@@ -263,9 +263,10 @@
     {
      "course": "الطاقة المتجددة",
      "term": "الترم الثاني",
-     "slug": "renewable-energy",
+     "slug": "renewable-energy-q",
      "papers": "data/past-exams-papers/renewable-energy.json",
-     "papers_slug": "renewable-energy"
+     "papers_slug": "renewable-energy",
+     "data": "data/past-exams/renewable-energy-q.json"
     }
    ]
   },
