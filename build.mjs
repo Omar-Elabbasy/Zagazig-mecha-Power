@@ -1739,7 +1739,7 @@ function buildPastExamQuestions(y, s) {
         <div class="q-head"><span class="q-num">${esc(String(q.number))}</span><span class="q-tag">${esc(p.kind_ar || PAST_KIND[p.kind] || 'سؤال')}</span></div>
         ${(q.context || []).length ? `<div class="q-ctx">${esc(q.context.join(' '))}</div>` : ''}
         <p class="q-text">${esc(q.text || '')}</p>
-        <ol class="q-opts">${(q.options || []).map((o) => `<li><b>${esc(o.key)}</b><span>${esc(o.text)}</span></li>`).join('')}</ol>
+        ${(q.options || []).length ? `<ol class="q-opts">${q.options.map((o) => `<li><b>${esc(o.key)}</b><span>${esc(o.text)}</span></li>`).join('')}</ol>` : ''}
         ${q.note ? `<p class="q-note">${esc(q.note)}</p>` : ''}
       </article>`
         )
