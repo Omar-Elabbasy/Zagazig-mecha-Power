@@ -1,9 +1,11 @@
 {
  "subject": "انتقال الحرارة (2) — Heat 2",
  "generated_at": "2026-12-12",
- "paper_count": 4,
- "question_count": 75,
- "notes": "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول.",
+ "paper_count": 5,
+ "question_count": 105,
+ "notes": [
+  "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول."
+ ],
  "papers": [
   {
    "id": "heat2-mid-2026",
@@ -63,15 +65,27 @@
   },
   {
    "id": "heat2-mid-2019-1",
-   "title": "ميد ٣١ مارس ٢٠١٩ — Heat transfer (2)",
+   "title": "ميد ٣١ مارس ٢٠١٩ (نموذج ١)",
    "date": "٣١ مارس ٢٠١٩",
    "kind": "mid",
    "kind_ar": "ميدترم",
-   "pages": 3,
+   "pages": 4,
    "question_count": 30,
    "course": "انتقال الحرارة (2) — Heat 2",
    "pdf": "exams/papers/heat-2/heat2-mid-2019-1.pdf",
-   "note": "ميد ٣١ مارس ٢٠١٩ (Academic 2018-2019) — ٣٠ سؤال اختيار من متعدد (a–d) في ٣ بلوكات: لوح مستوي (1–10)، tube bank (11–20)، دكت مستطيل بفيض إشعاعي ثابت (21–30). ساعة واحدة، ٣٠ درجة، EMP، Mechanical Power Engineering. صفحة ١ في الملف = ورقة إجابات (bubble sheet) فاضية للامتحان نفسه، وصفحات ٢–٤ هي الورقة — الورقة نضيفة من غير شخبطة. في سؤال [10] الاختيار (d) صيغته مقطوعة/مش واضحة في السكان فكتبت مكانه «غير واضح في السكان». مفيش حلول معاها."
+   "note": "ميد ٣١ مارس ٢٠١٩ (Academic 2018-2019) — ٣٠ سؤال اختيار من متعدد (a–d) في ٣ بلوكات: لوح مستوي (1–10)، tube bank (11–20)، دكت مستطيل بفيض إشعاعي ثابت (21–30). ساعة واحدة، ٣٠ درجة، EMP، Mechanical Power Engineering. صفحة ١ في الملف = ورقة إجابات (bubble sheet) فاضية للامتحان نفسه، وصفحات ٢–٤ هي الورقة — الورقة نضيفة من غير شخبطة. في سؤال [10] الاختيار (d) صيغته مقطوعة/مش واضحة في السكان فكتبت مكانه «غير واضح في السكان». مفيش حلول معاها. ده نموذج ١؛ نموذج ٢ لنفس الامتحان موجود في تبويب منفصل."
+  },
+  {
+   "id": "heat2-mid-2019-2",
+   "title": "ميد ٣١ مارس ٢٠١٩ (نموذج ٢)",
+   "date": "٣١ مارس ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 4,
+   "question_count": 30,
+   "course": "انتقال الحرارة (2) — Heat 2",
+   "pdf": "exams/papers/heat-2/heat2-mid-2019-2.pdf",
+   "note": "ده نموذج ٢ من امتحان ٣١ مارس ٢٠١٩ (Academic 2018-2019)، مش نسخة من نموذج ١. نفس الجلسة، لكن ترتيب المسائل والمعطيات والاختيارات مختلفة: حزمة أنابيب (1–10)، دكت مستطيل (11–20)، لوح مستوي (21–30). ساعة واحدة، ٣٠ درجة، EMP، Mechanical Power Engineering. أول صفحة في الـPDF ورقة إجابات فاضية، وبعدها ٣ صفحات أسئلة. اتكتبت الكسور في سؤال [30] في سطر واحد، والاختيار (d) مش واضح في السكان. مفيش حلول مرفقة."
   }
  ],
  "questions": [
@@ -2197,6 +2211,896 @@
     "Q3 — Air at T_i = 10°C enters an 18-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4.5 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 400 W/m². Determine:",
     "Air: V = 4.5 m/s، T_i = 10°C، مقطع 0.15 m × 0.20 m، L = 18 m، q''_s = 400 W/m² ثابت (الرسم في صورة الورقة).",
     "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 1,
+   "text": "[1] The maximum velocity: V_max =",
+   "options": [
+    {
+     "key": "a",
+     "text": "9 m/s"
+    },
+    {
+     "key": "b",
+     "text": "14.2 m/s"
+    },
+    {
+     "key": "c",
+     "text": "19.5 m/s"
+    },
+    {
+     "key": "d",
+     "text": "12 m/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 2,
+   "text": "[2] The Reynolds number: Re_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "3964"
+    },
+    {
+     "key": "b",
+     "text": "12023.39"
+    },
+    {
+     "key": "c",
+     "text": "9018.2"
+    },
+    {
+     "key": "d",
+     "text": "18853.5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 3,
+   "text": "[3] The average Nusselt number: Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "89.53"
+    },
+    {
+     "key": "b",
+     "text": "74.7"
+    },
+    {
+     "key": "c",
+     "text": "126.5"
+    },
+    {
+     "key": "d",
+     "text": "173.7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 4,
+   "text": "[4] The average heat transfer coefficient over the plate: h̄_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "107.6 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "284.8 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "129 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "207.4 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 5,
+   "text": "[5] The total number of tubes: N =",
+   "options": [
+    {
+     "key": "a",
+     "text": "330"
+    },
+    {
+     "key": "b",
+     "text": "300"
+    },
+    {
+     "key": "c",
+     "text": "10"
+    },
+    {
+     "key": "d",
+     "text": "100"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 6,
+   "text": "[6] The heat transfer surface area: A_s =",
+   "options": [
+    {
+     "key": "a",
+     "text": "18.85 m²"
+    },
+    {
+     "key": "b",
+     "text": "5.025 m²"
+    },
+    {
+     "key": "c",
+     "text": "0.5025 m²"
+    },
+    {
+     "key": "d",
+     "text": "41.47 m²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 7,
+   "text": "[7] The mass flow rate of air: ṁ =",
+   "options": [
+    {
+     "key": "a",
+     "text": "14.8 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "1.25 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "5.551 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "26.23 kg/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 8,
+   "text": "[8] The fluid exit temperature: T_o =",
+   "options": [
+    {
+     "key": "a",
+     "text": "56.5 °C"
+    },
+    {
+     "key": "b",
+     "text": "39.2 °C"
+    },
+    {
+     "key": "c",
+     "text": "46.17 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 9,
+   "text": "[9] The log mean temperature difference: ΔT_m =",
+   "options": [
+    {
+     "key": "a",
+     "text": "48.5 °C"
+    },
+    {
+     "key": "b",
+     "text": "100.83 °C"
+    },
+    {
+     "key": "c",
+     "text": "120.64 °C"
+    },
+    {
+     "key": "d",
+     "text": "70.44 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 10,
+   "text": "[10] The rate of heat transfer: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "65.22 kW"
+    },
+    {
+     "key": "b",
+     "text": "40.52 kW"
+    },
+    {
+     "key": "c",
+     "text": "539.3 kW"
+    },
+    {
+     "key": "d",
+     "text": "204.115 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q1: A tube bank of 2-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 6 cm between the centerlines of any two adjacent tubes (S_L = S_T = 6 cm). Air approaches the tube bank in the normal direction at T∞ = 10°C and 1 atm with a mean velocity V = 8 m/s. There are N_L = 22 rows in the flow direction with N_T = 15 tubes in each row with an average surface temperature T_s = 130°C. Determine:",
+    "الرسم: S_L = S_T = 6 cm، D = 2 cm، T_s = 130°C، Rows 1, 2, 22. في الرسم رقم سرعة الدخول مش واضح؛ نص المسألة بيكتب V = 8 m/s.",
+    "خواص الهواء: ρ = 1.028 kg/m³، k = 0.02881 W/m.K، c_p = 1007 J/kg.K، Pr = 0.7177، μ = 2.052×10⁻⁵ kg/m.s، Pr_s = 0.7041.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 11,
+   "text": "[11] Air mass flow rate: ṁ =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.16 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "2.2 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "1.2 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "0.14 kg/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 12,
+   "text": "[12] Reynolds number: Re_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "764"
+    },
+    {
+     "key": "b",
+     "text": "43899.7"
+    },
+    {
+     "key": "c",
+     "text": "49387"
+    },
+    {
+     "key": "d",
+     "text": "35000"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 13,
+   "text": "[13] The entry lengths: L_fd =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.714 m"
+    },
+    {
+     "key": "b",
+     "text": "0.714 m"
+    },
+    {
+     "key": "c",
+     "text": "0.834"
+    },
+    {
+     "key": "d",
+     "text": "2.4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 14,
+   "text": "[14] The Nusselt number: Nu_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "115.3"
+    },
+    {
+     "key": "b",
+     "text": "32.6"
+    },
+    {
+     "key": "c",
+     "text": "104.93"
+    },
+    {
+     "key": "d",
+     "text": "248"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 15,
+   "text": "[15] Heat transfer coefficient: h =",
+   "options": [
+    {
+     "key": "a",
+     "text": "15.61 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "2.4 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "10.7 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "17.16 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 16,
+   "text": "[16] The duct area surface: A_s =",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.3 m²"
+    },
+    {
+     "key": "b",
+     "text": "2.7 m²"
+    },
+    {
+     "key": "c",
+     "text": "12.6 m²"
+    },
+    {
+     "key": "d",
+     "text": "4.2 m²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 17,
+   "text": "[17] The rate of heat: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1080 W"
+    },
+    {
+     "key": "b",
+     "text": "2160 W"
+    },
+    {
+     "key": "c",
+     "text": "2520 W"
+    },
+    {
+     "key": "d",
+     "text": "5040 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 18,
+   "text": "[18] The exit air temperature: T_m,o =",
+   "options": [
+    {
+     "key": "a",
+     "text": "37.6 °C"
+    },
+    {
+     "key": "b",
+     "text": "41.31 °C"
+    },
+    {
+     "key": "c",
+     "text": "23.4 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 19,
+   "text": "[19] The surface temperature at the exit: T_s,e =",
+   "options": [
+    {
+     "key": "a",
+     "text": "64.61 °C"
+    },
+    {
+     "key": "b",
+     "text": "48.9 °C"
+    },
+    {
+     "key": "c",
+     "text": "40 °C"
+    },
+    {
+     "key": "d",
+     "text": "76.03 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 20,
+   "text": "[20] The relationship between the thermal and hydrodynamic boundary layer thickness is governed by the ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "Peclet nub."
+    },
+    {
+     "key": "b",
+     "text": "Fourier nub."
+    },
+    {
+     "key": "c",
+     "text": "Stanton nub."
+    },
+    {
+     "key": "d",
+     "text": "Prandtl nub."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q2: Air at T_i = 20°C enters a 6-m-long rectangular duct of cross section 0.15 m × 0.20 m at a velocity V = 4 m/s. The duct is subjected to uniform radiation heating throughout the surface at a rate q''_s = 600 W/m². Determine:",
+    "الرسم: مقطع 0.15 m × 0.20 m، L = 6 m، V = 4 m/s، T_i = 20°C، q''_s = 600 W/m² ثابت.",
+    "خواص الهواء: ρ = 1.184 kg/m³، k = 0.02551 W/m.K، Pr = 0.7296، ν = 1.562×10⁻⁵ m²/s، c_p = 1007 J/kg.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 21,
+   "text": "[21] The distance from the leading edge of the plate where the flow becomes turbulent: x_cr =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5 m"
+    },
+    {
+     "key": "b",
+     "text": "2.5 m"
+    },
+    {
+     "key": "c",
+     "text": "1.5 m"
+    },
+    {
+     "key": "d",
+     "text": "4 m"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 22,
+   "text": "[22] The thickness of the boundary layer at x_cr: δ_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "10.6 mm"
+    },
+    {
+     "key": "b",
+     "text": "7.3 mm"
+    },
+    {
+     "key": "c",
+     "text": "7.5 mm"
+    },
+    {
+     "key": "d",
+     "text": "12.72 mm"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 23,
+   "text": "[23] The thickness of the thermal boundary layer at x_cr: δ_t =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.7 mm"
+    },
+    {
+     "key": "b",
+     "text": "11.8 mm"
+    },
+    {
+     "key": "c",
+     "text": "14.1 mm"
+    },
+    {
+     "key": "d",
+     "text": "8.4 mm"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 24,
+   "text": "[24] at x = 1.2 m from the leading edge of the plate the local Nusselt number: Nu_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "272"
+    },
+    {
+     "key": "b",
+     "text": "112.136"
+    },
+    {
+     "key": "c",
+     "text": "212.5"
+    },
+    {
+     "key": "d",
+     "text": "188.56"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 25,
+   "text": "[25] at x = 1.2 m from the leading edge of the plate the local heat transfer: h_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.3 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "2.55 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "6.19 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "4.82 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 26,
+   "text": "[26] at trailing edge Re_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "11.12347 × 10⁵"
+    },
+    {
+     "key": "b",
+     "text": "4.82 × 10⁵"
+    },
+    {
+     "key": "c",
+     "text": "2300"
+    },
+    {
+     "key": "d",
+     "text": "16.68521 × 10⁵"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 27,
+   "text": "[27] The average Nusselt number over the plate: Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "750"
+    },
+    {
+     "key": "b",
+     "text": "2374.12"
+    },
+    {
+     "key": "c",
+     "text": "1499.88"
+    },
+    {
+     "key": "d",
+     "text": "2024"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 28,
+   "text": "[28] The average heat transfer coefficient over the plate: h̄_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "28.9 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "23.8 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "12.98 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "8.25 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 29,
+   "text": "[29] The rate of heat transfer from the plate: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1228 W"
+    },
+    {
+     "key": "b",
+     "text": "3312 W"
+    },
+    {
+     "key": "c",
+     "text": "6936 W"
+    },
+    {
+     "key": "d",
+     "text": "7791.86 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2019-2",
+   "number": 30,
+   "text": "[30] Stanton number =",
+   "options": [
+    {
+     "key": "a",
+     "text": "h_L / (Re_L Pr)"
+    },
+    {
+     "key": "b",
+     "text": "Nu_L / Re_L"
+    },
+    {
+     "key": "c",
+     "text": "Nu_L / (Re_L Pr)"
+    },
+    {
+     "key": "d",
+     "text": "غير واضح في السكان"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Academic: 2018-2019 — Course level: 3rd year — Course: Heat transfer 2 — Course Code: EMP — Date: 31/3/2019 — Exam Time: 1 hour — Full Mark: 30 — Midterm Exam — M 2 — «Answer all questions» — «Choose one answer only».",
+    "Q3: Air at 20°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 80°C with a velocity of 6 m/s. Determine:",
+    "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
+    "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
    ]
   }
  ]
