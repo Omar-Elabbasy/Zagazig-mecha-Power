@@ -11,6 +11,54 @@
      "data": "data/past-exams/electronics-circuits-q.json"
     },
     {
+     "course": "الآلات الكهربية والتحكم — أسئلة السنين",
+     "term": "الترم الثاني",
+     "slug": "control-1-q",
+     "data": "data/past-exams/control-1-q.json"
+    },
+    {
+     "course": "اللغة الانجليزية الفنية (2) — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "english-q",
+     "data": "data/past-exams/english-q.json"
+    },
+    {
+     "course": "علوم المواد — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "material-q",
+     "data": "data/past-exams/material-q.json"
+    },
+    {
+     "course": "برمجة الحاسب (2) — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "programming-q",
+     "data": "data/past-exams/programming-q.json"
+    },
+    {
+     "course": "تكنولوجيا الانتاج — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "production-q",
+     "data": "data/past-exams/production-q.json"
+    },
+    {
+     "course": "ميكانيكا الموائع (1) — أسئلة السنين",
+     "term": "الترم الثاني",
+     "slug": "fluid-1-q",
+     "data": "data/past-exams/fluid-1-q.json"
+    },
+    {
+     "course": "الرسم الهندسي — أسئلة السنين",
+     "term": "الترم الثاني",
+     "slug": "engineering-drawing-q",
+     "data": "data/past-exams/engineering-drawing-q.json"
+    },
+    {
+     "course": "ميكانيكا (استاتيكا وديناميكا) — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "mechanics-1-q",
+     "data": "data/past-exams/mechanics-1-q.json"
+    },
+    {
      "course": "الديناميكا الحرارية (1)",
      "term": "الترم الأول",
      "slug": "aldynamyka-alhraryh-1",
@@ -29,6 +77,12 @@
      "slug": "math",
      "papers": "data/past-exams-papers/math.json",
      "papers_slug": "math"
+    },
+    {
+     "course": "رياضيات هندسية — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "math-q",
+     "data": "data/past-exams/math-q.json"
     },
     {
      "course": "تكنولوجيا الانتاج",
@@ -78,6 +132,12 @@
      "slug": "structure",
      "papers": "data/past-exams-papers/structure.json",
      "papers_slug": "structure"
+    },
+    {
+     "course": "نظرية الإنشاءات — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "structure-q",
+     "data": "data/past-exams/structure-q.json"
     },
     {
      "course": "الرسم الهندسي",
