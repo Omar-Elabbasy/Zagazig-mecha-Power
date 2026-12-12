@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 36,
- "paper_count": 5,
+ "question_count": 46,
+ "paper_count": 6,
  "papers": [
   {
    "id": "mid-2024",
@@ -64,6 +64,19 @@
    "read_from": "image",
    "note": "هيدر الورقة: Final Term Exam، ٦/٦/٢٠٢٣، الزمن ٣ ساعات، ٥ أسئلة في ٣ صفحات. السؤال الخامس ٨ اختيار من متعدد في التروس، والجدول المرفق فيه تفاوتات الثقوب والأعمدة للأسئلة ٢ (مطبوع في الورقة ومتنقلش). الرسومات نفسها محتاجة تشوف الورقة.",
    "pdf": "exams/papers/engineering-drawing/drw-final-2023.pdf"
+  },
+  {
+   "id": "final-2022",
+   "title": "فاينل ٢/٧/٢٠٢٢",
+   "date": "2/7/2022",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Mechanical Drawing",
+   "pages": 4,
+   "question_count": 11,
+   "read_from": "image",
+   "note": "هيدر الورقة: الترم الثاني ٢٠٢١/٢٠٢٢، ٢/٧/٢٠٢٢، مجموع الدرجات ٩٠، الزمن ٣ ساعات، ٥ أسئلة. النسخة اللي عندنا هي نسخة «Model Answer» — فيها إجابات موديل بخط أحمر (دوائر على الاختيارات الصح ودرجات)؛ الإجابات دي متنقلتش للأسئلة. جداول التفاوتات (Tolerance Chart / Fit Chart) في السؤال ٢ مطبوعة في الورقة ومتنقلش.",
+   "pdf": "exams/papers/engineering-drawing/drw-final-2022.pdf"
   },
   {
    "id": "term-2021",
@@ -722,6 +735,226 @@
    ]
   },
   {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "1. Please assemble the parts and draw to a full scale: an assembled sectional front elevation and top view. On the two views, please show all the necessary annotations, and assembly dimensions. Point out the parts (أشر إلى الأجزاء في التجميعة ورَقّمها). Draw the bill of materials table. (40 Marks)\n(القطع في الورقة: 1 Body C.I.، 2 Valve Seat G.M.، 3 Valve G.M.، 4 Cover C.I.، 5 Stud M.S. — تجميعة صمام عدم رجوع)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "2. For the completed fits only in this assembly, what are the maximum and minimum allowances and fit types associated with these fits? (12 Marks)\n(جداول التفاوتات والـ Fit Chart مطبوعة في الورقة: 110 H7/f7، 100 H7/g6، 85 H7/n6، 70 H7/e6)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "3. On the two views of this assembly, please add the following geometrical tolerances: (12 Marks)\nI- Surface D should be concentric with surface A by 0.02.\nII- Surface E should be concentric with surface A by 0.03.\nIII- Surface C should be parallel to surface B by 0.02.\nIV- Surface F should be perpendicular to surface B by 0.01.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "4. Draw to a full scale the front and side views of the double-bearing swivel support shown in the following figure. Please show the welding symbols on the suitable view for the following: (14 Marks)\nI- Parts A are welded to part B using a double bevel weld of size 6 mm.\nII- Part B is welded to part C using an all around single-J weld of size 8 mm (arrow side).\nIII- Parts D are welded to parts A using an all-around double fillet weld of size 5 mm.\nIV- Parts E are welded to parts A and part B using a double fillet weld of size 5 mm.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.1",
+   "text": "5-A. What is the number of minimum features required to model this kitchen jug (body+handle+cavity)?",
+   "options": [
+    {
+     "key": "a",
+     "text": "One feature"
+    },
+    {
+     "key": "b",
+     "text": "Two features"
+    },
+    {
+     "key": "c",
+     "text": "Three features"
+    },
+    {
+     "key": "d",
+     "text": "Four features"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.2",
+   "text": "5-B. If you know that each plane (planes 1, 2, 3, and 4) contains one sketch, what is the minimum number of sketches that should be drafted to model this kitchen jug (body+handle+cavity)?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Four sketches"
+    },
+    {
+     "key": "b",
+     "text": "Six sketches"
+    },
+    {
+     "key": "c",
+     "text": "Eight sketches"
+    },
+    {
+     "key": "d",
+     "text": "More than eight sketches"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.3",
+   "text": "5-C. To produce the body of this kitchen jug, we should use ______ command.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Extrude Boss/Base"
+    },
+    {
+     "key": "b",
+     "text": "Revolve Boss/Base"
+    },
+    {
+     "key": "c",
+     "text": "Sweep Boss/Base"
+    },
+    {
+     "key": "d",
+     "text": "Loft Boss/Base"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.4",
+   "text": "5-D. To produce the handle of this kitchen jug, we should use ______ command.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Extrude Boss/Base"
+    },
+    {
+     "key": "b",
+     "text": "Revolve Boss/Base"
+    },
+    {
+     "key": "c",
+     "text": "Sweep Boss/Base"
+    },
+    {
+     "key": "d",
+     "text": "Loft Boss/Base"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.5",
+   "text": "5-E. To produce the cavity of this kitchen jug, we should use ______ command.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Extrude cut"
+    },
+    {
+     "key": "b",
+     "text": "Loft cut"
+    },
+    {
+     "key": "c",
+     "text": "Shell"
+    },
+    {
+     "key": "d",
+     "text": "Loft cut or Shell"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
+   "paper_id": "final-2022",
+   "paper_title": "فاينل ٢/٧/٢٠٢٢",
+   "paper_date": "2/7/2022",
+   "paper_kind": "final",
+   "number": "5.6",
+   "text": "5-F. To use a standard part (bolt, nut, gear, etc.), you may use",
+   "options": [
+    {
+     "key": "a",
+     "text": "Manager Panel"
+    },
+    {
+     "key": "b",
+     "text": "Hole Wizard"
+    },
+    {
+     "key": "c",
+     "text": "Toolbox"
+    },
+    {
+     "key": "d",
+     "text": "Design panel"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 2nd term 2021/2022 — 2-7-2022 — Mechanical Drawing — 1st Year Mech. Eng. — Total 90 Marks — 3 hrs — 5 questions",
+    "5. Please select the correct answer based on your knowledge of SolidWorks software. (2 marks each)"
+   ]
+  },
+  {
    "paper_id": "term-2021",
    "paper_title": "ميد ٣٠/٥/٢٠٢١ — الترم الثاني ٢٠٢٠/٢٠٢١",
    "paper_date": "30/5/2021",
@@ -743,9 +976,9 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٥ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤، ميد ٣/٤/٢٠٢٣، ميد أبريل ٢٠٢٢، فاينل ٦/٦/٢٠٢٣، وميد ٣٠/٥/٢٠٢١ الترم الثاني. الباقي: فاينل ٢٣/٥/٢٠٢٤، فاينل ميكاترونكس ٢١/٥/٢٠٢٤، وفاينل ٢/٧/٢٠٢٢. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
+  "الملف بيغطي ٦ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤، ميد ٣/٤/٢٠٢٣، ميد أبريل ٢٠٢٢، فاينل ٦/٦/٢٠٢٣، فاينل ٢/٧/٢٠٢٢، وميد ٣٠/٥/٢٠٢١ الترم الثاني. الباقي: فاينل ٢٣/٥/٢٠٢٤ وفاينل ميكاترونكس ٢١/٥/٢٠٢٤. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "جداول الانحرافات والتفاوتات في سؤال ٢ مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
  ],
- "all_pages": 10
+ "all_pages": 14
 }
