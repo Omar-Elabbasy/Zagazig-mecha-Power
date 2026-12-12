@@ -83,10 +83,10 @@
   },
   {
    "id": "refrig-mid-2021",
-   "title": "ميد ٢٠٢١",
+   "title": "ميد ٢ ديسمبر ٢٠٢١",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢١",
+   "date": "٢ ديسمبر ٢٠٢١",
    "pages": 4,
    "pdf": "exams/papers/refrigeration/refrig-mid-2021.pdf",
    "images": [
@@ -94,14 +94,16 @@
     "exams/papers/refrigeration/refrig-mid-2021-p-02.jpg",
     "exams/papers/refrigeration/refrig-mid-2021-p-03.jpg",
     "exams/papers/refrigeration/refrig-mid-2021-p-04.jpg"
-   ]
+   ],
+   "question_count": 29,
+   "note": "٢٩ سؤال MCQ (٩ بنود على مسألة + ٢٠ نظري). البنود ١٢ و٢٧ و٢٨ خياراتها كسور مطبوعة، مكتوبة بصيغة رياضية."
   },
   {
    "id": "refrig-final-2020-2021",
-   "title": "فاينل ٢٠٢٠/٢٠٢١",
+   "title": "فاينل ٢ مارس ٢٠٢١",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٠",
+   "date": "٢ مارس ٢٠٢١",
    "pages": 6,
    "pdf": "exams/papers/refrigeration/refrig-final-2020-2021.pdf",
    "images": [
@@ -111,7 +113,9 @@
     "exams/papers/refrigeration/refrig-final-2020-2021-p-04.jpg",
     "exams/papers/refrigeration/refrig-final-2020-2021-p-05.jpg",
     "exams/papers/refrigeration/refrig-final-2020-2021-p-06.jpg"
-   ]
+   ],
+   "question_count": 50,
+   "note": "٥٠ سؤال MCQ على ٤ مسائل، بنص مطبوع مش سكان. البيانات المطبوعة اتنقلت في مقدمة كل سؤال."
   },
   {
    "id": "refrig-final-2020-2021-b",

@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 4,
- "question_count": 24,
+ "paper_count": 6,
+ "question_count": 103,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -53,6 +53,30 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-mid-2025.pdf",
    "note": "ميد ١٧/١١/٢٠٢٤ — سؤالين مسائل + ١٠ بنود اختيار من متعدد (السؤال ٣ «Choose the correct answer»)، وساعة ونص، وجداول الفريون مسموحة. سكان صور والقراءة من الصور، والصفحة الأولى فيها أثر طباعة مزدوجة (نسخة باهتة من نفس الصفحة ورا النص) — مش ورقة تانية. مفيش حلول مطبوعة على الورقة."
+  },
+  {
+   "id": "refrig-mid-2021",
+   "title": "ميد ٢ ديسمبر ٢٠٢١ — Refrigeration and A/C (1)",
+   "date": "٢ ديسمبر ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 4,
+   "question_count": 29,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-mid-2021.pdf",
+   "note": "ميد ٢ ديسمبر ٢٠٢١ (Model No. 1) — ٢٩ سؤال كلهم اختيار من متعدد: السؤال ١ مسألة نظام R-717 وعليها ٩ بنود، والسؤال ٢ عشرين بند «Choose the correct answer». الملف PDF بنص مطبوع (مش سكان)، فالنقل من النص المطبوع نفسه. البنود ١٢ و٢٧ و٢٨ خياراتها مطبوعة ككسور ورموز، واتكتبت هنا بصيغة رياضية سطر واحد لأن الكسر المطبوع مش بيتنقل كنص — الشكل الأصلي في صورة الورقة. مفيش حلول مطبوعة على الورقة."
+  },
+  {
+   "id": "refrig-final-2020-2021",
+   "title": "فاينل ٢ مارس ٢٠٢١ — Refrigeration and A/C (1)",
+   "date": "٢ مارس ٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 6,
+   "question_count": 50,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2020-2021.pdf",
+   "note": "فاينل ٢ مارس ٢٠٢١ (Model No. 1) — ٥٠ سؤال اختيار من متعدد على أربع مسائل: R-717 (٩ بنود)، دايرة R22 بتلات مبخرات (بنود ١٠–٢٥)، ملف تبريد هواء (٢٦–٣٤)، وحمل غرفة تبريد لحمة (٣٥–٥٠). الملف PDF بنص مطبوع (مش سكان)، فالنقل من النص المطبوع. بيانات كل مسألة (h و v و w …) مطبوعة في الورقة واتنقلت في مقدمة السؤال. في الفولدر نسخة تانية من نفس الورقة (refrig-final-2020-2021-b) — مش إدخال تاني. مفيش حلول مطبوعة."
   }
  ],
  "questions": [
@@ -452,6 +476,2190 @@
    "context": [
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
     "السؤال ٣ — Choose the correct answer (بند 10 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 1,
+   "text": "The refrigerant mass flow rate, kg/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.0271"
+    },
+    {
+     "key": "B",
+     "text": "0.0231"
+    },
+    {
+     "key": "C",
+     "text": "0.0239"
+    },
+    {
+     "key": "D",
+     "text": "0.0329"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 2,
+   "text": "The compressor power, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.2717"
+    },
+    {
+     "key": "B",
+     "text": "10.7278"
+    },
+    {
+     "key": "C",
+     "text": "9.5171"
+    },
+    {
+     "key": "D",
+     "text": "11.7187"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 3,
+   "text": "The actual COP for the cycle.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.2427"
+    },
+    {
+     "key": "B",
+     "text": "3.5422"
+    },
+    {
+     "key": "C",
+     "text": "3.0966"
+    },
+    {
+     "key": "D",
+     "text": "3.9928"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 4,
+   "text": "The volumetric displacement, m3/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.03904"
+    },
+    {
+     "key": "B",
+     "text": "0.03211"
+    },
+    {
+     "key": "C",
+     "text": "0.04034"
+    },
+    {
+     "key": "D",
+     "text": "0.02743"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 5,
+   "text": "The compressor bore, m.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1541"
+    },
+    {
+     "key": "B",
+     "text": "0.1414"
+    },
+    {
+     "key": "C",
+     "text": "0.1245"
+    },
+    {
+     "key": "D",
+     "text": "0.1305"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 6,
+   "text": "The compressor stroke, m.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.198"
+    },
+    {
+     "key": "B",
+     "text": "0.183"
+    },
+    {
+     "key": "C",
+     "text": "0.216"
+    },
+    {
+     "key": "D",
+     "text": "0.174"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 7,
+   "text": "The compressor piston speed, m/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.824"
+    },
+    {
+     "key": "B",
+     "text": "1.462"
+    },
+    {
+     "key": "C",
+     "text": "2.046"
+    },
+    {
+     "key": "D",
+     "text": "1.884"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 8,
+   "text": "The ideal COP for 𝑇𝑐 = 40℃, 𝑇𝑒 = −20℃.",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.8833"
+    },
+    {
+     "key": "B",
+     "text": "4.2167"
+    },
+    {
+     "key": "C",
+     "text": "5.2167"
+    },
+    {
+     "key": "D",
+     "text": "4.4333"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 9,
+   "text": "The relative efficiency for the actual cycle.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.6343"
+    },
+    {
+     "key": "B",
+     "text": "0.7034"
+    },
+    {
+     "key": "C",
+     "text": "0.6733"
+    },
+    {
+     "key": "D",
+     "text": "0.7344"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 10,
+   "text": "The ratio of high temperature to low temperature for Reversed Carnot refrigerator is (1.25). The C.O.P will be",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 11,
+   "text": "One tonne refrigerating machine means that...................",
+   "options": [
+    {
+     "key": "A",
+     "text": "one tonne is the total mass of the machine"
+    },
+    {
+     "key": "B",
+     "text": "one tonne of refrigerant is used"
+    },
+    {
+     "key": "C",
+     "text": "one tonne of ice when melts from 0 ℃ in 24 hours, the refrigeration effect"
+    },
+    {
+     "key": "D",
+     "text": "one tonne of water can be converted into ice"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 12,
+   "text": "The relative coefficient of performance is equal to...........",
+   "options": [
+    {
+     "key": "A",
+     "text": "Theoretical C.O.P. / Actual C.O.P. (مطبوعين ككسر: البسط Theoretical والمقام Actual)"
+    },
+    {
+     "key": "B",
+     "text": "Actual C.O.P. / Theoretical C.O.P. (مطبوعين ككسر: البسط Actual والمقام Theoretical)"
+    },
+    {
+     "key": "C",
+     "text": "Actual C.O.P. × Theoretical C.O.P."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 13,
+   "text": "In a refrigerating machine, if the lower temperature is fixed, then the C.O.P. of the machine can be increased by.......",
+   "options": [
+    {
+     "key": "A",
+     "text": "increasing the higher temperature"
+    },
+    {
+     "key": "B",
+     "text": "operating the machine at a lower speed"
+    },
+    {
+     "key": "C",
+     "text": "decreasing the higher temperature"
+    },
+    {
+     "key": "D",
+     "text": "operating the machine at a higher speed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 14,
+   "text": "The C.O.P. for a reversed Carnot refrigerator is [4]. The ratio of its highest temperature to the lowest temperature will be...........",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.25"
+    },
+    {
+     "key": "B",
+     "text": "1.75"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 15,
+   "text": "In a refrigerating machine, heat rejected is ................ heat absorbed.",
+   "options": [
+    {
+     "key": "A",
+     "text": "equal to"
+    },
+    {
+     "key": "B",
+     "text": "greater than"
+    },
+    {
+     "key": "C",
+     "text": "less than"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 16,
+   "text": "The highest temperature during the cycle, in a vapor compression refrigeration system, occurs after...................",
+   "options": [
+    {
+     "key": "A",
+     "text": "evaporation"
+    },
+    {
+     "key": "B",
+     "text": "condensation"
+    },
+    {
+     "key": "C",
+     "text": "expansion"
+    },
+    {
+     "key": "D",
+     "text": "compression"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 17,
+   "text": "In a vapor compression refrigeration system, the effect of superheating the vapor before suction to compression...................",
+   "options": [
+    {
+     "key": "A",
+     "text": "increase the work of compression"
+    },
+    {
+     "key": "B",
+     "text": "increase the heat rejection in the condenser"
+    },
+    {
+     "key": "C",
+     "text": "may increase or decrease C.O.P. depending upon the refrigerant used."
+    },
+    {
+     "key": "D",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 18,
+   "text": "In a domestic vapor compression refrigerator, the refrigerant commonly used is.............................",
+   "options": [
+    {
+     "key": "A",
+     "text": "CO2"
+    },
+    {
+     "key": "B",
+     "text": "Freon-134a"
+    },
+    {
+     "key": "C",
+     "text": "Ammonia"
+    },
+    {
+     "key": "D",
+     "text": "all of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 19,
+   "text": "The sub-cooling is a process of cooling the refrigerant in vapor compression refrigeration system...................................",
+   "options": [
+    {
+     "key": "A",
+     "text": "before compression"
+    },
+    {
+     "key": "B",
+     "text": "before throttling"
+    },
+    {
+     "key": "C",
+     "text": "after compression"
+    },
+    {
+     "key": "D",
+     "text": "after throttling"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 20,
+   "text": "In a vapor compression refrigeration system, sub-cooling the liquid refrigerant is to ............... coefficient of performance.",
+   "options": [
+    {
+     "key": "A",
+     "text": "increase"
+    },
+    {
+     "key": "B",
+     "text": "decrease"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 21,
+   "text": "In a domestic vapor compression refrigerator, the azeotrope refrigerant commonly used is..............................",
+   "options": [
+    {
+     "key": "A",
+     "text": "R-502"
+    },
+    {
+     "key": "B",
+     "text": "R-40"
+    },
+    {
+     "key": "C",
+     "text": "R-114"
+    },
+    {
+     "key": "D",
+     "text": "R-11"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 22,
+   "text": "The refrigerant R-729 is......................",
+   "options": [
+    {
+     "key": "A",
+     "text": "carbon dioxide"
+    },
+    {
+     "key": "B",
+     "text": "water"
+    },
+    {
+     "key": "C",
+     "text": "ammonia"
+    },
+    {
+     "key": "D",
+     "text": "air"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 23,
+   "text": "The refrigerant R-744 stand for",
+   "options": [
+    {
+     "key": "A",
+     "text": "Carbon-dioxide"
+    },
+    {
+     "key": "B",
+     "text": "Ammonia"
+    },
+    {
+     "key": "C",
+     "text": "Sulphur dioxide"
+    },
+    {
+     "key": "D",
+     "text": "Methyl chloride"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 24,
+   "text": "A good refrigerant should have",
+   "options": [
+    {
+     "key": "A",
+     "text": "low specific heat ratio γ"
+    },
+    {
+     "key": "B",
+     "text": "high latent heat"
+    },
+    {
+     "key": "C",
+     "text": "high thermal conductivity"
+    },
+    {
+     "key": "D",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 25,
+   "text": "It is desirable for refrigerant to have",
+   "options": [
+    {
+     "key": "A",
+     "text": "low thermal conductivity for low heat transfer co-efficient"
+    },
+    {
+     "key": "B",
+     "text": "any thermal conductivity as it does not affect performance"
+    },
+    {
+     "key": "C",
+     "text": "high thermal conductivity for high heat transfer co-efficient"
+    },
+    {
+     "key": "D",
+     "text": "all of the above depending upon components of plants"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 26,
+   "text": "The clearance factor is the ratio of................................",
+   "options": [
+    {
+     "key": "A",
+     "text": "swept (displacement) volume of the cylinder to the clearance volume"
+    },
+    {
+     "key": "B",
+     "text": "total volume of the cylinder to the clearance volume"
+    },
+    {
+     "key": "C",
+     "text": "clearance volume to the swept (displacement) volume of the cylinder"
+    },
+    {
+     "key": "D",
+     "text": "clearance volume to the total volume of the cylinder"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 27,
+   "text": "The volumetric efficiency is the ratio of................................ 𝑽𝒅𝒊𝒔𝒑𝒍𝒂𝒄𝒆𝒎𝒆𝒏𝒕",
+   "options": [
+    {
+     "key": "A",
+     "text": "V_displacement / V_actual (مطبوعين ككسر)"
+    },
+    {
+     "key": "B",
+     "text": "V_actual / V_displacement (مطبوعين ككسر)"
+    },
+    {
+     "key": "C",
+     "text": "V_clearance / V_displacement (مطبوعين ككسر)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 28,
+   "text": "The volumetric efficiency is equal to................................ 𝟏                                                   𝟏 𝑷𝒅𝒊𝒔𝒄𝒉𝒂𝒓𝒈𝒆 𝒏                                           𝑷𝒅𝒊𝒔𝒄𝒉𝒂𝒓𝒈𝒆 𝒏",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 + C[(P_discharge / P_suction)^(1/n) − 1]"
+    },
+    {
+     "key": "B",
+     "text": "1 − C[(P_discharge / P_suction)^(1/n) + 1]"
+    },
+    {
+     "key": "C",
+     "text": "1 − C[(P_discharge / P_suction)^(1/n) − 1]"
+    },
+    {
+     "key": "D",
+     "text": "1 + C[(P_discharge / P_suction)^(1/n) + 1]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2021",
+   "number": 29,
+   "text": "For rotary compressor (single vane type or single blade): A single vane or blade is positioned in………………………",
+   "options": [
+    {
+     "key": "A",
+     "text": "The non-rotating cylindrical block"
+    },
+    {
+     "key": "B",
+     "text": "The rotating cylindrical block"
+    },
+    {
+     "key": "C",
+     "text": "The rotating shaft of the roller"
+    },
+    {
+     "key": "D",
+     "text": "All of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 2-12-2021 — Time: 1.5 hour — No. of Questions: 29 — No. of Pages: 4 — ومطبوع فوق: Use the given values. — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy.",
+    "Q2: Choose the correct answer (البنود من ١٠ لـ ٢٩ اختيار من متعدد).",
+    "السؤال Q2 — بند رقم (من ١ لـ 20)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 1,
+   "text": "The refrigerant mass flow rate, kg/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.0271"
+    },
+    {
+     "key": "B",
+     "text": "0.0231"
+    },
+    {
+     "key": "C",
+     "text": "0.0239"
+    },
+    {
+     "key": "D",
+     "text": "0.0329"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 2,
+   "text": "The compressor power, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.2717"
+    },
+    {
+     "key": "B",
+     "text": "10.7278"
+    },
+    {
+     "key": "C",
+     "text": "9.5171"
+    },
+    {
+     "key": "D",
+     "text": "11.7187"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 3,
+   "text": "The actual COP for the cycle.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.2427"
+    },
+    {
+     "key": "B",
+     "text": "3.5422"
+    },
+    {
+     "key": "C",
+     "text": "3.0966"
+    },
+    {
+     "key": "D",
+     "text": "3.9928"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 4,
+   "text": "The volumetric displacement, m3/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.03904"
+    },
+    {
+     "key": "B",
+     "text": "0.03211"
+    },
+    {
+     "key": "C",
+     "text": "0.04034"
+    },
+    {
+     "key": "D",
+     "text": "0.02743"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 5,
+   "text": "The compressor bore, m.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1541"
+    },
+    {
+     "key": "B",
+     "text": "0.1414"
+    },
+    {
+     "key": "C",
+     "text": "0.1245"
+    },
+    {
+     "key": "D",
+     "text": "0.1305"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 6,
+   "text": "The compressor stroke, m.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.198"
+    },
+    {
+     "key": "B",
+     "text": "0.183"
+    },
+    {
+     "key": "C",
+     "text": "0.216"
+    },
+    {
+     "key": "D",
+     "text": "0.174"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 7,
+   "text": "The compressor piston speed, m/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.824"
+    },
+    {
+     "key": "B",
+     "text": "1.462"
+    },
+    {
+     "key": "C",
+     "text": "2.046"
+    },
+    {
+     "key": "D",
+     "text": "1.884"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 8,
+   "text": "The ideal COP for 𝑇𝑐 = 40℃, 𝑇𝑒 = −20℃.",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.8833"
+    },
+    {
+     "key": "B",
+     "text": "4.2167"
+    },
+    {
+     "key": "C",
+     "text": "5.2167"
+    },
+    {
+     "key": "D",
+     "text": "4.4333"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 9,
+   "text": "The relative efficiency for the actual cycle.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.6343"
+    },
+    {
+     "key": "B",
+     "text": "0.7034"
+    },
+    {
+     "key": "C",
+     "text": "0.6733"
+    },
+    {
+     "key": "D",
+     "text": "0.7344"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q1: A system operates with R−717 at condenser temperature of 40°C and an evaporator temperature of −20°C. The refrigerant leaves the evaporator and enters the compressor at −15°C. Liquid refrigerant enters the expansion valve at 20°C. The suction and discharge pressure drops are 0.3 bar and 0.25 bar respectively. The compressor has two-cylinders and volumetric efficiency = 83 % when running at 310 r.p.m. System refrigeration capacity is 38 kW, and stroke to bore ratio (L/D) is 1.4. Assume that the compression is isentropic. Calculate: h1 = 1455 kJ/kg, h1′ = 1464 kJ/kg, h2 = h2′ = 1837 kJ/kg, h3 = h4 = 300 kJ/kg, v1′ = 0.81 m3/kg",
+    "السؤال Q1 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 10,
+   "text": "The refrigeration capacity for evaporator [1], (kW); [1 TR ≈ 3.5 kW].",
+   "options": [
+    {
+     "key": "A",
+     "text": "35 kW"
+    },
+    {
+     "key": "B",
+     "text": "0.117 kW"
+    },
+    {
+     "key": "C",
+     "text": "0.35 kW"
+    },
+    {
+     "key": "D",
+     "text": "105 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 11,
+   "text": "The refrigeration capacity for evaporator [2], (kW); [1 TR ≈ 3.5 kW].",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.117 kW"
+    },
+    {
+     "key": "B",
+     "text": "35 kW"
+    },
+    {
+     "key": "C",
+     "text": "0.35 kW"
+    },
+    {
+     "key": "D",
+     "text": "105 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 12,
+   "text": "The refrigeration capacity for evaporator [3], (kW); [1 TR ≈ 3.5 kW].",
+   "options": [
+    {
+     "key": "A",
+     "text": "Theoretical C.O.P. / Actual C.O.P. (مطبوعين ككسر: البسط Theoretical والمقام Actual)"
+    },
+    {
+     "key": "B",
+     "text": "Actual C.O.P. / Theoretical C.O.P. (مطبوعين ككسر: البسط Actual والمقام Theoretical)"
+    },
+    {
+     "key": "C",
+     "text": "Actual C.O.P. × Theoretical C.O.P."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 13,
+   "text": "The refrigerant mass flow rate at point [11], (kg/s).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1832"
+    },
+    {
+     "key": "B",
+     "text": "0.2446"
+    },
+    {
+     "key": "C",
+     "text": "0.2115"
+    },
+    {
+     "key": "D",
+     "text": "0.2944"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 14,
+   "text": "The refrigerant mass flow rate at point [14], (kg/s).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1532"
+    },
+    {
+     "key": "B",
+     "text": "0.1006"
+    },
+    {
+     "key": "C",
+     "text": "0.24115"
+    },
+    {
+     "key": "D",
+     "text": "0.1944"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 15,
+   "text": "The refrigerant mass flow rate at point [17], (kg/s).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.3132"
+    },
+    {
+     "key": "B",
+     "text": "0.2746"
+    },
+    {
+     "key": "C",
+     "text": "0.20115"
+    },
+    {
+     "key": "D",
+     "text": "0.2415"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 16,
+   "text": "The enthalpy of refrigerant at point [1], kJ/kg.",
+   "options": [
+    {
+     "key": "A",
+     "text": "382.6446"
+    },
+    {
+     "key": "B",
+     "text": "390.3966"
+    },
+    {
+     "key": "C",
+     "text": "378.4334"
+    },
+    {
+     "key": "D",
+     "text": "386.3474"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 17,
+   "text": "The refrigerant mass flow rate at point [3], (kg/s).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.47485"
+    },
+    {
+     "key": "B",
+     "text": "0.52758"
+    },
+    {
+     "key": "C",
+     "text": "0.57875"
+    },
+    {
+     "key": "D",
+     "text": "0.43857"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 18,
+   "text": "The refrigerant mass flow rate at point [4], (kg/s).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.04845"
+    },
+    {
+     "key": "B",
+     "text": "0.04452"
+    },
+    {
+     "key": "C",
+     "text": "0.05254"
+    },
+    {
+     "key": "D",
+     "text": "0.04025"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 19,
+   "text": "The enthalpy of refrigerant at point [5], kJ/kg.",
+   "options": [
+    {
+     "key": "A",
+     "text": "443.0714"
+    },
+    {
+     "key": "B",
+     "text": "440.7124"
+    },
+    {
+     "key": "C",
+     "text": "437.2731"
+    },
+    {
+     "key": "D",
+     "text": "433.1217"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 20,
+   "text": "The power required by the compressor [1], kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "51.5693"
+    },
+    {
+     "key": "B",
+     "text": "45.7519"
+    },
+    {
+     "key": "C",
+     "text": "54.9667"
+    },
+    {
+     "key": "D",
+     "text": "48.3855"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 21,
+   "text": "The power required by the compressor [2], kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.1025"
+    },
+    {
+     "key": "B",
+     "text": "5.5649"
+    },
+    {
+     "key": "C",
+     "text": "4.6582"
+    },
+    {
+     "key": "D",
+     "text": "3.5592"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 22,
+   "text": "The coefficient of performance of the system.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.0217"
+    },
+    {
+     "key": "B",
+     "text": "2.4843"
+    },
+    {
+     "key": "C",
+     "text": "1.9462"
+    },
+    {
+     "key": "D",
+     "text": "2.7333"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 23,
+   "text": "The heat rejected at the condenser, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "138.329"
+    },
+    {
+     "key": "B",
+     "text": "142.729"
+    },
+    {
+     "key": "C",
+     "text": "146.984"
+    },
+    {
+     "key": "D",
+     "text": "150.483"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 24,
+   "text": "The heat rejected at the water intercooler, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "16.205"
+    },
+    {
+     "key": "B",
+     "text": "19.945"
+    },
+    {
+     "key": "C",
+     "text": "14.514"
+    },
+    {
+     "key": "D",
+     "text": "11.245"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 25,
+   "text": "The dryness fraction (x) at point [8].",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.083"
+    },
+    {
+     "key": "B",
+     "text": "0.058"
+    },
+    {
+     "key": "C",
+     "text": "0.064"
+    },
+    {
+     "key": "D",
+     "text": "0.071"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q2: The schematic diagram for a refrigeration installation using R22, with three evaporators of 10 TR each is described in the figure below. Calculate: h7 = 223 kJ/kg, h9 = 209 kJ/kg, h11 = 400 kJ/kg, h14 = 389 kJ/kg, h17 = 383 kJ/kg, h4 = 405 kJ/kg, h2 = 474 kJ/kg, h3 = 446 kJ/kg, h6 = 452 kJ/kg, RC1 = RC2 = RC3 = 10 TR",
+    "السؤال Q2 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 26,
+   "text": "The air density at point [1], kg/m3.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.08696"
+    },
+    {
+     "key": "B",
+     "text": "1.01325"
+    },
+    {
+     "key": "C",
+     "text": "1.13652"
+    },
+    {
+     "key": "D",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 27,
+   "text": "The air mass flow rate inside the coil.",
+   "options": [
+    {
+     "key": "A",
+     "text": "V_displacement / V_actual (مطبوعين ككسر)"
+    },
+    {
+     "key": "B",
+     "text": "V_actual / V_displacement (مطبوعين ككسر)"
+    },
+    {
+     "key": "C",
+     "text": "V_clearance / V_displacement (مطبوعين ككسر)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 28,
+   "text": "The contact factor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 + C[(P_discharge / P_suction)^(1/n) − 1]"
+    },
+    {
+     "key": "B",
+     "text": "1 − C[(P_discharge / P_suction)^(1/n) + 1]"
+    },
+    {
+     "key": "C",
+     "text": "1 − C[(P_discharge / P_suction)^(1/n) − 1]"
+    },
+    {
+     "key": "D",
+     "text": "1 + C[(P_discharge / P_suction)^(1/n) + 1]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 29,
+   "text": "The bypass factor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.2537"
+    },
+    {
+     "key": "B",
+     "text": "0.1852"
+    },
+    {
+     "key": "C",
+     "text": "0.0927"
+    },
+    {
+     "key": "D",
+     "text": "0.3462"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 30,
+   "text": "The total capacity of the cooling coil, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "144.485"
+    },
+    {
+     "key": "B",
+     "text": "154.353"
+    },
+    {
+     "key": "C",
+     "text": "150.011"
+    },
+    {
+     "key": "D",
+     "text": "147.115"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 31,
+   "text": "The sensible heat capacity of the coil, kW, take ( Cp,air = 1.02 kJ/kg.K).",
+   "options": [
+    {
+     "key": "A",
+     "text": "48.23172"
+    },
+    {
+     "key": "B",
+     "text": "139.33608"
+    },
+    {
+     "key": "C",
+     "text": "84.18876"
+    },
+    {
+     "key": "D",
+     "text": "91.10436"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 32,
+   "text": "The latent heat capacity of the coil, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "98.88328"
+    },
+    {
+     "key": "B",
+     "text": "65.82224"
+    },
+    {
+     "key": "C",
+     "text": "53.38064"
+    },
+    {
+     "key": "D",
+     "text": "15.01822"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 33,
+   "text": "The coil sensible heat factor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.3279"
+    },
+    {
+     "key": "B",
+     "text": "0.6305"
+    },
+    {
+     "key": "C",
+     "text": "0.5612"
+    },
+    {
+     "key": "D",
+     "text": "0.9027"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 34,
+   "text": "The mass of water-vapor removed, gv/s.",
+   "options": [
+    {
+     "key": "A",
+     "text": "18.389"
+    },
+    {
+     "key": "B",
+     "text": "20.352"
+    },
+    {
+     "key": "C",
+     "text": "22.983"
+    },
+    {
+     "key": "D",
+     "text": "24.593"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q3: 290 m3 of air are supplied per minute from outdoor at conditions of 38 ℃ DBT and 35 % RH to an air-conditioning room. The air is dehumidified by a cooling coil, having a coil surface temperature of 12 ℃ DBT. Air leaves the cooling coil at 21 ℃ DBT and 17.5 ℃ WBT. Values of some air properties are given below. Calculate: air inlet [Point 1]: h1 = 76.5 kJ/kg, T1 = 38 ℃ DBT, v1 = 0.92 m3/kg, w1 = 0.0145 kgv/kgda — air outlet [Point 2]: h2 = 49 kJ/kg, T2 = 21 ℃ DBT, w2 = 0.011 kgv/kgda",
+    "السؤال Q3 — بند رقم (من ١ لـ 9)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 35,
+   "text": "The total thickness of the east wall (𝛿𝑒𝑎𝑠𝑡 𝑤𝑎𝑙𝑙 + 𝛿𝑒𝑎𝑠𝑡 𝑖𝑛𝑠𝑢𝑙𝑎𝑡𝑖𝑜𝑛 ), mm.",
+   "options": [
+    {
+     "key": "A",
+     "text": "280"
+    },
+    {
+     "key": "B",
+     "text": "70"
+    },
+    {
+     "key": "C",
+     "text": "215"
+    },
+    {
+     "key": "D",
+     "text": "140"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 36,
+   "text": "The total thickness of the floor (𝛿𝑓𝑙𝑜𝑜𝑟 𝑤𝑎𝑙𝑙 + 𝛿𝑓𝑙𝑜𝑜𝑟 𝑖𝑛𝑠𝑢𝑙𝑎𝑡𝑖𝑜𝑛 ), mm.",
+   "options": [
+    {
+     "key": "A",
+     "text": "140"
+    },
+    {
+     "key": "B",
+     "text": "215"
+    },
+    {
+     "key": "C",
+     "text": "225"
+    },
+    {
+     "key": "D",
+     "text": "145"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 37,
+   "text": "The total thickness of the ceiling (𝛿𝑐𝑒𝑖𝑙𝑖𝑛𝑔 𝑤𝑎𝑙𝑙 + 𝛿𝑐𝑒𝑖𝑙𝑖𝑛𝑔 𝑖𝑛𝑠𝑢𝑙𝑎𝑡𝑖𝑜𝑛 ), mm.",
+   "options": [
+    {
+     "key": "A",
+     "text": "150"
+    },
+    {
+     "key": "B",
+     "text": "145"
+    },
+    {
+     "key": "C",
+     "text": "220"
+    },
+    {
+     "key": "D",
+     "text": "440"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 38,
+   "text": "The total outside surface area of the cold storage, ∑ 𝐴, m2.",
+   "options": [
+    {
+     "key": "A",
+     "text": "188.5"
+    },
+    {
+     "key": "B",
+     "text": "196.8"
+    },
+    {
+     "key": "C",
+     "text": "199.5"
+    },
+    {
+     "key": "D",
+     "text": "192.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 39,
+   "text": "The temperature differential across the wall or floor or ceiling, (℃).",
+   "options": [
+    {
+     "key": "A",
+     "text": "43"
+    },
+    {
+     "key": "B",
+     "text": "21"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 40,
+   "text": "The wall gain load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.0664"
+    },
+    {
+     "key": "B",
+     "text": "4.05275"
+    },
+    {
+     "key": "C",
+     "text": "1.2532"
+    },
+    {
+     "key": "D",
+     "text": "3.04379"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 41,
+   "text": "The interior volume of the cold storage, m3.",
+   "options": [
+    {
+     "key": "A",
+     "text": "151.359846"
+    },
+    {
+     "key": "B",
+     "text": "169.761346"
+    },
+    {
+     "key": "C",
+     "text": "142.943721"
+    },
+    {
+     "key": "D",
+     "text": "137.924146"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 42,
+   "text": "The air change load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.53896"
+    },
+    {
+     "key": "B",
+     "text": "1.34431"
+    },
+    {
+     "key": "C",
+     "text": "0.78734"
+    },
+    {
+     "key": "D",
+     "text": "0.91838"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 43,
+   "text": "The product load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.94318"
+    },
+    {
+     "key": "B",
+     "text": "1.10967"
+    },
+    {
+     "key": "C",
+     "text": "2.81702"
+    },
+    {
+     "key": "D",
+     "text": "3.49734"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 44,
+   "text": "The occupancy load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.13125"
+    },
+    {
+     "key": "B",
+     "text": "0.26437"
+    },
+    {
+     "key": "C",
+     "text": "0.10647"
+    },
+    {
+     "key": "D",
+     "text": "0.07754"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 45,
+   "text": "Lighting load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.13272"
+    },
+    {
+     "key": "B",
+     "text": "0.09724"
+    },
+    {
+     "key": "C",
+     "text": "0.07292"
+    },
+    {
+     "key": "D",
+     "text": "0.11447"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 46,
+   "text": "Lift truck load, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.48594"
+    },
+    {
+     "key": "B",
+     "text": "0.58333"
+    },
+    {
+     "key": "C",
+     "text": "0.62945"
+    },
+    {
+     "key": "D",
+     "text": "0.42667"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 47,
+   "text": "Summation of heat loads, (without safety factor), kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "10.27243"
+    },
+    {
+     "key": "B",
+     "text": "8.57565"
+    },
+    {
+     "key": "C",
+     "text": "5.58462"
+    },
+    {
+     "key": "D",
+     "text": "6.42731"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 48,
+   "text": "Total heat gain load, kW, (take 10 % safety factor).",
+   "options": [
+    {
+     "key": "A",
+     "text": "11.299673"
+    },
+    {
+     "key": "B",
+     "text": "7.070041"
+    },
+    {
+     "key": "C",
+     "text": "6.143082"
+    },
+    {
+     "key": "D",
+     "text": "9.433215"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 49,
+   "text": "Required equipment capacity, kW.",
+   "options": [
+    {
+     "key": "A",
+     "text": "12.57762"
+    },
+    {
+     "key": "B",
+     "text": "7.06623"
+    },
+    {
+     "key": "C",
+     "text": "11.42672"
+    },
+    {
+     "key": "D",
+     "text": "9.19078"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2020-2021",
+   "number": 50,
+   "text": "Required equipment capacity, TR; [1 TR ≈ 3.5 kW].",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.26478"
+    },
+    {
+     "key": "B",
+     "text": "2.62594"
+    },
+    {
+     "key": "C",
+     "text": "3.59361"
+    },
+    {
+     "key": "D",
+     "text": "2.01892"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
+    "السؤال Q4 — بند رقم (من ١ لـ 16)"
    ]
   }
  ],
