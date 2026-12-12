@@ -1,8 +1,8 @@
 {
  "subject": "هيدروليك (Hydraulics)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 25,
+ "paper_count": 5,
+ "question_count": 33,
  "papers": [
   {
    "id": "hyd-final-2014",
@@ -39,6 +39,30 @@
    "course": "هيدروليك (Hydraulics)",
    "pdf": "exams/papers/hydraulics/hyd-final-2018.pdf",
    "note": "فاينل ٢٠١٨ — ٦ أسئلة: الأول اختيار من متعدد ١٠ بنود (١٠ درجات) والباقي مسائل (٢٠ درجة لكل سؤال). مجموع درجات الأسئلة المطبوعة ١١٠ في حين الدرجة الكلية المطبوعة ١٠٠ — اتنقلوا زي ما هما. الورقة من الفرقة التالتة بالاسم (Academic year: Third، Hydraulic circuits)، ومكانها على صفحة الرابعة لأنها في فولدر الهيدروليك في الدرايف. السؤال ٦ فيه معادلة الـaccumulator للشحن الأيزوثيرمال والتفريغ الأدياباتي، والسؤال ٣ فيه جدول مقاسات أسطوانات مطبوع — المعادلات والقيم اتنقلت، والرسومات في صور الورقة."
+  },
+  {
+   "id": "hyd-mid-2019-1",
+   "title": "ميد ٢٠١٩ — نموذج ١",
+   "date": "أبريل ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 5,
+   "question_count": 5,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-mid-2019-1.pdf",
+   "note": "ميد ٢٠١٩ (نموذج ١) — ٥ أسئلة، ٦٠ درجة، ٩٠ دقيقة. الأول كله نظري (١٠ بنود)، والباقي ٤ مسائل. الورقة من الفرقة التالتة بالاسم (Academic year: Third، Hydraulic circuits) ومكانها على صفحة الرابعة لأنها في فولدر الهيدروليك في الدرايف. السؤال ٢ طلمبة محور مائل بمعطياتها، والسؤال ٣ و٤ و٥ مسائل بأنظمة مرسومة في الورقة — المعطيات المطبوعة اتنقلت، والرسومات في صور الورقة."
+  },
+  {
+   "id": "hyd-mid-2019-2",
+   "title": "ميد ٢٠١٩ — نموذج ٢",
+   "date": "مايو ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 3,
+   "question_count": 3,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-mid-2019-2.pdf",
+   "note": "ميد ٢٠١٩ (نموذج ٢) — ٣ أسئلة، ٣٠ درجة، ٦٠ دقيقة. تناقض في الورقة: سطر الامتحان مطبوع «Mid Term Exam, 2018» وخانة التاريخ 15/5/2019 — الاتنين متسجلين. ومفيش سطر Academic year أصلاً، لكنها من نفس مادة وفولدر الهيدروليك (Hydraulic circuits). الأسئلة ١ و٢ و٣ مسائل بأنظمة مرسومة، ومعطياتها المطبوعة اتنقلت، والرسومات في صور الورقة."
   }
  ],
  "questions": [
@@ -461,6 +485,86 @@
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
     "Question (6) — ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-1",
+   "number": 1,
+   "text": "Write in details an answer for the following questions: (1) What is the hydraulic system? (2) What is the main function of hydraulic oil? (3) What are the properties of hydraulic oil? (4) What are the results of too high viscosity of hydraulic oils? (5) What are the results of too low viscosity of hydraulic oils? (6) What is mean by fluid with high viscosity index and low viscosity index? (7) Show the effect of viscosity on hydraulic system efficiency? (8) Compare between the Mechanical, Electrical and Hydraulic system? (9) State only the major aspects in the selection of pumps. (10) Draw one graph for the pump life time with overall efficiency (Gear, Vane and Piston).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2019 — Date: 3/4/2019 — Time: 90 minutes — No. of Pages: 5 — No. of Questions: 5 — Full Mark: 60 degree.",
+    "[1] — نظري، ١٠ بنود."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-1",
+   "number": 2,
+   "text": "A bent axis pump has the following parameters: Number of pistons 9 — Piston diameter 9.3 mm — Pitch circle diameter 33 mm — Driving speed 4000 rpm — Inlet pressure 0.3 MPa — Exit pressure 20 MPa — Volumetric efficiency 0.9 — Total efficiency 0.9 — Inclination angle of cylinder block 20°. Calculate: (1) The pump theoretical flow, real flow, input power and driving torque. (2) The leakage flow rate and resistance to leakage. (3) The pump real flow and driving torque if the exit pressure is increased to 30 MPa keeping the resistance to leakage and mechanical efficiency constant.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2019 — Date: 3/4/2019 — Time: 90 minutes — No. of Pages: 5 — No. of Questions: 5 — Full Mark: 60 degree.",
+    "[2] — طلمبة محور مائل."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-1",
+   "number": 3,
+   "text": "A Vehicle weighting 3 tones is to be driven up a slope of 1 in 10 (1 vertical in 10 measured along the slop) at a speed of 25 km/hr. The coefficient of rolling resistance may be taken as 0.12. The vehicle is driven hydraulically by two fixed displacement motors, fitted in the rear wheels which have an effective diameter of 750 mm. The volumetric and torque efficiency of the motors are both 0.95. The maximum pressure drop across the motor is 255 bar. Determine: (1) The required motor displacement. (2) The fluid flow from the pump at maximum speed. (3) The pump displacement if it has a 0.95 volumetric efficiency and running at 1500 rpm. (4) The power required to drive the pump if its mechanical efficiency is 0.92. (5) The system overall efficiency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2019 — Date: 3/4/2019 — Time: 90 minutes — No. of Pages: 5 — No. of Questions: 5 — Full Mark: 60 degree.",
+    "[3] — عربية على ميل بمحركين."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-1",
+   "number": 4,
+   "text": "In a hydraulic transmission, the motor is used to turn a 25 cm radius drum at 50 rpm lifting 5000 N weight W. During load lifting the oil flows from the pump through the filter, DCV and over-center valve to reach the motor and return to the tank through the DCV. The pump delivers 30 L/min oil and runs at 600 rpm. Both pump and motor have the volumetric and mechanical efficiencies of 0.94 and 0.92. Calculate: (1) The pressure difference across the motor. (2) The motor displacement, VDm. (3) The pressure pump at the pump discharge. (4) The pump displacement, VDP. (5) The power required to drive the pump. (6) The overall system efficiency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2019 — Date: 3/4/2019 — Time: 90 minutes — No. of Pages: 5 — No. of Questions: 5 — Full Mark: 60 degree.",
+    "[4] — نقل هيدروليكي بدرم وبكرة."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-1",
+   "number": 5,
+   "text": "For the system shown in figure, determine: (1) The cylinder force required to lift the load of 3 ton. (2) The supply pressure if the cylinder has piston and rod diameter of 125 mm and 90 mm, respectively. (3) The ratio between extend and retract speed, assuming fixed displacement pump. (4) The pump discharge if the extend speed is 5 m/min.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2019 — Date: 3/4/2019 — Time: 90 minutes — No. of Pages: 5 — No. of Questions: 5 — Full Mark: 60 degree.",
+    "[5] — أسطوانة ترفع حمل ٣ طن، والرسم فيه 450 و750 و2L وL."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-2",
+   "number": 1,
+   "text": "A hydraulic system contains a pump that discharges oil at 150 bar to a hydraulic motor. The pressure at the motor inlet is 140 bar due to pressure drop in the line. The hydraulic motor rotates load (L) at N1 = 100 rpm through a gearbox of 1:5 gear ratio (G). The load driving torque T1 = 1000 N·m. The pump is driven by an electric motor at 1450 rpm. Assuming the same torque and volumetric efficiencies for both the pump and the hydraulic motor (ηT = 0.9 and ηv = 0.95), if gear efficiency is 0.8. Determine: (a) The hydraulic motor displacement. (b) The actual oil volume flow rate. (c) The pump displacement. (d) The power required driving the pump. (e) The system overall efficiency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2018 — Date: 15/5/2019 — Time: 60 minutes — No. of Pages: 3 — No. of Questions: 3 — Full Mark: 30 Mark. (الورقة فيها خانتَي الاسم والفصل فاضيتين، ومفيش سطر Academic year.)",
+    "[1] — طلمبة وموتور بجيربوكس 1:5."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-2",
+   "number": 2,
+   "text": "A Vehicle weighting 2 tones is to be driven up a slope of 1 in 10 (1 vertical in 10 measured along the slop) at a speed of 22 km/hr. The coefficient of rolling resistance may be taken as 0.12. The vehicle is driven hydraulically by two fixed displacement motors, fitted in the rear wheels which have an effective diameter of 800 mm. The volumetric and torque efficiency of the motors are both 0.95. The maximum pressure drop across the motor is 250 bar. Determine: (1) The required motor displacement. (2) The fluid flow from the pump at maximum speed. (3) The power required to drive the pump if its overall efficiency is 0.85. (4) The system overall efficiency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2018 — Date: 15/5/2019 — Time: 60 minutes — No. of Pages: 3 — No. of Questions: 3 — Full Mark: 30 Mark. (الورقة فيها خانتَي الاسم والفصل فاضيتين، ومفيش سطر Academic year.)",
+    "[2] — عربية على ميل بمحركين."
+   ]
+  },
+  {
+   "paper_id": "hyd-mid-2019-2",
+   "number": 3,
+   "text": "For the system shown in figure: (a) Calculate the cylinder length LK if L = 1 m. (b) calculate the cylinder force Fcyl. (c) Size the cylinder (D,d) if the maximum pressure is 250 bar and the limiting for buckling for steel is given by: Fb = 3 × 10¹⁰ · d⁴/LK N. (d) Find the ratio between extend and retract speed. (e) The pump discharge if the extend speed is 5 m/min. (f) The power required to drive the pump if its overall efficiency is 0.88.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Course Name: Hydraulic circuits — Exam: Mid Term Exam, 2018 — Date: 15/5/2019 — Time: 60 minutes — No. of Pages: 3 — No. of Questions: 3 — Full Mark: 30 Mark. (الورقة فيها خانتَي الاسم والفصل فاضيتين، ومفيش سطر Academic year.)",
+    "[3] — أسطوانة بميل، وجدول مقاسات أسطوانات مطبوع في الورقة."
    ]
   }
  ],
