@@ -1,8 +1,8 @@
 {
  "subject": "الأثر البيئي للمشروعات (EIA)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 14,
+ "paper_count": 4,
+ "question_count": 64,
  "papers": [
   {
    "id": "eia-final-2017",
@@ -49,6 +49,18 @@
    "course": "الأثر البيئي للمشروعات (EIA)",
    "pdf": "exams/papers/eia/eia-final-2025-civil.pdf",
    "note": "فاينل ٢٠٢٤/٢٠٢٥ — ٤ أسئلة بدرجات (11 / 11 / 11 / 9). اسم الملف فيه «civil» لكن الهيدر مكتوب فيه Department: Environmental Engineering — فالاسم مجرد اسم ملف، وده مسجل هنا. مجموع درجات الأسئلة المطبوعة ٤٢ والدرجة الكلية المطبوعة ٤٠ — اتنقلوا زي ما هما. المعادلات المطبوعة في السؤال ١ (σy وσz) اتنقلت زي ما هي، وفي السؤال ٤ جدول التقييم مكتوب كأرقام متلاصقة زي ما هي في الورقة."
+  },
+  {
+   "id": "eia-model1-2023-solved",
+   "title": "موديل ١ — ٢٠٢٢/٢٠٢٣ (محلول)",
+   "date": "يونيو ٢٠٢٣",
+   "kind": "model",
+   "kind_ar": "موديل",
+   "pages": 7,
+   "question_count": 50,
+   "course": "الأثر البيئي للمشروعات (EIA)",
+   "pdf": "exams/papers/eia/eia-model1-2023-solved.pdf",
+   "note": "موديل ١ لسنة ٢٠٢٢/٢٠٢٣: ٥٠ سؤال اختيار من متعدد، كل سؤال ٠.٨ درجة، والدرجة الكلية ٤٠. الورقة في الأصل نموذج محلول — الإجابات الصحيحة مطبوعة بلون أحمر جوه الورقة. اتنقلت الأسئلة والاختيارات بس، والإجابات المعلَّمة مش متنقلة ولا متسجلة هنا. الورقة كلها جداول: كل سؤال في صف، والاختيارات (A) و(C) في عمود و(B) و(D) في عمود تاني — فاتقرت من صور الصفحات سؤال بسؤال، مش من طبقة النص، لأن طبقة النص بتخلط الأعمدة. عدد من الأسئلة جاي بعد مسألة مطبوعة فوقه (زي ٢٦ و٢٧ و٢٨ و٢٩)، والمسألة متنقلة في وصف السؤال زي ما هي."
   }
  ],
  "questions": [
@@ -190,6 +202,1381 @@
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2024-2025 — Final Exam — Date: 28/5/2025 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 4 — Full Mark: 40.",
     "Q4 — (9 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 1,
+   "text": "The EIA procedure identifies the possible positive and negative impacts to the environment resulting from a proposed project. These impacts are identified over both …….and…… time frame",
+   "options": [
+    {
+     "key": "A",
+     "text": "Short term and long term"
+    },
+    {
+     "key": "B",
+     "text": "Beneficial and short"
+    },
+    {
+     "key": "C",
+     "text": "Adverse and time consuming"
+    },
+    {
+     "key": "D",
+     "text": "Checklist and matrix"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 1 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 2,
+   "text": "Nuclear Power projects funded from International Organization (IO), pick the true one Decision–Making",
+   "options": [
+    {
+     "key": "A",
+     "text": "Environmental Authority and IO"
+    },
+    {
+     "key": "B",
+     "text": "Government"
+    },
+    {
+     "key": "C",
+     "text": "A&B"
+    },
+    {
+     "key": "D",
+     "text": "Environmental Experts ."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 2 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 3,
+   "text": "Main methods of screening process don't include:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Legal definition"
+    },
+    {
+     "key": "B",
+     "text": "Check list and matrices"
+    },
+    {
+     "key": "C",
+     "text": "Case by case"
+    },
+    {
+     "key": "D",
+     "text": "None from above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 3 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 4,
+   "text": "Monitoring frequency of water Quality at the WWTP during operation phase should be:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yearly"
+    },
+    {
+     "key": "B",
+     "text": "Daily"
+    },
+    {
+     "key": "C",
+     "text": "Quarterly"
+    },
+    {
+     "key": "D",
+     "text": "Monthly"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 4 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 5,
+   "text": "Plant construction activity causes adverse impact on:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Air pollution (CO , NO)"
+    },
+    {
+     "key": "B",
+     "text": "Water pollution (TS)"
+    },
+    {
+     "key": "C",
+     "text": "Soil pollution (Debris)"
+    },
+    {
+     "key": "D",
+     "text": "All above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 5 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 6,
+   "text": "What is the purpose of the “screening” step of EIA?",
+   "options": [
+    {
+     "key": "A",
+     "text": "To assess the quality of the project design"
+    },
+    {
+     "key": "B",
+     "text": "To facilitate informed decision making"
+    },
+    {
+     "key": "C",
+     "text": "To determine whether an EIA study is needed"
+    },
+    {
+     "key": "D",
+     "text": "To mitigate the adverse impacts of the project."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 6 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 7,
+   "text": "What is essential in an EIA:",
+   "options": [
+    {
+     "key": "A",
+     "text": "That it allows decision makers to assess a project's impacts in all its phases"
+    },
+    {
+     "key": "B",
+     "text": "That it allows the public to present their views on the planned development"
+    },
+    {
+     "key": "C",
+     "text": "That it contributes to and improve the environmental design of the project."
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 7 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 8,
+   "text": "A matrix for Water treatment plant project identify",
+   "options": [
+    {
+     "key": "A",
+     "text": "Surface water quality"
+    },
+    {
+     "key": "B",
+     "text": "Socioeconomic"
+    },
+    {
+     "key": "C",
+     "text": "Soil"
+    },
+    {
+     "key": "D",
+     "text": "all above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 8 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 9,
+   "text": "Public affected by the project has a:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Major concerns only."
+    },
+    {
+     "key": "B",
+     "text": "Minor concern."
+    },
+    {
+     "key": "C",
+     "text": "Major and compensation concern."
+    },
+    {
+     "key": "D",
+     "text": "Not Included in EIA ."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 9 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 10,
+   "text": "Pick the false one members of team work in WWTP",
+   "options": [
+    {
+     "key": "A",
+     "text": "public"
+    },
+    {
+     "key": "B",
+     "text": "Air quality specialist"
+    },
+    {
+     "key": "C",
+     "text": "Fauna & Flora hydrologist"
+    },
+    {
+     "key": "D",
+     "text": "Health specialist"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 10 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 11,
+   "text": "process begins during screening and continues through scoping",
+   "options": [
+    {
+     "key": "A",
+     "text": "EIA Implementation"
+    },
+    {
+     "key": "B",
+     "text": "EIA report"
+    },
+    {
+     "key": "C",
+     "text": "Impact Identification"
+    },
+    {
+     "key": "D",
+     "text": "EIA review"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 11 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 12,
+   "text": "What is included in an EIA report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "a detailed assessment of the planned project and selected alternatives compared to the baseline conditions"
+    },
+    {
+     "key": "B",
+     "text": "Environmental impacts of the project and their magnitude"
+    },
+    {
+     "key": "C",
+     "text": "Public consultations and inputs"
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 12 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 13,
+   "text": "What is true of the Scoping step? 1- It is a systematic exercise that establishes the boundaries of an EIA 2- It clearly indicates what is important and what is not within an EIA 3- It serves as a work plan for the EIA process 4- Identifying the report review criteria",
+   "options": [
+    {
+     "key": "A",
+     "text": "1,2,and 3"
+    },
+    {
+     "key": "B",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "C",
+     "text": "2 and 3"
+    },
+    {
+     "key": "D",
+     "text": "1,2,3, and 4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 13 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 14,
+   "text": "EIA is usually required for a development project when",
+   "options": [
+    {
+     "key": "A",
+     "text": "There are protected areas in the project area of influence"
+    },
+    {
+     "key": "B",
+     "text": "Limited impacts are expected in the environment"
+    },
+    {
+     "key": "C",
+     "text": "A small area is expected to be affected by the project"
+    },
+    {
+     "key": "D",
+     "text": "No cumulative impacts are expected"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 14 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 15,
+   "text": "EIA is defined as:",
+   "options": [
+    {
+     "key": "A",
+     "text": "A report written by government representatives on the planned development impacts of environment"
+    },
+    {
+     "key": "B",
+     "text": "A process of identifying, predicting, and evaluating the impacts of a proposed project and methods of mitigating these impacts"
+    },
+    {
+     "key": "C",
+     "text": "Project life-cycle assessment"
+    },
+    {
+     "key": "D",
+     "text": "Legal definition of proposal to which EIA does or doesn't apply"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 15 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 16,
+   "text": "Screening process for wastewater treatment plant depends mainly on:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Size of population to be served."
+    },
+    {
+     "key": "B",
+     "text": "Main units to be used for treatment"
+    },
+    {
+     "key": "C",
+     "text": "The main positive impacts of the project"
+    },
+    {
+     "key": "D",
+     "text": "The amount of pollutants in the wastewater to be treated."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 16 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 17,
+   "text": "Wastewater treatment plant has a positive effect on :",
+   "options": [
+    {
+     "key": "A",
+     "text": "Noise pollution."
+    },
+    {
+     "key": "B",
+     "text": "Soil and land."
+    },
+    {
+     "key": "C",
+     "text": "Air quality."
+    },
+    {
+     "key": "D",
+     "text": "Water quality and Aquatic fauna on streams."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 17 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 18,
+   "text": "Main Mitigation measures for Noise pollution at wastewater treatment facilities",
+   "options": [
+    {
+     "key": "A",
+     "text": "Placing equipment at well-ventilated area"
+    },
+    {
+     "key": "B",
+     "text": "Placing pumps and blowers in enclosed buildings"
+    },
+    {
+     "key": "C",
+     "text": "Applying surface aeration system instead of bubble aeration."
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 18 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 19,
+   "text": "Who would prepare the EIA report?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Any environmental agency or committee"
+    },
+    {
+     "key": "B",
+     "text": "The government authority"
+    },
+    {
+     "key": "C",
+     "text": "Environmental Engineering specialist"
+    },
+    {
+     "key": "D",
+     "text": "an independent body"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 19 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 20,
+   "text": "What are the key objectives of EIA review?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Confirm and the quality of the information write recommendation on methods used in an EIA."
+    },
+    {
+     "key": "B",
+     "text": "Selecting expertise required for review process"
+    },
+    {
+     "key": "C",
+     "text": "Take action to manage unpredicted impacts."
+    },
+    {
+     "key": "D",
+     "text": "Collection of data through measurements of environmental parameters"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 20 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 21,
+   "text": "Which items from the following are tools of EIA implementation 1- Supervision 2- Monitoring 3- Auditing 4- Capacity Development 5- Compensation",
+   "options": [
+    {
+     "key": "A",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "B",
+     "text": "1,2, and 3"
+    },
+    {
+     "key": "C",
+     "text": "2,3, and 4"
+    },
+    {
+     "key": "D",
+     "text": "3,4 and 5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 21 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 22,
+   "text": "Establishing the details of project is a step of :",
+   "options": [
+    {
+     "key": "A",
+     "text": "Screening"
+    },
+    {
+     "key": "B",
+     "text": "Impact analysis"
+    },
+    {
+     "key": "C",
+     "text": "Scoping"
+    },
+    {
+     "key": "D",
+     "text": "Mitigation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 22 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 23,
+   "text": "According to the classification of the Egyptian ministry of environment, for the lists of projects subject to the environmental impact assessment, The A list is",
+   "options": [
+    {
+     "key": "A",
+     "text": "For establishments/projects with minor environmental impact."
+    },
+    {
+     "key": "B",
+     "text": "For establishments/projects which require complete EIA due to their potential impacts"
+    },
+    {
+     "key": "C",
+     "text": "For establishments/projects which may result in substantial environmental impact"
+    },
+    {
+     "key": "D",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 23 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 24,
+   "text": "Screening is :",
+   "options": [
+    {
+     "key": "A",
+     "text": "The fourth step in EIA process"
+    },
+    {
+     "key": "B",
+     "text": "The second step in EIA process"
+    },
+    {
+     "key": "C",
+     "text": "The first step in EIA process"
+    },
+    {
+     "key": "D",
+     "text": "The third step in EIA process"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 24 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 25,
+   "text": "Which of the following contents is included in the environmental register::",
+   "options": [
+    {
+     "key": "A",
+     "text": "Name and address of establishment"
+    },
+    {
+     "key": "B",
+     "text": "Type of activity and nature of raw materials and production during the corresponding time period."
+    },
+    {
+     "key": "C",
+     "text": "Laws governing the establishment."
+    },
+    {
+     "key": "D",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 25 من ٥٠ — ٠.٨ درجة."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 26,
+   "text": "SO2 concentration at the center of the plume equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.75 μg/m³"
+    },
+    {
+     "key": "B",
+     "text": "10.5 μg/m³"
+    },
+    {
+     "key": "C",
+     "text": "5.25 μg/m³"
+    },
+    {
+     "key": "D",
+     "text": "3.5 μg/m³"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 26 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A power plant has a stack effective height of 250 m high with plume rise of 40 m. continuously discharge SO2 into the atmosphere at a concentration of 100 mg/m³. The discharge air flow rate is 2 million m³/hr. the vertical wind speed is 5 m/s. Estimate (a) SO2 concentration at the center of the plume 6 km downwind from the stack. (b) Ground level SO2 concentration 6 km downwind. (Given σy = 0.11x/√(1+0.0001x) , σz = 0.08x/√(1+0.0002x))"
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 27,
+   "text": "Ground level SO2 concentration equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.9 μg/m³"
+    },
+    {
+     "key": "B",
+     "text": "2.6 μg/m³"
+    },
+    {
+     "key": "C",
+     "text": "7.7 μg/m³"
+    },
+    {
+     "key": "D",
+     "text": "6.1 μg/m³"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 27 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٢٦ المطبوعة فوقه (stack 250 m، plume rise 40 m، SO2 100 mg/m³، 2 million m³/hr، wind 5 m/s)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 28,
+   "text": "The stoichiometric amount of Oxygen equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "285"
+    },
+    {
+     "key": "B",
+     "text": "16.5"
+    },
+    {
+     "key": "C",
+     "text": "28.5"
+    },
+    {
+     "key": "D",
+     "text": "2.85"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 28 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: Consider a fuel having formula C10H20NS is burned completely to CO2, H2O, NO, and SO2. Assume that there is no formation of thermal NO. Calculate the stoichiometric amount of Oxygen required in kg per 1 kg of fuel. Atomic mass C=12, N=14, O=16, H=1, S=32, Ca=40 and Mair = 28.84 g, determine the mass of CaCO3 needed to remove 80% of SO2 produced from the combustion of 1 mole of that fuel."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 29,
+   "text": "the mass of CaCO3 needed in gm",
+   "options": [
+    {
+     "key": "A",
+     "text": "80"
+    },
+    {
+     "key": "B",
+     "text": "85"
+    },
+    {
+     "key": "C",
+     "text": "90"
+    },
+    {
+     "key": "D",
+     "text": "98"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 29 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٢٨ المطبوعة فوقه (احتراق C10H20NS وإزالة ٨٠٪ من SO2 بـCaCO3)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 30,
+   "text": "The stoichiometric air/fuel ratio equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "11.6"
+    },
+    {
+     "key": "B",
+     "text": "12.4"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "10.7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 30 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A sample of fuel containing 70% mass percent of octane (C8H18), and methanol (CH3OH), Determine the stoichiometric air to fuel ratio in kg of air per kg of fuel. Atomic mass C=12, O=16, H=1, Molar mass of Air = 28.84."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 31,
+   "text": "How much landfill space require for 5 years of operation?",
+   "options": [
+    {
+     "key": "A",
+     "text": "110×10⁵ m³"
+    },
+    {
+     "key": "B",
+     "text": "4.4×10⁵ m³"
+    },
+    {
+     "key": "C",
+     "text": "66×10⁵ m³"
+    },
+    {
+     "key": "D",
+     "text": "22×10⁵ m³"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 31 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: How much landfill space require for 5 years of operation? You may assume that 142,000 persons are being served by this landfill and that each person generates 2.0 kg·day⁻¹ of waste. The density of the uncompacted waste is 106 kg·m⁻³ and a compaction ratio of 4.2 can be used. The ratio of cover to solid waste fill is 1.9."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 32,
+   "text": "the annual volume of solid waste produced by the stone works",
+   "options": [
+    {
+     "key": "A",
+     "text": "22.8 m³/year"
+    },
+    {
+     "key": "B",
+     "text": "4.6 m³/year"
+    },
+    {
+     "key": "C",
+     "text": "34.2 m³/year"
+    },
+    {
+     "key": "D",
+     "text": "45.6 m³/year"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 32 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: The Bailey Stone Works employs six people. Assuming that the density of uncompacted waste is 480 kg·m⁻³, determine the annual volume of solid waste produced by the stone works assuming a waste generation rate of 5 kg·capita⁻¹·day."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 33,
+   "text": "Determine projected life remaining for the landfill",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.5 years"
+    },
+    {
+     "key": "B",
+     "text": "5.2 years"
+    },
+    {
+     "key": "C",
+     "text": "4.5 years"
+    },
+    {
+     "key": "D",
+     "text": "3.7 years"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 33 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: The Naiyrosangha landfill located in Peshdadians serves a population of 562,400 people generating MSW at a rate of 1.89 kg·capita⁻¹·day. The volume of the landfill is 11,240,000 m³. At the present time, 30% of the landfill is used. The ratio of cover to compacted fill is 1.9. Determine projected life remaining for the landfill. Assume the density of the compacted waste to be 490 kg·m⁻³."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 34,
+   "text": "The area required for a new landfill site",
+   "options": [
+    {
+     "key": "A",
+     "text": "905,000 m²"
+    },
+    {
+     "key": "B",
+     "text": "692,000 m²"
+    },
+    {
+     "key": "C",
+     "text": "511,000 m²"
+    },
+    {
+     "key": "D",
+     "text": "1,176,000 m²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 34 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: Determine the area required for a new landfill site with a projected life of 30 years for a population of 250,000 generating 2.02 kg·(capita)⁻¹·day⁻¹. The density of the compacted waste is 470 kg·m⁻³. The height of the landfill cannot exceed 13 m."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 35,
+   "text": "Estimate the amount of heat energy recovered each year",
+   "options": [
+    {
+     "key": "A",
+     "text": "289×10⁷ kJ/year"
+    },
+    {
+     "key": "B",
+     "text": "247×10⁷ kJ/year"
+    },
+    {
+     "key": "C",
+     "text": "124×10⁷ kJ/year"
+    },
+    {
+     "key": "D",
+     "text": "330×10⁷ kJ/year"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 35 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A landfill with a gas collection system is in operation and serves a population of 200,000. MSW is generated at a rate of 1.95 kg·(capita)⁻¹·day⁻¹. Gas is produced at an annual rate of 6.2 L·kg⁻¹ of MSW delivered to the landfill. The gas contains 55% methane. Gas recovery is 30% of that generated. The heat content of the landfill gas is approximately 17,000 kJ·m⁻³. Estimate the amount of heat energy recovered each year."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 36,
+   "text": "calculate the chamber efficiency for 80 μm diameter particles",
+   "options": [
+    {
+     "key": "A",
+     "text": "34 %"
+    },
+    {
+     "key": "B",
+     "text": "17 %"
+    },
+    {
+     "key": "C",
+     "text": "69 %"
+    },
+    {
+     "key": "D",
+     "text": "85 %"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 36 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: For a settling chamber measuring 5 meters in length, 3 meters in width, and 3 meters in height, treating a gas volume of 3 m³/s, calculate the chamber efficiency for 80 μm diameter particles. Assume a gas density of 1.2 kg/m³, a particle density of 1,500 kg/m³, and a gas viscosity of 1.85 × 10⁻⁵ kg/(m·s)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 37,
+   "text": "Calculate the cyclone removal efficiency for particle size of 80 μm",
+   "options": [
+    {
+     "key": "A",
+     "text": "63 %"
+    },
+    {
+     "key": "B",
+     "text": "82 %"
+    },
+    {
+     "key": "C",
+     "text": "97 %"
+    },
+    {
+     "key": "D",
+     "text": "92 %"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 37 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A cyclone is used to remove dust from a grain processing facility. The height of the cyclone inlet (H) is 0.5 m, the width of the cyclone inlet (W) is 0.3 m, the length of the upper chamber (Lb) is 1.5 m, and the length of the lower chamber (Lc) is 3.0 m. The inlet gas velocity is 13 m/s, and the particle density is 2000 kg/m³. Assume gas viscosity of 1.85 × 10⁻⁵ kg/(m·s). Calculate the cyclone removal efficiency for particle size of 80 μm."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 38,
+   "text": "The stoichiometric air/fuel ratio equals (ethanol)",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "52.4"
+    },
+    {
+     "key": "C",
+     "text": "59.5"
+    },
+    {
+     "key": "D",
+     "text": "14.3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 38 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: Determine the stoichiometric air/fuel mole ratio for combustion of ethanol (C2H5OH) in dry air. Molar mass of Air = 28.84."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 39,
+   "text": "calculate the vertical wind speed at 150 m height",
+   "options": [
+    {
+     "key": "A",
+     "text": "5.5 m/s"
+    },
+    {
+     "key": "B",
+     "text": "6 m/s"
+    },
+    {
+     "key": "C",
+     "text": "5.2 m/s"
+    },
+    {
+     "key": "D",
+     "text": "7 m/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 39 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: In a rural area, the friction height is Z0 = 0.25 m, and the wind speed measured at 10 m height is 3.2 m/s under neutral condition. calculate the vertical wind speed at 150 m height."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 40,
+   "text": "The amount of produced SO2 in tons/day",
+   "options": [
+    {
+     "key": "A",
+     "text": "291"
+    },
+    {
+     "key": "B",
+     "text": "950"
+    },
+    {
+     "key": "C",
+     "text": "760"
+    },
+    {
+     "key": "D",
+     "text": "1140"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 40 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A coal having 5% of ash content and 4% of sulfur content by weight is burned by power plant at a rate of 10,000 tons/day. Calculate the amount of produced SO2 and determine the mass of calcium carbonate (CaCO3) needed to capture 90% of the sulfur dioxide. Atomic mass of Ca = 40, C=12, O=16, S=32."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 41,
+   "text": "Mass of calcium carbonate (CaCO3) needed in tons/day",
+   "options": [
+    {
+     "key": "A",
+     "text": "409"
+    },
+    {
+     "key": "B",
+     "text": "1336"
+    },
+    {
+     "key": "C",
+     "text": "1603"
+    },
+    {
+     "key": "D",
+     "text": "1069"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 41 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٤٠ المطبوعة فوقه (فحم 10,000 tons/day، كبريت ٤٪، إزالة ٩٠٪ بـCaCO3)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 42,
+   "text": "The efficiency required of a final control device equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "87"
+    },
+    {
+     "key": "B",
+     "text": "91"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "73"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 42 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: A power plant burns coal at a rate of 10000 tons/day. The coal has 5% of ash content. Assume 25% of ash falls to the bottom of the furnace and 75% becomes fly ash. To meet a particulate matter emissions limit of 50 tons/day find out the efficiency required of a final control device."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 43,
+   "text": "The quantity of produced NO equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "2319 kg/hr"
+    },
+    {
+     "key": "B",
+     "text": "1160 kg/hr"
+    },
+    {
+     "key": "C",
+     "text": "1623 kg/hr"
+    },
+    {
+     "key": "D",
+     "text": "1971 kg/hr"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 43 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: The flue gas from an industrial power plant contains 1000 ppm by mass of NO and is emitted at a rate of 500 m³/s at temperature of 273 °C and pressure of 1 atm. A selective catalytic reduction system is designed to remove 90% of NO. Calculate the quantity of produced NO and determine the mass of ammonia needed in kg/hr. Mair = 28.84 g."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 44,
+   "text": "Mass of ammonia needed in kg/hr equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "828"
+    },
+    {
+     "key": "B",
+     "text": "1005"
+    },
+    {
+     "key": "C",
+     "text": "592"
+    },
+    {
+     "key": "D",
+     "text": "1183"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 44 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٤٣ المطبوعة فوقه (1000 ppm NO، 500 m³/s، SCR ٩٠٪)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 45,
+   "text": "The acceleration of the air parcel equals",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.40 m/s²"
+    },
+    {
+     "key": "B",
+     "text": "1.05 m/s²"
+    },
+    {
+     "key": "C",
+     "text": "1.15 m/s²"
+    },
+    {
+     "key": "D",
+     "text": "1.5 m/s²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 45 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: An air parcel temperature is 310 K and the surrounding atmosphere temperature is 280 K, what is the acceleration of this air parcel at this location? Assume air pressure p = 1 atm."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 46,
+   "text": "The stoichiometric air/fuel ratio equals (C5H5N)",
+   "options": [
+    {
+     "key": "A",
+     "text": "79"
+    },
+    {
+     "key": "B",
+     "text": "2.7"
+    },
+    {
+     "key": "C",
+     "text": "11.7"
+    },
+    {
+     "key": "D",
+     "text": "6.7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 46 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: Consider a fuel having formula C5H5N is burned completely to CO2, H2O, and NO. Assume that there is no formation of thermal NO. Calculate the stoichiometric amount of air required in kg of air per kg of fuel. Atomic mass C=12, N=14, O=16, H=1, and Mair = 28.84 g, determine the mass of ammonia needed to remove 90% of NO produced from the combustion of 2 mole of that fuel."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 47,
+   "text": "the mass of ammonia needed in gm",
+   "options": [
+    {
+     "key": "A",
+     "text": "15.3"
+    },
+    {
+     "key": "B",
+     "text": "30.6"
+    },
+    {
+     "key": "C",
+     "text": "61.2"
+    },
+    {
+     "key": "D",
+     "text": "91.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 47 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٤٦ المطبوعة فوقه (C5H5N، ٢ مول، إزالة ٩٠٪ من NO بالأمونيا)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 48,
+   "text": "The equivalent concentration of NO2 in ppm is",
+   "options": [
+    {
+     "key": "A",
+     "text": "8.6"
+    },
+    {
+     "key": "B",
+     "text": "4.3"
+    },
+    {
+     "key": "C",
+     "text": "13"
+    },
+    {
+     "key": "D",
+     "text": "0.86"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 48 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: What is the equivalent concentration in ppm (by mass) at 1 atm and 30 °C of 5 mg/m³ nitrogen dioxide (NO2). Molar mass of Air (M air) = 28.84 g, R=0.082 (atm L / mole °K)."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 49,
+   "text": "the equivalent concentration of CO is",
+   "options": [
+    {
+     "key": "A",
+     "text": "23.6"
+    },
+    {
+     "key": "B",
+     "text": "47.2"
+    },
+    {
+     "key": "C",
+     "text": "94.4"
+    },
+    {
+     "key": "D",
+     "text": "70.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 49 من ٥٠ — ٠.٨ درجة.",
+    "مسألة مطبوعة فوق السؤال: The exhaust gas from automobile contains 20 ppm by mass of carbon monoxide (CO), Mair = 28.84 g. What is the equivalent concentration in mg/m³ at 1 atm and 25 °C, what is the concentration in exhaust pipe in mg/m³ if it is at 220 °C and 1.5 atm."
+   ]
+  },
+  {
+   "paper_id": "eia-model1-2023-solved",
+   "number": 50,
+   "text": "The conc. of CO in exhaust pipe",
+   "options": [
+    {
+     "key": "A",
+     "text": "85.6"
+    },
+    {
+     "key": "B",
+     "text": "64.2"
+    },
+    {
+     "key": "C",
+     "text": "21.4"
+    },
+    {
+     "key": "D",
+     "text": "42.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic: 2022-2023 — Final Exam — Date: 18/6/2023 — Exam Time: 2 hrs — No. of pages: 7 — No. of Questions: 50 — Full Mark: 40 — «Answer all the following questions: each question has the same degree (0.8 mark)».",
+    "سؤال 50 من ٥٠ — ٠.٨ درجة.",
+    "نفس مسألة السؤال ٤٩ المطبوعة فوقه (20 ppm CO، ضغط 1.5 atm و220 °C)."
    ]
   }
  ],
