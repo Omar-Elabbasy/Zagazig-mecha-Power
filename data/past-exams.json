@@ -223,9 +223,10 @@
     {
      "course": "أسس التصميم",
      "term": "الترم الثاني",
-     "slug": "design",
+     "slug": "design-q",
      "papers": "data/past-exams-papers/design.json",
-     "papers_slug": "design"
+     "papers_slug": "design",
+     "data": "data/past-exams/design-q.json"
     },
     {
      "course": "الطرق العددية",
