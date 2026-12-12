@@ -228,36 +228,6 @@
    ],
    "note": "فاينل ١٠/١/٢٠١٧، ٥ أسئلة على ٣ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Fluid Mechanics (2)، Exam: Final Term Exam، Course code: MPE321، Date: 10/1/2017، Time: 3 hours، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree». النسخة كاملة: ٣ صفحات، والـ٥ أسئلة موجودين كلهم، وآخرها «With Best Wishes» بأسماء الدكاترة. الدرجات المطبوعة: كل سؤال ٢٠ درجة (سؤال ١ مقسّم ١٠+١٠، سؤال ٢ مقسّم ١٣+٢+٥، وسؤال ٥ مقسّم ٣+٣+٦+٨) يعني المجموع ١٠٠ — مظبوط. الصفحة ٣ فيها جدول Isentropic Flow صغير (M من 0.70 لـ 0.74) مطبوع مع السؤال ٥(د) — سايبه في الصور. الورقة مطبوعة ونضيفة، مفيش حل ولا شخبطة عليها. الرسومات (اللوحين، الأسطوانة الدوارة، اللوحين أ و ب، عربية الباراشوت) في صور الصفحات.",
    "question_count": 14
-  },
-  {
-   "id": "comp-fluid-mid",
-   "title": "تجميعة ميد — الموائع (2)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 3,
-   "pdf": "exams/papers/fluid-2/comp-fluid-mid.pdf",
-   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
-   "images": [
-    "exams/papers/fluid-2/comp-fluid-mid-p-01.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-p-02.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-p-03.jpg"
-   ]
-  },
-  {
-   "id": "comp-fluid-mid-25",
-   "title": "تجميعة ميد ٢٥ — الموائع (2)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 5,
-   "pdf": "exams/papers/fluid-2/comp-fluid-mid-25.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
-   "images": [
-    "exams/papers/fluid-2/comp-fluid-mid-25-p-01.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-25-p-02.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-25-p-03.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-25-p-04.jpg",
-    "exams/papers/fluid-2/comp-fluid-mid-25-p-05.jpg"
-   ]
   }
  ]
 }
