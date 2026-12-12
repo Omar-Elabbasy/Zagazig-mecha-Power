@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 568,
- "paper_count": 11,
+ "question_count": 588,
+ "paper_count": 12,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -129,6 +129,18 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-quiz-2018-m2.pdf",
    "note": "كويز مطبوع من صفحتين بهيدر: Power Plants Quiz — Zagazig University — تاريخ 16/12/2018 — Quiz Time 45 min — 20 سؤال اختيار من متعدد. ده النموذج التاني لنفس الكويز: نفس ترتيب المواضيع بس أرقام مختلفة (سرعة البخار 650 m/s والزاوية 25 درجة وفاكتور الاحتكاك 0.9). السؤال ١٧ خياراته رسومات توزيع ضغط في الورقة. الأسئلة منقولة بالحرف ومفيش إجابات."
+  },
+  {
+   "id": "pp-quiz-2018-m3",
+   "title": "كويز ١٦/١٢/٢٠١٨ — نموذج ٣",
+   "date": "16/12/2018",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "pages": 2,
+   "question_count": 20,
+   "course": "محطات قوى — MPE 411",
+   "pdf": "exams/papers/power-plants/pp-quiz-2018-m3.pdf",
+   "note": "كويز مطبوع من صفحتين بهيدر: Course Name Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min — 20 سؤال اختيار من متعدد. ده النموذج التالت لنفس الكويز: الأسئلة ١–١٠ زي النموذج التاني، وأرقام تربينة De Laval مختلفة (سرعة 750 m/s والزاوية 22 درجة وفاكتور احتكاك 0.95). السؤال ١٧ مطبوع فيه خيار (a) وخيار (d) بنفس الصيغة (Blade efficiency/ Nozzle Efficiency) — غلطة طبع في الورقة نفسها. السؤال ١٩ خياراته رسومات توزيع ضغط. الأسئلة منقولة بالحرف ومفيش إجابات."
   }
  ],
  "questions": [
@@ -13856,6 +13868,546 @@
    ],
    "context": [
     "In a De Laval turbine, the steam issues from the nozzles with a velocity of 650 m/s. The nozzle angle is 25°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.9.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 1,
+   "text": "CO2 :",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.173"
+    },
+    {
+     "key": "b",
+     "text": "0.373"
+    },
+    {
+     "key": "c",
+     "text": "0.273"
+    },
+    {
+     "key": "d",
+     "text": "0.473"
+    }
+   ],
+   "context": [
+    "Low heating value gas at 25 oC and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. For one mole of fuel, the number of produced mol. for different products of combustion are:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 2,
+   "text": "H2O:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.4"
+    },
+    {
+     "key": "b",
+     "text": "0.1"
+    },
+    {
+     "key": "c",
+     "text": "0.2"
+    },
+    {
+     "key": "d",
+     "text": "0.3"
+    }
+   ],
+   "context": [
+    "Low heating value gas at 25 oC and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. For one mole of fuel, the number of produced mol. for different products of combustion are:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 3,
+   "text": "N2:",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.24"
+    },
+    {
+     "key": "b",
+     "text": "2.24"
+    },
+    {
+     "key": "c",
+     "text": "1.24"
+    },
+    {
+     "key": "d",
+     "text": "0.24"
+    }
+   ],
+   "context": [
+    "Low heating value gas at 25 oC and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. For one mole of fuel, the number of produced mol. for different products of combustion are:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 4,
+   "text": "The number of Oxygen mol. necessary for stoichiometric combustion for one mol. of fuel:",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.164"
+    },
+    {
+     "key": "b",
+     "text": "1.164"
+    },
+    {
+     "key": "c",
+     "text": "0.164"
+    },
+    {
+     "key": "d",
+     "text": "3.164"
+    }
+   ],
+   "context": [
+    "Low heating value gas at 25 oC and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. For one mole of fuel, the number of produced mol. for different products of combustion are:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 5,
+   "text": "CO",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.046"
+    },
+    {
+     "key": "b",
+     "text": "1.024"
+    },
+    {
+     "key": "c",
+     "text": "1.054"
+    },
+    {
+     "key": "d",
+     "text": "0.946"
+    }
+   ],
+   "context": [
+    "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 6,
+   "text": "H2O",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.859"
+    },
+    {
+     "key": "b",
+     "text": "0.859"
+    },
+    {
+     "key": "c",
+     "text": "1.859"
+    },
+    {
+     "key": "d",
+     "text": "1.259"
+    }
+   ],
+   "context": [
+    "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 7,
+   "text": "CO2",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.96"
+    },
+    {
+     "key": "b",
+     "text": "0.76"
+    },
+    {
+     "key": "c",
+     "text": "1.16"
+    },
+    {
+     "key": "d",
+     "text": "0.56"
+    }
+   ],
+   "context": [
+    "What are the reasonable assumption of the Cp of the following gases in kJ/kg K?",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 8,
+   "text": "The Enthalpy of the reactants HR for one mol. of the fuel will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "-54257.6"
+    },
+    {
+     "key": "b",
+     "text": "-52257.6"
+    },
+    {
+     "key": "c",
+     "text": "-53257.6"
+    },
+    {
+     "key": "d",
+     "text": "-51257.6"
+    }
+   ],
+   "context": [
+    "If the fuel composition at 25 oC and has the following volumetric analysis: CO 25%, H2 15%, CO2 6%, N2 54%, the corresponding numbers of moles of products for stoichiometric combustion are; CO2 = 0.31, H2O = 0.15, N2 = 1.286 and the necessary Oxygen for combustion is 0.2. If the temperature of the products of combustion is 1465 oC and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor), the enthalpy of the products of combustion for one mol. of fuel in kJ will be:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 9,
+   "text": "Hp",
+   "options": [
+    {
+     "key": "a",
+     "text": "-81878"
+    },
+    {
+     "key": "b",
+     "text": "-91878"
+    },
+    {
+     "key": "c",
+     "text": "-71878"
+    },
+    {
+     "key": "d",
+     "text": "-61878"
+    }
+   ],
+   "context": [
+    "If the fuel composition at 25 oC and has the following volumetric analysis: CO 25%, H2 15%, CO2 6%, N2 54%, the corresponding numbers of moles of products for stoichiometric combustion are; CO2 = 0.31, H2O = 0.15, N2 = 1.286 and the necessary Oxygen for combustion is 0.2. If the temperature of the products of combustion is 1465 oC and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor), the enthalpy of the products of combustion for one mol. of fuel in kJ will be:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 10,
+   "text": "For aforementioned conditions the net heat release per one mol. of the fuel is -30620 kJ/mol. of fuel, what will be heat release per kg of fuel (kJ/kg of fuel)?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1400"
+    },
+    {
+     "key": "b",
+     "text": "1300"
+    },
+    {
+     "key": "c",
+     "text": "1100"
+    },
+    {
+     "key": "d",
+     "text": "1200"
+    }
+   ],
+   "context": [
+    "If the fuel composition at 25 oC and has the following volumetric analysis: CO 25%, H2 15%, CO2 6%, N2 54%, the corresponding numbers of moles of products for stoichiometric combustion are; CO2 = 0.31, H2O = 0.15, N2 = 1.286 and the necessary Oxygen for combustion is 0.2. If the temperature of the products of combustion is 1465 oC and the enthalpy of formation for CO2 = -8946.8 kJ/kg, CO = -3948.3 kJ/kg and H2O = -13430.8 kJ/kg (vapor), the enthalpy of the products of combustion for one mol. of fuel in kJ will be:",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 11,
+   "text": "Blade angles are ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "32.94°, 32.94°"
+    },
+    {
+     "key": "b",
+     "text": "39.13°, 39.13°"
+    },
+    {
+     "key": "c",
+     "text": "48.96°, 48.96°"
+    },
+    {
+     "key": "d",
+     "text": "36.85°, 36.85°"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 12,
+   "text": "Power developed in kW is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "3730 kW"
+    },
+    {
+     "key": "b",
+     "text": "3630 kW"
+    },
+    {
+     "key": "c",
+     "text": "3930 kW"
+    },
+    {
+     "key": "d",
+     "text": "3230 kW"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 13,
+   "text": "Blade Efficiency is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "77.81 %"
+    },
+    {
+     "key": "b",
+     "text": "79.81 %"
+    },
+    {
+     "key": "c",
+     "text": "80.81 %"
+    },
+    {
+     "key": "d",
+     "text": "83.81 %"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 14,
+   "text": "Stage Efficiency, if nozzle efficiency is 93 %",
+   "options": [
+    {
+     "key": "a",
+     "text": "70.9 %"
+    },
+    {
+     "key": "b",
+     "text": "72.9 %"
+    },
+    {
+     "key": "c",
+     "text": "75.95 %"
+    },
+    {
+     "key": "d",
+     "text": "77.95%"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 15,
+   "text": "Axial Thrust on the end bearing is …… [ Hint: Apply the momentum eqn. in the rotor rotating frame]",
+   "options": [
+    {
+     "key": "a",
+     "text": "234 N"
+    },
+    {
+     "key": "b",
+     "text": "352 N"
+    },
+    {
+     "key": "c",
+     "text": "458 N"
+    },
+    {
+     "key": "d",
+     "text": "672 N"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 16,
+   "text": "If the friction factor increases to 1, the axial thrust on the end bearing….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Doubles"
+    },
+    {
+     "key": "b",
+     "text": "Cancels out"
+    },
+    {
+     "key": "c",
+     "text": "Increases by 5 %"
+    },
+    {
+     "key": "d",
+     "text": "Reduces by 5 %"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 17,
+   "text": "The stage efficiency is …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Blade efficiency/ Nozzle Efficiency"
+    },
+    {
+     "key": "b",
+     "text": "Nozzle Efficiency x Blade efficiency"
+    },
+    {
+     "key": "c",
+     "text": "Blade efficiency x (Nozzle Efficiency)2"
+    },
+    {
+     "key": "d",
+     "text": "Blade efficiency / Nozzle Efficiency"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 18,
+   "text": "This type of turbine stage is more suitable for the ……….stages in a multistage turbines",
+   "options": [
+    {
+     "key": "a",
+     "text": "First"
+    },
+    {
+     "key": "b",
+     "text": "Last"
+    },
+    {
+     "key": "c",
+     "text": "middle"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 19,
+   "text": "What might be the correct pressure distribution in that turbine stage?",
+   "options": [
+    {
+     "key": "a",
+     "text": "الرسم (a) في الورقة"
+    },
+    {
+     "key": "b",
+     "text": "الرسم (b) في الورقة"
+    },
+    {
+     "key": "c",
+     "text": "الرسم (c) في الورقة"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
+    "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-quiz-2018-m3",
+   "number": 20,
+   "text": "In this turbine stage, …..",
+   "options": [
+    {
+     "key": "a",
+     "text": "the pressure in the turbine rotor is higher than the pressure in the condenser"
+    },
+    {
+     "key": "b",
+     "text": "the pressure in the turbine rotor is approximately same as in the condenser"
+    },
+    {
+     "key": "c",
+     "text": "the pressure in the turbine rotor gradually decreases from inlet to exit to condenser"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
     "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
    ]
   }
