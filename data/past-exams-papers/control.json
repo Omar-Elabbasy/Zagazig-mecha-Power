@@ -14,7 +14,10 @@
    "pdf": "exams/papers/control/ctrl-oral-2026.pdf",
    "images": [
     "exams/papers/control/ctrl-oral-2026-p-01.jpg"
-   ]
+   ],
+   "note": "شفوي مايو ٢٠٢٦ — ٦ أسئلة، والمدة ساعة ونص، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Department، Third Year Mechanical Power، Mechanical power system control، Time: One and half hour، 3rd year Mechanical power-Mechanical power system Control exam-May 2026 (oral)، والأسماء: M. H. Gobran و M.A. Elgamal، بتاريخ 19/5/2026.",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 6
   },
   {
    "id": "ctrl-oral-2025",
@@ -26,7 +29,10 @@
    "pdf": "exams/papers/control/ctrl-oral-2025.pdf",
    "images": [
     "exams/papers/control/ctrl-oral-2025-p-01.jpg"
-   ]
+   ],
+   "note": "شفوي مايو ٢٠٢٥ — ٦ أسئلة، والمدة ساعة ونص، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Department، Third Year Mechanical Power، Mechanical powers system control، Time: One and half hour، Third year Mechanical power Mechanical powers system Control exam May 2025، والأسماء: M. H. Gobran و A H Hassauen و M.A. Elgamal، بتاريخ 19/5/2025.",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 6
   },
   {
    "id": "ctrl-final-2023-mecha",
@@ -36,39 +42,13 @@
    "date": "٢٠٢٣",
    "pages": 2,
    "pdf": "exams/papers/control/ctrl-final-2023-mecha.pdf",
-   "note": "ورقة برنامج الميكاترونكس — نفس مادة التحكم، زي ما هي في الأصل.",
+   "note": "فاينل ١٥/١/٢٠٢٣ (برنامج الميكاترونكس) — ٦ أسئلة، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Name: Control Theory، Department: Mechatronic Program، Course Code: MEC 202، Level: 200، Final Term Exam، Date: 15/1/2023، Time: 3 hrs، No. of Pages: 2 — وتعليمات الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يتم تصحيح أي إجابات بالقلم الرصاص». الورقة برنامج الميكاترونكس بنفس كود المادة (MEC 202) اللي في امتحانات الميد، وسايبينها زي ما هي في الفولدر.",
    "images": [
     "exams/papers/control/ctrl-final-2023-mecha-p-01.jpg",
     "exams/papers/control/ctrl-final-2023-mecha-p-02.jpg"
-   ]
-  },
-  {
-   "id": "ctrl-final-2022-sol",
-   "title": "حل فاينل ١١/٤/٢٠٢٢",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٢",
-   "pages": 2,
-   "pdf": "exams/papers/control/ctrl-final-2022-sol.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/control/ctrl-final-2022-sol-p-01.jpg",
-    "exams/papers/control/ctrl-final-2022-sol-p-02.jpg"
-   ]
-  },
-  {
-   "id": "ctrl-mid-2021-sol",
-   "title": "حل ميد ٦/١٢/٢٠٢١",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢١",
-   "pages": 2,
-   "pdf": "exams/papers/control/ctrl-mid-2021-sol.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/control/ctrl-mid-2021-sol-p-01.jpg",
-    "exams/papers/control/ctrl-mid-2021-sol-p-02.jpg"
-   ]
+   ],
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 6
   },
   {
    "id": "ctrl-mid-2019",
@@ -81,7 +61,42 @@
    "images": [
     "exams/papers/control/ctrl-mid-2019-p-01.jpg",
     "exams/papers/control/ctrl-mid-2019-p-02.jpg"
-   ]
+   ],
+   "note": "ميد أبريل ٢٠١٩ — ٤ أسئلة (٥ + ٥ + ١٠ + ١٠ = ٣٠ درجة)، والمدة ساعة وربع، والورقة صفحتين. الهيدر المطبوع: DPE 427: Dynamics and control of mechanical systems، April 2019 (power dept.)، Midterm، time:1.15، points 30 — وتعليمات الورقة: «Results and illustrative sketches are highly evaluated».",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 4
+  },
+  {
+   "id": "ctrl-final-2022-sol",
+   "title": "حل فاينل ١١/٤/٢٠٢٢",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-final-2022-sol.pdf",
+   "note": "حل فاينل ١١/٤/٢٠٢٢ — سؤالين، والدرجة الكلية ٥٠. الهيدر المطبوع: Course: Dynamics and Control of Mechanical/Power Systems (DPE 427/DPE 401)، Date: 11/4/2022، Grade: 50. الملف ده فيه الحلول المطبوعة مع الأسئلة — سايبينه كارت لوحده بعنوان واضح إنه حل، ومش بننقل الحلول في صفحة الأسئلة. ورقة الامتحان الأصلية لوحدها مش موجودة في الفولدر.",
+   "images": [
+    "exams/papers/control/ctrl-final-2022-sol-p-01.jpg",
+    "exams/papers/control/ctrl-final-2022-sol-p-02.jpg"
+   ],
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 2
+  },
+  {
+   "id": "ctrl-mid-2021-sol",
+   "title": "حل ميد ٦/١٢/٢٠٢١",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-mid-2021-sol.pdf",
+   "note": "حل ميد ٦/١٢/٢٠٢١ — ٣ أسئلة (١٠ درجات لكل سؤال)، والدرجة الكلية ٣٠. الهيدر المطبوع: Course: Control Theory (MEC 202)، Midterm Exam، Date: 6/12/2021، Grade: 30. الملف ده فيه الحلول المطبوعة مع الأسئلة — سايبينه كارت لوحده بعنوان واضح إنه حل، ومش بننقل الحلول في صفحة الأسئلة. ورقة الامتحان الأصلية لوحدها مش موجودة في الفولدر.",
+   "images": [
+    "exams/papers/control/ctrl-mid-2021-sol-p-01.jpg",
+    "exams/papers/control/ctrl-mid-2021-sol-p-02.jpg"
+   ],
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "question_count": 3
   },
   {
    "id": "comp-control-final",
@@ -90,7 +105,7 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 8,
    "pdf": "exams/papers/control/comp-control-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/control/comp-control-final-p-01.jpg",
     "exams/papers/control/comp-control-final-p-02.jpg",
@@ -100,7 +115,8 @@
     "exams/papers/control/comp-control-final-p-06.jpg",
     "exams/papers/control/comp-control-final-p-07.jpg",
     "exams/papers/control/comp-control-final-p-08.jpg"
-   ]
+   ],
+   "course": "التحكم في منظومات القوى الميكانيكية — Control"
   },
   {
    "id": "comp-control-mid",
@@ -109,14 +125,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/control/comp-control-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/control/comp-control-mid-p-01.jpg",
     "exams/papers/control/comp-control-mid-p-02.jpg",
     "exams/papers/control/comp-control-mid-p-03.jpg",
     "exams/papers/control/comp-control-mid-p-04.jpg",
     "exams/papers/control/comp-control-mid-p-05.jpg"
-   ]
+   ],
+   "course": "التحكم في منظومات القوى الميكانيكية — Control"
   }
  ]
 }
