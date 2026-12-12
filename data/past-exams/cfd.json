@@ -1,0 +1,581 @@
+{
+ "subject": "ديناميكا الموائع الحسابية (CFD)",
+ "generated_at": "2026-12-12",
+ "paper_count": 1,
+ "question_count": 21,
+ "papers": [
+  {
+   "id": "cfd-mid-2021",
+   "title": "ميد ٢/١٢/٢٠٢١ — MPE 424 Computational Methods",
+   "date": "2/12/2021",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "pages": 2,
+   "question_count": 21,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-mid-2021.pdf",
+   "note": "ميد من صفحتين، ورق مطبوع فيه طبقة نص فاتنقل بالحرف. الهيدر بيقول No. of Questions: 2 وTotal Score: 20: السؤال الأول ٢٠ اختيار من متعدد (١٠ درجات) والتاني مسألة (١٠ درجات)، والاختيارات اتفصلت هنا بند بند زي باقي المواد. الأسئلة ٨ و١١ و٢٠ بتشاور على رسم/جراف مطبوع في الورقة، والرسم ده في صور الورقة على صفحة الأوراق. مفيش إجابات متنقلة."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 1,
+   "text": "The equation y ∂²u/∂x² + ∂²u/∂y² = 0 for y < 0 is classified as …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 2,
+   "text": "The equation (1 − M²) ∂²∅/∂x² + ∂²∅/∂y² = 0 for M = 1 is classified as …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "Mixed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 3,
+   "text": "The general form of the system of first order PDEs is given by: … + [A] ∂∅/∂x + [B] ∂∅/∂y + ∅ = 0",
+   "options": [
+    {
+     "key": "a",
+     "text": "x"
+    },
+    {
+     "key": "b",
+     "text": "∂z"
+    },
+    {
+     "key": "c",
+     "text": "∂t"
+    },
+    {
+     "key": "d",
+     "text": "∂²∅/∂x²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 4,
+   "text": "The first forward difference approximation of ∂f/∂x of order (ΔX):",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i+1 − f_i)/ΔX + o(ΔX)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − f_i−1)/ΔX + o(ΔX)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−1 + f_i)/ΔX"
+    },
+    {
+     "key": "d",
+     "text": "(f_i−1 + f_i+1)/2ΔX"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 5,
+   "text": "The central difference approximation of ∂f/∂x is of order ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΔX"
+    },
+    {
+     "key": "b",
+     "text": "(ΔX)³"
+    },
+    {
+     "key": "c",
+     "text": "(ΔX)²"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 6,
+   "text": "The backward difference approximation of ∂²f/∂x² is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i − 2f_i−1)/(ΔX)² + o(ΔX)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − 2f_i−1 + f_i−2)/(ΔX)² + o(ΔX)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−2 + f_i − f_i−1)/2(ΔX)²"
+    },
+    {
+     "key": "d",
+     "text": "(f_i − f_i−1)/ΔX + o(ΔX)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 7,
+   "text": "The forward difference approximation of order (ΔX) for ∂⁴f/∂x⁴ is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/(Δx)⁴)[f_i+4 − 4f_i+3 + 6f_i+2 − 4f_i+1 + f_i]"
+    },
+    {
+     "key": "b",
+     "text": "(1/(Δx)³)[f_i+4 − 3f_i+3 + 6f_i+2 + f_i]"
+    },
+    {
+     "key": "c",
+     "text": "(1/(Δx)⁴)[2f_i+4 − 4f_i+3 + 6f_i+2 + 4f_i+1 − f_i]"
+    },
+    {
+     "key": "d",
+     "text": "(1/(Δx)³)[f_i+4 − f_i−2 + 6f_i+2 + f_i]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 8,
+   "text": "This graph represents ………….method. (الرسم مطبوع في الورقة، صفحة ١)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Beta"
+    },
+    {
+     "key": "b",
+     "text": "Laasonen"
+    },
+    {
+     "key": "c",
+     "text": "Richardson"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 9,
+   "text": "u_i^(n+1) = u_i^n + (αΔt/(Δx)²)(u_i+1^n − 2u_i^n + u_i−1^n): This equation is ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "ODE"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "implicit"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 10,
+   "text": "∂u/∂t = α ∂²u/∂x²: This equation needs ……………boundary conditions.",
+   "options": [
+    {
+     "key": "a",
+     "text": "one"
+    },
+    {
+     "key": "b",
+     "text": "two"
+    },
+    {
+     "key": "c",
+     "text": "three"
+    },
+    {
+     "key": "d",
+     "text": "No"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 11,
+   "text": "This graph represents …………. formulation. (الرسم مطبوع في الورقة، صفحة ١)",
+   "options": [
+    {
+     "key": "a",
+     "text": "unconditionally stable"
+    },
+    {
+     "key": "b",
+     "text": "conditionally stable"
+    },
+    {
+     "key": "c",
+     "text": "unconditionally Unstable"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 12,
+   "text": "Richardson method is ……… stable.",
+   "options": [
+    {
+     "key": "a",
+     "text": "conditionally"
+    },
+    {
+     "key": "b",
+     "text": "never"
+    },
+    {
+     "key": "c",
+     "text": "unconditionally"
+    },
+    {
+     "key": "d",
+     "text": "sometimes"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 13,
+   "text": "An initial condition is a requirement for which the dependent variable is specified at ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Some boundary state"
+    },
+    {
+     "key": "b",
+     "text": "Some initial state"
+    },
+    {
+     "key": "c",
+     "text": "any state"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 14,
+   "text": "A boundary condition is a requirement that the …………..must satisfy on the boundary of the domain of the PDE",
+   "options": [
+    {
+     "key": "a",
+     "text": "variable"
+    },
+    {
+     "key": "b",
+     "text": "the dependent variable or its derivatives"
+    },
+    {
+     "key": "c",
+     "text": "the derivative"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 15,
+   "text": "In a non Linear PDE, there is product of the………..and/or of its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dependent constant"
+    },
+    {
+     "key": "b",
+     "text": "variable"
+    },
+    {
+     "key": "c",
+     "text": "dependent variable"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 16,
+   "text": "In a linear PDE, there is ………of the dependent variable or its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Product"
+    },
+    {
+     "key": "b",
+     "text": "No product"
+    },
+    {
+     "key": "c",
+     "text": "Addition"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 17,
+   "text": "For Hyperbolic PDE…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²-4DC> 0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC> 0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B>4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 18,
+   "text": "(u_i^(n+1) − u_i^n)/Δt = α(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(Δx)²: This formulation is ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "Unconditionally unstable"
+    },
+    {
+     "key": "c",
+     "text": "Third-order accurate"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 19,
+   "text": "(u_i^(n+1) − u_i^n)/Δt = α[β(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(Δx)² + (1 − β)(u_i+1^n − 2u_i^n + u_i−1^n)/(Δx)²]: when β = 0, this formulation becomes …. ",
+   "options": [
+    {
+     "key": "a",
+     "text": "implicit"
+    },
+    {
+     "key": "b",
+     "text": "explicit"
+    },
+    {
+     "key": "c",
+     "text": "unconditionally stable"
+    },
+    {
+     "key": "d",
+     "text": "Unconditionally unstable"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 20,
+   "text": "This equation requires …………….to be fully formulated. (الرسم مطبوع في الورقة، صفحة ١)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two BCs"
+    },
+    {
+     "key": "b",
+     "text": "Two ICs"
+    },
+    {
+     "key": "c",
+     "text": "Four BCs"
+    },
+    {
+     "key": "d",
+     "text": "Once IC and Two BCs"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (١): Choose the correct answer (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2021",
+   "number": 21,
+   "text": "Solve the following problem in the answer booklet: A wall 1.0 meter thick and infinite in other directions has an initial uniform temperature (Ti) of 25 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 100 °C and 50 °C at the left and right side, respectively. The wall diffusivity coefficient is α = 0.1 m²/s. It is required to compute the temperature distribution within the wall as a function of time. (a) Write down the mathematical formulation of the problem. (b) Construct a 5-points grid that covers the length of the wall and use the FTCS technique to find the temperature distribution within the wall after two time steps [Use the maximum possible time step]. (c) Repeat what you did at (b) using the Laasonen method. Can you increase your time step above the value obtained at (b)? Why?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1).",
+    "السؤال (٢): Solve the following problem in the answer booklet (١٠ درجات).",
+    "A wall 1.0 meter thick and infinite in other directions (as shown in figure) has an initial uniform temperature (Ti) of 25 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 100 °C and 50 °C at the left and right side, respectively. The wall diffusivity coefficient is α = 0.1 m²/s. It is required to compute the temperature distribution within the wall as a function of time.",
+    "(a) Write down the mathematical formulation of the problem.",
+    "(b) Construct a 5-points grid that covers the length of the wall and use the FTCS technique to find the temperature distribution within the wall after two time steps [Use the maximum possible time step].",
+    "(c) Repeat what you did at (b) using the Laasonen method. Can you increase your time step above the value obtained at (b)? Why?",
+    "You may need some of these formulas (قائمة المعادلات مطبوعة في صفحة ٢ من الورقة)."
+   ]
+  }
+ ],
+ "notes": [
+  "المادة دي اسمها في اللائحة القديمة: تطبيقات الحاسب في هندسة القوى الميكانيكية — كود MPE 424، ونفس المادة، وكود الأوراق المطبوعة هو MPE 424.",
+  "الأسئلة منقولة من الورق المطبوع بالحرف من غير إجابات، والرسومات والمخططات اللي بيتشاور عليها السؤال موجودة في صور الورقة نفسها على صفحة الأوراق."
+ ]
+}
