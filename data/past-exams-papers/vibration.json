@@ -204,15 +204,17 @@
   },
   {
    "id": "vib-mid-2017",
-   "title": "ميد ٢٠١٧",
+   "title": "ميد ١٥ نوفمبر ٢٠١٧",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠١٧",
+   "kind_ar": "ميدترم",
+   "date": "١٥ نوفمبر ٢٠١٧",
    "pages": 1,
    "pdf": "exams/papers/vibration/vib-mid-2017.pdf",
    "images": [
     "exams/papers/vibration/vib-mid-2017-p-01.jpg"
-   ]
+   ],
+   "question_count": 3,
+   "note": "٣ أسئلة على صفحة واحدة، ساعة، الدرجة الكاملة 100، كود DPE 302."
   },
   {
    "id": "vib-final-2015",
