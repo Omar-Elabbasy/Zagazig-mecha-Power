@@ -10,9 +10,22 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 43,
- "paper_count": 6,
+ "question_count": 108,
+ "paper_count": 7,
  "papers": [
+  {
+   "id": "final-2023",
+   "title": "فاينل ١٣/٦/٢٠٢٣",
+   "date": "13/6/2023",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "برمجة الحاسب (1) — الفرقة الأولى (اتصالات – ميكانيكا قوى / تصميم)",
+   "pages": 8,
+   "question_count": 65,
+   "read_from": "images",
+   "note": "الورقة MCQ (نموذج رقم ٢) — ٦٥ سؤال مرقّم في الورقة مع إن الغلاف مكتوب عليه «عدد الأسئلة: ٦٠». الأسئلة والأختيارات منقولة زي ما هي، وعلامات الطالب (الدوائر والأقواس) مش منقولة. سؤال ٤ و سؤال ٢٥ اختياراتهم صور للنموذج الناتج فمفيش نص أفرغه — مكتوب في السؤال نفسه. في سؤال ٢٨ الاختيار د متغطي بخط اليد («MsgBox») والطباعة تحته غير مقروءة — متسجل كده.",
+   "pdf": "exams/papers/programming/prog-final-2023.pdf"
+  },
   {
    "id": "mid-2020",
    "title": "ميد ١٢/٢٠٢٠",
@@ -93,6 +106,1727 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "في البرنامج التالي. إذا كان المطلوب هو استقبال رقم وعدم السماح بوجود رقم سالب في nNum، فما هي الدالة التي تكتب مكان النقاط؟\nDim nNum As Integer\nnNum = ......(InputBox(\"Enter a positive No.:\"))",
+   "options": [
+    {
+     "key": "A",
+     "text": "Int"
+    },
+    {
+     "key": "B",
+     "text": "Val"
+    },
+    {
+     "key": "C",
+     "text": "Abs"
+    },
+    {
+     "key": "D",
+     "text": "Pos"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "بعد تنفيذ الكود التالي، يتم طباعة ...\nDim s1 As String, s2 As String\ns1 = \"ABC\"\ns2 = \"AAAAAAAAA\"\nMid(s2, 4) = s1\nPrint s2",
+   "options": [
+    {
+     "key": "A",
+     "text": "AAAABCAAA"
+    },
+    {
+     "key": "B",
+     "text": "ABC"
+    },
+    {
+     "key": "C",
+     "text": "ABCA"
+    },
+    {
+     "key": "D",
+     "text": "AAAAAAABC"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "في المجموعة المتراصة الموضحة بالأسفل، أي من الاختبارات يقوم بتخصيص القيمة 2 لأخر عنصر فيها؟\nDim narr(1 to 5) As Integer",
+   "options": [
+    {
+     "key": "A",
+     "text": "narr(4) = 2"
+    },
+    {
+     "key": "B",
+     "text": "2 = narr(4)"
+    },
+    {
+     "key": "C",
+     "text": "narr(5) = 2"
+    },
+    {
+     "key": "D",
+     "text": "2 = narr(5)"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "إذا كان شكل النموذج كما هو مبين، فما هو شكل النموذج بعد تنفيذ البرنامج التالي؟\nPrivate Sub Form_Load()\nShape1.Shape = vbShapeCircle\nShape1.Top = Top\nShape1.Left = Left\nShape1.Width = Width\nShape1.Height = Height\nEnd Sub\n(اختيارات السؤال ده صور للنموذج الناتج — شوف الورقة)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "الكود التالي موجود في نموذج form1. ويوجد نموذج أخر form2. في أي من الاختبارات صحيح بخصوص المتغير n2؟\nDim n1 As Integer\nPrivate Sub cmd1_Click()\nDim n2 as Integer\n........\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "يمكن الوصول له من خلال أي إجراء في كلا النموذجين"
+    },
+    {
+     "key": "B",
+     "text": "يمكن الوصول له من خلال أي إجراء في النموذج form1 فقط"
+    },
+    {
+     "key": "C",
+     "text": "يمكن الوصول له من خلال إجراء النقر على الزر المبني فقط"
+    },
+    {
+     "key": "D",
+     "text": "ليس ما سبق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "إذا كانت شفرة ASCII للحرف a هي 97 وللحرف A هي 65 فإن تنفيذ السطر التالي يقوم بطباعة ....\nPrint Asc(Chr(88)) & Asc(Chr(77))",
+   "options": [
+    {
+     "key": "A",
+     "text": "8877"
+    },
+    {
+     "key": "B",
+     "text": "XM"
+    },
+    {
+     "key": "C",
+     "text": "88 & 77"
+    },
+    {
+     "key": "D",
+     "text": "X & M"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "ما هي الحلقة التكرارية التي تستخدم عندما يكون عدد مرات التنفيذ محدد مسبقاً؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "While/Wend"
+    },
+    {
+     "key": "B",
+     "text": "Do/Until"
+    },
+    {
+     "key": "C",
+     "text": "Do/While"
+    },
+    {
+     "key": "D",
+     "text": "For/Next"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "بعد تنفيذ الكود التالي، تكون قيمة y هي ....\nDim y As Integer, j As Integer\nFor j = 3 To 21 Step 3\ny = j + y - 2\nNext j",
+   "options": [
+    {
+     "key": "A",
+     "text": "57"
+    },
+    {
+     "key": "B",
+     "text": "70"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "59"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "بعد تنفيذ الكود التالي، تكون قيمة k هي ....\nDim n As Integer, k As Integer\nn = 2\nk = 3\nDo While k <= 4\nk = k + 1\nn = (n \\ k) + 1\nLoop",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "ليس مما سبق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "بعد تنفيذ الكود التالي، يتم طباعة ....\nDim str1 As String, str2 As String\nstr1 = \"CSE 101 - Fall2022\"\nPrint Mid (str1, 11, 2)",
+   "options": [
+    {
+     "key": "A",
+     "text": "101"
+    },
+    {
+     "key": "B",
+     "text": "SE"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "Fa"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "بعد تنفيذ الكود التالي، يتم طباعة ....\nDim s1 As String\ns1 = \"Fall-2022\"\nPrint InStr(s1, \"fall\")",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "ما هي نوعية المتغير الذي يتم الإعلان عنه في الحالة التالية؟\nDim var$",
+   "options": [
+    {
+     "key": "A",
+     "text": "Integer"
+    },
+    {
+     "key": "B",
+     "text": "String"
+    },
+    {
+     "key": "C",
+     "text": "Single"
+    },
+    {
+     "key": "D",
+     "text": "Long"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "بعد تنفيذ الكود التالي، تكون قيمة nVar ....\nDim nVar As Single\nnVar = Sqr(9)\nIf nVar < 9 Then\nnVar = 8\nElseIf nVar > 9 Then\nnVar = 4\nElseIf nVar = 9 Then\nnVar = 2\nEnd If",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "إذا كانت دالة Format تستخدم لتشكيل النتائج، فما هو نوع التشكيل المطلوب لجعل القيمة المخرجة على شكل رقم واحد صحيح على الأقل مع التقريب لأقرب رقمين عشريين؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fixed"
+    },
+    {
+     "key": "B",
+     "text": "Currency"
+    },
+    {
+     "key": "C",
+     "text": "Standard"
+    },
+    {
+     "key": "D",
+     "text": "Scientific"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "ما هي الدالة التي تقوم بعكس أحرف السلسلة؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "StrRev"
+    },
+    {
+     "key": "B",
+     "text": "StrReverse"
+    },
+    {
+     "key": "C",
+     "text": "ReverseStr"
+    },
+    {
+     "key": "D",
+     "text": "RevStr"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "السطر التالي يقوم بـ ....\nOpen \"D:\\file.name\" for Input As #1",
+   "options": [
+    {
+     "key": "A",
+     "text": "فتح ملف تتابعي للكتابة"
+    },
+    {
+     "key": "B",
+     "text": "فتح ملف تتابعي للإضافة"
+    },
+    {
+     "key": "C",
+     "text": "فتح ملف تتابعي للقراءة"
+    },
+    {
+     "key": "D",
+     "text": "فتح ملف عشوائي للقراءة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "بعد تنفيذ السطور التالية تكون قيمة المتغير str ...\nDim str As String\nOpen \"E:\\std.txt\" For Input As #7\nstr = Input(7, 7)\nClose #7\n(ومحتوى الملف: John, 45 ثم Adam, 89)",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"John\""
+    },
+    {
+     "key": "B",
+     "text": "\"John, 4\""
+    },
+    {
+     "key": "C",
+     "text": "\"John, 45\""
+    },
+    {
+     "key": "D",
+     "text": "الكود به خطأ"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "لإعادة تسمية ملف تستخدم الدالة ....",
+   "options": [
+    {
+     "key": "A",
+     "text": "FileName"
+    },
+    {
+     "key": "B",
+     "text": "Name"
+    },
+    {
+     "key": "C",
+     "text": "Move"
+    },
+    {
+     "key": "D",
+     "text": "Rename"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "الملفات العشوائية تتميز عن الملفات التتابعية بأنه ....",
+   "options": [
+    {
+     "key": "A",
+     "text": "يمكن القراءة والكتابة"
+    },
+    {
+     "key": "B",
+     "text": "يمكن الوصول إلى أي سجل فيها مباشرة"
+    },
+    {
+     "key": "C",
+     "text": "مساحة التخزين أقل"
+    },
+    {
+     "key": "D",
+     "text": "جميع ما سبق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "عند تنفيذ الكود التالي، تكون القيم المكتوبة في الملف هي ....\nOpen \"E:\\values.txt\" For Append As #1\nPrint #1, \"May\", \"Ali\"\nPrint #1, \"Jan\", \"Dec\"\nClose #1",
+   "options": [
+    {
+     "key": "A",
+     "text": "\"May\",\"Ali\",\"Jan\",\"Dec\""
+    },
+    {
+     "key": "B",
+     "text": "May Ali Jan Dec كلهم في سطر واحد"
+    },
+    {
+     "key": "C",
+     "text": "May Ali (سطر) ثم Jan Dec (سطر تاني)"
+    },
+    {
+     "key": "D",
+     "text": "\"May\",\"Ali\" (سطر) ثم \"Jan\",\"Dec\" (سطر تاني)"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "البرنامج هو مجموعة من .... المكتوبة بإحدى لغات البرمجة والتي توجه الحاسب لتنفيذ مهمة محددة.",
+   "options": [
+    {
+     "key": "A",
+     "text": "الأزرار"
+    },
+    {
+     "key": "B",
+     "text": "الأدوات"
+    },
+    {
+     "key": "C",
+     "text": "التعليمات"
+    },
+    {
+     "key": "D",
+     "text": "جميع ما سبق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "تستخدم الطريقة ..... لإرجاع لون نقطة معينة",
+   "options": [
+    {
+     "key": "A",
+     "text": "GetColor"
+    },
+    {
+     "key": "B",
+     "text": "PointColor"
+    },
+    {
+     "key": "C",
+     "text": "Point"
+    },
+    {
+     "key": "D",
+     "text": "PSet"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "في البرنامج التالي، إذا تم كتابة قيمة غير رقمية في صندوق النصوص ثم تم الضغط على الزر، فماذا سيحدث للافتة؟\nPrivate Sub Command1_Click()\nIf Val(Text1.Text) <> 0 Then\nLabel1.ForeColor = vbRed\nElse\nLabel1.ForeColor = vbBlue\nEnd If\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "يتغير لون اللافتة للون الأحمر"
+    },
+    {
+     "key": "B",
+     "text": "يتغير لون الخط للون الأحمر"
+    },
+    {
+     "key": "C",
+     "text": "يتغير لون الخلفية للون الأزرق"
+    },
+    {
+     "key": "D",
+     "text": "يتغير لون الخط للون الأزرق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "ماذا سيتم طباعته عند تنفيذ السطور التالية؟\nDim k As Integer, j As Integer\nOpen \"E:\\val.txt\" For Input As #1\nDo While Not EOF(1)\nInput #1, k\nIf k > j Then j = k\nLoop\nPrint j\n(ومحتوى الملف: 56, 62, 14 ثم 9, 23 ثم 33)",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "9"
+    },
+    {
+     "key": "C",
+     "text": "62"
+    },
+    {
+     "key": "D",
+     "text": "33"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "إذا كان شكل النموذج كما هو مبين، فما هو شكل النموذج بعد تنفيذ البرنامج التالي؟\nPrivate Sub Form_Load()\nLine1.X1 = 100\nLine1.X2 = 100\nLine1.Y1 = 100\nLine1.Y2 = 1000\nLine2.X1 = Line1.X1\nLine2.X2 = Line1.X2 + 1000\nLine2.Y1 = Line1.Y1\nLine2.Y2 = Line1.Y1\nLine3.X1 = Line2.X2\nLine3.X2 = Line1.X1\nLine3.Y1 = Line2.Y1\nLine3.Y2 = Line1.Y2\nEnd Sub\n(اختيارات السؤال ده صور للنموذج الناتج — شوف الورقة)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "قيمة المتغير Cnt بعد تنفيذ الكود التالي هي ....\nDim Cnt As Integer\nCnt = Len(Val(Cnt) & \"4\")",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "12"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "السطر التالي. يقوم بـ ...\nImage1.Picture = Form1.Picture",
+   "options": [
+    {
+     "key": "A",
+     "text": "نسخ الصورة إلى متحكم الصور"
+    },
+    {
+     "key": "B",
+     "text": "حفظ الصورة الموجودة على النموذج إلى ملف"
+    },
+    {
+     "key": "C",
+     "text": "نسخ الصورة من النموذج إلى متحكم الصور"
+    },
+    {
+     "key": "D",
+     "text": "الكود خطأ"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "أي من التالي يعتبر من صناديق الحوار التي يمكن أن تستخدم عند الحاجة لإظهار رسالة للمستخدم؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "InputBox"
+    },
+    {
+     "key": "B",
+     "text": "Colors Dialog Box"
+    },
+    {
+     "key": "C",
+     "text": "جميع ما سبق"
+    },
+    {
+     "key": "D",
+     "text": "MsgBox — مكتوبة باليد فوق الاختيار والطباعة تحتها غير مقروءة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "عند ضبط خاصية Stretch لمتحكم صندوق الرسومات Image Control بالقيمة True فإن ....",
+   "options": [
+    {
+     "key": "A",
+     "text": "حجم المتحكم يبقى ثابت، ولكن الصورة يتغير حجمها ليتناسب مع حجم المتحكم"
+    },
+    {
+     "key": "B",
+     "text": "حجم المتحكم يتغير تلقائيا ليتسوعب النموذج"
+    },
+    {
+     "key": "C",
+     "text": "حجم المتحكم يتغير تلقائيا ليتسوعب الصورة"
+    },
+    {
+     "key": "D",
+     "text": "حجم المتحكم يبقى ثابت"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "أي من الرموز التالية يمكن أن يستخدم كعنوان لبند من بنود القائمة، وذلك لجعل هذا البند عبارة عن فاصل؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "="
+    },
+    {
+     "key": "B",
+     "text": "-"
+    },
+    {
+     "key": "C",
+     "text": "&"
+    },
+    {
+     "key": "D",
+     "text": "@"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "استنتج ما يقوم به سطر الكود التالي:\nLine (0,0) - (1000,1000), vbRed, BF",
+   "options": [
+    {
+     "key": "A",
+     "text": "رسم مربع طول ضلعه ١٠٠٠ ولون الإطار الخارجي له أحمر ومن الداخل شفاف"
+    },
+    {
+     "key": "B",
+     "text": "رسم مربع طول ضلعه ١٠٠٠ ولون الإطار الخارجي له أحمر ومن الداخل أحمر"
+    },
+    {
+     "key": "C",
+     "text": "رسم مربع طول قطره ١٠٠٠ ولون الإطار الخارجي له أحمر ومن الداخل أحمر"
+    },
+    {
+     "key": "D",
+     "text": "رسم مربع طول قطره ١٠٠٠ ولون الإطار الخارجي أحمر ومن الداخل أحمر"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "ما هو النص المعروض في صندوق النصوص عند الضغط على الزر في البرنامج التالي؟\nPrivate Sub Command1_Click()\nText1.Text = List1.List(0)\nEnd Sub\n(وصندوق القائمة فيه 1 و 2 و 3)",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "يحدث خطأ"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "عند استخدام طريق الرسم، فإن لون الخط الخارجي للرسم يتم تحديده عن طريق الخاصية....",
+   "options": [
+    {
+     "key": "A",
+     "text": "BorderColor"
+    },
+    {
+     "key": "B",
+     "text": "ForeColor"
+    },
+    {
+     "key": "C",
+     "text": "DrawColor"
+    },
+    {
+     "key": "D",
+     "text": "FillColor"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "في النموذج الموضح تم ضبط خصائص شريط التمرير كما هو موضح، فما هي قيمة الخاصية Value لشريط التمرير؟\nMin = 0\nMax = 75",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "75"
+    },
+    {
+     "key": "C",
+     "text": "150"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "لرسم دائرة نصف قطرها ١٠٠٠ ومركزها في النقطة ٢٠٠٠،٢٠٠٠ وشكلها كما هو مبين نكتب .....",
+   "options": [
+    {
+     "key": "A",
+     "text": "Circle (2000, 2000), 1000, vbRed, -0.0001, -22/7"
+    },
+    {
+     "key": "B",
+     "text": "Circle (1000, 1000), 2000, vbRed, -0.0001, -22/7"
+    },
+    {
+     "key": "C",
+     "text": "Circle (2000, 2000), 1000, vbRed, 22/7, 0.0001"
+    },
+    {
+     "key": "D",
+     "text": "Circle (2000, 2000), 1000, vbRed, -22/7, -0.0001"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "أي القيم التالية تمثل قيمة تم توليدها عن طريق الدالة Rnd",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.2"
+    },
+    {
+     "key": "B",
+     "text": "1.1"
+    },
+    {
+     "key": "C",
+     "text": "-0.5"
+    },
+    {
+     "key": "D",
+     "text": "11"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "يتم كتابة كود البرنامج في ملف يسمى ...",
+   "options": [
+    {
+     "key": "A",
+     "text": "ملف الهدف"
+    },
+    {
+     "key": "B",
+     "text": "الملف التنفيذي"
+    },
+    {
+     "key": "C",
+     "text": "ملف المصدر"
+    },
+    {
+     "key": "D",
+     "text": "ملف الربط"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "في واجهة التطوير المتكاملة الخاصة بفيجوال بيسك، تسمى النافذة الموضحة بـ ...\n(شكل شريط الأدوات في الورقة)",
+   "options": [
+    {
+     "key": "A",
+     "text": "مستكشف المشروع"
+    },
+    {
+     "key": "B",
+     "text": "شريط الأدوات"
+    },
+    {
+     "key": "C",
+     "text": "نافذة الخصائص"
+    },
+    {
+     "key": "D",
+     "text": "صندوق الأدوات"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "أي من أسماء الكيانات التالية خطأ؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "while"
+    },
+    {
+     "key": "B",
+     "text": "For_name"
+    },
+    {
+     "key": "C",
+     "text": "whileN"
+    },
+    {
+     "key": "D",
+     "text": "ifName"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "..... هو الحدث الذي يتم تفعيله عندما يصبح النموذج هو النافذة الرئيسية للبرنامج. وذلك عندما يكون البرنامج من أكثر من نموذج.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Form_Load()"
+    },
+    {
+     "key": "B",
+     "text": "Form_Main()"
+    },
+    {
+     "key": "C",
+     "text": "Form_Resize()"
+    },
+    {
+     "key": "D",
+     "text": "Form_Activate()"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "أي من الأكواد التالية يقوم بطباعة التالي على النموذج؟\nVB\nIs Easy",
+   "options": [
+    {
+     "key": "A",
+     "text": "Print \"VB\" & \"VbCrLf\" & \"Is Easy\""
+    },
+    {
+     "key": "B",
+     "text": "Print \"VB\" & VbCrLf & \"Is Easy\""
+    },
+    {
+     "key": "C",
+     "text": "Print \"VB\" & VbCrLf\nPrint \"Is Easy\""
+    },
+    {
+     "key": "D",
+     "text": "Both A & C"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "إذا كان شكل النموذج في وضع التصميم كما هو مبين، أكمل الكود التالي لجعل اللافتة (Label2) في الأمام عند ضغط الزر\nPrivate Sub Command1_Click()\n.........\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "Label2.ZOrder 1"
+    },
+    {
+     "key": "B",
+     "text": "Label1.ZOrder"
+    },
+    {
+     "key": "C",
+     "text": "Label1.ZOrder 0"
+    },
+    {
+     "key": "D",
+     "text": "Label2.ZOrder"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "نكتب .... لجعل النص الموجود في صندوق النصوص يساوي طول النموذج، وذلك عند الضغط على الزر.",
+   "options": [
+    {
+     "key": "A",
+     "text": "Text1.Height = Caption"
+    },
+    {
+     "key": "B",
+     "text": "Caption = Text1.Height"
+    },
+    {
+     "key": "C",
+     "text": "Height = Text1.Caption"
+    },
+    {
+     "key": "D",
+     "text": "Text1.Text = Height"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "لجعل حجم اللافتة يتمدد أفقيا فقط ليستوعب النص، نقوم بضبط الخصائص كالتالي:",
+   "options": [
+    {
+     "key": "A",
+     "text": "AutoSize = True و WordWrap = True"
+    },
+    {
+     "key": "B",
+     "text": "AutoSize = True و WordWrap = False"
+    },
+    {
+     "key": "C",
+     "text": "AutoSize = False و WordWrap = False"
+    },
+    {
+     "key": "D",
+     "text": "AutoSize = False و WordWrap = True"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "في صندوق القائمة (ListBox) الموضح، تكون قيمة خاصية Style هي؟\n(الصندوق بيظهر فيه DEF و GHI و JKL وعنصر مختار)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Simple List"
+    },
+    {
+     "key": "B",
+     "text": "Standard"
+    },
+    {
+     "key": "C",
+     "text": "Dropdown List"
+    },
+    {
+     "key": "D",
+     "text": "Checkbox"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "يُفضل ألا تزيد عدد مستويات شريط القائمة عن .... مستويات",
+   "options": [
+    {
+     "key": "A",
+     "text": "خمس"
+    },
+    {
+     "key": "B",
+     "text": "ثلاث"
+    },
+    {
+     "key": "C",
+     "text": "اثنان"
+    },
+    {
+     "key": "D",
+     "text": "أربع"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "47",
+   "text": "إذا كان شكل النموذج كما هو مبين، فماذا سيحدث عند تنفيذ الكود التالي\nPrivate Sub Form_Load()\nMove 0, 0\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "يصبح موقع النموذج أقصى يسار الشاشة بدون تغيير الأبعاد"
+    },
+    {
+     "key": "B",
+     "text": "لا يتغير موقع النموذج ولكن تغير الأبعاد"
+    },
+    {
+     "key": "C",
+     "text": "يصبح موقع النموذج أقصى يسار الشاشة مع تغيير الأبعاد"
+    },
+    {
+     "key": "D",
+     "text": "لا يتغير موقع النموذج ولا تتغير الأبعاد"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "إذا كان شكل النموذج والكود كما هو مبين، فإنه عند الضغط على الزر مرتين يصبح النص المعروض هو....\nPrivate Sub Command1_Click()\nText1.Text = Text1.Text + \"#\"\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "#"
+    },
+    {
+     "key": "B",
+     "text": "##"
+    },
+    {
+     "key": "C",
+     "text": "###"
+    },
+    {
+     "key": "D",
+     "text": "####"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "إذا كان شكل النموذج (في وضع التنفيذ) والكود كما هو مبين، فما هي قيمة النص المعروض عند الضغط على الزر؟\nPrivate Sub Command1_Click()\nIf Check1.Value = Checked Then\nText1.Text = \"789\"\nElseIf Check2.Value = Checked Then\nText1.Text = \"456\"\nElseIf Check3.Value = Checked Then\nText1.Text = \"123\"\nEnd If\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "123"
+    },
+    {
+     "key": "B",
+     "text": "456"
+    },
+    {
+     "key": "C",
+     "text": "789"
+    },
+    {
+     "key": "D",
+     "text": "147"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "خاصية MultiSelect توجد في ....",
+   "options": [
+    {
+     "key": "A",
+     "text": "ComboBox"
+    },
+    {
+     "key": "B",
+     "text": "TextBox"
+    },
+    {
+     "key": "C",
+     "text": "ListBox"
+    },
+    {
+     "key": "D",
+     "text": "صندوق الأدوات"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "في البرنامج التالي، قيمة الخاصية Value للمتحكم Option2 هي ....\n(في النموذج Option1 و Option2 والمختار هو Option2)",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    },
+    {
+     "key": "C",
+     "text": "Checked"
+    },
+    {
+     "key": "D",
+     "text": "Unchecked"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "ماذا يحدث لصندوق القائمة List1 عند تنفيذ الكود التالي:\nList1.Remove(List1.ListIndex)",
+   "options": [
+    {
+     "key": "A",
+     "text": "مسح العنصر الأول"
+    },
+    {
+     "key": "B",
+     "text": "مسح العنصر الأخير"
+    },
+    {
+     "key": "C",
+     "text": "مسح العنصر المختار"
+    },
+    {
+     "key": "D",
+     "text": "مسح كل العناصر ما عدا واحد فقط"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "ما هو أهم حدث مرتبط بساعة التوقيت (Timer)؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "Interval"
+    },
+    {
+     "key": "B",
+     "text": "Timer"
+    },
+    {
+     "key": "C",
+     "text": "Tick"
+    },
+    {
+     "key": "D",
+     "text": "Enabled"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "..... هي الخاصية التي تمثل القيمة التي يتحركها المؤشر عند النقر في مكان ما بين السهم والمؤشر لشريط التمرير (ScrollBar).",
+   "options": [
+    {
+     "key": "A",
+     "text": "Min"
+    },
+    {
+     "key": "B",
+     "text": "Max"
+    },
+    {
+     "key": "C",
+     "text": "SmallChange"
+    },
+    {
+     "key": "D",
+     "text": "LargeChange"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "إذا كانت في البداية خاصية Interval لساعة توقيت تساوي ١٠٠٠ وخاصية Enabled تساوي True، فإنه عند تنفيذ الكود التالي يتم تعطيل ساعة التوقيت بعد مرور .... ثانية على الأقل.\nPrivate Sub Timer1_Timer()\nText1.Text = Val(Text1.Text) + 1\nIf Val(Text1.Text) >= 15 Then\nTimer1.Enabled = False\nEnd If\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "1.5"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "ما هو المتغير المناسب لتخزين الرقم 4.5 في الذاكرة؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "Integer"
+    },
+    {
+     "key": "B",
+     "text": "Long"
+    },
+    {
+     "key": "C",
+     "text": "Single"
+    },
+    {
+     "key": "D",
+     "text": "String"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "ما الذي يقوم به الكود التالي\nPrivate Sub Form_MouseMove(Button As Integer, Shift As Integer, X As Single, Y As Single)\nCaption = X & \", \" & Y\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "مع حركة الفأرة، يتم طباعة احداثياتها على عنوان النموذج"
+    },
+    {
+     "key": "B",
+     "text": "مع حركة الفأرة، يتم عرض موقع صندوق نصوص"
+    },
+    {
+     "key": "C",
+     "text": "مع حركة الفأرة، يتم تغيير عنوان النموذج"
+    },
+    {
+     "key": "D",
+     "text": "تحريك النموذج مع حركة الفأرة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "58",
+   "text": "من الأحداث التي تميز بها بند شريط القائمة (MenuBar) ....",
+   "options": [
+    {
+     "key": "A",
+     "text": "Click"
+    },
+    {
+     "key": "B",
+     "text": "Caption"
+    },
+    {
+     "key": "C",
+     "text": "Text"
+    },
+    {
+     "key": "D",
+     "text": "Opened"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "59",
+   "text": "عند تنفيذ الكود التالي، يتم طباعة .... على النموذج.\nPrint Val(\"++2.5e2\")",
+   "options": [
+    {
+     "key": "A",
+     "text": "+2.5*10^2"
+    },
+    {
+     "key": "B",
+     "text": "+2.5"
+    },
+    {
+     "key": "C",
+     "text": "250"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "60",
+   "text": "أكمل الكود التالي بحيث يتم عرض صندوق رسالة يحتوي على زرزي Ok/Cancel وأيقونة استفهام.\nMsgBox \"Continue?\", ......",
+   "options": [
+    {
+     "key": "A",
+     "text": "vbOk + vbCancel + vbInformation"
+    },
+    {
+     "key": "B",
+     "text": "vbOkCancel + vbQuestion"
+    },
+    {
+     "key": "C",
+     "text": "vbOk + vbCancel + vbQuestion"
+    },
+    {
+     "key": "D",
+     "text": "vbOkCancel, vbQuestion"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "61",
+   "text": "أي من أسماء المتغيرات التالية مسموح بها؟",
+   "options": [
+    {
+     "key": "A",
+     "text": "n_Name&"
+    },
+    {
+     "key": "B",
+     "text": "nCount%"
+    },
+    {
+     "key": "C",
+     "text": "sTr$"
+    },
+    {
+     "key": "D",
+     "text": "sName$$"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "62",
+   "text": "إذا كان شكل النموذج في وضع التصميم والتنفيذ كما هو مبين، فما هي القيمة المعروضة على اللافتة عند الضغط على الزر؟\nPrivate Sub Command1_Click()\nLabel1.Caption = len(Text1.Text)\nEnd Sub\n(وصندوق النصوص فيه Ahmed Amer)",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "63",
+   "text": "بعد تنفيذ الكود التالي، تكون قيمة المتغير calc هي ....\nDim calc As Integer\ncalc = 4\ncalc = 1 + calc ^ 3 - (calc + 9 / calc - 3)",
+   "options": [
+    {
+     "key": "A",
+     "text": "62"
+    },
+    {
+     "key": "B",
+     "text": "60"
+    },
+    {
+     "key": "C",
+     "text": "122"
+    },
+    {
+     "key": "D",
+     "text": "ليس مما سبق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "64",
+   "text": "بعد ضغط الزر مرتين في البرنامج التالي، تكون محتويات صندوق النصوص هي ....\nPrivate Sub Command1_Click()\nstr As String\nstr = str & \"1\"\nText1.Text = \"Text1.Text\" & str\nEnd Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "Text11111"
+    },
+    {
+     "key": "B",
+     "text": "Text111"
+    },
+    {
+     "key": "C",
+     "text": "Text1111"
+    },
+    {
+     "key": "D",
+     "text": "Text11"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١٣/٦/٢٠٢٣",
+   "paper_date": "13/6/2023",
+   "paper_kind": "final",
+   "number": "65",
+   "text": "أي أسطر البرنامج التالي بها خطأ؟\n1. Const AB As Integer = 9\n2. (سطر فاضي)\n3. Private Sub Command1_Click()\n4. AB = AB + 1\n5. Dim fVar As Single\n6. fVar = fVar + AB\n7. Text1.Text = fVar\n8. End Sub",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "context": []
+  },
   {
    "paper_id": "mid-2020",
    "paper_title": "ميد ١٢/٢٠٢٠",
@@ -629,11 +2363,11 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٦ أوراق من ٨ على صفحة المادة (ميد ٢٠١٣، ميد ٩/١١/٢٠١٧، ميد ١٥/١١/٢٠١٨، ميد ٢٠١٩/٢٠٢٠، ميد ١٢/٢٠٢٠، ميد ٤/٤/٢٠٢٣). الباقي: فاينل ١٣/٦/٢٠٢٣ وفاينل ٢٣/٢/٢٠٢١. أوراق البرمجة اللي مكتوب عليها «بالحل» أو «نموذج الإجابة» متفرغة الأسئلة بس من غير الحلول.",
+  "الملف بيغطي ٧ أوراق من ٨ على صفحة المادة (ميد ٢٠١٣، ميد ٩/١١/٢٠١٧، ميد ١٥/١١/٢٠١٨، ميد ٢٠١٩/٢٠٢٠، ميد ١٢/٢٠٢٠، ميد ٤/٤/٢٠٢٣، فاينل ١٣/٦/٢٠٢٣). الباقي: فاينل ٢٣/٢/٢٠٢١. أوراق البرمجة اللي مكتوب عليها «بالحل» أو «نموذج الإجابة» متفرغة الأسئلة بس من غير الحلول.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. الورقة دي نموذج إجابة، بس الإجابات اللي فيها بخط اليد ومش منقولة في الملف — الملف فيه الأسئلة بس.",
   "سؤال 3.b محتاج كود البرنامج اللي في صفحة ٣ من الورقة، والكود مش ممكن يتكتب نص هنا.",
   "الورقتين فيهم كود برمجي (2-1، 2-ب، و3-ب) والكود مش ممكن يتكتب نص هنا — لازم يتشاف من صورة الورقة.",
   "ميد ٢٠١٣: سؤال «زيادة عرض صندوق نصوص Text1 بمقدار كذا تويب كل ٠٫١ ثانية» مسيبناه بره الملف، لأن مقدار التويب في النص المطبوع طلع أرقام عربية معكوسة ومش متأكدين من قيمته."
  ],
- "all_pages": 21
+ "all_pages": 29
 }
