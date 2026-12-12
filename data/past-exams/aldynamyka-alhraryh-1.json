@@ -10,8 +10,8 @@
   "source_note": "الأوراق الأصلية (PDF) على صفحة المادة في الموقع، واتفرّغ النص منها بالحرف"
  },
  "generated_at": "2026-12-10",
- "question_count": 273,
- "paper_count": 5,
+ "question_count": 373,
+ "paper_count": 6,
  "papers": [
   {
    "id": "final-2022-dec",
@@ -25,6 +25,19 @@
    "source_file_id": "1ILZDrmD3BeuDrXRXlpcSHHLaJ6ukhNes",
    "note": "100 سؤال اختيار من متعدد، 4 اختيارات",
    "pdf": "exams/pdf/aldynamyka-alhraryh-1/final-2022-dec.pdf"
+  },
+  {
+   "id": "final-2022-jan",
+   "title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "date": "٢٢/١/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Basic Thermodynamics",
+   "pages": 9,
+   "question_count": 100,
+   "read_from": "image",
+   "note": "الورقة مكتوب في هيدرها Model (B) بتاريخ ٢٢/١/٢٠٢٢. ملاحظات مطبوعات: الخيار D في سؤال ٤ مطبوع فاضي في الأصل؛ الخيارين B و D في سؤال ٤٧ مطبوعين بنفس القيم (4.44, 14700 kJ/h)؛ الخيار C في سؤال ٤٦ مكتوب فوقه بخط اليد «Not possible»؛ أول كلمة في نص سؤال ١٤ مقطوعة عند حرف الصفحة في السكان (النص مكمّل من باقي السطر)؛ الخيار A في سؤال ٥٣ عليه علامة قلم تخفي إشارته؛ وسؤال ١٠٠ ليه خيار E مقطوع عند حرف الصفحة. كل الأسئلة اتقرت من صور الورق نفسها.",
+   "pdf": "exams/pdf/aldynamyka-alhraryh-1/final-2022-jan.pdf"
   },
   {
    "id": "mid-2020-dec",
@@ -2841,6 +2854,2810 @@
     }
    ],
    "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Unit of kinetic energy is same as that of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "Force"
+    },
+    {
+     "key": "c",
+     "text": "power"
+    },
+    {
+     "key": "d",
+     "text": "work"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "If the unit of force is 10 N, that of length is 2 m and that of velocity is 100 m/sec, then the unit of mass is",
+   "options": [
+    {
+     "key": "a",
+     "text": "20kg"
+    },
+    {
+     "key": "b",
+     "text": "0.002kg"
+    },
+    {
+     "key": "c",
+     "text": "2kg"
+    },
+    {
+     "key": "d",
+     "text": "200kg"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "The unit of energy in S.I. units is",
+   "options": [
+    {
+     "key": "a",
+     "text": "J"
+    },
+    {
+     "key": "b",
+     "text": "W"
+    },
+    {
+     "key": "c",
+     "text": "Kg/m³"
+    },
+    {
+     "key": "d",
+     "text": "N"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "MLT⁻² is a dimension of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Work"
+    },
+    {
+     "key": "b",
+     "text": "Force"
+    },
+    {
+     "key": "c",
+     "text": "power"
+    },
+    {
+     "key": "d",
+     "text": "—"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "Torr' is the unit of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "volume"
+    },
+    {
+     "key": "c",
+     "text": "power"
+    },
+    {
+     "key": "d",
+     "text": "density"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "If no energy is transferred across the boundary, the system is said to be",
+   "options": [
+    {
+     "key": "a",
+     "text": "an open system"
+    },
+    {
+     "key": "b",
+     "text": "a closed system"
+    },
+    {
+     "key": "c",
+     "text": "an isolated system"
+    },
+    {
+     "key": "d",
+     "text": "open or closed system"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "Dead gauge tester is used to measure",
+   "options": [
+    {
+     "key": "a",
+     "text": "temperature"
+    },
+    {
+     "key": "b",
+     "text": "pressure"
+    },
+    {
+     "key": "c",
+     "text": "force"
+    },
+    {
+     "key": "d",
+     "text": "power"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "Fahrenheit to Kelvin conversion formula is",
+   "options": [
+    {
+     "key": "a",
+     "text": "K = ⁵/₉ (°F − 32) − 460"
+    },
+    {
+     "key": "b",
+     "text": "K = ⁵/₉ (°F − 32) − 273"
+    },
+    {
+     "key": "c",
+     "text": "K = ⁵/₉ (°F − 32) + 273"
+    },
+    {
+     "key": "d",
+     "text": "K = ⁵/₉ (°F − 32) + 460"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "What pressure will support a column of mercury (density = 13,600 kg/m³) 60 cm high?",
+   "options": [
+    {
+     "key": "a",
+     "text": "80.0946 kPa"
+    },
+    {
+     "key": "b",
+     "text": "100.0496 kPa"
+    },
+    {
+     "key": "c",
+     "text": "70.0496 kPa"
+    },
+    {
+     "key": "d",
+     "text": "90.0496 kPa"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "A mass of 250 kg is to be raised by 5 m against gravity. If the mass is lifted in 5 s. What power is required to do this?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1452.5 W"
+    },
+    {
+     "key": "b",
+     "text": "2452.5 W"
+    },
+    {
+     "key": "c",
+     "text": "3452.5 W"
+    },
+    {
+     "key": "d",
+     "text": "4452.5 W"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "What is the dryness fraction (x) on saturated liquid line?",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = 0"
+    },
+    {
+     "key": "b",
+     "text": "x = 0.9"
+    },
+    {
+     "key": "c",
+     "text": "x = 1"
+    },
+    {
+     "key": "d",
+     "text": "x = 0.5"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "An example of pure substance",
+   "options": [
+    {
+     "key": "a",
+     "text": "water"
+    },
+    {
+     "key": "b",
+     "text": "Oxygen"
+    },
+    {
+     "key": "c",
+     "text": "Carbon dioxide"
+    },
+    {
+     "key": "d",
+     "text": "All of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "If m1 and m2 are the masses of liquid and vapour respectively in a liquid-vapour mixture, then what is the formula for dryness fraction x?",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = (m1 + m2) / m1"
+    },
+    {
+     "key": "b",
+     "text": "x = (m1 + m2) / m2"
+    },
+    {
+     "key": "c",
+     "text": "x = m1 / (m1 - m2)"
+    },
+    {
+     "key": "d",
+     "text": "none of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "A manometer is used to measure the pressure in a tank. The absolute pressure within the tank is 99.4 kPa and the manometer column height is 60 cm, if the local atmospheric pressure is 96 kPa, determine:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.2776"
+    },
+    {
+     "key": "b",
+     "text": "0.3776"
+    },
+    {
+     "key": "c",
+     "text": "0.4776"
+    },
+    {
+     "key": "d",
+     "text": "0.5776"
+    }
+   ],
+   "context": [
+    "the specific gravity of the fluid"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "the absolute pressure within the tank in kg_f/cm² is",
+   "options": [
+    {
+     "key": "a",
+     "text": "87.5114 kg_f/cm²"
+    },
+    {
+     "key": "b",
+     "text": "97.5114 kg_f/cm²"
+    },
+    {
+     "key": "c",
+     "text": "107.5114 kg_f/cm²"
+    },
+    {
+     "key": "d",
+     "text": "117.5114 kg_f/cm²"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "This diagram represents",
+   "options": [
+    {
+     "key": "a",
+     "text": "P-V diagram of pure substance"
+    },
+    {
+     "key": "b",
+     "text": "P-V diagram of substance that contracts on freezing"
+    },
+    {
+     "key": "c",
+     "text": "T-V diagram for the heating process of water at constant pressure"
+    },
+    {
+     "key": "d",
+     "text": "P-T diagram of pure substance"
+    }
+   ],
+   "context": [
+    "This diagram represents ..."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "the quality equals ............",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.152"
+    },
+    {
+     "key": "b",
+     "text": "0.154"
+    },
+    {
+     "key": "c",
+     "text": "0.156"
+    },
+    {
+     "key": "d",
+     "text": "0.158"
+    }
+   ],
+   "context": [
+    "An 80-L vessel contains 4 kg of refrigerant-134a at a pressure of 160 kPa (v_f = 0.0007435 m³/kg, v_g = 0.1229 m³/kg, h_f = 29.78 kJ/kg, and h_g = 208.18 kJ/kg)."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "the enthalpy of the refrigerant equals ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "42.7 kJ/kg"
+    },
+    {
+     "key": "b",
+     "text": "52.7 kJ/kg"
+    },
+    {
+     "key": "c",
+     "text": "62.7 kJ/kg"
+    },
+    {
+     "key": "d",
+     "text": "772.7 kJ/kg"
+    }
+   ],
+   "context": [
+    "An 80-L vessel contains 4 kg of refrigerant-134a at a pressure of 160 kPa (v_f = 0.0007435 m³/kg, v_g = 0.1229 m³/kg, h_f = 29.78 kJ/kg, and h_g = 208.18 kJ/kg)."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "The mass of vapor equals ...................",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.532 kg"
+    },
+    {
+     "key": "b",
+     "text": "0.632 kg"
+    },
+    {
+     "key": "c",
+     "text": "0.732 kg"
+    },
+    {
+     "key": "d",
+     "text": "0.832 kg"
+    }
+   ],
+   "context": [
+    "An 80-L vessel contains 4 kg of refrigerant-134a at a pressure of 160 kPa (v_f = 0.0007435 m³/kg, v_g = 0.1229 m³/kg, h_f = 29.78 kJ/kg, and h_g = 208.18 kJ/kg)."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "The volume occupied by the vapor gas equals .........",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.0444 m³"
+    },
+    {
+     "key": "b",
+     "text": "0.0555 m³"
+    },
+    {
+     "key": "c",
+     "text": "0.0666 m³"
+    },
+    {
+     "key": "d",
+     "text": "0.0777 m³"
+    }
+   ],
+   "context": [
+    "An 80-L vessel contains 4 kg of refrigerant-134a at a pressure of 160 kPa (v_f = 0.0007435 m³/kg, v_g = 0.1229 m³/kg, h_f = 29.78 kJ/kg, and h_g = 208.18 kJ/kg)."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "The second law of thermodynamics says that the total amount of entropy, or randomness, in the universe cannot decrease. However, we see all around us objects that become more ordered—for example, the development of a biological organism or water that freezes. The decrease in entropy, or randomness, in such cases does not violate the second law because",
+   "options": [
+    {
+     "key": "a",
+     "text": "there is always a greater increase in entropy somewhere else."
+    },
+    {
+     "key": "b",
+     "text": "water and living things do not have entropy"
+    },
+    {
+     "key": "c",
+     "text": "energy must be removed"
+    },
+    {
+     "key": "d",
+     "text": "energy must be added"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "Why couldn't you use an electric motor to turn an electrical generator that in turn provides the electrical energy for the motor?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yes, you can do this."
+    },
+    {
+     "key": "b",
+     "text": "Motors require AC and generators produce DC."
+    },
+    {
+     "key": "c",
+     "text": "No energy converter is 100% efficient."
+    },
+    {
+     "key": "d",
+     "text": "None of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "The work performed by a heat engine",
+   "options": [
+    {
+     "key": "a",
+     "text": "equals the heat energy exhausted from the engine"
+    },
+    {
+     "key": "b",
+     "text": "equals the heat energy entering the engine"
+    },
+    {
+     "key": "c",
+     "text": "equals the net heat flow into the engine"
+    },
+    {
+     "key": "d",
+     "text": "equals the change in the internal energy of the engine"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "One important feature of the Carnot cycle is that it",
+   "options": [
+    {
+     "key": "a",
+     "text": "predicts the maximum efficiency of a heat engine operating between two temperatures."
+    },
+    {
+     "key": "b",
+     "text": "maximizes the entropy of a heat engine operating between two temperatures."
+    },
+    {
+     "key": "c",
+     "text": "converts all of the heat flowing into an engine to work."
+    },
+    {
+     "key": "d",
+     "text": "specifies the operating temperatures of any heat engine."
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "Which of these is characteristic of an ideal (Carnot) heat engine?",
+   "options": [
+    {
+     "key": "a",
+     "text": "It does not create waste heat"
+    },
+    {
+     "key": "b",
+     "text": "It cannot be used to cool a house"
+    },
+    {
+     "key": "c",
+     "text": "It creates more energy than it consumes."
+    },
+    {
+     "key": "d",
+     "text": "It causes no increase in entropy"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "A Carnot engine operating between reservoirs at 500 °C and 300 °C would have an efficiency of approximately",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.11"
+    },
+    {
+     "key": "b",
+     "text": "0.26"
+    },
+    {
+     "key": "c",
+     "text": "0.5"
+    },
+    {
+     "key": "d",
+     "text": "0.67"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "If a Carnot heat engine is run in reverse, it becomes",
+   "options": [
+    {
+     "key": "a",
+     "text": "a heat engine with the smallest possible efficiency"
+    },
+    {
+     "key": "b",
+     "text": "an engine that has a negative efficiency."
+    },
+    {
+     "key": "c",
+     "text": "a refrigerator"
+    },
+    {
+     "key": "d",
+     "text": "nothing. It can't be run in reverse because to do so would violate the second law of thermodynamics."
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "An ideal heat engine is operating between high and low temperature reservoirs. Suppose that now the low temperature reservoir has its temperature lowered, but no other changes are made. This temperature change affects the engine efficiency in the following way:",
+   "options": [
+    {
+     "key": "a",
+     "text": "the efficiency increases"
+    },
+    {
+     "key": "b",
+     "text": "the efficiency decreases"
+    },
+    {
+     "key": "c",
+     "text": "the efficiency is unchanged"
+    },
+    {
+     "key": "d",
+     "text": "there is now no way to calculate the efficiency."
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "A heat pump is capable of delivering more energy to the home than goes into the operation of the pump itself, when conditions are favorable. Which of the following statements is correct?",
+   "options": [
+    {
+     "key": "a",
+     "text": "A heat pump violates the second law of thermodynamics"
+    },
+    {
+     "key": "b",
+     "text": "A heat pump violates the first law of thermodynamics"
+    },
+    {
+     "key": "c",
+     "text": "A heat pump transfers some energy from the outdoors"
+    },
+    {
+     "key": "d",
+     "text": "A heat pump, like the Carnot engine, is a theoretical device that is not useful in practice"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "A heat engine that would take in 1000 J of heat from a reservoir at 500 K and exhaust 500 J to a reservoir at 300 K, converting the other 500 J of heat to work, is",
+   "options": [
+    {
+     "key": "a",
+     "text": "thermodynamically possible"
+    },
+    {
+     "key": "b",
+     "text": "not thermodynamically possible"
+    },
+    {
+     "key": "c",
+     "text": "possible only for a Carnot cycle."
+    },
+    {
+     "key": "d",
+     "text": "none of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "An engine that decreases the total entropy in the universe is",
+   "options": [
+    {
+     "key": "a",
+     "text": "a refrigerator"
+    },
+    {
+     "key": "b",
+     "text": "a Carnot engine."
+    },
+    {
+     "key": "c",
+     "text": "a heat pump"
+    },
+    {
+     "key": "d",
+     "text": "impossible"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "The increase of entropy principle is expressed as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Entropy change = Entropy transfer − Entropy generation"
+    },
+    {
+     "key": "b",
+     "text": "Entropy change = Entropy transfer + Entropy generation"
+    },
+    {
+     "key": "c",
+     "text": "Entropy generation = Entropy transfer + Entropy change"
+    },
+    {
+     "key": "d",
+     "text": "Entropy change = Entropy transfer + Entropy universe"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "For an internally reversible adiabatic process",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΔS = 0, because S_gen = 0"
+    },
+    {
+     "key": "b",
+     "text": "ΔS = 0, because S_transfer = 0"
+    },
+    {
+     "key": "c",
+     "text": "ΔS = 0, because S_gen = S_transfer = 0"
+    },
+    {
+     "key": "d",
+     "text": "ΔS = 0, because S_univ = 0"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "Change of entropy during heating at constant pressure is equal to",
+   "options": [
+    {
+     "key": "a",
+     "text": "C_p ln(T₂/T₁) + C_p ln(V₂/V₁)"
+    },
+    {
+     "key": "b",
+     "text": "(1+C_p) ln(V₂/V₁)"
+    },
+    {
+     "key": "c",
+     "text": "C_p ln(T₂/T₁)"
+    },
+    {
+     "key": "d",
+     "text": "none of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "the network per unit mass, in kJ/kg,",
+   "options": [
+    {
+     "key": "a",
+     "text": "2870.6 kJ/kg"
+    },
+    {
+     "key": "b",
+     "text": "2087.6 kJ/kg"
+    },
+    {
+     "key": "c",
+     "text": "-2870.6 kJ/kg"
+    },
+    {
+     "key": "d",
+     "text": "-2086.94 kJ/kg"
+    }
+   ],
+   "context": [
+    "Saturated liquid water at 100 °C is contained in a piston-cylinder assembly. The water undergoes a process to the corresponding saturated vapor state, during which the piston moves freely in the cylinder. There is no heat transfer with the surroundings. If the change of state is brought about by the action of a paddle wheel. (u_f = 419.06 kJ/kg, u_g = 2506.0 kJ/kg, s_f = 1.3072 kJ/kg K, s_g = 7.3541 kJ/kg K at 100 °C)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "the amount of entropy produced per unit mass, in kJ/kg.K.",
+   "options": [
+    {
+     "key": "a",
+     "text": "-6.048 kJ/kg/K"
+    },
+    {
+     "key": "b",
+     "text": "4.048 kJ/kg.K"
+    },
+    {
+     "key": "c",
+     "text": "6.48 kJ/kg.K"
+    },
+    {
+     "key": "d",
+     "text": "6.0469 kJ/kg.K"
+    }
+   ],
+   "context": [
+    "Saturated liquid water at 100 °C is contained in a piston-cylinder assembly. The water undergoes a process to the corresponding saturated vapor state, during which the piston moves freely in the cylinder. There is no heat transfer with the surroundings. If the change of state is brought about by the action of a paddle wheel. (u_f = 419.06 kJ/kg, u_g = 2506.0 kJ/kg, s_f = 1.3072 kJ/kg K, s_g = 7.3541 kJ/kg K at 100 °C)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "Change of entropy during heating at constant pressure is equal to",
+   "options": [
+    {
+     "key": "a",
+     "text": "C_v ln(T₂/T₁)"
+    },
+    {
+     "key": "b",
+     "text": "(1+C_p) ln(V₂/V₁)"
+    },
+    {
+     "key": "c",
+     "text": "C_p ln(T₂/T₁) + C_p ln(V₂/V₁)"
+    },
+    {
+     "key": "d",
+     "text": "none of them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "The entropy balance in the rate form for a control volume becomes:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(dS/dt)_cv = Σ Q̇_k/T_k + Σ ṁ_i s_i + Σ ṁ_o s_o + Ṡ_g,cv"
+    },
+    {
+     "key": "b",
+     "text": "(dS/dt)_cv = Σ Q̇_k/T_k + Ṡ_g,cv"
+    },
+    {
+     "key": "c",
+     "text": "(dS/dt)_cv = Σ Q̇_k/T_k + Σ ṁ_i s_i − Σ ṁ_o s_o"
+    },
+    {
+     "key": "d",
+     "text": "(dS/dt)_cv = Σ Q̇_k/T_k + Σ ṁ_i s_i − Σ ṁ_o s_o + Ṡ_g,cv"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "The rate at which entropy is produced within the turbine per kg of steam flowing, in kJ/kg.K",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.4398"
+    },
+    {
+     "key": "b",
+     "text": "0.4839"
+    },
+    {
+     "key": "c",
+     "text": "0.4983"
+    },
+    {
+     "key": "d",
+     "text": "0.5983"
+    }
+   ],
+   "context": [
+    "Steam enters a turbine with a pressure of 3 MPa, a temperature of 400 °C, and a velocity of 160 m/s. Saturated vapor at 100 °C exits with a velocity of 100 m/s. At steady-state, the turbine develops work equal to 540 kJ/kg. Heat transfer between the turbine and its surroundings occur at an average outer surface temperature of 350 K. (h₁ = 3230.9 kJ/kg, h₂ = 2676.1 kJ/kg, s₁ = 6.9212 kJ/kg K, s₂ = 7.3549 kJ/kg K)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "The entropy change of an ideal gas is",
+   "options": [
+    {
+     "key": "a",
+     "text": "TdS = dU − PdV"
+    },
+    {
+     "key": "b",
+     "text": "TdS = dU + VdP"
+    },
+    {
+     "key": "c",
+     "text": "TdS = dh + PdV"
+    },
+    {
+     "key": "d",
+     "text": "TdS = dU + PdV"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "The entropy change of an ideal gas is",
+   "options": [
+    {
+     "key": "a",
+     "text": "s₂ − s₁ = ∫₁² C_p(T) dT/T + R ln v₂/v₁"
+    },
+    {
+     "key": "b",
+     "text": "s₂ − s₁ = ∫₁² C_p(T) dT/T + R ln p₂/p₁"
+    },
+    {
+     "key": "c",
+     "text": "s₂ − s₁ = ∫₁² C_p(T) dT/T ± R ln v₂/v₁"
+    },
+    {
+     "key": "d",
+     "text": "s₂ − s₁ = ∫₁² C_p(T) dT/T − R ln p₂/p₁"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "Suppose 0.1 kg ice at 0 °C is in 0.5 kg water at 20 °C. What is the change in entropy of the ice as it melts at 0 °C? (latent heat of fusion = 3.33x10⁵ J/kg).",
+   "options": [
+    {
+     "key": "a",
+     "text": "-122 J/K"
+    },
+    {
+     "key": "b",
+     "text": "122 J/K"
+    },
+    {
+     "key": "c",
+     "text": "122 KJ/K"
+    },
+    {
+     "key": "d",
+     "text": "-112 J/K"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "Water is heated on a stove. Which of the following temperature changes results in the greatest change in entropy?",
+   "options": [
+    {
+     "key": "a",
+     "text": "From 45 °C to 55 °C"
+    },
+    {
+     "key": "b",
+     "text": "From 10 °C to 20 °C"
+    },
+    {
+     "key": "c",
+     "text": "All have the same entropy change"
+    },
+    {
+     "key": "d",
+     "text": "From 80 °C to 90 °C"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "If a process can be stopped at any stage and reversed so that the system and surroundings are exactly restored to their initial states, it is known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "frictionless process"
+    },
+    {
+     "key": "b",
+     "text": "adiabatic process"
+    },
+    {
+     "key": "c",
+     "text": "isothermal process"
+    },
+    {
+     "key": "d",
+     "text": "ideal process"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "Which of the following is not a property of the system?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Entropy generation"
+    },
+    {
+     "key": "b",
+     "text": "Temperature"
+    },
+    {
+     "key": "c",
+     "text": "Pressure"
+    },
+    {
+     "key": "d",
+     "text": "Entropy"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "Is this engine",
+   "options": [
+    {
+     "key": "a",
+     "text": "May be possible"
+    },
+    {
+     "key": "b",
+     "text": "Possible"
+    },
+    {
+     "key": "c",
+     "text": "Not possible"
+    },
+    {
+     "key": "d",
+     "text": "None"
+    }
+   ],
+   "context": [
+    "Refer to this diagram, where Q_H = 1000 J and W = 2000 J for this reversible engine."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "47",
+   "text": "The COP and heat transfer rate (Q_R) in the condenser of a refrigerator in kJ/h, which has a refrigeration capacity of 12000 kJ/h when power input is 0.75 kW are",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.44, 17400 kJ/h"
+    },
+    {
+     "key": "b",
+     "text": "4.44, 14700 kJ/h"
+    },
+    {
+     "key": "c",
+     "text": "6.44, 14700 kJ/h"
+    },
+    {
+     "key": "d",
+     "text": "4.44, 14700 kJ/h"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "A cyclic heat engine operates between a source temperature of 1000 °C and a sink temperature of 40 °C, the least rate of heat rejection per kW net output of the engine is .... kW",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.326"
+    },
+    {
+     "key": "b",
+     "text": "0.236"
+    },
+    {
+     "key": "c",
+     "text": "0.136"
+    },
+    {
+     "key": "d",
+     "text": "0.632"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "Heat transferred in the boiler per kg of fluid is ...... kJ/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "2070"
+    },
+    {
+     "key": "b",
+     "text": "22000"
+    },
+    {
+     "key": "c",
+     "text": "2000"
+    },
+    {
+     "key": "d",
+     "text": "3070"
+    }
+   ],
+   "context": [
+    "In a power plant cycle, the temperature range is 164 °C to 51 °C, the upper temperature being maintained in the boiler where heat is received, and the lower temperature being maintained in the condenser where heat is rejected. All other processes in the steady flow cycle are adiabatic. The specific enthalpies at various points are given in the figure. (h₁ = 690 kJ/kg, h₂ = 2760 kJ/kg, h₃ = 2360 kJ/kg, h₄ = 450 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "Heat transferred out at the condenser per kg of fluid is ..... kJ/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "1910"
+    },
+    {
+     "key": "b",
+     "text": "-910"
+    },
+    {
+     "key": "c",
+     "text": "-1910"
+    },
+    {
+     "key": "d",
+     "text": "910"
+    }
+   ],
+   "context": [
+    "In a power plant cycle, the temperature range is 164 °C to 51 °C, the upper temperature being maintained in the boiler where heat is received, and the lower temperature being maintained in the condenser where heat is rejected. All other processes in the steady flow cycle are adiabatic. The specific enthalpies at various points are given in the figure. (h₁ = 690 kJ/kg, h₂ = 2760 kJ/kg, h₃ = 2360 kJ/kg, h₄ = 450 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "Verify Clausius inequality",
+   "options": [
+    {
+     "key": "a",
+     "text": "can't proved"
+    },
+    {
+     "key": "b",
+     "text": "not proved"
+    },
+    {
+     "key": "c",
+     "text": "Proved"
+    },
+    {
+     "key": "d",
+     "text": "none"
+    }
+   ],
+   "context": [
+    "In a power plant cycle, the temperature range is 164 °C to 51 °C, the upper temperature being maintained in the boiler where heat is received, and the lower temperature being maintained in the condenser where heat is rejected. All other processes in the steady flow cycle are adiabatic. The specific enthalpies at various points are given in the figure. (h₁ = 690 kJ/kg, h₂ = 2760 kJ/kg, h₃ = 2360 kJ/kg, h₄ = 450 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "The change in entropy is .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.0287 kJ/K"
+    },
+    {
+     "key": "b",
+     "text": "-0.0487 kJ/K"
+    },
+    {
+     "key": "c",
+     "text": "-0.287 kJ/K"
+    },
+    {
+     "key": "d",
+     "text": "-0.0287 kJ/K"
+    }
+   ],
+   "context": [
+    "A piston-cylinder arrangement contains 0.05 m³ of nitrogen at 1 bar and 280 K. The piston moves inwards, and the gas is compressed isothermally and reversibly until the pressure becomes 5 bar. R = 0.297 kJ/kg K"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "Work done is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.036 kJ"
+    },
+    {
+     "key": "b",
+     "text": "-0.036 kJ"
+    },
+    {
+     "key": "c",
+     "text": "-8.036 kJ"
+    },
+    {
+     "key": "d",
+     "text": "-8.36 kJ"
+    }
+   ],
+   "context": [
+    "A piston-cylinder arrangement contains 0.05 m³ of nitrogen at 1 bar and 280 K. The piston moves inwards, and the gas is compressed isothermally and reversibly until the pressure becomes 5 bar. R = 0.297 kJ/kg K"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "Which of the following statements is correct according to Clausius statement of second law of thermodynamics?",
+   "options": [
+    {
+     "key": "a",
+     "text": "It is impossible to transfer heat from a body at a lower temperature to a body at a higher temperature"
+    },
+    {
+     "key": "b",
+     "text": "It is impossible to transfer heat from a body at a lower temperature to a body at a higher temperature, without the aid of an external source"
+    },
+    {
+     "key": "c",
+     "text": "It is possible to transfer heat from a body at a lower temperature to a body at a higher temperature by using refrigeration cycle."
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "Entropy change of source-1, equals ........",
+   "options": [
+    {
+     "key": "a",
+     "text": "-3.3 kJ/K"
+    },
+    {
+     "key": "b",
+     "text": "-4 kJ/K"
+    },
+    {
+     "key": "c",
+     "text": "-3 kJ/K"
+    },
+    {
+     "key": "d",
+     "text": "-4.3 kJ/K"
+    }
+   ],
+   "context": [
+    "Referring to this figure: Source-1 500 K with Q₁ = 1500 kJ/min, Source-2 400 K with Q₂ = 1600 kJ/min, Source-3 300 K with Q₃ = 300 kJ/min, and a heat engine producing W."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "Entropy change of sink-2, equals .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "6 kJ/K"
+    },
+    {
+     "key": "b",
+     "text": "3 kJ/K"
+    },
+    {
+     "key": "c",
+     "text": "2 kJ/K"
+    },
+    {
+     "key": "d",
+     "text": "4 kJ/K"
+    }
+   ],
+   "context": [
+    "Referring to this figure: Source-1 500 K with Q₁ = 1500 kJ/min, Source-2 400 K with Q₂ = 1600 kJ/min, Source-3 300 K with Q₃ = 300 kJ/min, and a heat engine producing W."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "Net change of entropy of the three sources is ........",
+   "options": [
+    {
+     "key": "a",
+     "text": "-1 kJ/kg"
+    },
+    {
+     "key": "b",
+     "text": "0 kJ/kg"
+    },
+    {
+     "key": "c",
+     "text": "2 kJ/kg"
+    },
+    {
+     "key": "d",
+     "text": "none"
+    }
+   ],
+   "context": [
+    "Referring to this figure: Source-1 500 K with Q₁ = 1500 kJ/min, Source-2 400 K with Q₂ = 1600 kJ/min, Source-3 300 K with Q₃ = 300 kJ/min, and a heat engine producing W."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "58",
+   "text": "The net heat flow equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "101.5 kJ"
+    },
+    {
+     "key": "b",
+     "text": "201.5 kJ"
+    },
+    {
+     "key": "c",
+     "text": "101.9 kJ"
+    },
+    {
+     "key": "d",
+     "text": "111.5 kJ"
+    }
+   ],
+   "context": [
+    "1 m³ of air is heated reversibly at constant pressure from 15 °C to 300 °C and is then cooled reversibly at constant volume back to the initial temperature. The initial pressure is 1.03 bar."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "59",
+   "text": "The total entropy change equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.436 kJ/kg"
+    },
+    {
+     "key": "b",
+     "text": "0.246 kJ/kg"
+    },
+    {
+     "key": "c",
+     "text": "0.146 kJ/kg"
+    },
+    {
+     "key": "d",
+     "text": "0.346 kJ/kg"
+    }
+   ],
+   "context": [
+    "1 m³ of air is heated reversibly at constant pressure from 15 °C to 300 °C and is then cooled reversibly at constant volume back to the initial temperature. The initial pressure is 1.03 bar."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "60",
+   "text": "A domestic food freezer maintains a temperature of −15 °C. The ambient air temperature is 30 °C. If heat leaks into the freezer at the continuous rate of 1.75 kJ/s, the least power necessary to pump this heat out continuously.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.305 kW"
+    },
+    {
+     "key": "b",
+     "text": "0.39 kW"
+    },
+    {
+     "key": "c",
+     "text": "0.41 kW"
+    },
+    {
+     "key": "d",
+     "text": "0.61 kW"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "61",
+   "text": "the exit temperature of the air is",
+   "options": [
+    {
+     "key": "a",
+     "text": "453.3 K"
+    },
+    {
+     "key": "b",
+     "text": "435.3 K"
+    },
+    {
+     "key": "c",
+     "text": "454.3 K"
+    },
+    {
+     "key": "d",
+     "text": "545.3 K"
+    }
+   ],
+   "context": [
+    "Air at 600 kPa and 500 K enters an adiabatic nozzle that has an inlet-to-exit area ratio of 2:1 with a velocity of 120 m/s and leaves with a velocity of 380 m/s. (For air: R = 0.287 kJ/kg K, C_v = 0.718 kJ/kg K, C_p = 1.005 kJ/kg K. These values can be used for other problems of air)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "62",
+   "text": "the exit pressure of the air is",
+   "options": [
+    {
+     "key": "a",
+     "text": "319.9 kPa"
+    },
+    {
+     "key": "b",
+     "text": "309.9 kPa"
+    },
+    {
+     "key": "c",
+     "text": "329.9 kPa"
+    },
+    {
+     "key": "d",
+     "text": "339.9 kPa"
+    }
+   ],
+   "context": [
+    "Air at 600 kPa and 500 K enters an adiabatic nozzle that has an inlet-to-exit area ratio of 2:1 with a velocity of 120 m/s and leaves with a velocity of 380 m/s. (For air: R = 0.287 kJ/kg K, C_v = 0.718 kJ/kg K, C_p = 1.005 kJ/kg K. These values can be used for other problems of air)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "63",
+   "text": "For Steady-Flow Process",
+   "options": [
+    {
+     "key": "a",
+     "text": "ṁ_cv ≠ constant"
+    },
+    {
+     "key": "b",
+     "text": "(dm_cv/dt) = 0"
+    },
+    {
+     "key": "c",
+     "text": "ṁ_in ≠ ṁ_out"
+    },
+    {
+     "key": "d",
+     "text": "A and B"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "64",
+   "text": "For steady and compressible flow",
+   "options": [
+    {
+     "key": "a",
+     "text": "ρ₁ A₁ V₁ = ρ₂ A₂ V₂"
+    },
+    {
+     "key": "b",
+     "text": "ṁ₁ ≠ ṁ₂"
+    },
+    {
+     "key": "c",
+     "text": "A₁ V₁ = A₂ V₂"
+    },
+    {
+     "key": "d",
+     "text": "A and B"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "65",
+   "text": "For this figure",
+   "options": [
+    {
+     "key": "a",
+     "text": "the energy transfer to the oven is caused by a temperature difference between the oven and air"
+    },
+    {
+     "key": "b",
+     "text": "no electrons will be crossing the system boundary"
+    },
+    {
+     "key": "c",
+     "text": "this is a work transfer process"
+    },
+    {
+     "key": "d",
+     "text": "A, B and C"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "66",
+   "text": "the specific compressor work is ..... kJ/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "311.5"
+    },
+    {
+     "key": "b",
+     "text": "301.5"
+    },
+    {
+     "key": "c",
+     "text": "331.5"
+    },
+    {
+     "key": "d",
+     "text": "321.5"
+    }
+   ],
+   "context": [
+    "As shown in the figure, a factory generates compressed air from 100 kPa, 17 °C by compression to 1000 kPa, 600 K, after which it cools in a constant pressure cooler to 300 K. Find the specific compressor work and the specific heat transfer in the cooler."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "67",
+   "text": "the specific heat transfer in the cooler is .... kJ/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "311.5"
+    },
+    {
+     "key": "b",
+     "text": "321.5"
+    },
+    {
+     "key": "c",
+     "text": "301.5"
+    },
+    {
+     "key": "d",
+     "text": "331.5"
+    }
+   ],
+   "context": [
+    "As shown in the figure, a factory generates compressed air from 100 kPa, 17 °C by compression to 1000 kPa, 600 K, after which it cools in a constant pressure cooler to 300 K. Find the specific compressor work and the specific heat transfer in the cooler."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "68",
+   "text": "the mass flow rate of the glycerine is ....... kg/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.258"
+    },
+    {
+     "key": "b",
+     "text": "0.378"
+    },
+    {
+     "key": "c",
+     "text": "0.136"
+    },
+    {
+     "key": "d",
+     "text": "0.469"
+    }
+   ],
+   "context": [
+    "An automotive radiator has glycerine at 95 °C enter and return at 55 °C as shown in the figure. Air flows in at 20 °C and leaves at 25 °C. If the radiator should transfer 25 kW. (For glycerine: C_p = 2.42 kJ/kg K)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "69",
+   "text": "the mass flow rate of the air is ....... kJ/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.79"
+    },
+    {
+     "key": "b",
+     "text": "4.97"
+    },
+    {
+     "key": "c",
+     "text": "2.58"
+    },
+    {
+     "key": "d",
+     "text": "5.87"
+    }
+   ],
+   "context": [
+    "An automotive radiator has glycerine at 95 °C enter and return at 55 °C as shown in the figure. Air flows in at 20 °C and leaves at 25 °C. If the radiator should transfer 25 kW. (For glycerine: C_p = 2.42 kJ/kg K)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "70",
+   "text": "the volume flow rate of air in 100 kPa equals ....... m³/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "5.19"
+    },
+    {
+     "key": "b",
+     "text": "4.18"
+    },
+    {
+     "key": "c",
+     "text": "7.33"
+    },
+    {
+     "key": "d",
+     "text": "6.27"
+    }
+   ],
+   "context": [
+    "An automotive radiator has glycerine at 95 °C enter and return at 55 °C as shown in the figure. Air flows in at 20 °C and leaves at 25 °C. If the radiator should transfer 25 kW. (For glycerine: C_p = 2.42 kJ/kg K)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "71",
+   "text": "the rate at which cooling water flows through the condenser equals ..... kg/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.324"
+    },
+    {
+     "key": "b",
+     "text": "0.754"
+    },
+    {
+     "key": "c",
+     "text": "0.919"
+    },
+    {
+     "key": "d",
+     "text": "0.554"
+    }
+   ],
+   "context": [
+    "Consider a water-cooled condenser in a large refrigeration system in which R-134a is the refrigerant fluid. The refrigerant enters the condenser at 1.0 MPa and 60 °C, at the rate of 0.2 kg/s, and exits as a liquid at 0.95 MPa and 35 °C. Temperature difference between the inlet and exit of the cooling water is 10 °C. (For R-134a: h_in = 441.89 kJ/kg and h_out = 249.1 kJ/kg) (For water: C_pw = 4.18 kJ/kg °C, h_in = 42 kJ/kg and h_out = 83.95 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "72",
+   "text": "The amount of heat transferred from the R-134a equals ........ kW",
+   "options": [
+    {
+     "key": "a",
+     "text": "38.558"
+    },
+    {
+     "key": "b",
+     "text": "45.678"
+    },
+    {
+     "key": "c",
+     "text": "56.876"
+    },
+    {
+     "key": "d",
+     "text": "40.345"
+    }
+   ],
+   "context": [
+    "Consider a water-cooled condenser in a large refrigeration system in which R-134a is the refrigerant fluid. The refrigerant enters the condenser at 1.0 MPa and 60 °C, at the rate of 0.2 kg/s, and exits as a liquid at 0.95 MPa and 35 °C. Temperature difference between the inlet and exit of the cooling water is 10 °C. (For R-134a: h_in = 441.89 kJ/kg and h_out = 249.1 kJ/kg) (For water: C_pw = 4.18 kJ/kg °C, h_in = 42 kJ/kg and h_out = 83.95 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "73",
+   "text": "If 10% of the heat from R-134a lost to the surroundings and the water inlet temperature is 12 °C. Then for the same cooling water mass flow rate, the cooling water exit temperature will be ..... °C",
+   "options": [
+    {
+     "key": "a",
+     "text": "21.03"
+    },
+    {
+     "key": "b",
+     "text": "19.03"
+    },
+    {
+     "key": "c",
+     "text": "20.03"
+    },
+    {
+     "key": "d",
+     "text": "29.03"
+    }
+   ],
+   "context": [
+    "Consider a water-cooled condenser in a large refrigeration system in which R-134a is the refrigerant fluid. The refrigerant enters the condenser at 1.0 MPa and 60 °C, at the rate of 0.2 kg/s, and exits as a liquid at 0.95 MPa and 35 °C. Temperature difference between the inlet and exit of the cooling water is 10 °C. (For R-134a: h_in = 441.89 kJ/kg and h_out = 249.1 kJ/kg) (For water: C_pw = 4.18 kJ/kg °C, h_in = 42 kJ/kg and h_out = 83.95 kJ/kg)"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "74",
+   "text": "A series of operations, which takes place in a certain order and restore the initial conditions at the end, is known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reversible cycle"
+    },
+    {
+     "key": "b",
+     "text": "Irreversible cycle"
+    },
+    {
+     "key": "c",
+     "text": "Thermodynamic process"
+    },
+    {
+     "key": "d",
+     "text": "Thermodynamic cycle"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "75",
+   "text": "The sum of internal energy (U) and the product of pressure and volume (p, v) is known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Work done"
+    },
+    {
+     "key": "b",
+     "text": "Entropy"
+    },
+    {
+     "key": "c",
+     "text": "Enthalpy"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "76",
+   "text": "Which of the following parameters does not characterize the thermodynamic state of matter?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "Temperature"
+    },
+    {
+     "key": "c",
+     "text": "Work"
+    },
+    {
+     "key": "d",
+     "text": "Volume"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "77",
+   "text": "A control volume refers to",
+   "options": [
+    {
+     "key": "a",
+     "text": "a fixed region in space"
+    },
+    {
+     "key": "b",
+     "text": "a specified mass"
+    },
+    {
+     "key": "c",
+     "text": "an isolated system"
+    },
+    {
+     "key": "d",
+     "text": "a reversible process only"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "78",
+   "text": "Which of the following is an extensive property of a thermodynamic system?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "Volume"
+    },
+    {
+     "key": "c",
+     "text": "Temperature"
+    },
+    {
+     "key": "d",
+     "text": "Density"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "79",
+   "text": "the volume flow rate at state 1 equals ...... m³/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.8409"
+    },
+    {
+     "key": "b",
+     "text": "1.3575"
+    },
+    {
+     "key": "c",
+     "text": "0.3575"
+    },
+    {
+     "key": "d",
+     "text": "1.8409"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "80",
+   "text": "the volume flow rate at state 2 equals ..... m³/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.8409"
+    },
+    {
+     "key": "b",
+     "text": "1.3575"
+    },
+    {
+     "key": "c",
+     "text": "0.3575"
+    },
+    {
+     "key": "d",
+     "text": "1.8409"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "81",
+   "text": "the mass flow rate of the air at state 1 equals ...... kg/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.1892"
+    },
+    {
+     "key": "b",
+     "text": "1.4733"
+    },
+    {
+     "key": "c",
+     "text": "1.6786"
+    },
+    {
+     "key": "d",
+     "text": "1.9865"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "82",
+   "text": "the mass flow rate of the air at state 2 equals ..... kg/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.1892"
+    },
+    {
+     "key": "b",
+     "text": "1.4733"
+    },
+    {
+     "key": "c",
+     "text": "1.6786"
+    },
+    {
+     "key": "d",
+     "text": "1.9865"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "83",
+   "text": "the exit temperature equals .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "129.5"
+    },
+    {
+     "key": "b",
+     "text": "149.7"
+    },
+    {
+     "key": "c",
+     "text": "119.6"
+    },
+    {
+     "key": "d",
+     "text": "139.7"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "84",
+   "text": "the exit specific volume equals ...... m³/kg",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.7612"
+    },
+    {
+     "key": "b",
+     "text": "1.1268"
+    },
+    {
+     "key": "c",
+     "text": "1.5871"
+    },
+    {
+     "key": "d",
+     "text": "1.3876"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "85",
+   "text": "the exit volume flow rate equals ....... m³/s",
+   "options": [
+    {
+     "key": "a",
+     "text": "3"
+    },
+    {
+     "key": "b",
+     "text": "4"
+    },
+    {
+     "key": "c",
+     "text": "5"
+    },
+    {
+     "key": "d",
+     "text": "6"
+    }
+   ],
+   "context": [
+    "Two air flows are combined to a single flow. One flow is 1 m³/s at 20 °C (state 1) and the other is 2 m³/s at 200 °C (state 2), both at 100 kPa, as shown in the figure. They mix without any heat transfer to produce an exit flow at 100 kPa. Neglect kinetic energies and find the following:"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "86",
+   "text": "The boundary work for isothermal expansion process in kJ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "27.8"
+    },
+    {
+     "key": "b",
+     "text": "37.18"
+    },
+    {
+     "key": "c",
+     "text": "73.18"
+    },
+    {
+     "key": "d",
+     "text": "18.73"
+    }
+   ],
+   "context": [
+    "A piston-cylinder device contains 0.15 kg of air initially at 2 MPa and 350 °C. The air is first expanded isothermally to 500 kPa, then compressed polytropically with a polytropic exponent of 1.2 to the initial pressure, and finally compressed at the constant pressure to the initial state. The properties of air are R = 0.287 kJ/kg.K, k = 1.4"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "87",
+   "text": "The boundary work for polytropic compression process, in kJ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "-68.34"
+    },
+    {
+     "key": "b",
+     "text": "43.6"
+    },
+    {
+     "key": "c",
+     "text": "-34.86"
+    },
+    {
+     "key": "d",
+     "text": "-38.6"
+    }
+   ],
+   "context": [
+    "A piston-cylinder device contains 0.15 kg of air initially at 2 MPa and 350 °C. The air is first expanded isothermally to 500 kPa, then compressed polytropically with a polytropic exponent of 1.2 to the initial pressure, and finally compressed at the constant pressure to the initial state. The properties of air are R = 0.287 kJ/kg.K, k = 1.4"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "88",
+   "text": "The boundary work for constant pressure compression process, in kJ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "-9.76"
+    },
+    {
+     "key": "b",
+     "text": "-6.97"
+    },
+    {
+     "key": "c",
+     "text": "7.91"
+    },
+    {
+     "key": "d",
+     "text": "-69.7"
+    }
+   ],
+   "context": [
+    "A piston-cylinder device contains 0.15 kg of air initially at 2 MPa and 350 °C. The air is first expanded isothermally to 500 kPa, then compressed polytropically with a polytropic exponent of 1.2 to the initial pressure, and finally compressed at the constant pressure to the initial state. The properties of air are R = 0.287 kJ/kg.K, k = 1.4"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "89",
+   "text": "The net work for the cycle is the sum of the works for each process in kJ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "-6.79"
+    },
+    {
+     "key": "b",
+     "text": "6.54"
+    },
+    {
+     "key": "c",
+     "text": "-5.64"
+    },
+    {
+     "key": "d",
+     "text": "-4.65"
+    }
+   ],
+   "context": [
+    "A piston-cylinder device contains 0.15 kg of air initially at 2 MPa and 350 °C. The air is first expanded isothermally to 500 kPa, then compressed polytropically with a polytropic exponent of 1.2 to the initial pressure, and finally compressed at the constant pressure to the initial state. The properties of air are R = 0.287 kJ/kg.K, k = 1.4"
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "90",
+   "text": "The temperature at the final state is",
+   "options": [
+    {
+     "key": "a",
+     "text": "775 K"
+    },
+    {
+     "key": "b",
+     "text": "575 K"
+    },
+    {
+     "key": "c",
+     "text": "257 K"
+    },
+    {
+     "key": "d",
+     "text": "757 K"
+    }
+   ],
+   "context": [
+    "Nitrogen gas is expanded in a polytropic process with n = 1.25 from 2 MPa and 1200 K to 200 kPa in a piston-cylinder device. The properties of nitrogen are R = 0.2968 kJ/kg.K and c_v = 0.743 kJ/kg.K."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "91",
+   "text": "The work produced during this expansion process, in kJ/kg is",
+   "options": [
+    {
+     "key": "a",
+     "text": "625"
+    },
+    {
+     "key": "b",
+     "text": "526"
+    },
+    {
+     "key": "c",
+     "text": "562"
+    },
+    {
+     "key": "d",
+     "text": "265"
+    }
+   ],
+   "context": [
+    "Nitrogen gas is expanded in a polytropic process with n = 1.25 from 2 MPa and 1200 K to 200 kPa in a piston-cylinder device. The properties of nitrogen are R = 0.2968 kJ/kg.K and c_v = 0.743 kJ/kg.K."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "92",
+   "text": "The heat transferred during this expansion process, in kJ/kg is",
+   "options": [
+    {
+     "key": "a",
+     "text": "97"
+    },
+    {
+     "key": "b",
+     "text": "791"
+    },
+    {
+     "key": "c",
+     "text": "197"
+    },
+    {
+     "key": "d",
+     "text": "179"
+    }
+   ],
+   "context": [
+    "Nitrogen gas is expanded in a polytropic process with n = 1.25 from 2 MPa and 1200 K to 200 kPa in a piston-cylinder device. The properties of nitrogen are R = 0.2968 kJ/kg.K and c_v = 0.743 kJ/kg.K."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "93",
+   "text": "The mass fraction of O₂ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.20"
+    },
+    {
+     "key": "b",
+     "text": "0.25"
+    },
+    {
+     "key": "c",
+     "text": "0.6"
+    },
+    {
+     "key": "d",
+     "text": "0.15"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "94",
+   "text": "The mass fraction of N₂ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.20"
+    },
+    {
+     "key": "b",
+     "text": "0.25"
+    },
+    {
+     "key": "c",
+     "text": "0.6"
+    },
+    {
+     "key": "d",
+     "text": "0.15"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "95",
+   "text": "The mass fraction of CH₄ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.25"
+    },
+    {
+     "key": "b",
+     "text": "0.15"
+    },
+    {
+     "key": "c",
+     "text": "0.6"
+    },
+    {
+     "key": "d",
+     "text": "0.20"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "96",
+   "text": "The mole fraction of O₂ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.75"
+    },
+    {
+     "key": "b",
+     "text": "0.733"
+    },
+    {
+     "key": "c",
+     "text": "0.092"
+    },
+    {
+     "key": "d",
+     "text": "0.175"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "97",
+   "text": "The mole fraction of N₂ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.175"
+    },
+    {
+     "key": "b",
+     "text": "0.733"
+    },
+    {
+     "key": "c",
+     "text": "0.092"
+    },
+    {
+     "key": "d",
+     "text": "0.75"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "98",
+   "text": "The mole fraction of CH₄ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.175"
+    },
+    {
+     "key": "b",
+     "text": "0.092"
+    },
+    {
+     "key": "c",
+     "text": "0.75"
+    },
+    {
+     "key": "d",
+     "text": "0.733"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "99",
+   "text": "The average molar mass of the mixture",
+   "options": [
+    {
+     "key": "a",
+     "text": "16.9"
+    },
+    {
+     "key": "b",
+     "text": "20"
+    },
+    {
+     "key": "c",
+     "text": "19.6"
+    },
+    {
+     "key": "d",
+     "text": "32"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
+  },
+  {
+   "paper_id": "final-2022-jan",
+   "paper_title": "فاينل ٢٢/١/٢٠٢٢ — نموذج B",
+   "paper_date": "٢٢/١/٢٠٢٢",
+   "paper_kind": "final",
+   "number": "100",
+   "text": "The gas constant of the mixture",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.242"
+    },
+    {
+     "key": "b",
+     "text": "0.424"
+    },
+    {
+     "key": "c",
+     "text": "0.929"
+    },
+    {
+     "key": "d",
+     "text": "0.275"
+    }
+   ],
+   "context": [
+    "Consider a gas mixture that consists of: 3 kg of O₂, 5 kg of N₂, and 12 kg of CH₄, as shown in Figure."
+   ]
   },
   {
    "paper_id": "mid-2020-dec",
@@ -8039,12 +10856,12 @@
   }
  ],
  "notes": [
-  "كل الأسئلة متفَرّغة بالحرف من أوراق PDF الأصلية على صفحة المادة، من غير أي تعديل أو إضافة، ومفيش إجابات لأن الأوراق الأصلية مفيهاش مفتاح إجابة.",
+  "الصفحة فيها ٦ ورق: فاينل ٣١/١٢/٢٠٢٢ (نموذج A — ١٠٠ سؤال)، فاينل ٢٢/١/٢٠٢٢ (نموذج B — ١٠٠ سؤال)، فاينل ٦/٣/٢٠٢١ (٩٠ سؤال)، ميد ١٣/١٢/٢٠٢٠ (٤٠ سؤال)، وكويزين. كل الأسئلة متقرية من صور الورق الأصلية.",
   "ملفان في الدرايف باسم Final 2023 و Final 2022 thermodynamics هما نفس الورقة (نفس الـMD5، بتاريخ 31/12/2022)، فمحسوبين ورقة واحدة.",
   "الأُسس والمحاذير: 10² تظهر كـ102 في النص المستخرج.",
   "الأسئلة اللي فيها معادلات مرسومة (كـصور) أو خياراتها رسومات متعلمة بـnote.",
   "الورقات الماسحة اللي لسه برّه الملف: فاينال 2019، فاينال 2021، ميدتيرم 2020 + فاينال 2019، ميدتيرم 2022، فاينال يناير 2022 (نموذج B)، أسئلة شفوي 2021 ونظري محلول."
  ],
  "all_pdf": "exams/pdf/aldynamyka-alhraryh-1/all.pdf",
- "all_pages": 35
+ "all_pages": 44
 }
