@@ -290,9 +290,10 @@
     {
      "course": "التربومشينري (1) — Turbo Machinery (1)",
      "term": "الترم الثاني",
-     "slug": "turbo-1",
+     "slug": "turbo-1-q",
      "papers": "data/past-exams-papers/turbo-1.json",
-     "papers_slug": "turbo-1"
+     "papers_slug": "turbo-1",
+     "data": "data/past-exams/turbo-1-q.json"
     },
     {
      "course": "الوقود والاحتراق (Fuel & Combustion)",

@@ -1,0 +1,830 @@
+{
+ "subject": "التربومشينري (1) — Turbo Machinery (1)",
+ "generated_at": "2026-12-12",
+ "paper_count": 11,
+ "question_count": 76,
+ "notes": [
+  "امتحانات التربومشينري (1) — الفرقة التالتة، الترم الثاني.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي كتابة أو حلول بخط اليد على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "turbo1-final-2026",
+   "title": "فاينل ٢/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2026.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ٢/٦/٢٠٢٦ — ٦ أسئلة على ٣ صفحات، الدرجة الكلية ٩٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90». الورقة مطبوعة ونضيفة من غير أي كتابة بخط اليد. ملاحظة على الأصل: الفوتر في الصفحة الأولى والتانية مطبوع غلط «3 of 3 Page» بدل رقم الصفحة الصح — سايبينه زي ما هو.",
+   "question_count": 9
+  },
+  {
+   "id": "turbo1-mid-2026",
+   "title": "ميد ٥/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2026.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "ميد ٥/٤/٢٠٢٦ — سؤالين على صفحتين، الدرجة الكلية ٣٠، والمدة ٤٥ دقيقة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Turbo-Machines (1)، Exam: Mid-Term Exam، Date: 05/04/2026، Time: 45 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree» — والورقة في الأصل على صفحتين. الورقة مطبوعة ونضيفة. ملاحظة على الأصل: الفوتر مطبوع غلط «2 of 1Page» في الصفحة الأولى و«2 of 2Page» في التانية. في الدرايف كمان نسخة من نفس الورقة عليها الحل بخط اليد، وكراسة حلول بخط اليد بتحل نفس الأسئلة — مرفوعين كأزرار تحميل تانية على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا.",
+   "question_count": 6
+  },
+  {
+   "id": "turbo1-final-2025",
+   "title": "فاينل ٢٤/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2025.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ٢٤/٥/٢٠٢٥ — ٥ أسئلة على صفحتين، الدرجة الكلية ٩٠، والمدة ٣ ساعات، ومكتوب في الهيدر «3rd year». الهيدر المطبوع: «Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90». الورقة عليها علامات وأقلام رصاص بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد. الملف عليه ووتر مارك CamScanner «الممسوحة ضوئيًا بـ» — سايبينه زي ما هو.",
+   "question_count": 8
+  },
+  {
+   "id": "turbo1-mid-2025",
+   "title": "ميد ٦/٤/٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2025.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "ميد ٦/٤/٢٠٢٥ — ٣ أسئلة على صفحتين، الدرجة الكلية ٣٠، والمدة ٩٠ دقيقة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechatronics Eng. Prog.، Academic year: 3rd Mech Power، Course Name: Turbo-Machinery، Exam: Mid-term Exam، Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30»، والممتحن Assoc. Prof. Mohamed Said Emeara. الورقة مطبوعة ونضيفة. الملف عليه ووتر مارك CamScanner — سايبينه زي ما هو.",
+   "question_count": 6
+  },
+  {
+   "id": "turbo1-final-2024",
+   "title": "فاينل ٢٥/٥/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2024.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ٢٥/٥/٢٠٢٤ — ٦ أسئلة على ٤ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100». الورقة عليها شخبطة وقوانين بخط يد طالب على الصفحات — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد. ملاحظة على الأصل: ترقيم الأسئلة في الورقة نفسها مش متسلسل — «Question Five (20 points)» جوّاها 4-1 و4-2، و«Question Six (20 points)» جوّاها 5-1 و5-2 — سايبينه زي ما هو.",
+   "question_count": 6
+  },
+  {
+   "id": "turbo1-final-2023",
+   "title": "فاينل ١٠/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2023.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ١٠/٦/٢٠٢٣ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100».",
+   "question_count": 5
+  },
+  {
+   "id": "turbo1-mid-2023",
+   "title": "ميد ١/٤/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2023.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "ميد ١/٤/٢٠٢٣ — ٤ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ساعة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechanical power Eng.، Academic year: 3rd year، Course Name: Theory of turbomachinery، Exam: midterm Exam، Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100». في الدرايف كراسة حلول بخط اليد عنوانها «Solution (mid-term 2023)» بتحل أسئلة الورقة دي — مرفوعة كزر تحميل تاني على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. الملف عليه ووتر مارك CamScanner — سايبينه زي ما هو.",
+   "question_count": 7
+  },
+  {
+   "id": "turbo1-final-2022",
+   "title": "فاينل ٢٥/٦/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2022.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ٢٥/٦/٢٠٢٢ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree». الورقة عليها إجابات بخط يد طالب بالقلم الأزرق — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 8
+  },
+  {
+   "id": "turbo1-mid-2022",
+   "title": "ميد ٩/٤/٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/turbo-1/turbo1-mid-2022.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "ميد ٩/٤/٢٠٢٢ — سؤالين على صفحة واحدة، الدرجة الكلية ٣٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: «Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree». الورقة عليها علامات رصاص بسيطة — سايبينها زي ما هي.",
+   "question_count": 6
+  },
+  {
+   "id": "turbo1-final-2021",
+   "title": "فاينل ١٥/٦/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2021.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ١٥/٦/٢٠٢١ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree». الورقة عليها حلول بخط يد طالب (أحمر ورصاص) — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 5
+  },
+  {
+   "id": "turbo1-final-2017",
+   "title": "فاينل ١٣/٦/٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/turbo-1/turbo1-final-2017.pdf",
+   "course": "التربومشينري (1) — Turbo Machinery (1)",
+   "note": "فاينل ١٣/٦/٢٠١٧ — ٥ أسئلة على ٣ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)». الممتحنين: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim.",
+   "question_count": 10
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 1,
+   "text": "Q1(a) — صنّف المضخات الهيدروليكية.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 2,
+   "text": "Q1(b) — موديل لطلمبة تبريد ذات تدفق محوري (axial flow coolant pump) والسرعة النوعية (specific speed) بتاعتها.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 3,
+   "text": "Q2(a) — تغيّر الضغط خلال المضخة (pressure change through the pump).",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 4,
+   "text": "Q2(b) — جدول بيقارن تلات شركات في اختيار طلمبة (اقتصاديات اختيار المضخة).",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 5,
+   "text": "Q3(a) — تأثير السرعة النوعية (specific speed) على المضخة.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 6,
+   "text": "Q3(b) — طلمبة طرد مركزي بتصرف ٥٠ لتر/ث عند ٢٥ لفة/ث: احسب الكفاءة المائية (vane efficiency) والمانومترية والكلية والميكانيكية.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 7,
+   "text": "Q4 — دايرة فيها صمامين A وB على فرعين، وجدول أداء الطلمبة عند ١٠٠٠ لفة/دقيقة؛ المطلوب أجزاء (a) لـ (e) من الجدول والدايرة.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 8,
+   "text": "Q5 — عجلة بيلتون: هيد ١١٠ م، قطر النفاثة ٧٫٥ سم، تصرف ٢٠٠ لتر/ث، قدرة على العمود ١٩١٫٣ كيلوواط، فقد ميكانيكي ٣٫٧ كيلوواط، معامل سرعة النفاثة Cv = ٠٫٩٧٥ → القدرة المفقودة في الفوهة والفقد الهيدروليكي في العجلة.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2026",
+   "number": 9,
+   "text": "Q6 — توربينة فرانسيس قدرتها ١٨ ميجاوات بكفاءة ٨٥٪، هيد ٧٠ م، ٢ م فوق مستوى ماء الخروج، هيد شفط ٣٫١ م، قطر مدخل أنبوبة السحب ٢٫٨ م → فقد الاحتكاك وكفاءة أنبوبة السحب.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90. كل سؤال عليه ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 1,
+   "text": "Q1-1 — صنّف آلات التربو حسب نوع الحركة. (٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 2,
+   "text": "Q1-2 — تأثير السرعة النوعية (specific speed). (٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 3,
+   "text": "Q1-3 — سرعة الشفط وسرعة الطرد حسب الكود المصري. (٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 4,
+   "text": "Q1-4 — منظومة ضخ: Q = ٢٠٠ لتر/ث، H = ٥٠ م، قطر الماسورة D = ٤٠٠ مم، وقطر البئر Db = ٤٥٠ مم → السرعة المتوسطة، رقم فرود (Froude number)، وأقل عمق غمر (minimum submergence). (٩ درجات)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 5,
+   "text": "Q2-1 — قوانين التشابه (affinity laws) وأهميتها. (٣ درجات)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2026",
+   "number": 6,
+   "text": "Q2-2 — طلمبة قطر عجلتها ٢٥٠ مم عند ١٨٠٠ لفة/دقيقة بتصرف ٢ م³/ث ورفع ٢٥ م؛ مطلوب طلمبة مشابهة بتصرف ٤ م³/ث عند رفع ١٠٠ م و١٥٠٠ لفة/دقيقة → قطر العجلة وعدد المراحل. (١٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 05/04/2026، Time: 45 min.، No. of Pages: 2، No. of Questions: 2، Full Mark: 30. سؤال أول ١٥ درجة (١-١: ٢، ١-٢: ٢، ١-٣: ٢، ١-٤: ٩)، وسؤال تاني ١٥ درجة (٢-١: ٣، ٢-٢: ١٢)."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 1,
+   "text": "Q1(1-a) — عجلة طلمبة بتلف بـ ١٤٠٠ لفة/دقيقة، نصف قطر الخروج ٢١ سم، زاوية الريشة عند الخروج β2 = ١٥٨°، والسرعة القطرية عند الخروج Cr2 = ٤ م/ث، مع دخول قطري → ارسم مثلث السرعات عند الخروج واحسب السرعات والزوايا، وهيد النظري H0 بافتراض معامل الدوران η∞ = ١. (السؤال ١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 2,
+   "text": "Q1(1-b) — نفس المسألة مع اعتبار زاوية انحراف ١٠° (deviation angle) على β2 حسب النظرية الحديثة → ارسم مثلث السرعات وهيد النظري H0.",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 3,
+   "text": "Q2 — طلمبتين بجدول هيد-تصرف (Q من ٠ لـ ٢٤ لتر/ث) بيتوصلوا مع بعض ويضخوا في ماسورة ١٥ سم بمعامل احتكاك f = ٠٫٠٢ → احسب الهيد والتصرف في حالة التوصيل على التوالي والتوازي. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 4,
+   "text": "Q3(3-a) — اشرح بالرسم: NPSHa وNPSHr، علامات الكافيتيشن، مضخات NPD، وطرق التحكم في نقطة التشغيل للمضخات الديناميكية. (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 5,
+   "text": "Q3(3-b) — جدول أداء طلمبة (Q من ٠ لـ ٦٠٠ لتر/ث، H من ١٥٫٥ لـ ٩ م) في ماسورة فقد الشفط = ١/٣ فقد خط الطرد، رفع استاتيكي ٦ م، وأقصى تصرف ٣٠٠ لتر/ث → أعلى ارتفاع ممكن للطلمبة فوق مستوى البئر (hv = ٠٫٣ م، hatm = ١٠٫٣ م، معامل كافيتيشن ٠٫٥، وإهمال الطاقة الحركية في الماسورة).",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 6,
+   "text": "Q4(4-a) — صنّف التوربينات الهيدروليكية. (السؤال ١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 7,
+   "text": "Q4(4-b) — عجلة بيلتون: ٢٠٠ لفة/دقيقة، قدرة ٥٨٨٦ كيلوواط، هيد ٢٠٠ م، كفاءة ٨٠٪، نسبة سرعة العجلة ٠٫٤٨، ومعامل سرعة النفاثة ٠٫٩٨.",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2025",
+   "number": 8,
+   "text": "Q5 — توربينة فرانسيس بتدفق داخلي: هيد ٦ م، ٢٣٥ لفة/دقيقة، قدرة ١٢٨ كيلوواط، كفاءة ٨٢٪، كفاءة هيدروليكية ٧٥٪، سرعة عند الدخول ٤ م/ث وسرعة عند الخروج ١٠٫٦ م/ث. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90، «3rd year». درجات الأسئلة: ١٥ + ٢٠ + ٢٠ + ١٥ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 1,
+   "text": "Q1-a — عجلة طلمبة بتلف بـ ١٤٠٠ لفة/دقيقة، نصف قطر الخروج ٢١ سم، زاوية الريشة عند الخروج β2 = ١٥٨°، والسرعة القطرية عند الخروج Cr2 = ٤ م/ث، مع دخول قطري → ارسم مثلث السرعات عند الخروج واحسب السرعات والزوايا، وهيد النظري H0 بافتراض معامل الدوران η∞ = ١. (السؤال ١٠ درجات)",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 2,
+   "text": "Q1-b — نفس المسألة مع اعتبار زاوية انحراف ١٠° على β2 حسب النظرية الحديثة → ارسم مثلث السرعات وهيد النظري H0 مع إهمال الانحراف في مثلث الدخول.",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 3,
+   "text": "Q2(a) — الطلمبتين على التوالي: رفع استاتيكي ٦٥ م، وماسورة الشفط والطرد طولها ٨٠٠ م، قطر ١٥ سم، f = ٠٫٠٢. (السؤال ١٠ درجات)",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 4,
+   "text": "Q2(b) — الطلمبتين على التوازي: رفع استاتيكي ١٥ م، وماسورة الشفط والطرد طولها ٣٦٠ م، قطر ١٥ سم، f = ٠٫٠٢.",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 5,
+   "text": "Q3-a — اشرح بالرسم: NPSHa وNPSHr، علامات كافيتيشن المضخة، مضخات NPD، وطرق التحكم في نقطة التشغيل للمضخات الديناميكية. (السؤال ١٠ درجات)",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2025",
+   "number": 6,
+   "text": "Q3-b — جدول أداء طلمبة (Q من ٠ لـ ٦٠٠ لتر/ث، H من ١٥٫٥ لـ ٩ م) في ماسورة فقد الشفط = ١/٣ فقد خط الطرد، رفع استاتيكي ٦ م، وأقصى تصرف ٣٠٠ لتر/ث → أعلى ارتفاع ممكن للطلمبة فوق مستوى البئر (hv = ٠٫٣ م، hatm = ١٠٫٣ م، معامل كافيتيشن ٠٫٥، وإهمال فقد الطاقة الحركية في الماسورة).",
+   "options": [],
+   "context": [
+    "Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30، «Mechatronics Eng. Prog. — 3rd Mech Power»، Course Name: Turbo-Machinery، Examiner: Assoc. Prof. Mohamed Said Emeara. كل سؤال عليه ١٠ درجات."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 1,
+   "text": "Q1 — اختيار من متعدد (١٦ بند من 1-1 لـ 1-16): الكافيتيشن، نقطة التشغيل، تصنيف الآلات، العجلة، منحنى الأداء، القدرة اللي بتديها الطلمبة، NPSH، أنواع العجلات، معادلة الاستمرارية، مادة أغشية التحلية بالتناضح العكسي (RO)، الهيد المانومتري، أنواع زوايا الخروج، مسافة bell mouth، تركيب الموتور، نتيجة الكافيتيشن، وطلمبة jockey. (١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 2,
+   "text": "Q2 — عجلة قطرها ٠٫٣٥ م بتلف بـ ٩٦٠ لفة/دقيقة → الضغوط عند الشفط وعند الطرد. (١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 3,
+   "text": "Q3 — محطة ضخ من بحيرة لتل: احسب NPSHa ومعامل الكافيتيشن. (١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 4,
+   "text": "Q4 — صمامين على فرعين، منحنى المنظومة Hs = 15 + 4.97×10⁻⁵ Q²، وجدول أداء عند ١٠٠٠ لفة/دقيقة، والمطلوب عند ١٢٠٠ لفة/دقيقة. (١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 5,
+   "text": "Q5 — (4-1) أنبوبة السحب (draft tube)؛ (4-2) عجلة بيلتون قدرتها ١٣٫٢٥ ميجاوات، هيد ٨٠٠ م، ١٠ لفة/ث. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2024",
+   "number": 6,
+   "text": "Q6 — (5-1) صنّف التوربينات حسب الهيد؛ (5-2) توربينة تدفق داخلي: قدرة ١٥٠ كيلوواط، هيد ٨ م، سرعة الدخول ٠٫٣٦√(2gH)، سرعة الخروج ٠٫٩٦√(2gH)، ١٥٠ لفة/دقيقة، والفقد ٢٢٪. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100. درجات الأسئلة: ١٥ + ١٥ + ١٥ + ١٥ + ٢٠ + ٢٠."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2023",
+   "number": 1,
+   "text": "Q1 — (1-a) عجلة طلمبة ١٤٠٠ لفة/دقيقة، نصف قطر الخروج ٢١ سم، β2 = ١٥٨°، Cr2 = ٤ م/ث → ارسم مثلث السرعات واحسب الهيد النظري؛ (1-b) نفس المسألة بزاوية انحراف ١٠°. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2023",
+   "number": 2,
+   "text": "Q2 — طلمبتين بجدول هيد-تصرف، توصيل على التوالي والتوازي في ماسورة ١٥ سم بمعامل احتكاك f = ٠٫٠٢. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2023",
+   "number": 3,
+   "text": "Q3 — (3-a) NPSHa وNPSHr وعلامات الكافيتيشن ومضخات NPD والتحكم في نقطة التشغيل؛ (3-b) جدول أداء طلمبة وأعلى ارتفاع ممكن فوق مستوى البئر. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2023",
+   "number": 4,
+   "text": "Q4 — توربينة رد فعل بتدفق داخلي وعمود رأسي. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2023",
+   "number": 5,
+   "text": "Q5 — (5-a) قارن بين توربينة فرانسيس وتوربينة كابلان؛ (5-b) توربينة كابلان: قدرة ٣٥ ميجاوات، هيد ٣٢ م، ١٦٢ لفة/دقيقة. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 1,
+   "text": "Q1(1-a) — عجلة طلمبة بتلف بـ ١٤٠٠ لفة/دقيقة، نصف قطر الخروج ٢١ سم، زاوية الريشة عند الخروج β2 = ١٥٨°، والسرعة القطرية عند الخروج Cr2 = ٤ م/ث، مع دخول قطري → ارسم مثلث السرعات عند الخروج واحسب السرعات والزوايا، وهيد النظري H0 بافتراض معامل الدوران η∞ = ١. (السؤال ٢٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 2,
+   "text": "Q1(1-b) — نفس المسألة مع اعتبار زاوية انحراف ١٠° على β2 حسب النظرية الحديثة → ارسم مثلث السرعات وهيد النظري H0 مع إهمال الانحراف في مثلث الدخول.",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 3,
+   "text": "Q2(a) — الطلمبتين على التوالي: رفع استاتيكي ٦٥ م، وماسورة الشفط والطرد طولها ٨٠٠ م، قطر ١٥ سم، f = ٠٫٠٢. (السؤال ٢٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 4,
+   "text": "Q2(b) — الطلمبتين على التوازي: رفع استاتيكي ١٥ م، وماسورة الشفط والطرد طولها ٣٦٠ م، قطر ١٥ سم، f = ٠٫٠٢.",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 5,
+   "text": "Q3 — جدول أداء طلمبة (Q من ٠ لـ ٦٠٠ لتر/ث، H من ١٥٫٥ لـ ٩ م) في ماسورة فقد الشفط = ١/٣ فقد خط الطرد، رفع استاتيكي ٦ م، وأقصى تصرف ٣٠٠ لتر/ث → أعلى ارتفاع ممكن للطلمبة فوق مستوى البئر (hv = ٠٫٣ م، hatm = ١٠٫٣ م، معامل كافيتيشن ٠٫٥، وإهمال فقد الطاقة الحركية في الماسورة). (٢٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 6,
+   "text": "Q4(4-a) — قارن بين حالتين لمحطة ضخ (case X: محطة بمضخات أفقية على أرضية جافة، وcase Z: بئر رطب بمضخة غاطسة) زي ما هما في الصور في الورقة. (السؤال ٢٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2023",
+   "number": 7,
+   "text": "Q4(4-b) — اشرح: NPSHa وNPSHr، علامات الكافيتيشن، مضخات NPD، وطرق التحكم في نقطة التشغيل.",
+   "options": [],
+   "context": [
+    "Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100، Course Name: Theory of turbomachinery. كل سؤال عليه ٢٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 1,
+   "text": "Q1(a) — مدى السرعات المسموح بها حسب الكود المصري. (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 2,
+   "text": "Q1(b) — عجلة قطرها ٥٠ سم وعرضها ٢٫٥ سم بتلف بـ ١٢٠٠ لفة/دقيقة → القدرة، وضغط الشفط، وضغط الطرد.",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 3,
+   "text": "Q2(a) — تصرف ٢٠٠ لتر/ث ورفع ٥٠ م وقطر ماسورة ٢٠٠ مم: هل التصميم مقبول؟ (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 4,
+   "text": "Q2(b) — رفع ٣ م³/ث لارتفاع ٣٠ م بمضخة متعددة المراحل.",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 5,
+   "text": "Q3(a) — إزاي تغيّر منحنى أداء المضخة؟ (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 6,
+   "text": "Q3(b) — جدول أداء طلمبة مع خط أنابيب على التوازي: أقل قطر ممكن للماسورة.",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 7,
+   "text": "Q4 — عجلة بيلتون: هيد ١٥٥ م، قدرة ٦٠٠ كيلوواط، ٣٦٠ لفة/دقيقة، كفاءة ٨٥٪، معامل سرعة النفاثة ٠٫٩٨. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2022",
+   "number": 8,
+   "text": "Q5 — توربينة فرانسيس بتدفق داخلي بجدول: هيد ٨٦ م، ٦٥٠ لفة/دقيقة، قدرة ٣٩٧ كيلوواط، النسب، ٧ م/ث، ٩٥٪، ٨٥٪. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 1,
+   "text": "Q1(a) — صنّف آلات التربو. (السؤال ١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 2,
+   "text": "Q1(b) — مدى السرعات المسموح بها.",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 3,
+   "text": "Q1(c) — تصرف ٢٠٠ لتر/ث: هل التصميم مقبول؟",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 4,
+   "text": "Q1(d) — أنواع فقد الاحتكاك.",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 5,
+   "text": "Q1(e) — اختبار في المصنع بموتور ٣١٥ كيلوواط → التصرف والهيد.",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-mid-2022",
+   "number": 6,
+   "text": "Q2 — عجلة قطرها ٣٠٠ مم وعرض الخروج ٢ سم وβ2 = ٣٢°، مواسير ٢٠٠/١٥٠ مم، تصرف ٤٠ لتر/ث عند ١٤٥٠ لفة/دقيقة، ومستوى ماء الشفط ٨٫٢ م تحت الطلمبة ومستوى الطرد ٢٤ م فوقها، وموتور ١٨ كيلوواط → الهيد المانومتري والكفاءة الكلية والميكانيكية. (١٥ درجة)",
+   "options": [],
+   "context": [
+    "Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree. سؤال أول ١٥ درجة، وسؤال تاني ١٥ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2021",
+   "number": 1,
+   "text": "Q1 — (1-a) صنّف المضخات الهيدروليكية (٥ درجات)؛ (1-b) مضخات متشابهة: عجلة ٢٠ سم عند ١٤٥٠ لفة/دقيقة مقابل عجلة ٣٠ سم عند ٩٥٠ لفة/دقيقة، تصرف ٢٠٠ لتر/ث عند رفع ٢٥ م → التصرف والهيد ونسبة القدرة (١٥ درجة). (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2021",
+   "number": 2,
+   "text": "Q2 — (2-a) اشتق تعبير الهيد المانومتري (٥ درجات)؛ (2-b) جدول اختبار طلمبة عند ٣٥٠٠ لفة/دقيقة → الهيد المانومتري وقدرة الدخل والكفاءة الكلية (١٥ درجة). (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2021",
+   "number": 3,
+   "text": "Q3 — طلمبة طرد مركزي: شفط ٣ م وطرد ٣٧ م، مواسير ٣٥ سم، فقد ٢٫٠ م في الشفط و٦٫٠ م في الطرد، عجلة ٠٫٥ م وعرض ٣ سم، ١٢٠٠ لفة/دقيقة، β2 = ٢٠°، وفقد ٨٫٥ م → قراءات العدادات. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2021",
+   "number": 4,
+   "text": "Q4 — (4-a) صنّف التوربينات الهيدروليكية (٥ درجات)؛ (4-b) عجلة بيلتون: ٢٠٠ لفة/دقيقة، ٥٨٨٦ كيلوواط، هيد ٢٠٠ م، كفاءة ٨٠٪، ٠٫٤٨، ٠٫٩٨ (١٥ درجة). (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2021",
+   "number": 5,
+   "text": "Q5 — (5-a) توربينة فرانسيس بتدفق داخلي: هيد ٦ م، ٢٣٥ لفة/دقيقة، ١٢٨ كيلوواط، ٨٢٪، ٧٥٪، ٤ م/ث، ١٠٫٦ م/ث؛ (5-b) تكملة المطلوب. (٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree. كل سؤال عليه ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 1,
+   "text": "Q1(a) — أثبت تعبير هيد أويلر وارسم المنحنيات. (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 2,
+   "text": "Q1(b) — طلمبة طرد مركزي بريش منحنية للخلف: معامل التصرف ٠٫٢، معامل التحميل ٠٫٥٣، ١٤٥٠ لفة/دقيقة، علاقة الفقد، هيد مانومتري ٤٠ م، b2 = ٠٫١ D2، وكفاءة ميكانيكية ٠٫٩٦.",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 3,
+   "text": "Q2(a) — رفع ٣ م³/ث لارتفاع ٣٠ م بمرحلة واحدة، ورفع ٥ م³/ث لارتفاع ٢٠٠ م عند ١٥٠٠ لفة/دقيقة بمضخة متعددة المراحل. (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 4,
+   "text": "Q2(b) — محطة ضخ من بحيرة لتل: احسب NPSHa ومعامل الكافيتيشن.",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 5,
+   "text": "Q3(a) — جدول أداء طلمبة مع خط أنابيب على التوازي: أقل قطر ممكن للماسورة. (السؤال ٢٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 6,
+   "text": "Q3(b) — ضخ ٤٠ لتر/ث من تانك A لتانك B بطلمبة.",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 7,
+   "text": "Q4(a) — Hm = 70 − 45000Q² وHsystem = 20 + 20000Q²: التحكم بالخنق (throttling) مقابل الالتفاف (bypass). (السؤال ٢٠ درجة)",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 8,
+   "text": "Q4(b) — عجلة بيلتون: هيد ٦٠ م، قدرة ٤٠٠ كيلوواط، ٢٠٠ لفة/دقيقة، كفاءة ٨٥٪، ٠٫٩٨، ٠٫٤٥.",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 9,
+   "text": "Q5(a) — أنبوبة سحب مخروطية: ١٫٢ م / ١٫٨ م، سرعة ٣ م/ث، ٧٫٢ م، مغمورة ١٫٤٤ م. (السؤال ٢٢ درجة)",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  },
+  {
+   "paper_id": "turbo1-final-2017",
+   "number": 10,
+   "text": "Q5(b) — توربينة فرانسيس: ٣٠٠ لفة/دقيقة، هيد ٥٠ م، ٢ ميجاوات، وجدول الكافيتيشن الحرجة.",
+   "options": [],
+   "context": [
+    "Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)، Examiners: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim. الدرجات: ٢٠ + ٢٠ + ٢٢ + ٢٠ + ٢٢."
+   ]
+  }
+ ]
+}
