@@ -231,9 +231,10 @@
     {
      "course": "الطرق العددية",
      "term": "الترم الثاني",
-     "slug": "numerical",
+     "slug": "numerical-q",
      "papers": "data/past-exams-papers/numerical.json",
-     "papers_slug": "numerical"
+     "papers_slug": "numerical",
+     "data": "data/past-exams/numerical-q.json"
     },
     {
      "course": "ديناميكا الغازات",

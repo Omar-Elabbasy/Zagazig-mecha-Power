@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/numerical/num-final-2026-p-01.jpg",
     "exams/papers/numerical/num-final-2026-p-02.jpg"
-   ]
+   ],
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢١/٦/٢٠٢٦ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Numerical Methods — MPE 225 — Academic Year 2025-2026 — Program Mechanical Power Eng. — Date of Exam 21/06/2026 — Time Allowed 3 hours — No. of questions 6 — No. of pages 2 — Total Marks 80 — Examiners Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. الورقة عليها علامات صح بالقلم على أرقام الأسئلة، وشخبطة صغيرة — مش منقولة. الصيغ المطبوعة (المصفوفات والتكاملات والمشتقات) منقولة على سطر واحد.",
+   "question_count": 6
   },
   {
    "id": "num-final-2025",
@@ -28,7 +31,10 @@
    "images": [
     "exams/papers/numerical/num-final-2025-p-01.jpg",
     "exams/papers/numerical/num-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢٢/٦/٢٠٢٥ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — Numerical Methods — MPE 225 — Second year Mechanical power — Total Marks 80 — Time 3 hr — No. of Questions 6 — No. of Pages 2 — Date 22nd June 2025. السؤال الثالث بيستخدم تقريب المشتقة الثانية بالفروق المحدودة (مكتوب في أعلى صفحة ٢).",
+   "question_count": 6
   },
   {
    "id": "num-final-2024",
@@ -41,7 +47,10 @@
    "images": [
     "exams/papers/numerical/num-final-2024-p-01.jpg",
     "exams/papers/numerical/num-final-2024-p-02.jpg"
-   ]
+   ],
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢٩/٥/٢٠٢٤ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — Numerical Methods — MPE 225 — Second Year — Mec. Power Engineering Dept. — Time 3 hours — Date May 29th 2024 — Total marks 80 Marks — No. of Questions 6 — No. of Pages 2. الصيغ والمصفوفات وجدول البيانات منقولة على سطر واحد.",
+   "question_count": 6
   },
   {
    "id": "comp-num-final",
@@ -50,7 +59,7 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 6,
    "pdf": "exams/papers/numerical/comp-num-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة فاينل — نيوميريكال — ٦ صفحات. دي مش ورقة امتحان: فهرس لينكات (tinyurl) لمحاضرات و PDFs ومذكرات المعيد وتلخيص طالب على مواقع خارجية، لعناوين زي Introduction to Numerical Methods. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/numerical/comp-num-final-p-01.jpg",
     "exams/papers/numerical/comp-num-final-p-02.jpg",
@@ -58,7 +67,8 @@
     "exams/papers/numerical/comp-num-final-p-04.jpg",
     "exams/papers/numerical/comp-num-final-p-05.jpg",
     "exams/papers/numerical/comp-num-final-p-06.jpg"
-   ]
+   ],
+   "course": "الطرق العددية — Numerical Methods (MPE 225)"
   },
   {
    "id": "num-comp-final",
@@ -67,7 +77,7 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 7,
    "pdf": "exams/papers/numerical/num-comp-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة فاينل — الطرق العددية — ٧ صفحات. دي مش ورقة امتحان: تجميعة ميد نيوميركال — فهرس لينكات (tinyurl) لمحاضرات ومذكرات وفيديوهات على مواقع خارجية، ومكتوب فيها إن الامتحان هيكون على شابتر Direct Methods. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/numerical/num-comp-final-p-01.jpg",
     "exams/papers/numerical/num-comp-final-p-02.jpg",
@@ -76,7 +86,8 @@
     "exams/papers/numerical/num-comp-final-p-05.jpg",
     "exams/papers/numerical/num-comp-final-p-06.jpg",
     "exams/papers/numerical/num-comp-final-p-07.jpg"
-   ]
+   ],
+   "course": "الطرق العددية — Numerical Methods (MPE 225)"
   }
  ]
 }
