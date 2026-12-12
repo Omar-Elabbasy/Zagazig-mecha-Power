@@ -6,20 +6,22 @@
  "papers": [
   {
    "id": "re-final-2024-answers",
-   "title": "فاينل ١٧/١/٢٠٢٤ — نموذج ٠١ بالإجابات",
+   "title": "فاينل ١٧/١/٢٠٢٤ — نموذج A بالإجابات",
    "kind": "solved",
    "kind_ar": "حل",
    "date": "٢٠٢٤",
    "pages": 5,
    "pdf": "exams/papers/renewable-energy/re-final-2024-answers.pdf",
-   "note": "الورقة دي فيها الإجابات — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "فاينل ١٧/١/٢٠٢٤ — نموذج (A) — ٥ صفحات + ورقة إجابات. الهيدر المطبوع: Final Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 17/1/2024 — Time 3 hrs — No. of Pages (5) + Answer Sheet — No. of Questions 1، Model (A). الفولدر على درايف مسمّيه «نموذج ٠١»، والورقة نفسها مكتوب عليها Model (A). الورقة كلها ٥٢ سؤال اختيار من متعدد (٦٠ درجة)، وآخر ٨ أسئلة (45–52) مسائل حسابية. بعض الأسئلة بتشاور على رسم (سؤال 25 توصيل ألواح، 29 منظومة شبكة، 30–32 رسم محطة CSTP) والرسم موجود في الـPDF. في السؤال 8 الاختيار الرابع مطبوع «a. Transesterification» غلط بدل d، منقول زي ما هو.",
    "images": [
     "exams/papers/renewable-energy/re-final-2024-answers-p-01.jpg",
     "exams/papers/renewable-energy/re-final-2024-answers-p-02.jpg",
     "exams/papers/renewable-energy/re-final-2024-answers-p-03.jpg",
     "exams/papers/renewable-energy/re-final-2024-answers-p-04.jpg",
     "exams/papers/renewable-energy/re-final-2024-answers-p-05.jpg"
-   ]
+   ],
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "question_count": 52
   },
   {
    "id": "re-final-2024-student-sol",
@@ -29,7 +31,7 @@
    "date": "٢٠٢٤",
    "pages": 7,
    "pdf": "exams/papers/renewable-energy/re-final-2024-student-sol.pdf",
-   "note": "الورقة دي فيها حل طالب، مش نموذج الإجابة الرسمي — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "نموذج إجابة طالب — ٧ صفحات. الملف ده حلول طالب مطبوعة (أو مكتوبة واتنقلت) لامتحان فاينل تلات أسئلة (٢٩ + ١٨ + ١٣ درجة)، ومفيهوش ورقة الأسئلة نفسها، ومفيش في فولدر المادة ورقة فاينل بتاريخ ٢٥/١٢/٢٠٢٤ غيره. فسايبينه كارت لوحده بعنوان واضح إنه حل، ومش مربوط بأي ورقة تانية عشان مايتربطش بورقة غلط. التاريخ في العنوان جاي من اسم الملف في الفولدر. الحلول نفسها مش منقولة — سيبنها في الـPDF زي ما هي.",
    "images": [
     "exams/papers/renewable-energy/re-final-2024-student-sol-p-01.jpg",
     "exams/papers/renewable-energy/re-final-2024-student-sol-p-02.jpg",
@@ -38,7 +40,8 @@
     "exams/papers/renewable-energy/re-final-2024-student-sol-p-05.jpg",
     "exams/papers/renewable-energy/re-final-2024-student-sol-p-06.jpg",
     "exams/papers/renewable-energy/re-final-2024-student-sol-p-07.jpg"
-   ]
+   ],
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)"
   },
   {
    "id": "re-mid-2024",
@@ -51,7 +54,10 @@
    "images": [
     "exams/papers/renewable-energy/re-mid-2024-p-01.jpg",
     "exams/papers/renewable-energy/re-mid-2024-p-02.jpg"
-   ]
+   ],
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "note": "ميد ١٨/١١/٢٠٢٤ — نموذج (3) — ٤٥ دقيقة. الهيدر المطبوع: Mid Term Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 18-11-2024 — Time 45 min — No. of Pages (3) — No. of Questions 2 — Model (3). الملف فيه صفحتين بس من ٣: السؤال الأول كامل (٣٠ سؤال اختيار من متعدد، ٣٠ درجة)، وصفحة ٣ اللي فيها السؤال التاني مش موجودة في الاسكان. الأسئلة اللي بتشاور على رسم (سؤال 28) الرسم موجود في الـPDF.",
+   "question_count": 30
   },
   {
    "id": "re-mid-2023",
@@ -65,7 +71,10 @@
     "exams/papers/renewable-energy/re-mid-2023-p-01.jpg",
     "exams/papers/renewable-energy/re-mid-2023-p-02.jpg",
     "exams/papers/renewable-energy/re-mid-2023-p-03.jpg"
-   ]
+   ],
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)",
+   "note": "ميد ٢٠/١١/٢٠٢٣ — نموذج (1) — ٦٠ دقيقة. الهيدر المطبوع: Mid Term Exam — Renewable Energy — MPE 227 — Level 2nd Year Mech. Power — Date 20-11-2023 — Time 60 min — No. of Pages (3) + Answer Sheet — No. of Questions 2 — Model (1). خد بالك: النسخة دي نسخة إجابات — الاختيارات الصحيحة متعلّمة بالأحمر، وعليها ووترمارك ZigZag_Club. الإجابات الحمرا مش منقولة، الأسئلة بس، والووترمارك سايبينه زي ما هو. الملف فيه ٣ صفحات من ٤: السؤال الأول (٢٤ سؤال اختيار من متعدد، ٢٥ درجة) وبعده «End of Exam»، وصفحة ٤ (السؤال التاني / ورقة الإجابات) مش موجودة في الاسكان. في آخر الورقة الصيغ بتاعة زاوية السقوط مطبوعة، ونفس السؤال (٢٤) موجود في الفاينل ١٧/١/٢٠٢٤.",
+   "question_count": 24
   },
   {
    "id": "comp-re-mid-25",
@@ -74,14 +83,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/renewable-energy/comp-re-mid-25.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة ميد ٢٥ — الطاقة المتجددة — ٥ صفحات. دي مش ورقة امتحان: فهرس لينكات لمحاضرات وشيتات وفيديوهات وتلخيصات على مواقع خارجية، مرتّب على الشابترز (Introduction to Renewable Energy، Solar Energy Resource Assessment، Solar PV and solar farms)، ومكتوب في أولها إن الميد ١٠ درجات وهيكون ريتن و MCQ. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/renewable-energy/comp-re-mid-25-p-01.jpg",
     "exams/papers/renewable-energy/comp-re-mid-25-p-02.jpg",
     "exams/papers/renewable-energy/comp-re-mid-25-p-03.jpg",
     "exams/papers/renewable-energy/comp-re-mid-25-p-04.jpg",
     "exams/papers/renewable-energy/comp-re-mid-25-p-05.jpg"
-   ]
+   ],
+   "course": "الطاقة المتجددة — Renewable Energy (MPE 227)"
   }
  ]
 }
