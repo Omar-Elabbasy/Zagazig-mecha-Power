@@ -231,10 +231,10 @@
   },
   {
    "id": "heat2-final-2019",
-   "title": "فاينل ٢٠١٩",
+   "title": "فاينل ٢٥ مايو ٢٠١٩ (نموذج ٤)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٩",
+   "date": "٢٥ مايو ٢٠١٩",
    "pages": 6,
    "pdf": "exams/papers/heat-2/heat2-final-2019.pdf",
    "images": [
@@ -244,7 +244,9 @@
     "exams/papers/heat-2/heat2-final-2019-p-04.jpg",
     "exams/papers/heat-2/heat2-final-2019-p-05.jpg",
     "exams/papers/heat-2/heat2-final-2019-p-06.jpg"
-   ]
+   ],
+   "question_count": 60,
+   "note": "فاينل ٢٥ مايو ٢٠١٩، نموذج ٤، ٣ ساعات، EMP، Mechanical Power Engineering. ٦٠ اختيار من متعدد على ٦ صفحات. الهيدر كاتب Semester: Second، والتصنيف هنا من فولدر الترم الأول. في Q1 النص كاتب water وcommercial steel، بينما الرسم وبعض الأسئلة كاتبة air وsmooth tube؛ اتنقلوا زي ما هم. في [22] السؤال بيطلب heat flux، بس وحدة الاختيارات مطبوعة W/m²K. سطر A_s في Q2 موجود في سياق المسألة، مش سؤال مرقّم. الكسور اتكتبت على سطر واحد، والرسومات في السكان الأصلي. مفيش حلول مرفقة."
   },
   {
    "id": "heat2-mid-2019-1",
