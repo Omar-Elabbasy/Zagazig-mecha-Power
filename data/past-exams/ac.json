@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 62,
- "paper_count": 6,
+ "question_count": 138,
+ "paper_count": 7,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -75,6 +75,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-mid-2015.pdf",
    "note": "ميدتيرم بهيدر: Faculty of Engineering — Academic Year 4th — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Mid-Term Exam — Date 18-4-2015 — Time 1.5 hr — No. of Questions 1 — Assume any missed data. الورقة سؤال واحد (35 درجة): حساب حمل التبريد وسعة كويل التبريد وكويل التسخين لقاعة بالبيانات المطبوعة، ومخطط القاعة ومخطط الكويلين في صفحة ٢. بعد الورقة المطبوعة في نفس الملف صفحات حل بخط اليد (حل طالب) — مش إجابات رسمية ومتنقلتش في الأسئلة. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "ac-final-2022",
+   "title": "فاينل ٨/٦/٢٠٢٢ — Refrigeration and A/C (2)",
+   "date": "8/6/2022",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 7,
+   "question_count": 76,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-final-2022.pdf",
+   "note": "فاينل سكان من ٧ صفحات بهيدر: Faculty of Engineering — Academic Year 4th year — Course Name Refrigeration and A/C (2) — Course Code MPE425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date 8-6-2022 — Time 3 hrs — No. of Questions 76 — No. of Pages 9 — Model No. 1 — Prof. S. Ahmed & Prof. E. Zeden & Dr. M. Atia & Dr. M. Lotfy. الهيدر بيقول ٩ صفحات لكن الملف فيه ٧ صفحات والأسئلة من ١ لـ ٧٦ متصلة من غير أي فجوة، فالورقة كاملة في الأسئلة. ٤ أسئلة كبار: سؤال ١ حمل تبريد مكتب (٢١ بند)، سؤال ٢ نظام امتصاص Li-Br (٢٠ بند)، سؤال ٣ تصميم دكتات (١٨ بند)، سؤال ٤ اختيار من متعدد على أنظمة الامتصاص (١٧ بند). البيانات والجداول والمخططات (مخطط المكتب، دائرة الامتصاص، شبكة الدكتات وجدول أطوالها) كلها في الـ PDF المرفق. السكان فيه نقط حمراء وأرقام بخط اليد (حل طالب) — دي مش إجابات رسمية ومتنقلتش."
   }
  ],
  "questions": [
@@ -1120,6 +1132,2581 @@
     "Take 8 °C temperature difference due to the sun rays for walls.",
     "Supply temperature = 15 °C.",
     "مخطط القاعة (9 m × 10 m مع جزء 5 m × 3 m، باب 1m×2m، شبابيك 1.5 m) ومخطط Cooling Coil وHeating Coil (ΔT = 12 K sensible) في صفحة ٢ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 1,
+   "text": "The transmission load for the north wall.",
+   "options": [
+    {
+     "key": "a",
+     "text": "2269.8 W"
+    },
+    {
+     "key": "b",
+     "text": "3532.5 W"
+    },
+    {
+     "key": "c",
+     "text": "1836.9 W"
+    },
+    {
+     "key": "d",
+     "text": "3487.2 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 2,
+   "text": "The transmission load for the south wall.",
+   "options": [
+    {
+     "key": "a",
+     "text": "2704 W"
+    },
+    {
+     "key": "b",
+     "text": "3100 W"
+    },
+    {
+     "key": "c",
+     "text": "2786 W"
+    },
+    {
+     "key": "d",
+     "text": "2678 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 3,
+   "text": "The transmission load for the east wall.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1493.2 W"
+    },
+    {
+     "key": "b",
+     "text": "1477.2 W"
+    },
+    {
+     "key": "c",
+     "text": "2702.5 W"
+    },
+    {
+     "key": "d",
+     "text": "1485.12 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 4,
+   "text": "The transmission load for the west wall.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1860.2 W"
+    },
+    {
+     "key": "b",
+     "text": "1888.2 W"
+    },
+    {
+     "key": "c",
+     "text": "1876.5 W"
+    },
+    {
+     "key": "d",
+     "text": "2100.2 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 5,
+   "text": "The total transmission load for glasses.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1248 W"
+    },
+    {
+     "key": "b",
+     "text": "1893 W"
+    },
+    {
+     "key": "c",
+     "text": "624 W"
+    },
+    {
+     "key": "d",
+     "text": "1872 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 6,
+   "text": "The total transmission load for doors.",
+   "options": [
+    {
+     "key": "a",
+     "text": "75.6 W"
+    },
+    {
+     "key": "b",
+     "text": "38.2 W"
+    },
+    {
+     "key": "c",
+     "text": "62.5 W"
+    },
+    {
+     "key": "d",
+     "text": "37.8 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 7,
+   "text": "The total transmission load for floor and ceiling.",
+   "options": [
+    {
+     "key": "a",
+     "text": "18170 W"
+    },
+    {
+     "key": "b",
+     "text": "20250 W"
+    },
+    {
+     "key": "c",
+     "text": "14936 W"
+    },
+    {
+     "key": "d",
+     "text": "10279 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 8,
+   "text": "The total solar radiation load.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1456 W"
+    },
+    {
+     "key": "b",
+     "text": "3712.5 W"
+    },
+    {
+     "key": "c",
+     "text": "8881 W"
+    },
+    {
+     "key": "d",
+     "text": "799.68 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 9,
+   "text": "The occupancy load (sensible).",
+   "options": [
+    {
+     "key": "a",
+     "text": "9000 W"
+    },
+    {
+     "key": "b",
+     "text": "8240 W"
+    },
+    {
+     "key": "c",
+     "text": "6000 W"
+    },
+    {
+     "key": "d",
+     "text": "7072 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 10,
+   "text": "The occupancy load (latent).",
+   "options": [
+    {
+     "key": "a",
+     "text": "9000 W"
+    },
+    {
+     "key": "b",
+     "text": "6000 W"
+    },
+    {
+     "key": "c",
+     "text": "7072 W"
+    },
+    {
+     "key": "d",
+     "text": "8240 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 11,
+   "text": "The lighting load.",
+   "options": [
+    {
+     "key": "a",
+     "text": "29000 W"
+    },
+    {
+     "key": "b",
+     "text": "28300 W"
+    },
+    {
+     "key": "c",
+     "text": "1350 W"
+    },
+    {
+     "key": "d",
+     "text": "29700 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 12,
+   "text": "The equipment load.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1500 W"
+    },
+    {
+     "key": "b",
+     "text": "15500 W"
+    },
+    {
+     "key": "c",
+     "text": "22500 W"
+    },
+    {
+     "key": "d",
+     "text": "22700 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 13,
+   "text": "The outside air required, m³/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.6"
+    },
+    {
+     "key": "b",
+     "text": "0.7"
+    },
+    {
+     "key": "c",
+     "text": "0.8"
+    },
+    {
+     "key": "d",
+     "text": "0.5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 14,
+   "text": "The outside air required, kg/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5809643364"
+    },
+    {
+     "key": "b",
+     "text": "0.7320939678"
+    },
+    {
+     "key": "c",
+     "text": "0.6124968535"
+    },
+    {
+     "key": "d",
+     "text": "0.6960556845"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 15,
+   "text": "The ventilation load (sensible).",
+   "options": [
+    {
+     "key": "a",
+     "text": "10255.6686 W"
+    },
+    {
+     "key": "b",
+     "text": "9238.7471 W"
+    },
+    {
+     "key": "c",
+     "text": "10085.6254 W"
+    },
+    {
+     "key": "d",
+     "text": "10291.5762 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 16,
+   "text": "The ventilation load (latent).",
+   "options": [
+    {
+     "key": "a",
+     "text": "20487.7645 W"
+    },
+    {
+     "key": "b",
+     "text": "20784.7365 W"
+    },
+    {
+     "key": "c",
+     "text": "18951.50812 W"
+    },
+    {
+     "key": "d",
+     "text": "20642.6488 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 17,
+   "text": "The duct load (sensible).",
+   "options": [
+    {
+     "key": "a",
+     "text": "11111.54671 W"
+    },
+    {
+     "key": "b",
+     "text": "11609.62475 W"
+    },
+    {
+     "key": "c",
+     "text": "11682.27686 W"
+    },
+    {
+     "key": "d",
+     "text": "11714.62562 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 18,
+   "text": "The total cooling load.",
+   "options": [
+    {
+     "key": "a",
+     "text": "148091.1531 W"
+    },
+    {
+     "key": "b",
+     "text": "195609.6942 W"
+    },
+    {
+     "key": "c",
+     "text": "147081.0576 W"
+    },
+    {
+     "key": "d",
+     "text": "147178.5219 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 19,
+   "text": "The room sensible heat factor.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.7777895555"
+    },
+    {
+     "key": "b",
+     "text": "0.8304677354"
+    },
+    {
+     "key": "c",
+     "text": "0.7606304827"
+    },
+    {
+     "key": "d",
+     "text": "0.8039522462"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 20,
+   "text": "The mass flow rate of the supply air, (kg/s), (ṁ_s = ṁ_o + ṁ_R).",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.687672523 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "3.7675625 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "3.480278423 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "2.9302358 kg/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 21,
+   "text": "The enthalpy of supply air condition.",
+   "options": [
+    {
+     "key": "a",
+     "text": "10898.60728 J/kg"
+    },
+    {
+     "key": "b",
+     "text": "11910.70471 J/kg"
+    },
+    {
+     "key": "c",
+     "text": "11776.82625 J/kg"
+    },
+    {
+     "key": "d",
+     "text": "12917.91837 J/kg"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (١): البيانات الآتية معطاة — Determine:",
+    "Indoor condition 26 °C DBT.",
+    "Outside conditions 39 °C DBT.",
+    "h_o = 94.7 kJ/kg، h_i = 54.2 kJ/kg، v_o = 0.862 m³/kg، C_p = 1021 J/kg.K.",
+    "Factory temperature is 4 °C below outside ambient temperature.",
+    "Occupancy 100 persons each emits 90 W sensible and 60 W latent.",
+    "Equipment: 30 business machine each 750 W.",
+    "The rate of ventilation is 6 (L/s)/person.",
+    "Lighting is 22 W/m².",
+    "The ceiling height is 3.2 m.",
+    "The office has 6 glass windows 5 × 1.5 m² each and 2 wooden doors of 1.5 × 2 m² each.",
+    "Spaces above ceiling and below floor are at 31 °C.",
+    "The U value for exposed walls, adjoining walls, floor, ceiling, glass, and doors are 1.6, 2.5, 1.5, 1.5, 3.2, and 1.4 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.55 and solar intensity for glass q_glass = 450 W/m².",
+    "Take 7 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively.",
+    "Do not use the PSYCHROMETRIC chart.",
+    "مخطط المكتب 50 m × 27 m مع الفتحات والاتجاهات مرسوم في صفحة ١ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 22,
+   "text": "Concentration of Li-Br solution leaving the absorber (x1)",
+   "options": [
+    {
+     "key": "a",
+     "text": "50%"
+    },
+    {
+     "key": "b",
+     "text": "53%"
+    },
+    {
+     "key": "c",
+     "text": "56%"
+    },
+    {
+     "key": "d",
+     "text": "59%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 23,
+   "text": "Concentration of Li-Br solution leaving the generator (x3)",
+   "options": [
+    {
+     "key": "a",
+     "text": "50%"
+    },
+    {
+     "key": "b",
+     "text": "53%"
+    },
+    {
+     "key": "c",
+     "text": "56%"
+    },
+    {
+     "key": "d",
+     "text": "59%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 24,
+   "text": "Mass flow rate of Li-Br solution leaving the generator (w3) [kg/s]",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.30"
+    },
+    {
+     "key": "b",
+     "text": "0.35"
+    },
+    {
+     "key": "c",
+     "text": "0.40"
+    },
+    {
+     "key": "d",
+     "text": "0.45"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 25,
+   "text": "Mass flow rate of water through the evaporator (w7) [kg/s]",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.05"
+    },
+    {
+     "key": "b",
+     "text": "0.10"
+    },
+    {
+     "key": "c",
+     "text": "0.15"
+    },
+    {
+     "key": "d",
+     "text": "0.20"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 26,
+   "text": "Enthalpy of Li-Br solution leaving the generator (h3) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "- 79"
+    },
+    {
+     "key": "b",
+     "text": "- 84"
+    },
+    {
+     "key": "c",
+     "text": "- 89"
+    },
+    {
+     "key": "d",
+     "text": "- 94"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 27,
+   "text": "Enthalpy of Li-Br solution leaving the absorber (h1) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "- 144"
+    },
+    {
+     "key": "b",
+     "text": "- 149"
+    },
+    {
+     "key": "c",
+     "text": "- 154"
+    },
+    {
+     "key": "d",
+     "text": "- 159"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 28,
+   "text": "Enthalpy of Li-Br solution entering the generator (h2) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "- 133"
+    },
+    {
+     "key": "b",
+     "text": "- 138"
+    },
+    {
+     "key": "c",
+     "text": "- 143"
+    },
+    {
+     "key": "d",
+     "text": "- 148"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 29,
+   "text": "Enthalpy of Li-Br solution entering the absorber (h4) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "- 102"
+    },
+    {
+     "key": "b",
+     "text": "- 107"
+    },
+    {
+     "key": "c",
+     "text": "- 112"
+    },
+    {
+     "key": "d",
+     "text": "- 117"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 30,
+   "text": "Temperature at point 4 (T4) [°C]",
+   "options": [
+    {
+     "key": "a",
+     "text": "58"
+    },
+    {
+     "key": "b",
+     "text": "63"
+    },
+    {
+     "key": "c",
+     "text": "68"
+    },
+    {
+     "key": "d",
+     "text": "73"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 31,
+   "text": "Enthalpy of water entering the condenser (h5) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "2528"
+    },
+    {
+     "key": "b",
+     "text": "2574"
+    },
+    {
+     "key": "c",
+     "text": "2591"
+    },
+    {
+     "key": "d",
+     "text": "2643"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 32,
+   "text": "Enthalpy of water leaving the condenser (h6) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "63"
+    },
+    {
+     "key": "b",
+     "text": "168"
+    },
+    {
+     "key": "c",
+     "text": "209"
+    },
+    {
+     "key": "d",
+     "text": "335"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 33,
+   "text": "Enthalpy of water leaving the evaporator (h7) [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "2528"
+    },
+    {
+     "key": "b",
+     "text": "2574"
+    },
+    {
+     "key": "c",
+     "text": "2591"
+    },
+    {
+     "key": "d",
+     "text": "2643"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 34,
+   "text": "Heat transfer rate in generator (q_g) [kW]",
+   "options": [
+    {
+     "key": "a",
+     "text": "151"
+    },
+    {
+     "key": "b",
+     "text": "156"
+    },
+    {
+     "key": "c",
+     "text": "161"
+    },
+    {
+     "key": "d",
+     "text": "166"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 35,
+   "text": "Heat transfer rate in absorber (q_a) [kW]",
+   "options": [
+    {
+     "key": "a",
+     "text": "140"
+    },
+    {
+     "key": "b",
+     "text": "145"
+    },
+    {
+     "key": "c",
+     "text": "150"
+    },
+    {
+     "key": "d",
+     "text": "155"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 36,
+   "text": "Heat transfer rate in condenser (q_c) [kW]",
+   "options": [
+    {
+     "key": "a",
+     "text": "119"
+    },
+    {
+     "key": "b",
+     "text": "124"
+    },
+    {
+     "key": "c",
+     "text": "129"
+    },
+    {
+     "key": "d",
+     "text": "134"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 37,
+   "text": "Heat transfer rate in evaporator (q_e) [kW]",
+   "options": [
+    {
+     "key": "a",
+     "text": "108"
+    },
+    {
+     "key": "b",
+     "text": "113"
+    },
+    {
+     "key": "c",
+     "text": "118"
+    },
+    {
+     "key": "d",
+     "text": "123"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 38,
+   "text": "Heat transfer rate in heat exchanger (q_hx) [kW]",
+   "options": [
+    {
+     "key": "a",
+     "text": "10.5"
+    },
+    {
+     "key": "b",
+     "text": "11.5"
+    },
+    {
+     "key": "c",
+     "text": "12.5"
+    },
+    {
+     "key": "d",
+     "text": "13.5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 39,
+   "text": "Coefficient of performance with heat exchanger",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.63"
+    },
+    {
+     "key": "b",
+     "text": "0.68"
+    },
+    {
+     "key": "c",
+     "text": "0.73"
+    },
+    {
+     "key": "d",
+     "text": "0.78"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 40,
+   "text": "Coefficient of performance without heat exchanger",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.54"
+    },
+    {
+     "key": "b",
+     "text": "0.59"
+    },
+    {
+     "key": "c",
+     "text": "0.64"
+    },
+    {
+     "key": "d",
+     "text": "0.69"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 41,
+   "text": "Coefficient of performance of an ideal system operating under the same conditions",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.3"
+    },
+    {
+     "key": "b",
+     "text": "1.4"
+    },
+    {
+     "key": "c",
+     "text": "1.5"
+    },
+    {
+     "key": "d",
+     "text": "1.6"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٢): البيانات المقاسة لنظام امتصاص Li-Br المرسوم في الورقة:",
+    "Mass flow rate through the pump (w1) = 0.5 kg/s",
+    "Absorber temperature (T_a) = 40 °C",
+    "Condenser temperature (T_c) = 40 °C",
+    "Evaporator temperature (T_e) = 15 °C",
+    "Temperature at point 2 (T_2) = 50 °C",
+    "دائرة النظام (Generator, Condenser, Absorber, Evaporator, Heat exchanger, throttle valve, pump) مرسومة في صفحة ٣ من الورقة، وفيها أرقام بخط اليد (حل طالب) مش جزء من البيانات المطبوعة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 42,
+   "text": "The total volume flow rate, L/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "4600"
+    },
+    {
+     "key": "b",
+     "text": "4200"
+    },
+    {
+     "key": "c",
+     "text": "4150"
+    },
+    {
+     "key": "d",
+     "text": "4700"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 43,
+   "text": "The diameter of duct No. [1], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "557.6"
+    },
+    {
+     "key": "b",
+     "text": "546.6"
+    },
+    {
+     "key": "c",
+     "text": "534.6"
+    },
+    {
+     "key": "d",
+     "text": "522.6"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 44,
+   "text": "The air velocity in duct No. [1], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "20"
+    },
+    {
+     "key": "b",
+     "text": "18"
+    },
+    {
+     "key": "c",
+     "text": "19"
+    },
+    {
+     "key": "d",
+     "text": "22"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 45,
+   "text": "The diameter of duct No. [3], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "400.3"
+    },
+    {
+     "key": "b",
+     "text": "387.3"
+    },
+    {
+     "key": "c",
+     "text": "371.3"
+    },
+    {
+     "key": "d",
+     "text": "420.3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 46,
+   "text": "The air velocity in duct No. [3], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "15.7"
+    },
+    {
+     "key": "b",
+     "text": "18"
+    },
+    {
+     "key": "c",
+     "text": "16.8"
+    },
+    {
+     "key": "d",
+     "text": "16"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 47,
+   "text": "The diameter of duct No. [4], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "329.2"
+    },
+    {
+     "key": "b",
+     "text": "357.5"
+    },
+    {
+     "key": "c",
+     "text": "343.6"
+    },
+    {
+     "key": "d",
+     "text": "317.6"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 48,
+   "text": "The air velocity in duct No. [4], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "16"
+    },
+    {
+     "key": "b",
+     "text": "15.5"
+    },
+    {
+     "key": "c",
+     "text": "14.3"
+    },
+    {
+     "key": "d",
+     "text": "14"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 49,
+   "text": "The diameter of duct No. [5], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "279.8"
+    },
+    {
+     "key": "b",
+     "text": "315"
+    },
+    {
+     "key": "c",
+     "text": "304.8"
+    },
+    {
+     "key": "d",
+     "text": "293.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 50,
+   "text": "The air velocity in duct No. [5], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "14"
+    },
+    {
+     "key": "b",
+     "text": "13"
+    },
+    {
+     "key": "c",
+     "text": "14.5"
+    },
+    {
+     "key": "d",
+     "text": "15"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 51,
+   "text": "The diameter of duct No. [6], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "227"
+    },
+    {
+     "key": "b",
+     "text": "218"
+    },
+    {
+     "key": "c",
+     "text": "239"
+    },
+    {
+     "key": "d",
+     "text": "250"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 52,
+   "text": "The air velocity in duct No. [6], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "11"
+    },
+    {
+     "key": "b",
+     "text": "11.8"
+    },
+    {
+     "key": "c",
+     "text": "10"
+    },
+    {
+     "key": "d",
+     "text": "12.7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 53,
+   "text": "The diameter of duct No. [8], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "148"
+    },
+    {
+     "key": "b",
+     "text": "174"
+    },
+    {
+     "key": "c",
+     "text": "160"
+    },
+    {
+     "key": "d",
+     "text": "185"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 54,
+   "text": "The air velocity in duct No. [8], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "8.7"
+    },
+    {
+     "key": "b",
+     "text": "10"
+    },
+    {
+     "key": "c",
+     "text": "8.3"
+    },
+    {
+     "key": "d",
+     "text": "9.3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 55,
+   "text": "The diameter of duct No. [9], mm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "135"
+    },
+    {
+     "key": "b",
+     "text": "125"
+    },
+    {
+     "key": "c",
+     "text": "145"
+    },
+    {
+     "key": "d",
+     "text": "115"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 56,
+   "text": "The air velocity in duct No. [9], m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "8"
+    },
+    {
+     "key": "b",
+     "text": "8.7"
+    },
+    {
+     "key": "c",
+     "text": "7.2"
+    },
+    {
+     "key": "d",
+     "text": "9"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 57,
+   "text": "Which of the following paths is the longest? (without including fitting loss equivalent length)",
+   "options": [
+    {
+     "key": "a",
+     "text": "[1–2–4]"
+    },
+    {
+     "key": "b",
+     "text": "[1–8–9]"
+    },
+    {
+     "key": "c",
+     "text": "[1–2–3–6]"
+    },
+    {
+     "key": "d",
+     "text": "[1–2–3]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 58,
+   "text": "The total pressure loss (maximum): Take: the maximum equivalent length for the fitting loss L_equivalent length = 19 m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "580 Pa"
+    },
+    {
+     "key": "b",
+     "text": "567 Pa"
+    },
+    {
+     "key": "c",
+     "text": "710 Pa"
+    },
+    {
+     "key": "d",
+     "text": "143 Pa"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 59,
+   "text": "The power consumption for the fan of the air handling unit: assume η_mechanical = 0.81 and η_electrical = 0.84.",
+   "options": [
+    {
+     "key": "a",
+     "text": "4006.4667 W"
+    },
+    {
+     "key": "b",
+     "text": "4904.46796 W"
+    },
+    {
+     "key": "c",
+     "text": "987.80129 W"
+    },
+    {
+     "key": "d",
+     "text": "3916.66667 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٣): صمم نظام دكتات إمداد دائرية بطريقة الاحتكاك المتساوي بفرق ضغط ΔP_Friction = 7 Pa/m. الفقد في الـ AHU = 130 Pa، والفقد في كل دفيوزر = 13 Pa. احسب:",
+    "جدول أطوال الدكتات: (1) A–B = 12 m، (2) B–E = 20 m، (3) E–D = 30 m، (4) E–F = 10 m، (5) E–H = 14 m، (6) H–J = 7 m، (7) H–I = 7 m، (8) B–K = 13 m، (9) K–N = 20 m، (10) K–L = 7 m.",
+    "تصرفات المخارج: N = 100 L/s، L = 100 L/s، F = 1500 L/s، D = 2000 L/s، I = 500 L/s، H = 500 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٤ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 60,
+   "text": "In the absorption refrigeration cycle, which of the following is used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Refrigerant"
+    },
+    {
+     "key": "b",
+     "text": "Absorbent"
+    },
+    {
+     "key": "c",
+     "text": "Both a and b"
+    },
+    {
+     "key": "d",
+     "text": "None"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 61,
+   "text": "In absorption system, the compressor in the vapour compression cycle is replaced by an absorber-generator assembly.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 62,
+   "text": "In the water-ammonia absorption system,",
+   "options": [
+    {
+     "key": "a",
+     "text": "The accuracy is high water is the refrigerant and ammonia is the absorbent"
+    },
+    {
+     "key": "b",
+     "text": "ammonia is the refrigerant and water is the absorbent"
+    },
+    {
+     "key": "c",
+     "text": "both ammonia and water can be used as refrigerant or absorbent"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 63,
+   "text": "Which of the following statement is true?",
+   "options": [
+    {
+     "key": "a",
+     "text": "ammonia vapor is absorbed in water"
+    },
+    {
+     "key": "b",
+     "text": "boiling point of ammonia is more than that of water"
+    },
+    {
+     "key": "c",
+     "text": "both of the mentioned"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 64,
+   "text": "Why is a rectifier is used in the water-ammonia absorption refrigeration cycle?",
+   "options": [
+    {
+     "key": "a",
+     "text": "To increase the amount of water vapor in ammonia vapor"
+    },
+    {
+     "key": "b",
+     "text": "To eliminate the water vapor from ammonia vapor"
+    },
+    {
+     "key": "c",
+     "text": "To decrease the amount of water vapor in ammonia vapor"
+    },
+    {
+     "key": "d",
+     "text": "all of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 65,
+   "text": "Water is used as a ____ in air conditioning units.",
+   "options": [
+    {
+     "key": "a",
+     "text": "absorbent"
+    },
+    {
+     "key": "b",
+     "text": "Refrigerant"
+    },
+    {
+     "key": "c",
+     "text": "absorbent and refrigerant"
+    },
+    {
+     "key": "d",
+     "text": "all of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 66,
+   "text": "What is the process carried out in the generator of vapor absorption refrigeration cycle?",
+   "options": [
+    {
+     "key": "a",
+     "text": "weak solution of LiBr in water is heated"
+    },
+    {
+     "key": "b",
+     "text": "strong solution of LiBr in water is heated"
+    },
+    {
+     "key": "c",
+     "text": "only water is heated"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 67,
+   "text": "Which type of energy is required to expend in vapour absorption refrigeration system?",
+   "options": [
+    {
+     "key": "a",
+     "text": "high-grade energy"
+    },
+    {
+     "key": "b",
+     "text": "low-grade energy"
+    },
+    {
+     "key": "c",
+     "text": "medium-grade energy"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 68,
+   "text": "Cooling water is required for the following equipment in ARS plant",
+   "options": [
+    {
+     "key": "a",
+     "text": "condenser"
+    },
+    {
+     "key": "b",
+     "text": "evaporator"
+    },
+    {
+     "key": "c",
+     "text": "condenser and absorber"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 69,
+   "text": "In ARS system heating in generator is done at 90 °C, condenser and evaporator 40 °C and refrigeration in evaporator at 0 °C. The (COP)max is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.94"
+    },
+    {
+     "key": "b",
+     "text": "1.4"
+    },
+    {
+     "key": "c",
+     "text": "2.4"
+    },
+    {
+     "key": "d",
+     "text": "0.84"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 70,
+   "text": "In ARS system using Ammonia – water has cycle operating pressures..... than LiBr-water",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher"
+    },
+    {
+     "key": "b",
+     "text": "Lower"
+    },
+    {
+     "key": "c",
+     "text": "May be higher or lower"
+    },
+    {
+     "key": "d",
+     "text": "Higher for sub-zero application and lower for above zero application"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 71,
+   "text": "In ARS system, the temperature of the evaporator and ambient air are 10 °C and 30 °C, respectively. For obtaining COP of 2, the generator temperature is to be nearly",
+   "options": [
+    {
+     "key": "a",
+     "text": "90 °C"
+    },
+    {
+     "key": "b",
+     "text": "80 °C"
+    },
+    {
+     "key": "c",
+     "text": "85 °C"
+    },
+    {
+     "key": "d",
+     "text": "75 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 72,
+   "text": "Which of the following components has same pressure level",
+   "options": [
+    {
+     "key": "a",
+     "text": "Generator and absorber"
+    },
+    {
+     "key": "b",
+     "text": "Evaporator and absorber"
+    },
+    {
+     "key": "c",
+     "text": "Generator and evaporator"
+    },
+    {
+     "key": "d",
+     "text": "Condenser and evaporator"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 73,
+   "text": "Energy equation for the ARS system may be written as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Qg+ Qe+ Qc+ Qa=0"
+    },
+    {
+     "key": "b",
+     "text": "Qg+ Qe+ Qc- Qa=0"
+    },
+    {
+     "key": "c",
+     "text": "Qg+ Qe- Qc+ Qa=0"
+    },
+    {
+     "key": "d",
+     "text": "Qg+ Qe- Qc- Qa=0"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 74,
+   "text": "Consider the following statements in respect of a vapor-absorption refrigeration cycle: I. The absorption refrigeration cycle is generally used when waste heat is a available from an existing source or when free energy like solar energy is to be used. II. There are no moving parts in the absorption refrigeration plant except a small liquid pump. III. the value of the coefficient of performance is nearly the same in both vapour-absorption and vapour compression refrigeration plants. Which of the above statements are correct?",
+   "options": [
+    {
+     "key": "a",
+     "text": "I, II, and III"
+    },
+    {
+     "key": "b",
+     "text": "I and II only"
+    },
+    {
+     "key": "c",
+     "text": "I and III only"
+    },
+    {
+     "key": "d",
+     "text": "II and III only"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 75,
+   "text": "Consider the statements in respect of vapor absorption and vapor compression refrigeration systems. I. The former runs on low-grade energy. II. The pumping work in the former is negligible since the specific volume of the strong liquid solution is small. III. The latter uses an absorber while the former uses a generator. IV. The liquid pump alone replaces the compressor of the latter. Which of these statements are correct?",
+   "options": [
+    {
+     "key": "a",
+     "text": "I and II"
+    },
+    {
+     "key": "b",
+     "text": "I and III"
+    },
+    {
+     "key": "c",
+     "text": "I and IV"
+    },
+    {
+     "key": "d",
+     "text": "II and IV only"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2022",
+   "number": 76,
+   "text": "An operating condition conducive to crystallization is..",
+   "options": [
+    {
+     "key": "a",
+     "text": "High condenser pressure"
+    },
+    {
+     "key": "b",
+     "text": "High generator temperature"
+    },
+    {
+     "key": "c",
+     "text": "Low flow rate"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — Final-Term Exam — Date 8-6-2022 — 3 hrs — 76 questions — Model No. 1.",
+    "السؤال (٤): اختيار من متعدد في أنظمة الامتصاص (صفحات ٦–٧ من الورقة)."
    ]
   }
  ],
