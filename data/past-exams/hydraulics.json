@@ -1,10 +1,75 @@
 {
  "subject": "هيدروليك (Hydraulics)",
  "generated_at": "2026-12-12",
- "paper_count": 0,
- "question_count": 0,
- "papers": [],
- "questions": [],
+ "paper_count": 1,
+ "question_count": 5,
+ "papers": [
+  {
+   "id": "hyd-final-2014",
+   "title": "فاينل ٢٠١٤ — Hydraulic circuits",
+   "date": "مايو ٢٠١٤",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 4,
+   "question_count": 5,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-final-2014.pdf",
+   "note": "فاينل ٢٠١٤، ٥ أسئلة، كل سؤال فيه جزء نظري وجزء مسألة. الورقة مش من الفرقة الرابعة بالاسم: الهيدر مكتوب فيه Academic year: Third وCourse Name: Hydraulic circuits — حطيناها هنا لأنها في فولدر الهيدروليك، ومصدرها مذكور. التاريخ: سطر الامتحان مطبوع «Final Exam, May, 2014» وخانة التاريخ مطبوع فيها 7/6/2014 — الاتنين متسجلين هنا. درجات كل سؤال مطبوعة في الورقة واتنقلت زي ما هي (22 / 22 / 18 / 20 / 22). الأسئلة ٢ و٣ و٤ و٥ فيهم دوائر هيدروليكية ورسومات مرسومة في الورقة، والقيم المطبوعة جواها اتنقلت في وصف كل سؤال."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "hyd-final-2014",
+   "number": 1,
+   "text": "(a) 1. What are the hydraulic oil tank design considerations? 2. What are the benefits of hydraulic oil tank? 3. What are the sources of hydraulic oil contaminations? (b) Calculate the displacement volume, input power, leakage flow rate, resistance to internal leakage and driving torque of a gear pump of the following parameters. Pump speed 1450 rpm — Number of teeth 12 — Tooth module 3.5 mm — Tooth width 20 mm — Pressure angle 20° — Inlet pressure 0.2 MPa — Mechanical efficiency 0.85 — Exit pressure 15 MPa — Volumetric efficiency 0.9. Calculate the volumetric efficiency if the pressure is increased to 220 bar. [22 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
+    "Question (1) — جزء (a) نظري، وجزء (b) طلمبة تروس وجدول بيانات مطبوع."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2014",
+   "number": 2,
+   "text": "(a) Deduce the relation between the flow rate and pressure drop through a shape–edge orifice. (b) Shown is the hydraulic circuit of a load-lifting hydraulic system. The lowering speed is controlled by means of a throttle-check valve. Redraw the hydraulic circuit in the load-lowering mode, then calculate: (1) The pressure in the cylinder rod side, PC. (2) The inlet flow rate, Qin. (3) Outlet flow rate, Qout. (4) Pump flow rate, QP. (5) Pump output power. (6) The area of the throttle valve, At. (7) The system efficiency. Neglect the hydraulic losses in the system elements, except the losses in the throttle valve. [22 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
+    "Question (2) — جزء (a) نظرية، وجزء (b) دائرة هيدروليكية مرسومة في الورقة.",
+    "البيانات المطبوعة مع الرسم: Pump exit pressure = 30 bar — Piston area AP = 78.5 cm² — Oil density = 870 kg/m³ — Safety valve is pre-set at 35 bar — Piston speed = 0.07 m/s — Piston rod side area Ar = 40 cm² — Discharge coefficient = 0.611 — Weight of the body = 30 kN."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2014",
+   "number": 3,
+   "text": "(a) Explain, briefly, the methods of filtration. (b) A hydraulic press has two modes of operation, rapid approach (70 L/min and 40 bar) and press (7 L/min and 200 bar). To achieve rapid approach and press modes of operation, one of the two following systems is used: (i) A single pump of 70 L/min which achieves the rapid approach flow and in the case of pressing 63 L/min is relieved across the relieve valve at pressing pressure, see figure (a). (ii) Two pumps are used, low flow one (7 L/min) and high flow one (63 L/min). In the case of rapid approach the discharges of the two pumps are supplied to the system. In the case of press a low pressure pump flow is supplied to the system while the high flow pump discharge is then turn-back to the tank through an unloader valve, see figure (b). The pressure drop across the unloader valve is 5 bar. If the cylinder having 140 mm bore diameter and 100 mm rod diameter, determine: (a) The pressing and approach velocities. (b) The pressing and approach force. (c) The pressing and approach power. (d) The efficiencies of the two systems during press mode of operation. [18 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
+    "Question (3) — جزء (a) نظري، وجزء (b) مقارنة نظامين لمكبس هيدروليكي، والرسمين (a) و(b) مطبوعين في الورقة (فيهم Un-loader valve وlow flow pump وHigh flow pump)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2014",
+   "number": 4,
+   "text": "[a] A pump delivers oil at a rate of 75 L/min to the blank end of 5-cm diameter hydraulic cylinder. The piston contains 2-cm diameter cushion plunger that is 2.5 cm long. The cylinder drives a 500-kg horizontal load which slides on a flat surface having a coefficient of 0.15. The pump pressure relief valve setting equals 35 bar. Find the maximum cushion pressure. [b] The pressure rating of the hydraulic system is 70 bar. The system contains a motor to turn a 25 cm radius drum at 30 rpm to lift 4450 N weight W. Determine the flow rate and the motor power assuming motor volumetric and mechanical efficiencies of 0.97 and 0.94 respectively. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
+    "Question (4) — جزء [a] أسطوانة بcushion plunger، وجزء [b] موتور يرفع وزن على درم. الرسم المطبوع بيوضح Qin وQout و500 kg وDrum وCable وPully."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2014",
+   "number": 5,
+   "text": "(a) 1. Explain the effects of increasing the operating temperature on the hydraulic system. 2. What is the difference between corrosion and rust? (b) A Vehicle weighting 2 tones is to be driven up a slope of 1 in 10 (1 vertical in 10 measured along the slop) at a speed of 21.5 km/hr. The coefficient of rolling resistance may be taken as 0.1. The vehicle is driven hydraulically by two fixed displacement motors, fitted in the rear wheels which have an effective diameter of 850 mm. The volumetric and torque efficiency of the motors are both 0.95. The maximum pressure drop across the motor is 250 bars. Determine: (1) The required motor displacement. (2) The fluid flow from the pump at maximum speed. (3) The pump displacement if it has a 0.95 volumetric efficiency and running at 1450 rpm. (4) The power required to drive the pump if its mechanical efficiency is 0.92. (5) The system overall efficiency. [22 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
+    "Question (5) — جزء (a) نظري، وجزء (b) عربية على ميل بمحركين، والرسم المطبوع فيه 260 bar و250 bar وΔP = 5 bar وAnti-cavitations valve."
+   ]
+  }
+ ],
  "notes": [
   "الأسئلة هنا متنقّلة بالحرف من الأوراق المطبوعة. كل ورقة تحتها اسمها وتاريخها من هيدرها، والورقة اللي فيها حلول أصلية بيبقى مكتوب عليها كده. المسائل اللي معطياتها في رسومات اتنقلت زي ما هي من الصور."
  ]
