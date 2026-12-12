@@ -255,9 +255,10 @@
     {
      "course": "مصادر الطاقة",
      "term": "الترم الثاني",
-     "slug": "energy-resources",
+     "slug": "energy-resources-q",
      "papers": "data/past-exams-papers/energy-resources.json",
-     "papers_slug": "energy-resources"
+     "papers_slug": "energy-resources",
+     "data": "data/past-exams/energy-resources-q.json"
     },
     {
      "course": "الطاقة المتجددة",

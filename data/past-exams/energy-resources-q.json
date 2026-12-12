@@ -1,0 +1,1116 @@
+{
+ "subject": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+ "generated_at": "2026-12-12",
+ "paper_count": 4,
+ "question_count": 49,
+ "notes": [
+  "امتحانات مصادر الطاقة (MPE 226) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي حلول أو شخبطة أو علامات بخط اليد مش منقولة، وأي جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "الصيغ الرياضية منقولة على سطر واحد، والجداول والرسومات المرفقة بالأسئلة موجودة زي ما هي في ملفات الـPDF."
+ ],
+ "papers": [
+  {
+   "id": "er-final-2026",
+   "title": "فاينل ١٠/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-final-2026.pdf",
+   "course": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+   "note": "فاينل ١٠/٦/٢٠٢٦ — ٥ أسئلة (٦٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Energy Resources and Economics — MPE 226 — Academic Year 2025-2026 — Mechanical Power Engineering Department — Date of Exam 10/6/2026 — Total Marks 60 — Time Allowed 3 hours — No. of questions 5 — No. of pages 2. الورقة عليها علامات صح واختيارات بالقلم على بعض الأسئلة — مش منقولة. السؤال الأول فيه ١٠ فقرات (اختيار من متعدد وأسئلة قصيرة)، والتاني والتالت «أكمل» و«اشرح»، والرابع حسابي، والخامس اختيار من متعدد.",
+   "question_count": 5
+  },
+  {
+   "id": "er-final-2025",
+   "title": "فاينل ٤/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-final-2025.pdf",
+   "course": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+   "note": "فاينل ٤/٦/٢٠٢٥ — ٦ أسئلة (٥٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam (50 marks) — Energy Resources & Economics — MPE 226 — Level 2nd year Mech. Power — Year 2024-2025 — Date 4-6-2025 — Time 3 hours — No. of pages 2 — No. of questions 6 — Closed book exam. Solve all questions. السؤال الثالث ١٢ سؤال قصير (٢٦ درجة) مطلوب الإجابة في جدول، والسادس «أكمل» ٧ فقرات.",
+   "question_count": 6
+  },
+  {
+   "id": "er-mid-2025",
+   "title": "ميد ٨/٤/٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/energy-resources/er-mid-2025.pdf",
+   "course": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+   "note": "ميد ٨/٤/٢٠٢٥ — سؤال واحد اختيار من متعدد، ٢٠ فقرة، ٢٠ درجة، ٣٠ دقيقة، صفحتين. الهيدر المطبوع: Mid Term Exam — Energy Resources & Economics — MPE 226 — Level 2nd Year Mech. Power — Term No. Two — Date 8-4-2025 — Time 30 min — No. of Pages 2 — No. of Questions 1. الصفحة التانية ورقة إجابات (خانات [1]–[20]) مش أسئلة، فمش منقولة.",
+   "question_count": 20
+  },
+  {
+   "id": "er-mid-2024-sol",
+   "title": "ميد ٣/٤/٢٠٢٤ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/energy-resources/er-mid-2024-sol.pdf",
+   "note": "ميد ٣/٤/٢٠٢٤ — نموذج الحل — ٣ أسئلة (١٥ درجة)، ٤٠ دقيقة، ٤ صفحات. الهيدر المطبوع: Mid Term Exam — Energy Resources & Economics — MPE 226 — Level 2nd Year Mech. Power — Term No. Two — Date 3-4-2024 — Time 40 min — No. of Pages 4 — No. of Questions 3. السؤال الأول ١٦ فقرة اختيار من متعدد (٨ درجات)، والتاني (٣ درجات) والتالت (٤ درجات) أسئلة مقالية. الملف ده هو نموذج الإجابة الرسمي وفيه الحلول مطبوعة، ومفيش في فولدر المادة ورقة تانية من غيره. الحلول مش منقولة — سيبنها في الـPDF زي ما هي.",
+   "course": "مصادر الطاقة — Energy Resources & Economics (MPE 226)",
+   "question_count": 18
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "er-final-2026",
+   "number": 1,
+   "text": "Question [1]: Please Answer the following questions — [19 Marks] — [1] What is the difference between the total primary energy supply (TPES) and the Final energy consumption: (1 Mark) A. Conversion and processing losses. B. Transmission and distribution losses. C. Both A and B. D. Energy exports. — [2] Importance of renewable energy is due to: 1. Non emitting energy supply source, 2. Indigenous energy supply source, 3. High energy intensity supply source, 4. Cost predictability 5. Does not affected by climate change: (1 Mark) A. 1,2 and 3. B. 1,2 and 4. C. 2,3 and 5. D. 2,3 and 4. — [3] What can be classified as Greenhouse gases? 1. Sulfur Dioxide, 2. Methane, 3. Nitrogen Oxides, 4. Carbon Dioxide and 5. Nitrogen (1 Mark) A. 1,2 and 4. B. 2,3 and 4. C. 3,4 and 5. D. 1,3 and 4. — [4] In a renewable energy auction the auction was for 300 MW of wind energy plants. The minimum allowable capacity was 50 MW and the maximum was 100 MW. Seven bidders applied as follows (bidder, capacity MW, price US$/MWh): 1 — 50 — 40؛ 2 — 70 — 35؛ 3 — 80 — 42؛ 4 — 100 — 41؛ 5 — 60 — 50؛ 6 — 40 — 55؛ 7 — 100 — 48. (3 Marks) A. If the Auction applies pay-as-clear, what will be the concluding price of the auction? B. Which bidder will win? C. If the auction applies “vickrey” approach, what will be the concluding price of the auction? — [5] A new gas field has been discovered. The total reserves available are 2 TCF. The recoverable production is 70% of the reserve. The lifetime of the field is expected to be 20 years. What will be the daily production rate of the field in BCF? If Egypt annual gas consumption is 64 BCM, how much share this field will cover from the annual consumption? (3 Marks) — [6] If a country has TPES of 94 Million toe and its GDP is 430 Billion US$, what is the energy intensity of this country? (2 Marks) — [7] If the cost of liquefied Natural Gas is 14.5 US$/MMBTU, what is the cost per ToE of Natural Gas? (2 Marks) — [8] What is meant by contracts of difference? (2 Marks) — [9] Please mention four features of energy transition. (2 marks) — [10] Give two examples of sustainable energy sources and another two examples of non-sustainable energy sources. (2 marks)",
+   "options": [],
+   "context": [
+    "Final Exam، Energy Resources and Economics (MPE 226)، Course Title: Energy Resources and Economics، Course Code: MPE 226، Academic Year: 2025-2026، Mechanical Power Engineering Department، Date of Exam: 10/6/2026، Total Marks: 60، Time Allowed: 3 hours، No. of questions: 5، No. of pages: 2."
+   ]
+  },
+  {
+   "paper_id": "er-final-2026",
+   "number": 2,
+   "text": "Question [2]: Complete — (0.75 Mark for each space) [15 Marks] — 1- Petroleum, or crude oil, and natural gas are ______ formed from ______. 2- Hydrocarbons can be viewed as storage vehicles for ______. 3- Major recovery techniques are ______, ______ and ______. 4- The higher the hydrogen content of a fuel, the larger the difference between ______. 5- For natural pressure, recovery is ______. 6- The world's largest offshore rig is ______. 7- Transporting LNG is about ______ times more energy consuming than transporting the same energy in the form of oil. 8- The best reservoirs in terms of oil or gas exploitation are those that have a good permeability (______ to ______) and porosity (between ______ and ______). 9- The oil reserve is debatable. The peak at ______ for pessimists or ______ for optimists. 10- A gas peak will be reached ______ the oil peak. 11- ______ % of the known crude oil reserves were in the Middle East. 12- The largest oil field in the world is ______ in ______.",
+   "options": [],
+   "context": [
+    "Final Exam، Energy Resources and Economics (MPE 226)، Course Title: Energy Resources and Economics، Course Code: MPE 226، Academic Year: 2025-2026، Mechanical Power Engineering Department، Date of Exam: 10/6/2026، Total Marks: 60، Time Allowed: 3 hours، No. of questions: 5، No. of pages: 2."
+   ]
+  },
+  {
+   "paper_id": "er-final-2026",
+   "number": 3,
+   "text": "Question [3]: [15 Marks] — A. Explain the concept of Carbon Capture and Sequestration (CCS). Describe the three main stages of this process and discuss its economic and technical challenges. B. Explain the Integrated Gasification Combined Cycle (IGCC) technology. Describe how it works and discuss its advantages compared with conventional coal power plants. — C. Complete: 1- The increase in coal rank is generally associated with increasing ______ content and decreasing ______ content. 2- The Fischer–Tropsch process converts a mixture of ______ and ______ into ______ fuels. 3- Carbon capture technologies that remove CO₂ directly from flue gases after combustion are called ______ capture systems. 4- In pre-combustion capture systems, coal is first converted into ______ and CO₂ before combustion occurs. 5- In oxy-fuel combustion systems, coal is burned in ______ instead of air to produce ______ with high ______.",
+   "options": [],
+   "context": [
+    "Final Exam، Energy Resources and Economics (MPE 226)، Course Title: Energy Resources and Economics، Course Code: MPE 226، Academic Year: 2025-2026، Mechanical Power Engineering Department، Date of Exam: 10/6/2026، Total Marks: 60، Time Allowed: 3 hours، No. of questions: 5، No. of pages: 2."
+   ]
+  },
+  {
+   "paper_id": "er-final-2026",
+   "number": 4,
+   "text": "Question [4]: [6 Marks] — A Uranium enrichment facility is operating to increase the uranium abundance from 0.03 to 19. Calculate: The number of enrichment stages needed if the facility is using: 1- Gas diffusion separators with a separation factor of 1.003. 2- Gas centrifuge separators with a separation factor of 1.100.",
+   "options": [],
+   "context": [
+    "Final Exam، Energy Resources and Economics (MPE 226)، Course Title: Energy Resources and Economics، Course Code: MPE 226، Academic Year: 2025-2026، Mechanical Power Engineering Department، Date of Exam: 10/6/2026، Total Marks: 60، Time Allowed: 3 hours، No. of questions: 5، No. of pages: 2."
+   ]
+  },
+  {
+   "paper_id": "er-final-2026",
+   "number": 5,
+   "text": "Question [5]: Choose the correct answer: [5 Marks] — [1] Heavy water (D₂O) in a PWR nuclear reactor serves as a ………… (a) Coolant (b) Moderator (c) Both A & B (d) Neutron absorber — [2] Heavy water used in the nuclear reactors to slow down the speed of neutrons is ………… (a) Highly purified water (b) A compound of oxygen and deuterium (c) Water having dissolved salts of heavy metals (d) None of these — [3] The most abundant isotope of natural uranium is ………… (a) ₉₂U²³⁸ (b) ₉₂U²³⁵ (c) ₉₂U²³⁴ (d) None of these — [4] Function of control rods in a nuclear reactor is to control ………… (a) Temperature (b) Radiation (c) Both A & B (d) Absorption of neutrons — [5] U-235 content in enriched uranium, normally used in power reactors, is about …. Percent. (a) 55 (b) 15 (c) 3 (d) 95",
+   "options": [],
+   "context": [
+    "Final Exam، Energy Resources and Economics (MPE 226)، Course Title: Energy Resources and Economics، Course Code: MPE 226، Academic Year: 2025-2026، Mechanical Power Engineering Department، Date of Exam: 10/6/2026، Total Marks: 60، Time Allowed: 3 hours، No. of questions: 5، No. of pages: 2."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 1,
+   "text": "Question (1): (13 marks) — A- With respect to control rods arrangement and radiation shield; compare the Boiling Water Reactor (BWR) and the Pressurized Water Reactor (PWR). [4 marks] — B- With respect to the core size for the same generated power, compare the Pressurized water reactor (PWR) and the Canadian Deuterium Uranium reactor (CANDU) and explain why there is difference. [3 marks] — C- Explain the difference between the effective multiplication factor k_eff, and the infinite multiplication factor k_∞ and when to use each of them. [4 marks] — D- What is a unique feature in Molten Salt nuclear reactors compared to other types of power generation nuclear reactors? [2 marks]",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 2,
+   "text": "Question (2): (4 marks) — A- If you are planning to design and build a nuclear reactor for power generation but do not have access to enriched uranium, which type of reactors is feasible and why? [2 marks] — B- State two disadvantages (with respect to the used coolant and how this will affect the core design) of choosing this type of reactors (in part A) compared to reactors working with enriched uranium? [2 marks]",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 3,
+   "text": "Question (3): Please answer the following short questions with the minimum number of words. Organize your answers in a table. (26 Marks) — 1. Please mention four features of energy transition (2 marks) 2. What is meant by greenhouse gases?, mention three gases which has a greenhouse gas effect. (2 marks) 3. Mention two differences between auctions and bidding for contracting renewable energy projects. (2 mark 4. Mention two mechanisms for support RE, which target to increase installed capacity and two other mechanisms, which target to increase generated energy from RE (2 marks) 5. Mention three types of contracts which are normally used in oil and gas industries (2 marks) 6. State two differences between the total primary energy supply (TPES) and the Final energy consumption (2 marks) 7. How you classify the following energy sources; biomass, electricity, Hydrogen and Uranium, coal gas (3 marks) 8. Give three examples of sustainable energy sources and another three examples of non-sustainable energy sources. (2 marks) 9. If the cost of Natural Gas is 5.5 US$/MMBTU, what is the cost per ToE of Natural Gas? And what will be the cost per MWh of the gas? (2 marks) 10. Mention two mechanisms to ensure energy security (2 marks) 11. A country produces 6 BSCF per day of gas how many BCM this country produces per year (2 marks) 12. Classify the following energy resources regarding their availability in Egypt (low, medium and high): Natural gas, Hydro energy, solar energy, wind energy, Geothermal (3 marks)",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 4,
+   "text": "Question (4): Define the following terms in a table using minimum words: (5 Marks) — Peak Oil؛ Oil Proven Reserve؛ Direct Coal-to-Liquid (CTL) technologies؛ Carbon Capture and Sequestration؛ Integrated Gasification Combined-Cycle Power Plants (IGCC).",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 5,
+   "text": "Question (5): Choose the correct answer (5 Marks) — A dairy farmer wants to build an anaerobic digester to treat the manure produced from 1000 cows. Each cow produces 68 kg of manure per day (TS). The volatile solid (VS) of the manure is 22%. The digester is to be operated at an organic loading rate OLR of 8 kg [VS]/(m³.day) and a temperature of 35°C. Biogas yield from manure is 288 L/kg [VS] and the methane content is 65%. — [1] The volume of the digester required equals: (A) 1030 m³ (B) 4120 m³ (C) 2060 m³ (D) 7480 m³ — [2] The daily methane production equals: (A) 2800 m³/day (B) 100800 MJ/day (C) 1400 m³/day (D) 2800 MJ/day — [3] Why is bioenergy considered as renewable energy: (A) The Sun captured through natural processes of photosynthesis (B) It is a clean energy (C) The quantity of biomass is limited and cause many environmental problems. (D) None of the above — [4] All the following are biochemical processes involved on the anaerobic digestion Except: (A) Acidogenesis (B) Transesterification (C) Acetogenesis (D) Hydrolysis — [5] Biodiesel extraction from algae could be classified as: (A) Thermochemical process (B) Biochemical process (C) Physicochemical process (D) Pyrolysis process",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-final-2025",
+   "number": 6,
+   "text": "Question (6): Complete the following sentences (8 Marks) — 1- Hydrogen is utilized in several industries such as ……… , ……… and ……… . 2- Emerging Hydrogen production technologies includes ……… and ……… . 3- Fuel cell is a device which ……… . While electrolyzer is a device which ……… . 4- Hydrogen produced through electrolysis process based on renewable energy is denoted as ……… . While that produced through steam methane reforming (SMR) is referred as ……… . 5- The first reaction in steam methane reforming process produces ……… and is followed by ……… reaction which produces ……… . 6- Grey Hydrogen price is ……… . while Green Hydrogen price is ……… . 7- When electrical energy of 100 MJ is to be stored using electrolyzer and fuel cell systems. If electrolyzer efficiency is 60% and fuel cell efficiency is 50%. What will be the mass of produced hydrogen through the process? And what will be the amount of electrical energy that will be restored at the end of the cycle?",
+   "options": [],
+   "context": [
+    "Final Exam: (50 marks)، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd year Mech. Power، Year: 2024-2025، Date: 4-6-2025، Time: 3 hours، No. of pages: (2)، No. of questions: (6). تعليمات: Closed book exam. Solve all questions."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 1,
+   "text": "1. Which of the following energy resources are non-primary as well as non-secondary sources: 1. Wind, 2 Nuclear, 3. Light Diesel Oil and 4. Hydrogen",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 2,
+   "text": "2. What is the difference between the total primary energy supply (TPES) and the Final energy consumption:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Conversion and processing losses"
+    },
+    {
+     "key": "b",
+     "text": "Transmission and distribution losses"
+    },
+    {
+     "key": "c",
+     "text": "Both A and B"
+    },
+    {
+     "key": "d",
+     "text": "Energy exports"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 3,
+   "text": "3. Which mix of the following energy sources are considered more sustainable? 1. Crude Oil, 2. Solar, 3. Hydro, 4. NG and 5. Wind",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "2,3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "3,4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "2,3 and 5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 4,
+   "text": "4. Importance of renewable energy is due to: 1. Non emitting energy supply source, 2. Indigenous energy supply source, 3. High energy intensity supply source, 4. Cost predictability 5. Does not affected by climate change:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "c",
+     "text": "2,3 and 5"
+    },
+    {
+     "key": "d",
+     "text": "2, 3 and 4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 5,
+   "text": "5. What can be classified as Greenhouse gases? 1. Sulfur Dioxide, 2. Methane, 3. Nitrogen Oxides, 4. Carbon Dioxide and 5. Nitrogen",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 4"
+    },
+    {
+     "key": "b",
+     "text": "2,3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "3,4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "1,3 and 4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 6,
+   "text": "6. Energy transition means: 1. Higher share of RE and its derivatives, 2. Increase energy accessibility, 3. Energy efficiency. 4. Sectors Electrification, 5. Security of supply 6. Digitalization.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1,2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "1, 3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "2,3 and 5"
+    },
+    {
+     "key": "d",
+     "text": "2,4 and 6"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 7,
+   "text": "7. If the cost of Natural Gas is 5.5 US$/MMBTU, what is the cost per ToE of Natural Gas?",
+   "options": [
+    {
+     "key": "a",
+     "text": "230 US$/ToE"
+    },
+    {
+     "key": "b",
+     "text": "213.7 US$/ToE"
+    },
+    {
+     "key": "c",
+     "text": "208.5 US$/ToE"
+    },
+    {
+     "key": "d",
+     "text": "218.2 US$/ToE"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 8,
+   "text": "8. Energy security of supply means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reduce energy intensity"
+    },
+    {
+     "key": "b",
+     "text": "100% of the population has access to modern energy"
+    },
+    {
+     "key": "c",
+     "text": "Diversity of energy supply sources"
+    },
+    {
+     "key": "d",
+     "text": "Reduce carbon emissions intensity of the energy mix"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 9,
+   "text": "9. Which of the following resources Egypt is considered rich/Moderate country?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Natural Gas, Oil and coal"
+    },
+    {
+     "key": "b",
+     "text": "Hydro energy, solar and oil"
+    },
+    {
+     "key": "c",
+     "text": "Solar, wind and Natural Gas"
+    },
+    {
+     "key": "d",
+     "text": "Wind, Geothermal and biomass"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 10,
+   "text": "10. What is meant by Energy Intensity Index:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Energy Consumed per capita"
+    },
+    {
+     "key": "b",
+     "text": "Energy Consumed / Energy Produced"
+    },
+    {
+     "key": "c",
+     "text": "Energy consumed per one Million EGP"
+    },
+    {
+     "key": "d",
+     "text": "Energy consumed/Imported Energy"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 11,
+   "text": "11. Heavy water (D₂O) in a nuclear reactor serves as a ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Coolant"
+    },
+    {
+     "key": "b",
+     "text": "Moderator"
+    },
+    {
+     "key": "c",
+     "text": "Both A & B"
+    },
+    {
+     "key": "d",
+     "text": "Neutron absorber"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 12,
+   "text": "12. Heavy water used in the nuclear reactors to slow down the speed of neutrons is ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Highly purified water"
+    },
+    {
+     "key": "b",
+     "text": "A compound of oxygen and deuterium"
+    },
+    {
+     "key": "c",
+     "text": "Water having dissolved salts of heavy metals"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 13,
+   "text": "13. The most abundant isotope of natural uranium is ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "₉₂U²³⁸"
+    },
+    {
+     "key": "b",
+     "text": "₉₂U²³⁵"
+    },
+    {
+     "key": "c",
+     "text": "₉₂U²³⁴"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 14,
+   "text": "14. Function of control rod in a nuclear reactor is to control ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Temperature"
+    },
+    {
+     "key": "b",
+     "text": "Pressure"
+    },
+    {
+     "key": "c",
+     "text": "Radiation"
+    },
+    {
+     "key": "d",
+     "text": "Absorption of neutrons"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 15,
+   "text": "15. U-235 content in enriched uranium, normally used in power reactors, is about …. Percent.",
+   "options": [
+    {
+     "key": "a",
+     "text": "55"
+    },
+    {
+     "key": "b",
+     "text": "15"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "95"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 16,
+   "text": "16. Enrichment of uranium is done to increase the concentration of ….. in the natural uranium.",
+   "options": [
+    {
+     "key": "a",
+     "text": "U-238"
+    },
+    {
+     "key": "b",
+     "text": "U-233"
+    },
+    {
+     "key": "c",
+     "text": "U-235"
+    },
+    {
+     "key": "d",
+     "text": "Pu-239"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 17,
+   "text": "17. The amount of a radioactive material (having a half-life of 100 years) remaining after 400 years will be …. of its original mass.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/2"
+    },
+    {
+     "key": "b",
+     "text": "1/4"
+    },
+    {
+     "key": "c",
+     "text": "1/8"
+    },
+    {
+     "key": "d",
+     "text": "1/16"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 18,
+   "text": "18. Thermal neutrons which are used to cause the fission of U-235 have energy …………… eV",
+   "options": [
+    {
+     "key": "a",
+     "text": "< 1"
+    },
+    {
+     "key": "b",
+     "text": "> 1"
+    },
+    {
+     "key": "c",
+     "text": "1-2"
+    },
+    {
+     "key": "d",
+     "text": "> 200"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 19,
+   "text": "19. Velocity of the thermal neutrons used for the fission of U-235 is around …. m/sec.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2200"
+    },
+    {
+     "key": "c",
+     "text": "3 × 10¹¹"
+    },
+    {
+     "key": "d",
+     "text": "9 × 10²¹"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2025",
+   "number": 20,
+   "text": "20. Atoms of U-238 and U-235 differ in structure by three ….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Electrons and three protons"
+    },
+    {
+     "key": "b",
+     "text": "protons"
+    },
+    {
+     "key": "c",
+     "text": "Neutrons"
+    },
+    {
+     "key": "d",
+     "text": "Electrons"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 8-4-2025، Time: 30 min، No. of Pages: (2)، No. of Questions: (1)."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 1,
+   "text": "1. Which of the following energy resources are primary sources: 1. Crude oil, 2. Hydro, 3. Electricity, 4. Gasoline and 5. Natural Gas",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "1, 2, and 4"
+    },
+    {
+     "key": "c",
+     "text": "1, 3 and 5"
+    },
+    {
+     "key": "d",
+     "text": "1, 2 and 5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 2,
+   "text": "2. Which of the following energy resources are secondary sources: 1. Wind, 2 Nuclear, 3. Electricity, 4. Light Diesel Oil and 5. Biogas",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "2, 3, and 4"
+    },
+    {
+     "key": "c",
+     "text": "3, 4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "1, 2 and 5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 3,
+   "text": "3. The production of Egypt of Natural gas was 5.8 BSCF in 2022. What this equal to in BCM?",
+   "options": [
+    {
+     "key": "a",
+     "text": "60 BCM"
+    },
+    {
+     "key": "b",
+     "text": "2117 BCM"
+    },
+    {
+     "key": "c",
+     "text": "51.5 BCM"
+    },
+    {
+     "key": "d",
+     "text": "204 BCM"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 4,
+   "text": "4. If the cost of Natural Gas is 5.5 US$/MMBTU, what is the cost per ToE of Natural Gas?",
+   "options": [
+    {
+     "key": "a",
+     "text": "230 US$/ToE"
+    },
+    {
+     "key": "b",
+     "text": "218.2 US$/ToE"
+    },
+    {
+     "key": "c",
+     "text": "208.5 US$/ToE"
+    },
+    {
+     "key": "d",
+     "text": "213.7 US$/ToE"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 5,
+   "text": "5. Which mix of the following energy sources is considered more sustainable? 1. Crude Oil, 2. Solar, 3. Hydro, 4. Biomass and 5. Wind",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 2 and 3"
+    },
+    {
+     "key": "b",
+     "text": "2, 3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "3, 4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "2, 3 and 5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 6,
+   "text": "6. What can be classified as Greenhouse gases? 1. Sulfur Dioxide, 2. Methane, 3. Nitrogen Oxides, 4. Carbon Dioxide and 5. Water Vapor",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 2 and 4"
+    },
+    {
+     "key": "b",
+     "text": "2, 3 and 4"
+    },
+    {
+     "key": "c",
+     "text": "3, 4 and 5"
+    },
+    {
+     "key": "d",
+     "text": "1, 3 and 4"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 7,
+   "text": "7. One of the main objectives of Energy Transition is to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Switch cars to operate on NG instead of Gasoline"
+    },
+    {
+     "key": "b",
+     "text": "Generate electricity using NG instead of coal"
+    },
+    {
+     "key": "c",
+     "text": "Use renewable energy instead of nuclear energy to generate electricity"
+    },
+    {
+     "key": "d",
+     "text": "Use of renewable energy instead of Natural Gas to generate electricity"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 8,
+   "text": "8. Energy security of supply means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Diversity of energy supply sources"
+    },
+    {
+     "key": "b",
+     "text": "100% of the population has access to modern energy"
+    },
+    {
+     "key": "c",
+     "text": "Reduce energy intensity"
+    },
+    {
+     "key": "d",
+     "text": "Reduce carbon emissions intensity of the energy mix"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 9,
+   "text": "9. For deep underwater deposits, oil & gas are explored using ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Satellite imagery"
+    },
+    {
+     "key": "b",
+     "text": "seismic techniques"
+    },
+    {
+     "key": "c",
+     "text": "land surveys"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 10,
+   "text": "10. Steam is injected into oil and gas wells to ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "improve viscosity"
+    },
+    {
+     "key": "b",
+     "text": "increase the recovery"
+    },
+    {
+     "key": "c",
+     "text": "reduce emissions"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 11,
+   "text": "11. The world's largest offshore rig is ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Troll"
+    },
+    {
+     "key": "b",
+     "text": "Ghawar"
+    },
+    {
+     "key": "c",
+     "text": "Kirkuk"
+    },
+    {
+     "key": "d",
+     "text": "Daqing"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 12,
+   "text": "12. …… oil reserve is exploitable using favorable circumstance",
+   "options": [
+    {
+     "key": "a",
+     "text": "probable"
+    },
+    {
+     "key": "b",
+     "text": "possible"
+    },
+    {
+     "key": "c",
+     "text": "proven"
+    },
+    {
+     "key": "d",
+     "text": "certain"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 13,
+   "text": "13. …….. model is the one used to predict the peak oil",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hertiz"
+    },
+    {
+     "key": "b",
+     "text": "Hubbert"
+    },
+    {
+     "key": "c",
+     "text": "Dalton"
+    },
+    {
+     "key": "d",
+     "text": "Fischer-Tropsch"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 14,
+   "text": "14. The Middle East has around ….. % of the global crude oil reserve",
+   "options": [
+    {
+     "key": "a",
+     "text": "30"
+    },
+    {
+     "key": "b",
+     "text": "40"
+    },
+    {
+     "key": "c",
+     "text": "50"
+    },
+    {
+     "key": "d",
+     "text": "60"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 15,
+   "text": "15. Compared to oil, natural gas has ………. volume energy density",
+   "options": [
+    {
+     "key": "a",
+     "text": "bigger"
+    },
+    {
+     "key": "b",
+     "text": "same"
+    },
+    {
+     "key": "c",
+     "text": "smaller"
+    },
+    {
+     "key": "d",
+     "text": "not comparable"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 16,
+   "text": "16. The world's largest oil field is ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Troll"
+    },
+    {
+     "key": "b",
+     "text": "Ghawar"
+    },
+    {
+     "key": "c",
+     "text": "Kirkuk"
+    },
+    {
+     "key": "d",
+     "text": "Daqing"
+    }
+   ],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 17,
+   "text": "Question (2): (3 Degrees) — State three differences between a Boiling-water reactor (BWR) and a Pressurized water reactor (PWR).",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  },
+  {
+   "paper_id": "er-mid-2024-sol",
+   "number": 18,
+   "text": "Question (3): (4 Degrees) — a) What is meant by the \"Neutron Thermalization\" process? b) When is it needed in a nuclear reactor? c) How is it done in a typical reactor? d) What is the name of the material used in this process?",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Energy Resources & Economics (MPE 226)، Zagazig University — Faculty of Engineering، Mechanical Power Engineering Department، Level: 2nd Year Mech. Power، Term No.: Two، Date: 3-4-2024، Time: 40 min، No. of Pages: (4)، No. of Questions: (3). الورقة دي نموذج الحل: الأسئلة مطبوعة والحلول مطبوعة معاها."
+   ]
+  }
+ ]
+}
