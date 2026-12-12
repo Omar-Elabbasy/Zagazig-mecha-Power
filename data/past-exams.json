@@ -344,6 +344,14 @@
      "slug": "elective-3",
      "papers": "data/past-exams-papers/elective-3.json",
      "papers_slug": "elective-3"
+    },
+    {
+     "course": "هيدروليك (Hydraulic circuits)",
+     "term": "الترم الثاني",
+     "slug": "hydraulic-circuits",
+     "papers": "data/past-exams-papers/hydraulics.json",
+     "data": "data/past-exams/hydraulics.json",
+     "papers_slug": "hydraulic-circuits-papers"
     }
    ]
   },
@@ -381,13 +389,6 @@
      "papers": "data/past-exams-papers/turbo-2.json",
      "papers_slug": "turbo-2-papers",
      "data": "data/past-exams/turbo-2.json"
-    },
-    {
-     "course": "هيدروليك (Hydraulics)",
-     "term": "الترم الثاني",
-     "slug": "hydraulics",
-     "papers": "data/past-exams-papers/hydraulics.json",
-     "papers_slug": "hydraulics"
     },
     {
      "course": "الأثر البيئي للمشروعات (EIA)",
