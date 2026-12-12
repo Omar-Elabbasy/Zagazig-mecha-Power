@@ -64,16 +64,18 @@
   },
   {
    "id": "vib-final-2024",
-   "title": "فاينل ٢٠٢٤",
+   "title": "فاينل ١٣ يناير ٢٠٢٤",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٤",
+   "date": "١٣ يناير ٢٠٢٤",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2024.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2024-p-01.jpg",
     "exams/papers/vibration/vib-final-2024-p-02.jpg"
-   ]
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة (14/12/14/13/17/14). الهيدر مطبوع عليه Mechanical Design & Production، والورقة متحطوطة في الاهتزازات حسب ترتيب فولدراتك."
   },
   {
    "id": "vib-final-2023",
