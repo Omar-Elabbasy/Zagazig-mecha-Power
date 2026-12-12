@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 11,
- "question_count": 125,
+ "paper_count": 12,
+ "question_count": 131,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -143,6 +143,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2017.pdf",
    "note": "فاينل ٤/١/٢٠١٧ — ٥ أسئلة (15/15/20/10/20)، ٣ ساعات، والورقة المطبوعة ٣ صفحات. الملف ١٩ صفحة: أول ٣ صفحات هي الورقة المطبوعة، والباقي (١٦ صفحة) حل بخط اليد — مش متنقل. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. السؤال ٣ رسم الدورة (Compressor [1] و [2]، Flash Intercooler، Condenser P = 10 bar، Evaporator [1] P = 2 bar، النقاط ١–٨) مطبوع في صفحة ٢، والسؤال ٤ جدول خواص R22 عند ٤٠/٣٠/٢٠/١٠ °م اتنقل في سياق السؤال."
+  },
+  {
+   "id": "refrig-final-2016-2017",
+   "title": "فاينل ٩ يناير ٢٠١٦ — Refrigeration and A/C (1)",
+   "date": "٩ يناير ٢٠١٦",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 15,
+   "question_count": 6,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2016-2017.pdf",
+   "note": "فاينل ٩/١/٢٠١٦ — ٦ أسئلة (15/20/15/5/20/5)، ٣ ساعات، والورقة المطبوعة صفحتين. اسم الفولدر 2016-2017 بس التاريخ المطبوع في الهيدر 9-1-2016، والتاريخ المطبوع هو اللي اتنقل. الملف ١٥ صفحة: أول صفحتين الورقة المطبوعة، وصفحة ٣ كارت R22 المطبوع (p-h chart)، والباقي حلول/رسمات — مش متنقلة. السؤال ٦ (٥ درجات) في آخر صفحة ٢ متأثر بشريط غامق في السكان، والنص اتقرا منه: رسم دورة cascade ورسم air washer. السؤال ٢ رسم الدورة (Compressor [1] و [2]، Condenser P = 15 bar، Flash Intercooler P = 5 bar، Back pressure valve، Evaporator [1] P = 1 bar و [2] P = 2 bar) مطبوع في صفحة ١ — الرسم في صورة الورقة."
   }
  ],
  "questions": [
@@ -3045,6 +3057,61 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 1,
+   "text": "Q1: (15 marks) An ice making plant, using [R717] simple vapor compression cycle, produces [5 tons] of ice per day at [−20 °C] from water at [22 °C]. The evaporating and condensing temperatures are [−30 °C] and [30 °C] respectively. The liquid refrigerant is subcooled to [20 °C] before entering the expansion valve. Determine: i. The refrigerant mass flow rate. ii. The compressor power. iii. The COP. Take: Cice = 2 (kJ/kg. K), Latent heat of water freezing = 334 (kJ/kg)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 2,
+   "text": "Q2: (20 marks) Draw the p-h schematic diagram for a refrigeration installation using [R22], with two evaporators of [10 TR] each as described in the figure below and then calculate: 1. The mass flow rate for each evaporator. 2. The compressor power [assume compression follows isentropic compression]. 3. The COP.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan.",
+    "رسم الدورة المطبوع في صفحة ١: Compressor [1] و Compressor [2]، Condenser P = 15 bar، Flash Intercooler P = 5 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 3,
+   "text": "Q3: (15 marks) [250 m³] of air are supplied per minute from outdoor at conditions of [45 °C DBT] and [28 % RH] to an air-conditioning room. The air is dehumidified by a cooling coil having effective surface temperature of [20 °C] and then by a chemical dehumidifier [h-constant]. Air leaves the chemical dehumidifier at [35 °C DBT]. Air then is passed over a cooling coil whose coil sensible heat factor (CSHF) = 0.8, effective surface temperature is [10 °C] and contact factor [0.8]. Calculate: • The capacities of the two cooling coils. • The mass of water-vapor removed per second. • The conditions of air leaving the two cooling coils.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 4,
+   "text": "Q4: (5 marks) R134a simple vapor compression system operating with hermetic type compressor at evaporator temperature of [0 °C] and condensing temperature of [50 °C]. Calculate the rated capacity of air cooled condenser and HRR, for the following data: • [85 %] hermetic motor efficiency. • [0.8 kg/s] refrigerant mass flow rate. • [34 °C] outdoor temperature of the air entering the condenser.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 5,
+   "text": "Q5: (20 marks) [2300] liters of frozen ice-cream at [−6 °C] are entering a hardening room of 4 m × 5 m × 3 m height each day. Hardening is completed and the temperature of ice-cream is lowered to [−25 °C]. The walls, including floor and ceiling, are insulated with 150 mm of polyurethane [insulation k factor = 0.025 W/m.K] and the overall thickness of the walls is 250 mm. The ambient temperature is [35 °C] and the RH is 50 %. Assume that: • Average density of ice-cream is 0.6 kg/L. • For ice-cream the average specific heat below freezing is 2.1 (kJ/kg. K), and the average latent heat is 233 (kJ/kg). • Two persons of 0.4 (kW/person) and one battery operated lift-truck of [4 kW] work in the space during the loading periods (4 h/day), usage in average. • The lighting load is 500 W and the lights are in use (4 h/day). Compute the cooling load in kW based on [18] h/day operating time for the equipment.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2016-2017",
+   "number": 6,
+   "text": "Q6: (5 marks) 1. Draw a schematic drawings for the cascade refrigeration cycles. 2. Show a schematic representation of an air washer.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 9-1-2016 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
    ]
   }
  ],
