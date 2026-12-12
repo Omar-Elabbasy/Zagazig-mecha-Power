@@ -9,9 +9,9 @@
   "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/ryadyat-hndsyh-3.html#exams",
   "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
  },
- "generated_at": "2026-12-12",
- "question_count": 212,
- "paper_count": 5,
+ "generated_at": "2026-12-12T11:34:01",
+ "question_count": 266,
+ "paper_count": 6,
  "papers": [
   {
    "id": "math-mid-2018",
@@ -77,6 +77,19 @@
    "read_from": "image",
    "note": "الورقة الأصلية EMP101 من ملف فيه ست امتحانات؛ المعادلات صور فاتقرت من الصور.",
    "pdf": "exams/papers/math/math-final-2019.pdf"
+  },
+  {
+   "id": "math-final-2021",
+   "title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "date": "٢٧/٠٢/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Engineering Mathematics",
+   "pages": 5,
+   "question_count": 54,
+   "read_from": "image",
+   "note": "ورقة قسم الهندسة المدنية (EMP 102a) — نفس المقرر — زي ما هي في الأصل. خيارات سؤال ٢٧ مطبوعة غلط في الأصل (كسر مكسور) ومنقولة زي ما هي.",
+   "pdf": "exams/papers/math/math-final-2021.pdf"
   }
  ],
  "questions": [
@@ -6227,12 +6240,1577 @@
    "context": [
     "(XIX) Given: ∮_c 9(x-y)dx + 5(x+y)dy between the curves y = x², x = y²"
    ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 1,
+   "text": "Determine if the differential equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ordinary, NonLinear d. e"
+    },
+    {
+     "key": "b",
+     "text": "Partial, NonLinear d. e"
+    },
+    {
+     "key": "c",
+     "text": "Ordinary, Linear d. e"
+    },
+    {
+     "key": "d",
+     "text": "Partial, Linear d. e"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: ∂⁶u/∂x⁶ + ∂⁶u/∂y⁶ + y⁸(∂u/∂x)⁷ + e^(5x)(∂u/∂y)⁷ + xy = 42"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 2,
+   "text": "The differential equation is of:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Order 6 and degree 1"
+    },
+    {
+     "key": "b",
+     "text": "Order 1 and degree 8"
+    },
+    {
+     "key": "c",
+     "text": "Order 6 and degree 7"
+    },
+    {
+     "key": "d",
+     "text": "Order 1 and degree 7"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: ∂⁶u/∂x⁶ + ∂⁶u/∂y⁶ + y⁸(∂u/∂x)⁷ + e^(5x)(∂u/∂y)⁷ + xy = 42"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 3,
+   "text": "The suitable methods which are used to solve the given equation:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Integrating factor method and Separation method"
+    },
+    {
+     "key": "b",
+     "text": "Integrating factor method and Linear method"
+    },
+    {
+     "key": "c",
+     "text": "Homogenous equation method and Integrating factor method"
+    },
+    {
+     "key": "d",
+     "text": "Only, Integrating factor method"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 4,
+   "text": "If the integrating factor method is used to solve the given equation, the differentiate function My is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "My = 9"
+    },
+    {
+     "key": "b",
+     "text": "My = 9x"
+    },
+    {
+     "key": "c",
+     "text": "My = 9 + 3cos3x + 9y"
+    },
+    {
+     "key": "d",
+     "text": "My = −9sin3x"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 5,
+   "text": "And the integrating factor will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = y"
+    },
+    {
+     "key": "b",
+     "text": "μ = e^(−y)"
+    },
+    {
+     "key": "c",
+     "text": "μ = e^y"
+    },
+    {
+     "key": "d",
+     "text": "μ = e^(−x)"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 6,
+   "text": "The general solution is u(x, y) = u1(x, y) + f(y) = C , where:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(y) = 0"
+    },
+    {
+     "key": "b",
+     "text": "f(y) = 5e^y"
+    },
+    {
+     "key": "c",
+     "text": "f(y) = −5y"
+    },
+    {
+     "key": "d",
+     "text": "f(y) = −5e^y"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 7,
+   "text": "The general solution is u(x, y) = u2(x, y) + g(x) = C , where:",
+   "options": [
+    {
+     "key": "a",
+     "text": "g(x) = −5x"
+    },
+    {
+     "key": "b",
+     "text": "g(x) = 0"
+    },
+    {
+     "key": "c",
+     "text": "g(x) = −5e^x"
+    },
+    {
+     "key": "d",
+     "text": "g(x) = 5e^x"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 8,
+   "text": "Get the value of Constant C, if y(π) = 0 as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "C = 5"
+    },
+    {
+     "key": "b",
+     "text": "C = 0"
+    },
+    {
+     "key": "c",
+     "text": "C = −5e"
+    },
+    {
+     "key": "d",
+     "text": "C = −5"
+    }
+   ],
+   "context": [
+    "(II) Find general solution for (3cos3x + 9y) + (9x + sin3x + 9xy − 5)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 9,
+   "text": "This differential equation can be transformed into a first order differential equation using the substitution:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y = u"
+    },
+    {
+     "key": "b",
+     "text": "y″ = u′"
+    },
+    {
+     "key": "c",
+     "text": "y′ = u"
+    },
+    {
+     "key": "d",
+     "text": "y′ = u′"
+    }
+   ],
+   "context": [
+    "Given: 6xy″ − 12y′ = 150x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 10,
+   "text": "After substitution, the resulting first order differential equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u′ = 2u + 25x"
+    },
+    {
+     "key": "b",
+     "text": "u′ = 2u/x + 25"
+    },
+    {
+     "key": "c",
+     "text": "u′ = 2/x + 25"
+    },
+    {
+     "key": "d",
+     "text": "u = 2/x + 25"
+    }
+   ],
+   "context": [
+    "Given: 6xy″ − 12y′ = 150x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 11,
+   "text": "Using the substitution z = u/x , the first order differential equation will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "x dz/dx = 3z + 25"
+    },
+    {
+     "key": "b",
+     "text": "dz/dx = z + 25x"
+    },
+    {
+     "key": "c",
+     "text": "x dz/dx = z + 25"
+    },
+    {
+     "key": "d",
+     "text": "x dz/dx = 2z + 25x"
+    }
+   ],
+   "context": [
+    "Given: 6xy″ − 12y′ = 150x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 12,
+   "text": "The solution u is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = cx + 25"
+    },
+    {
+     "key": "b",
+     "text": "u = cx²"
+    },
+    {
+     "key": "c",
+     "text": "u = cx² − 25x"
+    },
+    {
+     "key": "d",
+     "text": "u = cx² − 25"
+    }
+   ],
+   "context": [
+    "Given: 6xy″ − 12y′ = 150x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 13,
+   "text": "The general solution y(x) of the original differential equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(x) = c₁x³ + 25x + c₂"
+    },
+    {
+     "key": "b",
+     "text": "y(x) = c₁x² + c₂"
+    },
+    {
+     "key": "c",
+     "text": "y(x) = c₁x³ − (25/2)x² + c₂"
+    },
+    {
+     "key": "d",
+     "text": "y(x) = c₁x² − x + c₂"
+    }
+   ],
+   "context": [
+    "Given: 6xy″ − 12y′ = 150x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 14,
+   "text": "Which of the following differential equations consider as linear homogeneous ordinary differential equation with variable coefficients of order (7):",
+   "options": [
+    {
+     "key": "a",
+     "text": "d⁷y/dx⁷ + 13 d³y/dx³ = 36"
+    },
+    {
+     "key": "b",
+     "text": "d⁷y/dx⁷ + sin(13x) d³y/dx³ = 36y"
+    },
+    {
+     "key": "c",
+     "text": "d⁷y/dx⁷ = 36y"
+    },
+    {
+     "key": "d",
+     "text": "d⁷y/dx⁷ + sin(13x) d³y/dx³ = 36y + 13x²"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 15,
+   "text": "Four of the roots of the characteristic equation are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, 1, −7i, 7i"
+    },
+    {
+     "key": "b",
+     "text": "−1, −7, −7, −7"
+    },
+    {
+     "key": "c",
+     "text": "−1, −1, 7, 7"
+    },
+    {
+     "key": "d",
+     "text": "−1, 7, 7, 7"
+    }
+   ],
+   "context": [
+    "(V) Given: (D−1)(D²−49)²(D²+8D+7)y = 705e^(8x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 16,
+   "text": "The Homogenous solution of the LDE contains the term:",
+   "options": [
+    {
+     "key": "a",
+     "text": "c₁e^x + c₂e^(−x) + c₃cos(7x) + c₄sin(7x)"
+    },
+    {
+     "key": "b",
+     "text": "c₁e^(−7x) + c₂e^(7x) + (c₃ + c₄x)e^(−x)"
+    },
+    {
+     "key": "c",
+     "text": "c₁e^(−7x) + c₂e^(7x) + (c₃ + c₄x)e^x"
+    },
+    {
+     "key": "d",
+     "text": "c₁e^x + c₂e^(−x) + (c₃ + c₄x)e^(7x)"
+    }
+   ],
+   "context": [
+    "(V) Given: (D−1)(D²−49)²(D²+8D+7)y = 705e^(8x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 17,
+   "text": "The Particular solution of the LDE is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp(x) = (47/14175)e^(8x)"
+    },
+    {
+     "key": "b",
+     "text": "yp(x) = 15e^(8x)"
+    },
+    {
+     "key": "c",
+     "text": "yp(x) = (47/15)xe^(8x)"
+    },
+    {
+     "key": "d",
+     "text": "yp(x) = (−47/14175)e^(−47x)"
+    }
+   ],
+   "context": [
+    "(V) Given: (D−1)(D²−49)²(D²+8D+7)y = 705e^(8x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 18,
+   "text": "The roots of the characteristic equation are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "9, 9"
+    },
+    {
+     "key": "b",
+     "text": "9, −9"
+    },
+    {
+     "key": "c",
+     "text": "9i, 9i"
+    },
+    {
+     "key": "d",
+     "text": "9, 0"
+    }
+   ],
+   "context": [
+    "(VI) Given: (D−9)²y = 12x^(1/4)e^(9x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 19,
+   "text": "The homogeneous solution is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yh = C₁cosh(9x) + C₂(sinh9x)"
+    },
+    {
+     "key": "b",
+     "text": "yh = C₁e^(9x) + C₂xe^(9x)"
+    },
+    {
+     "key": "c",
+     "text": "yh = C₁e^(−9x) + C₂xe^(9x)"
+    },
+    {
+     "key": "d",
+     "text": "yh = C₁cos(9x) + C₂(sin9x)"
+    }
+   ],
+   "context": [
+    "(VI) Given: (D−9)²y = 12x^(1/4)e^(9x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 20,
+   "text": "Using variation method, the particular solution is assumed as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = u cosh(9x) + v (sinh9x)"
+    },
+    {
+     "key": "b",
+     "text": "yp = u cos(9x) + v (sin9x)"
+    },
+    {
+     "key": "c",
+     "text": "yp = u e^(−9x) + v x e^(9x)"
+    },
+    {
+     "key": "d",
+     "text": "yp = u e^(9x) + v x e^(9x)"
+    }
+   ],
+   "context": [
+    "(VI) Given: (D−9)²y = 12x^(1/4)e^(9x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 21,
+   "text": "Then, we can get u as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = (16/3)x^(−9/4)"
+    },
+    {
+     "key": "b",
+     "text": "u = −x(16/3)x^(1/4)"
+    },
+    {
+     "key": "c",
+     "text": "u = −(16/3)x^(9/4)"
+    },
+    {
+     "key": "d",
+     "text": "u = (16/3)x"
+    }
+   ],
+   "context": [
+    "(VI) Given: (D−9)²y = 12x^(1/4)e^(9x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 22,
+   "text": "By the same way, we can get v as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "v = (48/5)x^(5/4)"
+    },
+    {
+     "key": "b",
+     "text": "v = 48/5"
+    },
+    {
+     "key": "c",
+     "text": "v = −(48/5)x"
+    },
+    {
+     "key": "d",
+     "text": "v = (48/5)sin(x)"
+    }
+   ],
+   "context": [
+    "(VI) Given: (D−9)²y = 12x^(1/4)e^(9x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 23,
+   "text": "One of the suitable substitutions to transform the equation into a constant coefficient is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "xD = D_t − 1"
+    },
+    {
+     "key": "b",
+     "text": "xD = D_t"
+    },
+    {
+     "key": "c",
+     "text": "x²D = D_t"
+    },
+    {
+     "key": "d",
+     "text": "x²D² = D_t² − 1"
+    }
+   ],
+   "context": [
+    "(VII) Given: (x³D² + x²D + 81x)y = 28x cos(ln(x⁹)) + 9x ln(x⁹)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 24,
+   "text": "The transformed equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(D_t² + 81)y = 28cos(ln(t⁹)) + 9ln(t⁹)"
+    },
+    {
+     "key": "b",
+     "text": "(D_t² + 81)y = 28cos(t) + 9t"
+    },
+    {
+     "key": "c",
+     "text": "(D_t² + 81)y = 28e^t cos(9t) + 81t e^t"
+    },
+    {
+     "key": "d",
+     "text": "(D_t² + 81)y = 28cos(9t) + 81t"
+    }
+   ],
+   "context": [
+    "(VII) Given: (x³D² + x²D + 81x)y = 28x cos(ln(x⁹)) + 9x ln(x⁹)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 25,
+   "text": "The particular solution of the transformed equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp(t) = (28/85)sin(9t) + (252/85)cos(9t) + 9t + 9"
+    },
+    {
+     "key": "b",
+     "text": "yp(t) = (14/9)t sin(9t) + t"
+    },
+    {
+     "key": "c",
+     "text": "yp(t) = (14/9)cos(9t) + t"
+    },
+    {
+     "key": "d",
+     "text": "yp(t) = (14/9)t sin(9t) + t²"
+    }
+   ],
+   "context": [
+    "(VII) Given: (x³D² + x²D + 81x)y = 28x cos(ln(x⁹)) + 9x ln(x⁹)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 26,
+   "text": "The general solution of the original equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(x) = c₁cos(9x) + c₂sin(9x) + (252/85)cos(9ln(x)) + ln(x)"
+    },
+    {
+     "key": "b",
+     "text": "y(x) = c₁e^(9x) + c₂e^(−9x) + (14/9)x sin(9x) + x"
+    },
+    {
+     "key": "c",
+     "text": "y(x) = c₁cos(9ln(x)) + c₂sin(9ln(x)) + (14/9)ln(x) sin(9ln(x)) + ln(x)"
+    },
+    {
+     "key": "d",
+     "text": "y(x) = c₁cos(9ln(x)) + c₂sin(9ln(x)) + (14/9)x sin(9ln(x)) + x²"
+    }
+   ],
+   "context": [
+    "(VII) Given: (x³D² + x²D + 81x)y = 28x cos(ln(x⁹)) + 9x ln(x⁹)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 27,
+   "text": "Laplace transform of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "17(12! / s^12) − 5/(s²+25)"
+    },
+    {
+     "key": "b",
+     "text": "17/s^13 − 40/(s²−25)"
+    },
+    {
+     "key": "c",
+     "text": "17(12! / s^12) − 8s/(s²−25)"
+    },
+    {
+     "key": "d",
+     "text": "17(12! / s^13) − 8s/(s²+25)"
+    }
+   ],
+   "context": [
+    "(VIII) For f(t) = 17t^(1/2) − 8cos(5t)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 28,
+   "text": "Laplace transform of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "297(1/((s−2)²+81) − 1/((s+2)²+81))"
+    },
+    {
+     "key": "b",
+     "text": "297((s−2)/((s−2)²+81) − (s+2)/((s+2)²+81))"
+    },
+    {
+     "key": "c",
+     "text": "594s/((s²+4)(s²+81))"
+    },
+    {
+     "key": "d",
+     "text": "297(s/((s−2)²+81) + s/((s+2)²+81))"
+    }
+   ],
+   "context": [
+    "(IX) Given the function f(t) = 66 sinh(2t) sin(9t)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 29,
+   "text": "The function f(t) can be rewritten in unit step function form as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (3t + 83)u(t + π)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (83 − 3t)u(t − π)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 3t u(t + π) + (83 + 3t)u(t − π)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 3t + (83 − 3t)u(t − π)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 3t if t < π , 83 if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 30,
+   "text": "then, Laplace transform of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 3/s² + e^(πs)(3/s² + 83/s)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 6/s³ + e^(−πs)(6/s³ − 83/s)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 3/s² − e^(−πs)(3/s² + (3π−83)/s)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 1/s² − e^(πs)(1/s² − (3π+83)/s)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 3t if t < π , 83 if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 31,
+   "text": "After completing the square F(s) will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "270/((s+10)²−225)"
+    },
+    {
+     "key": "b",
+     "text": "270/((s+5)²−225)"
+    },
+    {
+     "key": "c",
+     "text": "270/((s+5)²−25)"
+    },
+    {
+     "key": "d",
+     "text": "270/((s−10)²+225)"
+    }
+   ],
+   "context": [
+    "(XI) Given the function F(s) = 270/(s²+10s−200)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 32,
+   "text": "Then Inverse Laplace Transform of F(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "270cosh(5t)e^(15t)"
+    },
+    {
+     "key": "b",
+     "text": "270sin(15t)e^(5t)"
+    },
+    {
+     "key": "c",
+     "text": "18cos(15t)e^(−5t)"
+    },
+    {
+     "key": "d",
+     "text": "18sinh(15t)e^(−5t)"
+    }
+   ],
+   "context": [
+    "(XI) Given the function F(s) = 270/(s²+10s−200)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 33,
+   "text": "The inverse Laplace of F(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (5 + 2sin(8t) − 7e^(7t))/t"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = t(5 + 2cos(8t) − 7e^(7t))"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (5 + 2cos(8t) − 7e^(7t))/t"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 5 + 2cos(8t) − 7e^(7t)"
+    }
+   ],
+   "context": [
+    "(XII) Given the function F(s) = ln((s−7)⁷/(s³(s²+64)))"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 34,
+   "text": "The Laplace Transform of the equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 8/(s(s+3)(s+9))"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 8/((s+3)(s+9))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 8/((s−3)(s−9))"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 8/(s(s−3)(s−9))"
+    }
+   ],
+   "context": [
+    "(XIII) Given the following equation with zero initial conditions: d²y/dt² − 12 dy/dt + 27y = 8"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 35,
+   "text": "using partial fraction Y(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = (−4/9)(1/(s−3)) + (4/27)(1/(s−9))"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = (8/27)(1/s) − (4/9)(1/(s+3)) + (4/27)(1/(s+9))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = (−4/9)(1/(s−3)) + (4/27)(1/(s+9))"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = (8/27)(1/s) − (4/9)(1/(s−3)) + (4/27)(1/(s−9))"
+    }
+   ],
+   "context": [
+    "(XIII) Given the following equation with zero initial conditions: d²y/dt² − 12 dy/dt + 27y = 8"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 36,
+   "text": "The solution y(t) is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (−4/9)e^(3t) + (4/27)e^(9t)"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = (8/27) − (4/9)e^(3t) + (4/27)e^(9t)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = (8/27) − (4/9)e^(−3t) + (4/27)e^(−9t)"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = (−4/9)e^(3t) + (4/27)e^(−9t)"
+    }
+   ],
+   "context": [
+    "(XIII) Given the following equation with zero initial conditions: d²y/dt² − 12 dy/dt + 27y = 8"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 37,
+   "text": "This function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "not periodic and neither even nor odd"
+    },
+    {
+     "key": "b",
+     "text": "periodic and even"
+    },
+    {
+     "key": "c",
+     "text": "periodic and neither even nor odd"
+    },
+    {
+     "key": "d",
+     "text": "periodic and odd"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12+8t if −3 ≤ t < 0 , 12−8t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 38,
+   "text": "The period of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "period = 2π"
+    },
+    {
+     "key": "b",
+     "text": "period = 6"
+    },
+    {
+     "key": "c",
+     "text": "period = 3π"
+    },
+    {
+     "key": "d",
+     "text": "period = 3"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12+8t if −3 ≤ t < 0 , 12−8t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 39,
+   "text": "Fourier constant a_n is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a_n = (2/3)∫₀³(12 − 8t)sin(nπt/3)dt"
+    },
+    {
+     "key": "b",
+     "text": "a_n = (1/3)∫₋₃³(12 − 8t)cos(nπt/3)dt"
+    },
+    {
+     "key": "c",
+     "text": "a_n = (2/3)∫₀³(12 − 8t)cos(nπt/3)dt"
+    },
+    {
+     "key": "d",
+     "text": "a_n = (2/3)∫₋₃⁰(12 − 8t)cos(nπt/3)dt"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12+8t if −3 ≤ t < 0 , 12−8t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 40,
+   "text": "Fourier constants are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a₀ = 0, b_n = 0, a_n = 48/(πn), n = 1,3,5,…"
+    },
+    {
+     "key": "b",
+     "text": "a₀ = 0, b_n = 0, a_n = 96/(πn)², n = 1,3,5,…"
+    },
+    {
+     "key": "c",
+     "text": "a₀ = 0, a_n = 0, b_n = 96/(πn)², n = 1,3,5,…"
+    },
+    {
+     "key": "d",
+     "text": "a₀ = 48, b_n = 0, a_n = 96/(πn)², n = 1,3,5,…"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12+8t if −3 ≤ t < 0 , 12−8t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 41,
+   "text": "Fourier series is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 24 + Σ(n=1,3,5,…) (96/(πn)²) sin(nπt/3)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = Σ(n=1,3,5,…) (96/(πn)²) cos(nπt/3)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = Σ(n=1,2,3,…) (96/(πn)²) sin(nπt/3)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 24 + Σ(n=1,3,5,…) (48/(πn)) cos(nπt/3)"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12+8t if −3 ≤ t < 0 , 12−8t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 42,
+   "text": "The above integration is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Line integral."
+    },
+    {
+     "key": "b",
+     "text": "Double integral with vertical strips."
+    },
+    {
+     "key": "c",
+     "text": "Polar integral."
+    },
+    {
+     "key": "d",
+     "text": "Double integral with horizontal strips."
+    }
+   ],
+   "context": [
+    "(XV) For the following integral I = ∫[x=0→e^24] ∫[y=0→√x] 60x dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 43,
+   "text": "The result of first step of integration after substitution is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫[y=0→√x] (60/2)(x)dy"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫[y=0→√x] 60(e^24 + √x)dy"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫[x=0→e^24] 60x^(1/2)dx"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫[x=0→e^24] 60x^(3/2)dx"
+    }
+   ],
+   "context": [
+    "(XV) For the following integral I = ∫[x=0→e^24] ∫[y=0→√x] 60x dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 44,
+   "text": "The above integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = 60e^36"
+    },
+    {
+     "key": "b",
+     "text": "I = 24(e^60 − 1)"
+    },
+    {
+     "key": "c",
+     "text": "I = 24e^60"
+    },
+    {
+     "key": "d",
+     "text": "I = 0"
+    }
+   ],
+   "context": [
+    "(XV) For the following integral I = ∫[x=0→e^24] ∫[y=0→√x] 60x dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 45,
+   "text": "If the order of this integration is changed, the integral will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫[x=0→e^24] ∫[y=0→e^12] 60x dy dx"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫[y=0→√x] ∫[x=0→e^24] 60x dx dy"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫[x=0→e^24] ∫[y=0→√x] 60x dy dx"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫[y=0→e^12] ∫[x=y²→e^24] 60x dx dy"
+    }
+   ],
+   "context": [
+    "(XV) For the following integral I = ∫[x=0→e^24] ∫[y=0→√x] 60x dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 46,
+   "text": "We use the polar coordinates as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫₀^(2π) ∫₂⁹ 5 sinh(r)/r dr dθ"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫₀^(2π) ∫₂⁹ 5 sinh(r) dr dθ"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫₀^π ∫₂⁹ 5 sinh(r²) dr dθ"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫₀^(2π) ∫₂⁹ 5r² sinh(r) dr dθ"
+    }
+   ],
+   "context": [
+    "(XVI) Compute the following integral I = ∫∫_R 5 sinh(√(x²+y²))/√(x²+y²) dx dy where R is the region bounded by x²+y² = 2² and x²+y² = 9²"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 47,
+   "text": "This integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(5/2)π(cosh(9) − cosh(2))"
+    },
+    {
+     "key": "b",
+     "text": "10π(sinh(9) − sinh(2))"
+    },
+    {
+     "key": "c",
+     "text": "5π(cosh(2) − cosh(9))"
+    },
+    {
+     "key": "d",
+     "text": "10π(cosh(9) − cosh(2))"
+    }
+   ],
+   "context": [
+    "(XVI) Compute the following integral I = ∫∫_R 5 sinh(√(x²+y²))/√(x²+y²) dx dy where R is the region bounded by x²+y² = 2² and x²+y² = 9²"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 48,
+   "text": "The area of this region can be calculated with horizontal strips as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫[x=4/y→y] ∫[y=2→9] dx dy"
+    },
+    {
+     "key": "b",
+     "text": "∫[y=2→9] ∫[x=4/y→y] dx dy"
+    },
+    {
+     "key": "c",
+     "text": "∫[y=4/x→x] ∫[x=2→9] x dy dx"
+    },
+    {
+     "key": "d",
+     "text": "∫[x=2→9] ∫[y=4/x→x] dy dx"
+    }
+   ],
+   "context": [
+    "(XVII) For the region bounded by yx = 4 , y = x and y = 9"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 49,
+   "text": "The result of first step of integration after substitution is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫[x=2→9] (x − 4/x)dx"
+    },
+    {
+     "key": "b",
+     "text": "∫[x=4/y→y] 7dy"
+    },
+    {
+     "key": "c",
+     "text": "∫[y=2→9] (y − 4/y)dy"
+    },
+    {
+     "key": "d",
+     "text": "∫[y=4/x→x] 7x dx"
+    }
+   ],
+   "context": [
+    "(XVII) For the region bounded by yx = 4 , y = x and y = 9"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 50,
+   "text": "If (ρt = 13x), the first moment about x-axis can be calculated as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫[y=4/x→x] ∫[x=2→9] 13x³ dy dx"
+    },
+    {
+     "key": "b",
+     "text": "∫[y=2→9] ∫[x=4/y→y] 13xy dx dy"
+    },
+    {
+     "key": "c",
+     "text": "∫[x=2→9] ∫[y=4/x→x] 13x² dy dx"
+    },
+    {
+     "key": "d",
+     "text": "∫[x=4/y→y] ∫[y=2→9] 13xy² dx dy"
+    }
+   ],
+   "context": [
+    "(XVII) For the region bounded by yx = 4 , y = x and y = 9"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 51,
+   "text": "Green's theorem of the problem can be expressed by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∮_C (6y + √x)dx + (19x + e^(6y))dy = ∬_R (1)dx dy"
+    },
+    {
+     "key": "b",
+     "text": "∮_C (6y + √x)dx + (19x + e^(6y))dy = ∬_R (13)dx dy"
+    },
+    {
+     "key": "c",
+     "text": "∮_C (6y + √x)dx + (19x + e^(6y))dy = ∬_R (19x − 6y)dx dy"
+    },
+    {
+     "key": "d",
+     "text": "∮_C (6y + √x)dx + (19x + e^(6y))dy = ∬_R (13x)dx dy"
+    }
+   ],
+   "context": [
+    "(XVIII) Given: ∮_C (6y + √x)dx + (19x + e^(6y))dy where C is a square with vertices A(0,0), B(5,0), C(5,5) and D(0,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 52,
+   "text": "The line integral along the line CD is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫[x=0→5] (√x)dx"
+    },
+    {
+     "key": "b",
+     "text": "∫[x=0→5] (30 + √x)dx"
+    },
+    {
+     "key": "c",
+     "text": "∫[x=0→5] (30 + √x)dy"
+    },
+    {
+     "key": "d",
+     "text": "∫[x=0→5] (30 + √x)dx"
+    }
+   ],
+   "context": [
+    "(XVIII) Given: ∮_C (6y + √x)dx + (19x + e^(6y))dy where C is a square with vertices A(0,0), B(5,0), C(5,5) and D(0,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 53,
+   "text": "The double integral inside the square is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫[y=0→5] ∫[x=0→5] (13y)dx dy"
+    },
+    {
+     "key": "b",
+     "text": "∫[y=0→5] ∫[x=0→5] (13)dx dy"
+    },
+    {
+     "key": "c",
+     "text": "∫[y=0→5] ∫[x=0→5] (13x)dx dy"
+    },
+    {
+     "key": "d",
+     "text": "∫[y=0→5] ∫[x=0→5] (1)dx dy"
+    }
+   ],
+   "context": [
+    "(XVIII) Given: ∮_C (6y + √x)dx + (19x + e^(6y))dy where C is a square with vertices A(0,0), B(5,0), C(5,5) and D(0,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2021",
+   "paper_title": "فاينل ٢٧/٠٢/٢٠٢١ — نموذج ٧٠٥٤",
+   "paper_date": "٢٧/٠٢/٢٠٢١",
+   "paper_kind": "final",
+   "number": 54,
+   "text": "The total value of double integral inside the square is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "5"
+    },
+    {
+     "key": "b",
+     "text": "325"
+    },
+    {
+     "key": "c",
+     "text": "162.5"
+    },
+    {
+     "key": "d",
+     "text": "13"
+    }
+   ],
+   "context": [
+    "(XVIII) Given: ∮_C (6y + √x)dx + (19x + e^(6y))dy where C is a square with vertices A(0,0), B(5,0), C(5,5) and D(0,5)"
+   ]
   }
  ],
  "notes": [
-  "الصفحة فيها ٥ أوراق رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، وفاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢). لسه فاضل: فاينل ٢٧/٠٢/٢٠٢١، ميد ٢٠٢٣، وميدات ٢٠١٩/٢٠٢٠/٢٠٢١. كل الأسئلة اتقرت من صور الورق الأصلية.",
+  "الصفحة فيها ٦ أوراق رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، فاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢)، وفاينل ٢٧/٠٢/٢٠٢١ (نموذج ٧٠٥٤ — ٥٤ سؤال، ورقة قسم مدني EMP 102a لنفس المقرر). لسه فاضل: فاينل ١٥/٠١/٢٠٢٢، ميد ٢٢/١١/٢٠٢٣، وميدات ٢٠١٩/٢٠٢٠/٢٠٢١. كل الأسئلة اتقرت من صور الورق الأصلية.",
   "الاختيارات في الورقة دي معادلات مطبوعة كصور، فاتكتبت هنا كنص رياضي (كسور وأسس وأقواس) بنفس ترتيبها. الأجزاء اللي كانت مش واضحة في السكان سيبتها زي ما هي مطبوعة.",
-  "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة."
+  "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة.",
+  "فاينل ٢٧/٠٢/٢٠٢١: خيارات سؤال ٢٧ مطبوعة في الأصل بكسر مكسور (البسط ظاهر 12! والمقام s^12) — منقولة زي ما هي ومحاولة تصحيحها هتبقى تخمين. سؤال ٢٨ في الورق فيه كلمة Error حمراء مطبوعة جوّه نص السؤال، مش جزء من المسألة."
  ],
  "all_pages": 3
 }
