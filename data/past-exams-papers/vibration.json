@@ -183,16 +183,18 @@
   },
   {
    "id": "vib-final-2017",
-   "title": "فاينل ٢٠١٧",
+   "title": "فاينل ١٨ ديسمبر ٢٠١٧",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٧",
+   "date": "١٨ ديسمبر ٢٠١٧",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2017.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2017-p-01.jpg",
     "exams/papers/vibration/vib-final-2017-p-02.jpg"
-   ]
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة (10/12/12/14/16/16). الهيدر مطبوع عليه «(سود)» من غير توضيح، وقسم Mech. Design & Production، والكود م.٣٠٢."
   },
   {
    "id": "vib-mid-2017",
