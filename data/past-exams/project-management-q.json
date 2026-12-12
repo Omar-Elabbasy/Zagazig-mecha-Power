@@ -1,0 +1,314 @@
+{
+ "subject": "إدارة المشروعات الهندسية — Engineering Project Management",
+ "generated_at": "2026-12-12",
+ "paper_count": 7,
+ "question_count": 24,
+ "notes": [
+  "امتحانات مقرر إدارة المشروعات الهندسية — الفرقة التالتة، الترم الثاني.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو علامات أو حلول أو كتابة بخط اليد على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "pm-final-2025",
+   "title": "فاينل ٣/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/project-management/pm-final-2025.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "فاينل ٣/٦/٢٠٢٥ — ٥ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2024/2025 (Term No.2)، Specialization: Mechanical Power Eng، Course Name: Engineering Project Management، Course Code: INE 302، Department: Industrial Engineering، Final Term Exam، Date: 3/6/2025، Time: 3 Hours، No. of parts: 1، No. of pages: 2، No. of Questions: 5، Full Mark: 70»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد.",
+   "question_count": 5
+  },
+  {
+   "id": "pm-mid-2023",
+   "title": "ميد ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 1,
+   "pdf": "exams/papers/project-management/pm-mid-2023.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "ميد ٢٠٢٣ — سؤالين (٣ + ١٣ درجة)، الدرجة الكلية ٢٥، والمدة ٦٠ دقيقة، Model «B». الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2022/2023 (Term No.2)، Specialization: Mechanical Eng. Dep.، Course Name: Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Time: 60 Minutes، No. of pages: 2، No. of Questions: 2، Full Mark: 25». ملاحظة: التاريخ مطبوع على الورقة «4/4/2013» وهو غلط واضح (السنة الدراسية ٢٠٢٢/٢٠٢٣)، وعنوانها بالسنة بس. كمان الملف صفحة واحدة فيها السؤال (1-b) والسؤال (2-b) بس، والورقة نفسها مكتوب إنها صفحتين — يعني جزء من الورقة (الأسئلة اللي قبل دي) مش موجود في السكان، فالصفحات ممكن تكون ناقصة.",
+   "question_count": 2
+  },
+  {
+   "id": "pm-mid-2019",
+   "title": "ميد ٢/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2019.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "ميد ٢/٤/٢٠١٩ — سؤالين (٧ + ٢٣٫٢٥ درجة)، الدرجة الكلية ٣٠، والمدة ٧٥ دقيقة، Model «A». الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2018/2019 (Term No.2)، Course Name: Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Date: 2/4/2019، Time: 75 Minutes، No. of pages: 3، No. of Questions: 2، Full Mark: 30»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم الأحمر — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد.",
+   "question_count": 2
+  },
+  {
+   "id": "pm-final-2018",
+   "title": "فاينل ٦/٦/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-final-2018.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "فاينل ٦/٦/٢٠١٨ — ٥ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2017/2018 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 401، Department: Mechanical Power، Final Term Exam، Date: 6/6/2018، Time: 3 Hours، No. of pages: 3، No. of Questions: 5، Full Mark: 70»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد. السكان عليه علامة مائية «Scanned by CamScanner»، سايبينها زي ما هي.",
+   "question_count": 5
+  },
+  {
+   "id": "pm-final-2017",
+   "title": "فاينل ٣/٦/٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٧",
+   "pages": 2,
+   "pdf": "exams/papers/project-management/pm-final-2017.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "فاينل ٣/٦/٢٠١٧ — ٤ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2016/2017 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 326، Department: Industrial Engineering، Final Term Exam، Date: 3/6/2017، Time: 3 Hours، No. of parts: 1، No. of pages: 2، No. of Questions: 4، Full Mark: 70»، ومكتوب فيه «يسمح للطلاب باستخدام جداول المنشآت الطبيعية». الممتحنين: Dr. Hesham Alawady & Dr. Mansour Abou Gamila. الورقة عليها شخبطة بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 4
+  },
+  {
+   "id": "pm-final-2016",
+   "title": "فاينل ١/٦/٢٠١٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٦",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-final-2016.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "فاينل ١/٦/٢٠١٦ — ٤ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2015/2016 (Term No.2)، Specialization: Industrial Engineering، Course Name: Project Management، Course Code: INE 401، Department: Mechanical Power، Final Term Exam، Date: 1/6/2016، Time: 3 Hours، No. of pages: 3، No. of Questions: 4، Full Mark: 70». الممتحن: Dr. Mansour Abou Gamila. الورقة مطبوعة ونضيفة.",
+   "question_count": 4
+  },
+  {
+   "id": "pm-mid-2017",
+   "title": "ميد ٤/٤/٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2017.pdf",
+   "course": "إدارة المشروعات الهندسية — Engineering Project Management",
+   "note": "ميد ٤/٤/٢٠١٧ — ٣ أسئلة (١٣ + ١٧ درجة)، الدرجة الكلية ٣٠، والمدة ٧٥ دقيقة، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2016/2017 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Date: 4/4/2017، Time: 75 minutes، No. of pages: 2، No. of Questions: 3، Full Mark: 30». الورقة عليها إجابات أسئلة الصواب والخطأ (T/F) وحل مسألة الشبكة بخط اليد في آخرها — سايبينها زي ما هي، ومش بننقل أي إجابات أو حلول بخط اليد.",
+   "question_count": 2
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "pm-final-2025",
+   "number": 1,
+   "text": "Q1 (٤ درجات) — اختيار من متعدد، ٨ بنود: إعادة ترتيب الموارد للحفاظ على مستويات ثابتة (leveling)، تركيز عملية التحكم في الجدول، متى توجد الـ slack/float في الشبكة، فايدة مخطط جانت، الغرض من النشاط الوهمي (dummy activity)، تقدير أقل وقت ممكن لأداء النشاط، إعادة ترتيب الموارد، ومشروع تحويل السيارات من بنزين لغاز.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2025، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 302، Mechanical Power Eng، Term No.2 2024/2025."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2025",
+   "number": 2,
+   "text": "Q2 (١٤ درجة) — a) استخدم مثال مشروع تعرفه أو مهتم بيه وطوّر scope statement فيه أمثلة لكل العناصر (٤ درجات). b) قارن بين أسلوب القيادة البيروقراطي والديمقراطي (٤ درجات). c) شركة ABC بتفكر في مشروعين لمدة ٥ سنوات ومعدل العائد ١٠٪: استثمارات المشروع الأول ١٫٢٦٠٫٠٠٠ جنيه وتكلفة تشغيل سنوية ١٨٥٫٠٠٠ جنيه، والمشروع التاني استثماراته ١٫٣٢٠٫٠٠٠ جنيه وتكلفة تشغيل ١٦٠٫٠٠٠ جنيه، وإيراد كل مشروع بالجدول (المشروع الأول: ٦٠٠٠٠٠ و٥٦٠٠٠٠ و٥٠٠٠٠٠ و٤٥٠٠٠٠ و٣٠٠٠٠٠، والتاني: ٦٣٠٠٠٠ و٥٤٠٠٠٠ و٤٨٠٠٠٠ و٤٤٠٠٠٠ و٤٤٠٠٠٠) → أيهما الأولوية بناءً على العائد على الاستثمار وليه (٦ درجات).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2025، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 302، Mechanical Power Eng، Term No.2 2024/2025."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2025",
+   "number": 3,
+   "text": "Q3 (١٠ درجات) — شركة نسيج عايزة تعمل شبكة مشروع لتركيب نظام حوسبة جديد لمعالجة الطلبات يربط الشركة بالعملاء والموردين: تركيب أجهزة الكمبيوتر، وتطوير نظام معالجة الطلبات، وتوظيف ناس لتشغيل النظام وتدريبهم بعد التوظيف، وبعد ما النظام يتطور بيتختبر يدويًا للتأكد من منطقه، وبعد تركيب الأجهزة الجديدة بتتختبر الأجهزة ويتدرّب الأفراد الجدد على النظام المحوسب، والتجربة النهائية للنظام متوقفة على تدريب النظام واختباره، وتصحيح أخطاء النظام النهائي بعد اختبار الأجهزة → من الوصف ده، حدد علاقات الأسبقية بين الأنشطة وطوّر شبكة للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2025، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 302، Mechanical Power Eng، Term No.2 2024/2025."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2025",
+   "number": 4,
+   "text": "Q4 (٢٢ درجة) — مشروع «الدمج» بين شركتي Global Tea وOrganic Juice، والأنشطة ومددها بالأيام وتكاليفها بآلاف الجنيهات في جدول (١٤ نشاط A–N مع successors، normal/crash time، normal/crash cost) → a) طوّر شبكة AON، b) حدد المسار الحرج ومدة المشروع والتكلفة الكلية بالأوقات الطبيعية، c) لو المشروع لازم يخلص في ١٠٦ يوم احسب الأنشطة اللي تتضغط والمسار الحرج للشبكة المضغوطة والتكلفة الكلية، d) بافتراض أن العلاقة بين G وH من نوع finish to start بفاصل ٥ أيام وبين K وM من نوع finish to start بفاصل يومين، احسب الزمن الكلي للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2025، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 302، Mechanical Power Eng، Term No.2 2024/2025."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2025",
+   "number": 5,
+   "text": "Q5 (٢٠ درجة) — مشروع لتصنيع مكبس هيدروليكي، ١٢ نشاط (A–L) مع predecessors والزمن بالأيام وعدد الموظفين → a) ارسم مخطط جانت على أساس أوقات البداية المبكرة وحدد عدد الأيام المطلوبة والمسار الحرج، b) لو المعدة اللازمة للنشاط E اتضررت واحتاجت ٣ أيام تصليح، إيه تأثير ذلك على الزمن الكلي، c) لو عدد الموظفين المتاح ٧ ارسم جانت وحدد أقل زمن لإتمام المشروع، d) لو الأنشطة G وH وI بتستخدم نفس المعدة المتاح منها وحدتين ارسم جانت وحدد أقل زمن للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2025، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 302، Mechanical Power Eng، Term No.2 2024/2025."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2023",
+   "number": 1,
+   "text": "Question (1-b) — ٣ درجات. شركة عملت مصفوفة تقييم مرجحة (weighted scoring matrix) لخمسة مشاريع، بالمعايير: strong sponsor (٢)، support strategy (٥)، improve quality (٤)، rate on investment (٣)، competition (٢)، fill market gap (٣)، ودرجات المشاريع الخمسة في جدول → ١) المشروع الأعلى أولوية، ٢) المشروع الأقل أولوية، ٣) لو وزن «Improve quality» اتغير من ٤ إلى ٥ هل اختيار المشروع يتغير؟، ٤) بناءً على إجابتك، أعلى مشروعين في الدرجة المرجحة.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Model B، Time 60 Minutes، No. of Questions 2، Full Mark 25، INE 401، 2022/2023 (Term No.2). التاريخ المطبوع على الورقة 4/4/2013 وهو غلط واضح."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2023",
+   "number": 2,
+   "text": "Question (2-b) — ١٣ درجة (٣+٣+١+٢+٢+٢). شركة تصنيع بتخطط لتركيب نظام تصنيع مرن جديد، والأنشطة (A–Q) مع predecessors والأزمنة المتفائلة والأكثر احتمالًا والمتشائمة → a) طوّر شبكة AON، b) طوّر جدولًا تفصيليًا لكل الأنشطة، c) حدد الطول المتوقع للمشروع والمسار الحرج، d) احتمال إتمام المشروع في ٤٨ يوم، e) احتمال أن يستغرق المشروع بين ٤٨ و٥٠ يوم، f) لو العلاقة بين النشاطين J وN من نوع finish to start بفاصل ٥ أيام، إيه تأثير الفاصل على الزمن الكلي.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Model B، Time 60 Minutes، No. of Questions 2، Full Mark 25، INE 401، 2022/2023 (Term No.2). التاريخ المطبوع على الورقة 4/4/2013 وهو غلط واضح."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2019",
+   "number": 1,
+   "text": "Question No. (1) — ٧ درجات. صواب أو خطأ، ١٤ بندًا: مخطط PERT، المسار الحرج وأحدث تاريخ إتمام، نموذج مقترح المشروع وتصنيفه، الـ slack في الأنشطة غير الحرجة، معايير الاختيار الاستراتيجية والتشغيلية، أكتر من مسار حرج، الأنشطة الحرجة والجدول، ربط المشروع باستراتيجية المنظمة، الأنشطة المتزامنة، حساب الـ slack بعد الـ forward/backward pass، تأثير تأخير نشاط له slack، أول مرحلة في دورة حياة المشروع، الـ forward scheduling، وعلاقة start-to-finish.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Model A، Date 2/4/2019، Time 75 Minutes، No. of Questions 2، Full Mark 30، INE 401."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2019",
+   "number": 2,
+   "text": "Question No. (2) — ٢٣٫٢٥ درجة (٦ أسئلة اختيار من متعدد + ١٧ سؤالًا على مسألة). مشروع تركيب نظام كمبيوتر فيه ١٤ نشاطًا مع successors والزمن بالأيام والتكلفة بالجنيه في جدول → بنود ١٥–٢٠ اختيار من متعدد (توصيف الـ deliverable، عملية التحكم في الجدول، مخرجات تخطيط المشروع، المسار الحرج، القيمة الحالية، مرحلة دورة حياة المشروع المسؤولة عن الأهداف)، وبنود ٢١–٤٢ على نفس الشبكة: أوقات البداية المبكرة والمتأخرة والنهائية والـ slack لعدة أنشطة، الزمن الكلي للمشروع، الأنشطة اللي تأخيرها بيأخر المشروع، المسار الحرج، تأثير تأخير أنشطة معينة، أثر فواصل زمنية (finish to finish بفاصل ٧ أيام وstart to start بفاصل ٤ أيام)، ومعدل العائد والقيمة الحالية للاستثمار.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Model A، Date 2/4/2019، Time 75 Minutes، No. of Questions 2، Full Mark 30، INE 401."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2018",
+   "number": 1,
+   "text": "Question No. (1) — ١٤ درجة. صواب أو خطأ مع تصحيح الخطأ، ٢٠ بندًا: مراحل دورة حياة المشروع، مخططات جانت، تعريف المشروع، مخطط PERT والعلاقات، التقدير المتشائم، إضافة أفراد للفريق عند التأخر، التخطيط وWBS، الـ forward scheduling، تسوية الموارد، المسار الحرج وأحدث تاريخ إتمام، الانحراف المعياري، تقليل زمن نشاط حرج والتكاليف غير المباشرة، إدارة المخاطر، أهداف «must»، Resource Breakdown Structure، تأثير تأخير نشاط له slack، العلاقات الزمنية بين الأنشطة، ونموذج مقترح المشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 6/6/2018، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2018",
+   "number": 2,
+   "text": "Question No. (2) — ١٥ درجة. اختيار الإجابة الصحيحة، ١٠ بنود: التوصيف الدقيق للـ deliverable، العمليات الخمس الأساسية في المشروع، مخرجات تخطيط المشروع للجدول، تركيز عملية التحكم في الجدول، تقليل مدة المشروع بأقل تكلفة، المسار الحرج، الغرض من النشاط الوهمي، القيمة الحالية، تسوية الموارد (leveling)، وأهداف SMART.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 6/6/2018، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2018",
+   "number": 3,
+   "text": "Question No. (3) — ١٧ درجة. شركة ABC بتفكر في مشروعين، معدل العائد ٦٪ والتضخم متوقع ٢٪: المشروع الأول استثماراته ٥٠٠٠٠٠ جنيه وعمره ٥ سنوات وتكلفة تشغيل سنوية ١٤٠٠٠٠ جنيه وتكلفة إضافية ٢٠٠٠٠ جنيه في السنة الثالثة، والمشروع التاني ٤٥٠٠٠٠ جنيه وعمره ٤ سنوات وتكلفة تشغيل ١٦٠٠٠٠ جنيه، والإيرادات في جدول → أيهما الأولوية بناءً على العائد على الاستثمار وليه؟",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 6/6/2018، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2018",
+   "number": 4,
+   "text": "Question No. (4) — ٢٢ درجة (٥+٥+٤+٨). شركة تصنيع أسطوانات صلب عالية الضغط، الأنشطة (A–M) مع predecessors والزمن بالأيام وعدد العمال في جدول → a) ارسم مخطط جانت على أساس أوقات البداية المبكرة وحدد عدد الأيام والمسار الحرج، b) لو عدد العمال المتاح ١٣ ارسم جانت وحدد أقل زمن للمشروع، c) لو الأنشطة F وG وH بتستخدم نفس المعدة المتاح منها وحدتان حدد أقل زمن للمشروع، d) بافتراض أن الزمن المتوقع هو اللي في (a) ومجموع تباينات أنشطة المسار الحرج ٣: احسب احتمال إتمام المشروع قبل ٥٦ يوم، واحتمال أن يستغرق بين ٥٦ و٦٠ يوم، وعدد الأيام اللازمة لإتمام المشروع باحتمال ٠٫٩٥.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 6/6/2018، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2018",
+   "number": 5,
+   "text": "Question No. (5) — ٢٢ درجة (٤+٤+١٠+٤). مشروع تركيب نظام كمبيوتر فيه ١٤ نشاطًا مع successors والزمن بالأيام والتكلفة بالجنيه (normal وcrash) في جدول → a) طوّر شبكة AOA، b) حدد المسار الحرج والمدة المتوقعة بالأوقات الطبيعية، c) لو المشروع لازم يخلص في ٣٠ يوم، إيه الأنشطة اللي تتضغط والأنشطة الحرجة في الشبكة المضغوطة والتكلفة الكلية، d) بافتراض أن العلاقة بين H وJ من نوع finish to finish بفاصل ٧ أيام وبين M وN من نوع start to start بفاصل ٤ أيام، احسب الزمن الكلي للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 6/6/2018، Time 3 Hours، No. of Questions 5، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2017",
+   "number": 1,
+   "text": "Question No. (1) — ١٥ درجة (٨+٧). a) صواب أو خطأ، ١٦ بندًا: أوقات شبكة المشروع والموارد، الأنشطة المتوازية، المسار الحرج وأقصر زمن، الـ Free slack، علاقة finish-to-start، الـ Burst activity، المشاريع المحدودة الوقت، تسوية الموارد، تقليل زمن نشاط حرج والتكاليف غير المباشرة، تأخير نشاط له slack، قوة مؤيدي المشاريع في الاختيار، الـ crash time، تكامل إدارة المشروعات وتقييم المخاطر، تحسين الجودة والاعتمادية، توزيع الموارد، وتنفيذ الاستراتيجيات. b) إيه مراحل دورة حياة المشروع؟ وليه الـ slack مهم لمدير المشروع؟",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2017، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 326، Industrial Engineering."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2017",
+   "number": 2,
+   "text": "Question No. (2) — ٢٠ درجة. محمد وعلي مستشارين كمبيوتر بيفكروا في مشروع مشترك لتطوير برنامج تجاري صغير لحاسبات شخصية فيه حسابات علمية لقطاع هندسي، والأنشطة ١٤ نشاطًا (A–N) مع predecessors والأزمنة الطبيعية والـ crash والتكاليف بالجنيه في جدول → a) طوّر شبكة AOA للمشروع، b) حدد المسار الحرج والمدة المتوقعة بالأوقات الطبيعية، c) اعمل نموذج برمجة خطية لحل مشكلة CPM لو المشروع لازم يخلص في ٤٣ يوم بأقل تكلفة، d) بافتراض أن التكاليف غير المباشرة ٢٥٠ جنيه في اليوم، احسب العدد الأمثل لأيام تنفيذ المشروع والتكلفة الكلية عنده والتوفير من ضغط المشروع، وحدد الأنشطة اللي لازم تتقلل بالظبط.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2017، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 326، Industrial Engineering."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2017",
+   "number": 3,
+   "text": "Question No. (3) — ١٨ درجة. مدير مشروع جمع الأنشطة اللازمة لتركيب نظام معلومات في شركته، ١٥ نشاطًا (A–O) مع predecessors والأزمنة المتفائلة والأكثر احتمالًا والمتشائمة في جدول → a) طوّر شبكة AON، b) حدد أوقات البداية والنهائية المبكرة والمتأخرة والـ total and free float لكل الأنشطة، c) حدد الطول المتوقع للمشروع والمسار الحرج، d) احتمال إتمام المشروع في ١٣٠ يوم، e) احتمال أن يستغرق بين ١٣٥ و١٤٥ يوم، f) بافتراض أن العلاقة بين F وH من نوع finish to finish بفاصل ٢٠ يوم وبين J وM من نوع start to start بفاصل ١٥ يوم، إيه تأثير الفواصل على الزمن الكلي.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2017، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 326، Industrial Engineering."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2017",
+   "number": 4,
+   "text": "Question No. (4) — ١٧ درجة. ناشر عنده عقد مع مؤلف لنشر كتاب، ومدير المشروع حدد الأنشطة والأزمنة بالأيام في جدول (١٢ نشاط A–L مع successors والزمن وعدد العمال) → a) ارسم مخطط جانت على أساس أوقات البداية المبكرة وحدد عدد الأيام المطلوبة والمسار الحرج، b) لو عدد العمال المتاح ٩ ارسم جانت وحدد أقل زمن للمشروع، c) لو النشاطين D وE بيستخدموا نفس المعدة المتاح منها وحدة واحدة، ارسم جانت وحدد أقل زمن للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 3/6/2017، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 326، Industrial Engineering."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2016",
+   "number": 1,
+   "text": "Question No. (1) — ١٥ درجة (٦+٤+٥). a) صواب أو خطأ، ١٢ بندًا: استجابة مدير المشروع للتغييرات، الأنشطة الحرجة، الأنشطة المتزامنة عند نفس الحدث، الـ slack في الأنشطة غير الحرجة، ربط المشروع باستراتيجية المنظمة، تأثير تأخير نشاط له slack، أكتر من مسار حرج، الانحراف المعياري، توزيع الموارد، تعريف الـ crashing، حساب الـ slack، وتأخير نشاط حرج. b) أكمل الفراغ: نشاط له أكتر من نشاط سابق، مقياس زمن استرجاع استثمار المشروع، تعريف الـ free slack، وخصائص المشروع. c) إيه مجالات المعرفة التسعة لإدارة المشروعات (nine Project Management Knowledge Areas)؟",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 1/6/2016، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2016",
+   "number": 2,
+   "text": "Question No. (2) — ١٨ درجة. مشروع وصفه بعلاقات أسبقية بين الأنشطة A–M (مكتوبة جملة جملة)، والأنشطة مع الزمن بالأيام وعدد العمال في جدول → a) ارسم مخطط جانت على أساس أوقات البداية المبكرة وحدد عدد الأيام والمسار الحرج، b) لو ماكينة النشاط H اتضررت واحتاجت ٣ أيام تصليح، إيه مقدار التأخير في الزمن الكلي، c) لو الأنشطة F وG وH بتستخدم نفس الماكينة المتاح منها وحدتين، ارسم جانت وحدد الأيام المضافة للمشروع، d) لو عدد العمال المتاح ٨ ارسم جانت وحدد أقل زمن للمشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 1/6/2016، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2016",
+   "number": 3,
+   "text": "Question No. (3) — ١٧ درجة. جدول بمدد وتكاليف أنشطة مشروع جديد (الأنشطة بأرقام العقد 1,2 و1,3 … و10,11 مع normal/crash time وnormal/crash cost) → a) طوّر شبكة للمشروع، b) احسب الزمن الكلي والتكلفة الكلية بالأوقات الطبيعية وحدد المسار الحرج، c) بافتراض أن التكاليف غير المباشرة ٢٠٠ جنيه في اليوم، احسب العدد الأمثل لأيام تنفيذ المشروع والتكلفة الكلية عنده والتوفير من ضغط المشروع.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 1/6/2016، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-final-2016",
+   "number": 4,
+   "text": "Question No. (4) — ٢٠ درجة. تركيب محطة مقياس مطر/حساس رياح دقيقة مع معدات قياس عن بعد داخل مبنى صغير لتسجيل كل القراءات، والأنشطة (A–U) مع successors والزمن المتوقع بالأيام في جدول → a) اعمل مخطط أسبقية (precedence diagram) للمشروع، b) حدد أوقات البداية والنهائية المبكرة والمتأخرة والـ total and free float لكل الأنشطة، c) حدد الطول المتوقع للمشروع والمسار الحرج، d) بمعرفة أن احتمال إتمام المشروع في ٥٥ يوم أو أقل ٥٪ واحتمال أن يستغرق أكتر من ٥٨ يوم ١٤٪، احسب الزمن المتوقع الكلي µ والانحراف المعياري للمشروع، e) بافتراض أن العلاقة بين Q وS من نوع finish to finish بفاصل ٣ أيام وبين T وU من نوع start to start بفاصل ٤ أيام، إيه تأثير الفواصل على الزمن الكلي.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Date 1/6/2016، Time 3 Hours، No. of Questions 4، Full Mark 70، INE 401، Mechanical Power."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2017",
+   "number": 1,
+   "text": "Question No. (1) — ١٣ درجة (٥+٤+٤). a) صواب أو خطأ، ١٠ بنود: حساب الـ slack بعد الـ forward/backward pass، الانحراف المعياري، قوة مؤيدي المشاريع في الاختيار، تحديد الهدف والمؤشرات القابلة للقياس، تقييم مخاطر محفظة المشروعات، استجابة مدير المشروع للتغييرات، أهمية تحديد التبعيات لتحليل المسار الحرج، الـ forward pass، تأثير تأخير نشاط له slack، وفترة الاسترداد (Pay Back Period). b) أكمل الفراغ: نماذج التقييم متعددة الأوزان، فجوة التنفيذ (Implementation Gap)، تعريف إدارة المشروعات، وأنشطة عملية الإدارة الاستراتيجية. c) إيه مزايا استخدام إدارة المشروعات؟",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Date 4/4/2017، Time 75 minutes، No. of Questions 3، Full Mark 30، INE 401."
+   ]
+  },
+  {
+   "paper_id": "pm-mid-2017",
+   "number": 2,
+   "text": "Question No. (2) — ١٧ درجة (٤+٣+٢+٢+٢+٤). شركة Delta للتصنيع بتخطط لتركيب نظام تصنيع مرن جديد، الأنشطة (A–Q) مع predecessors والأزمنة المتفائلة والأكثر احتمالًا والمتشائمة في جدول → a) اعمل مخطط AON، b) حدد أوقات البداية والنهائية المبكرة والمتأخرة والـ slack لكل الأنشطة، c) حدد الطول المتوقع للمشروع والمسار الحرج، d) احتمال إتمام المشروع في ٤٢ يوم أو أقل، e) احتمال أن يستغرق بين ٣٨ و٤٢ يوم، f) بافتراض أن العلاقة بين H وM من نوع finish to finish بفاصل ٦ أيام وبين J وN من نوع start to start بفاصل ٤ أيام، إيه تأثير الفواصل على الزمن الكلي.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Date 4/4/2017، Time 75 minutes، No. of Questions 3، Full Mark 30، INE 401."
+   ]
+  }
+ ]
+}

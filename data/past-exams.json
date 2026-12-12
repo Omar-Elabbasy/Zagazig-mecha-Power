@@ -313,9 +313,10 @@
     {
      "course": "إدارة المشروعات الهندسية — Engineering Project Management",
      "term": "الترم الثاني",
-     "slug": "project-management",
+     "slug": "project-management-q",
      "papers": "data/past-exams-papers/project-management.json",
-     "papers_slug": "project-management"
+     "papers_slug": "project-management",
+     "data": "data/past-exams/project-management-q.json"
     },
     {
      "course": "التحكم في منظومات القوى الميكانيكية — Control",
