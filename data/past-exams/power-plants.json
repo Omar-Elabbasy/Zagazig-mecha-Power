@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 588,
- "paper_count": 12,
+ "question_count": 634,
+ "paper_count": 13,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -141,6 +141,18 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-quiz-2018-m3.pdf",
    "note": "كويز مطبوع من صفحتين بهيدر: Course Name Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min — 20 سؤال اختيار من متعدد. ده النموذج التالت لنفس الكويز: الأسئلة ١–١٠ زي النموذج التاني، وأرقام تربينة De Laval مختلفة (سرعة 750 m/s والزاوية 22 درجة وفاكتور احتكاك 0.95). السؤال ١٧ مطبوع فيه خيار (a) وخيار (d) بنفس الصيغة (Blade efficiency/ Nozzle Efficiency) — غلطة طبع في الورقة نفسها. السؤال ١٩ خياراته رسومات توزيع ضغط. الأسئلة منقولة بالحرف ومفيش إجابات."
+  },
+  {
+   "id": "pp-final-2017",
+   "title": "فاينل ٣١/١٢/٢٠١٧ — MPE (نموذج A)",
+   "date": "31/12/2017",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "pages": 5,
+   "question_count": 46,
+   "course": "محطات قوى — MPE 411",
+   "pdf": "exams/papers/power-plants/pp-final-2018.pdf",
+   "note": "ورقة فاينل مطبوعة من ٥ صفحات (Part I في ٣ صفحات نموذج A + Part II في صفحتين). الهيدر: Course Name Power plant — Course Code MPE — Level B.Sc. — Mechanical Power Engineering — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II). اسم الملف على الديسك pp-final-2018 لكن التاريخ المطبوع في الورقة 31/12/2017 فاتاخد من الهيدر. السكان فيه نقط برتقالي محدد بيها اختيارات طالب — دي مش إجابات رسمية ومتنقلتش؛ الأسئلة بس. السؤال ٢ فقرة ٧ مطبوع فيها خيارين بنفس الحرف (B) — غلطة طبع في الورقة. الأسئلة ٤ و٦ و٧ و٨ و١٤ في Part I فراغات (اكتب/اذكر) مش اختيار من متعدد، متنقلة زي ما هي."
   }
  ],
  "questions": [
@@ -14409,6 +14421,1060 @@
    "context": [
     "In a De Laval turbine, the steam issues from the nozzles with a velocity of 750 m/s. The nozzle angle is 22°. Mean blade velocity is 350 m/s and the blades are equiangular. The mass flow rate is 1000 kg/min and the friction factor is 0.95.",
     "هيدر الورقة: Power Plants Quiz — Zagazig University — Date 16/12/2018 — Quiz Time 45 min."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 1,
+   "text": "Comparing Steam power plant with combined cycle power plant, steam power plant is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "More reliable"
+    },
+    {
+     "key": "b",
+     "text": "Less reliable"
+    },
+    {
+     "key": "c",
+     "text": "Same reliability"
+    },
+    {
+     "key": "d",
+     "text": "Can not be compared"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 2,
+   "text": "Thermal efficiency of a supercritical steam power plants can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "30%"
+    },
+    {
+     "key": "b",
+     "text": "35%"
+    },
+    {
+     "key": "c",
+     "text": "40%"
+    },
+    {
+     "key": "d",
+     "text": "45%"
+    },
+    {
+     "key": "e",
+     "text": "50%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 3,
+   "text": "Thermal Efficiency of combined cycle power plant can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "40%"
+    },
+    {
+     "key": "b",
+     "text": "45%"
+    },
+    {
+     "key": "c",
+     "text": "50%"
+    },
+    {
+     "key": "d",
+     "text": "60%"
+    },
+    {
+     "key": "e",
+     "text": "65%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 4,
+   "text": "The combined cycle power plants have the advantages of: 1 .................... , 2 ....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 5,
+   "text": "The distributed power system has the following advantages: 1 .................... and 2 .................... over the central power system",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 6,
+   "text": "The central power system has the following advantages over the distributed power system: 1 .................... and 2 ....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 7,
+   "text": "The isolated power system suffers from: 1 ...................., 2 ....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 8,
+   "text": "The transmission system in Egypt includes the following voltage levels: 1 ...................., 2 .................... and 3 .................... kV.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 9,
+   "text": "The simple cycle gas turbine is used for;",
+   "options": [
+    {
+     "key": "a",
+     "text": "base load"
+    },
+    {
+     "key": "b",
+     "text": "Peak load"
+    },
+    {
+     "key": "c",
+     "text": "Medium load"
+    },
+    {
+     "key": "d",
+     "text": "both base and peak loads"
+    },
+    {
+     "key": "e",
+     "text": "both base and medium loads"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 10,
+   "text": "The capacity factor of a wind power plant can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "100%"
+    },
+    {
+     "key": "b",
+     "text": "90%"
+    },
+    {
+     "key": "c",
+     "text": "70%"
+    },
+    {
+     "key": "d",
+     "text": "60%"
+    },
+    {
+     "key": "e",
+     "text": "30%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 11,
+   "text": "The capacity factor of solar plant in comparison with the wind plants is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "higher"
+    },
+    {
+     "key": "b",
+     "text": "Lower"
+    },
+    {
+     "key": "c",
+     "text": "The same"
+    },
+    {
+     "key": "d",
+     "text": "Can not be compared"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 12,
+   "text": "When it is mentioned that the fuel can release 40,000 kJ/kg is this indication its:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Lower heating value"
+    },
+    {
+     "key": "b",
+     "text": "Higher heating value"
+    },
+    {
+     "key": "c",
+     "text": "Heat of reaction"
+    },
+    {
+     "key": "d",
+     "text": "Enthalpy of formation"
+    },
+    {
+     "key": "e",
+     "text": "It has an adiabatic flame temperature of 4000 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 13,
+   "text": "Check which of the following is not considered a renewable energy:",
+   "options": [
+    {
+     "key": "a",
+     "text": "wind energy"
+    },
+    {
+     "key": "b",
+     "text": "Solar energy"
+    },
+    {
+     "key": "c",
+     "text": "Hydro energy"
+    },
+    {
+     "key": "d",
+     "text": "Geothermal"
+    },
+    {
+     "key": "e",
+     "text": "Nuclear energy"
+    },
+    {
+     "key": "f",
+     "text": "Energy from Hydrogen"
+    },
+    {
+     "key": "g",
+     "text": "Energy from burning biomass"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 14,
+   "text": "Mention three types of solar power plants: 1 .................... 2 .................... 3 ....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (1): Check (√) on the right answer or fill the answer in the space (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 15,
+   "text": "A steam turbine can be classified based on its operating principal into ....",
+   "options": [
+    {
+     "key": "a",
+     "text": "Back-pressure/Condensing"
+    },
+    {
+     "key": "b",
+     "text": "Impulse/Reaction"
+    },
+    {
+     "key": "c",
+     "text": "Single stage/Multi stage"
+    },
+    {
+     "key": "d",
+     "text": "Induced/Extraction"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 16,
+   "text": "In an impulse turbine .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "The steam expands in nozzles only and there is a pressure drop and enthalpy drop"
+    },
+    {
+     "key": "b",
+     "text": "The steam expands both in fixed and moving blades continuously"
+    },
+    {
+     "key": "c",
+     "text": "The steam expands in moving blades only"
+    },
+    {
+     "key": "d",
+     "text": "The pressure and enthalpy of steam remains constant"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 17,
+   "text": "The ratio of work done on the blades per kg of steam to the energy supplied to the blades is called...",
+   "options": [
+    {
+     "key": "a",
+     "text": "Stage efficiency"
+    },
+    {
+     "key": "b",
+     "text": "Blade efficiency"
+    },
+    {
+     "key": "c",
+     "text": "Nozzle efficiency"
+    },
+    {
+     "key": "d",
+     "text": "Mechanical efficiency"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 18,
+   "text": "The maximum blade efficiency of a De-Laval turbine is (where θ is the nozzle angle, and Steam Velocity is V_a1),......",
+   "options": [
+    {
+     "key": "a",
+     "text": "Sin²θ"
+    },
+    {
+     "key": "b",
+     "text": "Cos²θ"
+    },
+    {
+     "key": "c",
+     "text": "(V_a1 Sin θ)/2"
+    },
+    {
+     "key": "d",
+     "text": "(V_a1 Cos θ)/2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 19,
+   "text": "In an ideal velocity compounded impulse turbine, when steam flows through the second row of moving blades, .........",
+   "options": [
+    {
+     "key": "a",
+     "text": "Absolute Velocity increases"
+    },
+    {
+     "key": "b",
+     "text": "Pressure decreases"
+    },
+    {
+     "key": "c",
+     "text": "Absolute Velocity decreases"
+    },
+    {
+     "key": "d",
+     "text": "Both (B) and (C)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 20,
+   "text": "In pressure compounded impulse turbine, steam passes through .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fixed Nozzle – moving blades - fixed blades - moving blades"
+    },
+    {
+     "key": "b",
+     "text": "Fixed nozzle – moving blades - fixed nozzle - moving blades"
+    },
+    {
+     "key": "c",
+     "text": "Moving blades - fixed nozzles – fixed blades – moving blades"
+    },
+    {
+     "key": "d",
+     "text": "Fixed blades - moving blades – fixed nozzles – moving blades"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 21,
+   "text": "In a reaction turbine, when steam flows through the fixed blades, ....",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure and velocity both decreases"
+    },
+    {
+     "key": "b",
+     "text": "Pressure increases while velocity decreases"
+    },
+    {
+     "key": "c",
+     "text": "Pressure and velocity both increases"
+    },
+    {
+     "key": "d",
+     "text": "Pressure decreases while velocity increases"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 22,
+   "text": "If the Isentropic enthalpy drop in moving blade is two-thirds of the isentropic enthalpy drop in fixed blades, the degree of reaction will be........",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.56"
+    },
+    {
+     "key": "b",
+     "text": "0.5"
+    },
+    {
+     "key": "c",
+     "text": "0.67"
+    },
+    {
+     "key": "d",
+     "text": "0.4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 23,
+   "text": "In a 50% reaction turbine stage, tangential component of absolute velocity at the rotor inlet is 537 m/s and the blade velocity is 454 m/s. The power output per unit flow of steam will be .....",
+   "options": [
+    {
+     "key": "a",
+     "text": "296 kW"
+    },
+    {
+     "key": "b",
+     "text": "260 kW"
+    },
+    {
+     "key": "c",
+     "text": "302 kW"
+    },
+    {
+     "key": "d",
+     "text": "282 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 24,
+   "text": "The biggest source of losses in the steam turbine is attributed to ......",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fluid friction"
+    },
+    {
+     "key": "b",
+     "text": "Super-saturation"
+    },
+    {
+     "key": "c",
+     "text": "Leakage"
+    },
+    {
+     "key": "d",
+     "text": "Heat Transfer"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (2): Choose the most accurate answer in the following sentences (10 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 25,
+   "text": "Gas turbine power plants have ........ delivery times",
+   "options": [
+    {
+     "key": "a",
+     "text": "Short"
+    },
+    {
+     "key": "b",
+     "text": "medium"
+    },
+    {
+     "key": "c",
+     "text": "long"
+    },
+    {
+     "key": "d",
+     "text": "very long"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 26,
+   "text": "Gas turbine plants have ..... initial cost per unit output",
+   "options": [
+    {
+     "key": "a",
+     "text": "High"
+    },
+    {
+     "key": "b",
+     "text": "medium"
+    },
+    {
+     "key": "c",
+     "text": "low"
+    },
+    {
+     "key": "d",
+     "text": "very high"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 27,
+   "text": "The ideal gas turbine plant has ....... Cycle efficiency",
+   "options": [
+    {
+     "key": "a",
+     "text": "Low"
+    },
+    {
+     "key": "b",
+     "text": "medium"
+    },
+    {
+     "key": "c",
+     "text": "high"
+    },
+    {
+     "key": "d",
+     "text": "very high"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 28,
+   "text": "Gas turbine plant is incompatible with ....... fuel",
+   "options": [
+    {
+     "key": "a",
+     "text": "Gas"
+    },
+    {
+     "key": "b",
+     "text": "liquid"
+    },
+    {
+     "key": "c",
+     "text": "solid"
+    },
+    {
+     "key": "d",
+     "text": "hybrid"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 29,
+   "text": "Combined cycle power plant has ........... starting over wide range of loads",
+   "options": [
+    {
+     "key": "a",
+     "text": "Slow"
+    },
+    {
+     "key": "b",
+     "text": "quick"
+    },
+    {
+     "key": "c",
+     "text": "very slow"
+    },
+    {
+     "key": "d",
+     "text": "moderate time"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 30,
+   "text": "Helium can be used for ........",
+   "options": [
+    {
+     "key": "a",
+     "text": "Direct open cycle"
+    },
+    {
+     "key": "b",
+     "text": "indirect open cycle"
+    },
+    {
+     "key": "c",
+     "text": "direct closed cycle"
+    },
+    {
+     "key": "d",
+     "text": "all of the previous"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 31,
+   "text": "Specific heat is ........ for diatomic gases than that of monatomic",
+   "options": [
+    {
+     "key": "a",
+     "text": "slightly lower"
+    },
+    {
+     "key": "b",
+     "text": "lower"
+    },
+    {
+     "key": "c",
+     "text": "the same"
+    },
+    {
+     "key": "d",
+     "text": "higher"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 32,
+   "text": "Increasing the ratio of specific heats (k) would ...... the specific work of gas turbine cycle",
+   "options": [
+    {
+     "key": "a",
+     "text": "equalize"
+    },
+    {
+     "key": "b",
+     "text": "decrease"
+    },
+    {
+     "key": "c",
+     "text": "increase"
+    },
+    {
+     "key": "d",
+     "text": "have no effect on"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 33,
+   "text": "For ideal gas turbine cycle the efficiency has ..... optimum value (s) with the pressure ratio",
+   "options": [
+    {
+     "key": "a",
+     "text": "No"
+    },
+    {
+     "key": "b",
+     "text": "one"
+    },
+    {
+     "key": "c",
+     "text": "two"
+    },
+    {
+     "key": "d",
+     "text": "three"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 34,
+   "text": "For ideal gas turbine cycle the specific work has ..... optimum value with the pressure ratio",
+   "options": [
+    {
+     "key": "a",
+     "text": "No"
+    },
+    {
+     "key": "b",
+     "text": "one"
+    },
+    {
+     "key": "c",
+     "text": "two"
+    },
+    {
+     "key": "d",
+     "text": "three"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 35,
+   "text": "Putting regenerator on an ideal gas turbine tends to ....... the optimum pressure ratio",
+   "options": [
+    {
+     "key": "a",
+     "text": "have no effect"
+    },
+    {
+     "key": "b",
+     "text": "increase"
+    },
+    {
+     "key": "c",
+     "text": "fix"
+    },
+    {
+     "key": "d",
+     "text": "decrease"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 36,
+   "text": "Using regenerator would increase ........",
+   "options": [
+    {
+     "key": "a",
+     "text": "Net power"
+    },
+    {
+     "key": "b",
+     "text": "heat added"
+    },
+    {
+     "key": "c",
+     "text": "efficiency"
+    },
+    {
+     "key": "d",
+     "text": "pressure ratio"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 37,
+   "text": "Water injection in gas turbine increases mainly ....",
+   "options": [
+    {
+     "key": "a",
+     "text": "Net power"
+    },
+    {
+     "key": "b",
+     "text": "heat added"
+    },
+    {
+     "key": "c",
+     "text": "efficiency"
+    },
+    {
+     "key": "d",
+     "text": "pressure ratio"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 38,
+   "text": "Air cooling of turbine blades is used for temperatures below .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "1350 °C"
+    },
+    {
+     "key": "b",
+     "text": "1150 °C"
+    },
+    {
+     "key": "c",
+     "text": "1000 °C"
+    },
+    {
+     "key": "d",
+     "text": "850 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 39,
+   "text": "Moving gas turbine blades are cooled by ....... Water system",
+   "options": [
+    {
+     "key": "a",
+     "text": "closed-loop"
+    },
+    {
+     "key": "b",
+     "text": "open-loop"
+    },
+    {
+     "key": "c",
+     "text": "both (i) & (ii)"
+    },
+    {
+     "key": "d",
+     "text": "two-phase"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (I) — Model (A) — Question (3): Choose the most accurate answer in the following sentences (15 Points)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 40,
+   "text": "What are the classifications of steam boilers. Discuss briefly how essentials good steam boiler. Discuss briefly the heat balance in steam boiler. A steam power plant operates on an ideal regenerative Rankine cycle with two open feed water heaters. Steam enters the turbine at 4 MPa and 400 °C and exhausted to the condenser at 100 kPa. Steam is extracted from the turbine at 1 and 0.6 MPa. Water leaves both feed water heaters as a saturated liquid. The mass flow rate of steam through the boiler is 6 kg/s. Show the cycle on T-s and h-s diagrams and determine (a) the net power output of the power plant and (b) the thermal efficiency of the cycle, compare with the efficiency of simple Rankine operating between the same conditions.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (4) (30 Marks)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 41,
+   "text": "Explain what is meant by flame stability and mention five techniques to enhance flame stability.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (5) (15 Marks)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 42,
+   "text": "Low heating value gas at 25 °C and has the following volumetric analysis: CO 22.9%, H2 10%, CO2 4.4%, N2 62.7%. The gas is burned in stoichiometric air and gives off 122 kJ/kg in the combustion chamber. Calculate the products temperature in °C.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (5) (15 Marks).",
+    "في الورقة تعليق بخط اليد بيقول: hf CO = -3948 kJ/kg، hf CO2 = -8946.85، hf H2O = -13430 kJ/kg."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 43,
+   "text": "Mention the reason(s) for the following: 1) In large multi-stage turbines, at high boiler conditions, the first stage is usually of impulse type then followed by reaction stages. 2) The reaction turbine is an efficient machine compared to an impulse turbine with the same blade velocity. 3) Turbine sections that operate in a two-phase region are substantially less efficient than those operate in the superheat region. 4) Double-flow design with Vortex (Twisted) blades is used in steam turbines, especially, in later stages.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (6) (15 Marks)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 44,
+   "text": "Explain what is meant by: Super-saturation Losses, Back-pressure turbine.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (6) (15 Marks)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 45,
+   "text": "Draw a schematic shows the variation of pressure and absolute velocity in an impulse stage and in a reaction steam turbine stage? How can you visually distinguish between these two types of blades in these stages.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (6) (15 Marks)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2017",
+   "number": 46,
+   "text": "Brayton cycle uses 200% of theoretical air. The cycle has an inlet temperature of 15 °C and a turbine inlet temperature of 950 °C. The pressure ratios in the compressor and turbine are assumed equal to 9. Two stage of intercooling and one stage of reheating are used. Assume that all rotary machines have efficiencies of 0.85. A 0.85 effective regenerator is used. Calculate the net specific work of the cycle and the overall efficiency. Let specific heat = 1.0 kJ/kg.°C and k = 1.4.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power plant — Course Code MPE — Term No. Four — Final Term Exam — Date 31-12-2017 — Time 3 hr (Parts I & II).",
+    "Part (II): Answer the following questions, Steam tables and chart are allowed — Question (7) (10 Marks)."
    ]
   }
  ],
