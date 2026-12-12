@@ -1,0 +1,275 @@
+{
+ "subject": "اختياري ١ — أمان صناعي / معالجات حرارية",
+ "generated_at": "2026-12-12",
+ "paper_count": 10,
+ "question_count": 21,
+ "notes": [
+  "امتحانات مقرر اختياري ١ — أمان صناعي (Elective course (1) — 313-INE-3، قسم الهندسة الصناعية) ومعالجات حرارية (Heat Treatment — MTE 311، قسم هندسة المواد) زي ما هما مرتّبين في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو علامات أو حلول مكتوبة على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "el1-final-2025-safety",
+   "title": "فاينل ٢٧/١٢/٢٠٢٥ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 4,
+   "pdf": "exams/papers/elective-1/el1-final-2025-safety.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "فاينل ٢٧/١٢/٢٠٢٥ — ٣ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of engineering، Final Exam، Date: 27/12/2025، Academic year: 2025-2026، Exam Time: 3 Hr، Specialization: Mechanical engineering، No. of parts: 3، Course name: Elective course (1)، No. of pages: 4، Course code: 313-INE-3، No. of Questions: 3، Department: Industrial engineering، Full Mark: 70». الورقة نضيفة.",
+   "question_count": 3
+  },
+  {
+   "id": "el1-final-2024-safety",
+   "title": "فاينل ٣١/١٢/٢٠٢٤ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/elective-1/el1-final-2024-safety.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "فاينل ٣١/١٢/٢٠٢٤ (أمان صناعي) — ٣ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of engineering، Final Exam - 2024، Date: 31/12/2024، Academic year: 2024-2025، Exam Time: 3 Hr، Specialization: Mechanical engineering، No. of parts: 3، Course name: Elective course (1)، No. of pages: 3، Course code: 313-INE-3، No. of Questions: 3، Department: Industrial engineering، Full Mark: 70». الورقة عليها علامات إجابات بالقلم في أسئلة الاختيار من متعدد — سايبينها زي ما هي ومش بننقل أي إجابات.",
+   "question_count": 3
+  },
+  {
+   "id": "el1-final-2024-heat",
+   "title": "فاينل ٣١/١٢/٢٠٢٤ — معالجات حرارية (Heat Treatment)",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/elective-1/el1-final-2024-heat.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "فاينل ٣١/١٢/٢٠٢٤ (معالجات حرارية) — سؤال واحد بأربع أجزاء، الدرجة الكلية ٧٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Final Term Exam، Date: 31-12-2024، Faculty: Engineering، Time: 3 hrs، Academic Year: 3rd Year، No of Parts: 1، Specialization: Mech Engineering، No of Pages: 1، Course Name: Heat treatment، No of Questions: 1، Course Code: MTE 311، Full mark: 70، Department: Material Engineering». المادة دي معالجات حرارية (Heat Treatment) من قسم هندسة المواد — موجودة هنا زي ما هي مرتّبة في فولدر المادة على درايف.",
+   "question_count": 4
+  },
+  {
+   "id": "el1-final-2022-safety",
+   "title": "فاينل ١/٢/٢٠٢٢ — أمان صناعي",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 8,
+   "pdf": "exams/papers/elective-1/el1-final-2022-safety.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "فاينل ١/٢/٢٠٢٢ — ٩٥ بند اختيار من متعدد (إكمال) على ٨ صفحات، الدرجة الكلية ٧٠، والمدة ساعة واحدة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Final Exam - 2022، Date: 1/2/2022، Academic year: 2021-2022، Exam Time: 1.0 hour، Specialization: MECHANICAL ENGINEERING، No. of parts: 1، Course Name: Elective course (I)، No. of pages: 8، Course Code: 313-INE-3، No. of Questions: 95، Department: Industrial Engineering، Full Mark: 70». الأسئلة كلها بنود اختيار من متعدد، ومكتوبة هنا مجمّعة بالtopic مش بند بند. الورقة عليها علامات إجابات بالقلم — مش بننقل أي إجابات.",
+   "question_count": 8
+  },
+  {
+   "id": "el1-mid-2024",
+   "title": "ميد ٢٠/١١/٢٠٢٤ — أمان صناعي",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 1,
+   "pdf": "exams/papers/elective-1/el1-mid-2024.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "ميد ٢٠/١١/٢٠٢٤ — ٧ أسئلة قصيرة، والمدة ٦٠ دقيقة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Industrial Engineering Dept.، Time: 60 Minutes، Midterm Exam، Date: 20/11/2024، Special Topic 1 (Safety Engineering)، Third year power mechanical engineering». الأسئلة مكتوبة بالعربي على الورقة، ونقلناها زي ما هي.",
+   "question_count": 1
+  },
+  {
+   "id": "el1-mid-2024-ans",
+   "title": "نموذج إجابة ميد ١٢/١١/٢٠٢٤ — أمان صناعي",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/elective-1/el1-mid-2024-ans.pdf",
+   "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
+   "note": "نموذج إجابة ميد ١٢/١١/٢٠٢٤ — سؤالين (١٥ + ٥ درجات)، والمدة ٩٠ دقيقة، وعلى صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Industrial Engineering Dept.، Time: 90 Minutes، Midterm Exam، Date: 12/11/2024، Special Topic 1 (Safety Engineering)، Third year power mechanical engineering». ده نموذج إجابة لامتحان تاريخه ١٢/١١/٢٠٢٤، وهو امتحان مختلف عن ورقة الميد ٢٠/١١/٢٠٢٤ اللي في نفس الفولدر (تاريخ ووقت وأسئلة مختلفة)، فسايبينه كارت لوحده ومربطناهوش بورقة تانية. الإجابات الصحيحة عليه متعلّمة بخط ماركر — سايبينها زي ما هي، ومش بننقل حلول.",
+   "question_count": 2
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "el1-final-2025-safety",
+   "number": 1,
+   "text": "Questions one (٣٠ × ١ = ٣٠) — ٣٠ بند اختيار من متعدد عن OSHA: معنى الاسم وسنة إنشائها وتقسيم المعايير (1910 و1926)، مدة الإبلاغ عن وفاة في موقع العمل، مكان لصق بوستر OSHA، الغاز اللي ريحته زي البيض الفاسد، مدة تصريح الدخول للأماكن المغلقة (confined space)، معنى Means of Egress، أقل عرض لمخرج الطوارئ، ارتفاع بدء الحماية من السقوط، قوة تحمل درابزين الحماية، مسافة تركيب شبكات الأمان، المسؤول عن التصريح بالدخول، محتوى SDS، ألوان NFPA، عناصر ملصق المواد الخطرة، أقل ارتفاع للدرابزين، تعريف السائل القابل للاشتعال ودرجة وميضه، تخزين السوائل القابلة للاشتعال، PPE، تعريف فتحة الأرضية (floor opening)، اختبار الحلقة قبل تركيب حجر التجليخ، طرق الحماية (safeguarding)، وأول خطوة في الإخلاء وفي مواجهة حريق.",
+   "options": [],
+   "context": [
+    "Final Exam، Elective course (1) 313-INE-3، Industrial engineering، Date 27/12/2025، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2025-safety",
+   "number": 2,
+   "text": "Questions Two (١٠ × ٢ = ٢٠) — ١٠ أسئلة مقالية قصيرة: ثلاث أهداف رئيسية لـ OSHA، أولويات التفتيش، الفرق بين 29 CFR 1910 و29 CFR 1926، عقوبات المخالفة الجسيمة، أجزاء Means of Egress التلاتة، أقل عدد مخارج لـ ٧٠٠ شخص، أمثلة على confined spaces، المطلوب عند العمل على سلم، أنواع أنظمة وسم المخاطر العالمية، وأنواع الحواجز (guards) الأربعة.",
+   "options": [],
+   "context": [
+    "Final Exam، Elective course (1) 313-INE-3، Industrial engineering، Date 27/12/2025، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2025-safety",
+   "number": 3,
+   "text": "Question Three (٢ × ١٠ = ٢٠) — سؤالين توصيل: (١) وصّل نوع المخالفة بوصفها (Willful / Repeated / Serious / Other-than-Serious / Failure to Abate)، (٢) وصّل المصطلح بوصفه (Exit Access / Exit / Exit Discharge / Occupant Load / Dead End).",
+   "options": [],
+   "context": [
+    "Final Exam، Elective course (1) 313-INE-3، Industrial engineering، Date 27/12/2025، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-safety",
+   "number": 1,
+   "text": "Question One (٢٤ × ٠٫٥ = ١٢) — ٢٤ بند اختيار من متعدد: الغرض الأساسي من OSHA، مثال على خطر فيزيائي، أول خطوة في الإخلاء وقت الحريق، PPE اللازم مع المعدات الصاخبة، البيكتوجرام الدال على مادة قابلة للاشتعال، ارتفاع الحماية من السقوط في التشييد، أول خطوة في التعامل مع حريق في موقع العمل، معنى Means of Egress، أقل عرض لمخرج، تعريف confined space، اختبار الجو قبل الدخول، مستوى الأكسجين المسموح، المسؤول عن التصريح بالدخول، محتوى SDS، تدريب الموظفين على المخاطر الكيميائية، عناصر ملصق المواد الخطرة، أقل ارتفاع للدرابزين، السائل القابل للاشتعال، تخزين السوائل القابلة للاشتعال، درجة الوميض، وخصائص حاجز الماكينة.",
+   "options": [],
+   "context": [
+    "Final Exam 2024، Elective course (1) 313-INE-3، Industrial engineering، Date 31/12/2024، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-safety",
+   "number": 2,
+   "text": "Question Two (٨ × ٥ = ٤٠) — ٨ أسئلة: الغرض من SDS، نوع الحماية من السقوط على السقالات، نظام الحماية من السقوط المقبول، سطح المشي/العمل، الغرض من حواجز الماكينات، أقل مسافة بين نقطة تشغيل الماكينة وجسم المشغّل، متى تُشال الحواجز أو تُعدّل، والمطلوب عند العمل على سلم.",
+   "options": [],
+   "context": [
+    "Final Exam 2024، Elective course (1) 313-INE-3، Industrial engineering، Date 31/12/2024، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-safety",
+   "number": 3,
+   "text": "Question Three (٢ × ٩ = ١٨) — ناقش بإيجاز تأثير الحالتين في الأماكن المغلقة: نقص الأكسجين (Oxygen Deficient Atmospheres)، وكبريتيد الهيدروجين H2S.",
+   "options": [],
+   "context": [
+    "Final Exam 2024، Elective course (1) 313-INE-3، Industrial engineering، Date 31/12/2024، Time 3 Hr، Full Mark 70، No. of Questions 3."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-heat",
+   "number": 1,
+   "text": "Question 1 (٢٠ درجة) — ١) اكتب ملاحظات قصيرة عن: Austenite، α-Ferrite، Cementite، Martensite. ٢) اذكر أهم عيوب الصلب الكربوني العادي. ٣) ناقش تأثير العناصر دي على الصلب: Silicon، Sulfur، Chromium، Molybdenum.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Heat treatment MTE 311، Material Engineering، Date 31-12-2024، Time 3 hrs، Full mark 70، No of Questions 1 (4 parts)."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-heat",
+   "number": 2,
+   "text": "Question 2 (١٥ درجة) — ١) قارن بين الصلب الذي لا يصدأ الفيريتي والأوستنيتي والمارتنسيتي. ٢) اشرح بإيجاز أهم خصائص صلب أدوات القطع (tool steels).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Heat treatment MTE 311، Material Engineering، Date 31-12-2024، Time 3 hrs، Full mark 70، No of Questions 1 (4 parts)."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-heat",
+   "number": 3,
+   "text": "Question 3 (١٥ درجة) — ١) اكتب ملاحظات تشرح صلب أدوات القطع السريع (high speed tool steels). ٢) قارن بين صلب التشغيل الساخن الأساس كروم والأساس تنجستن. ٣) اذكر الأغراض الرئيسية لعناصر السبك المضافة للصلب.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Heat treatment MTE 311، Material Engineering، Date 31-12-2024، Time 3 hrs، Full mark 70، No of Questions 1 (4 parts)."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2024-heat",
+   "number": 4,
+   "text": "Question 4 (٢٠ درجة) — ١) قارن بين التلدين لإزالة الإجهادات والتلدين الكروي (spheroidizing). ٢) بالرسومات، اوصف عملية التلدين الكامل. ٣) ناقش عملية التطبيع (normalizing) واستخدم رسومات في إجابتك.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Heat treatment MTE 311، Material Engineering، Date 31-12-2024، Time 3 hrs، Full mark 70، No of Questions 1 (4 parts)."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 1,
+   "text": "بنود ١–١٠ (مخارج الطوارئ والحماية من السقوط) — مقاومة الحريق المطلوبة لعلبة المخرج (exit enclosure) للأدوار الأربعة أو أكثر، مسافة تركيب حبال التحذير حول السطح، أنواع الحرائق اللي بيطفيها الماء، امتداد شبكات الأمان والمسافة بينها وبين المنصة، مسافة إيقاف حزام الأمان بعد السقوط الحر، سبب حريق النوع K، مسافة امتداد الشبكات عند ١٠ أقدام، مقاومة الحريق لعلبة المخرج للأدوار التلاتة أو أقل، تأثير ١٠٠٠–٢٠٠٠ جزء في المليون من أول أكسيد الكربون لمدة ٠٫٥ ساعة، والقوة الانضغاطية اللي يتحملها الجزء العلوي من الدرابزين.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 2,
+   "text": "بنود ١١–٢٢ (أنواع الحرائق والأكسجين) — سبب حريق النوع A، أعراض ١٥–١٩٪ أكسجين، أبعاد ممرات الخروج، وظيفة لوحة التحكم في الإنذار، تأثير ٤–٦٪ أكسجين، أقصى مسافة لطفايات النوع B، رقم shade للدرع في لحام القوس المعدني، أعراض ٨–١٠٪ و١٠–١٢٪ أكسجين، استخدام ثاني أكسيد الكربون في الإطفاء، نسبة الأكسجين الآمنة، ونسبة فوم الإطفاء.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 3,
+   "text": "بنود ٢٣–٣٤ (أول أكسيد الكربون والأسيتيلين والمخارج) — تأثير ١٠٠٠–٢٠٠٠ جزء في المليون من CO لمدة ١٫٥ ساعة، أعراض ١٢–١٤٪ أكسجين، ضغط استخدام الأسيتيلين، أقل عدد مخارج طوارئ لأكثر من ١٠٠٠ شخص، المسافة بين أسطوانات الأكسجين وأسطوانات الوقود، استخدام المذيبات المكلورة في لحام MIG، أبعاد كلمة EXIT، أقصى سقوط حر مسموح في طريقة المسافة المقطوعة، سرعة شفط الهواء في التهوية الموضعية، تأثير التيار اللي بيمنع الحركة، رقم shade في لحام النحاس بالنار، وRate-of-Rise heat detectors.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 4,
+   "text": "بنود ٣٥–٤٦ (الحماية من السقوط والحريق) — أضرار الأشعة فوق البنفسجية، النسبة الآمنة للغازات القابلة للاشتعال، سبب حريق النوع D، قوة تحمل الدرابزين في ممرات السلالم، المسافة بين لوحة الكهرباء والحائط المقابل، قوة تحمل الجزء الأوسط من الدرابزين، أقل نسبة أكسجين للتنفس الصحي، أقصى ارتفاع لتركيب شبكات الأمان تحت منصة العمل، مسافة إزالة المذيبات المحتوية على كلور من موقع اللحام، سبب حريق النوع B، ومدة حماية مخارج الطوارئ من الحريق، وارتفاع تركيب الطفايات اللي وزنها أكثر من ٤٠ باوند.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 5,
+   "text": "بنود ٤٧–٥٩ (التيار الكهربي والأماكن المغلقة) — تأثير التيارات المختلفة على الإنسان، أول حل لمواجهة مخاطر الأماكن المغلقة، تأثير ٦٠٠ جزء في المليون من CO لمدة ساعة، ارتفاع الدرابزين والجزء الأوسط، ارتفاع تركيب الطفايات اللي وزنها ٤٠ باوند أو أقل، أقل عدد مخارج لـ ٥٠٠ شخص، معنى استيكر التحذير، استخدامات طفايات الماء، حساب TWA لضوضاء متغيرة، سبب حريق النوع C، أقل عرض لممر الخروج، قوة تحمل مكونات حزام الأمان، والمسافة المطلوبة أمام المعدات الكهربية.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 6,
+   "text": "بنود ٦٠–٧٢ (الضوضاء والاهتزاز واللحام) — معنى استيكر مؤكسد، قوة تحمل حبال شبكات الأمان، تأثير ٦–٨٪ أكسجين، امتداد شبكات الأمان، حد التعرض المسموح لـ ٣٥ جزء في المليون CO لمدة ٨ ساعات، مدى السمع البشري، أقل عدد مخارج لأكثر من ٥٠٠ وأقل من ١٠٠٠ شخص، أقصى مسافة لطفايات النوع A، نتيجة اختبار الغازات السامة، رقم shade للحام القوسي بالغاز، وحساب TWEL لمادة تركيزها ١٠٠ جزء في المليون، وقوة الشد الأفقية لأعمدة التثبيت عند خطوط التحذير.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 7,
+   "text": "بنود ٧٣–٨٥ (المخارج واللحام والسمع) — مدة حماية مخارج الطوارئ لأربعة أدوار أو أكثر، تأثير ٢٠٠ جزء في المليون CO لمدة ٣ ساعات، طفاية خاصة لكل حريق معادن، رقم shade للحام القوسي المغطى، معنى استيكر الجمجمة، مدة أعراض استنشاق أدخنة اللحام، فرق قراءة السمع المسموح في برنامج حفظ السمع، أضرار الأشعة فوق البنفسجية، مسافات تركيب خطوط التحذير، التيار اللي مش بيأذي الإنسان، والتيار القاتل، ووظيفة مفتاح لوحة التحكم في الإنذار العام.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-final-2022-safety",
+   "number": 8,
+   "text": "بنود ٨٦–٩٥ (القطع والطفايات وأنواع الحرائق) — رقم shade للقطع المتوسط، استخدامات طفايات ثاني أكسيد الكربون، أقصى فتحة مسموحة في شبكة الأمان، الطفايات الخاصة لأنواع الحرائق، المسافة بين المواد القابلة للاشتعال وموقع اللحام، طرق انتشار الحريق، وظيفة الريليهات في لوحة التحكم، معنى استيكر آخر، استخدامات طفاية البودرة متعددة الأغراض، وتأثير ٦–٨٪ أكسجين.",
+   "options": [],
+   "context": [
+    "Final Exam 2022، Elective course (I) 313-INE-3، Industrial Engineering، Date 1/2/2022، Time 1.0 hour، Full Mark 70، No. of Questions 95."
+   ]
+  },
+  {
+   "paper_id": "el1-mid-2024",
+   "number": 1,
+   "text": "سبعة أسئلة قصيرة (٦٠ دقيقة): ١) ماذا تعني كلمة أوشا OSHA؟ ٢) أذكر أنواع المخالفات التي تحددها الأوشا. ٣) أذكر وسائل وأنظمة منع السقوط Fall Protection. ٤) ما المقصود بالمسافة المقطوعة Traveling Distance للوصول إلى المخرج وكيف تختلف تبعًا لأنظمة الحماية بالمبنى؟ ٥) ما هي العناصر الأساسية لبرنامج توصيل المعلومات عن المواد الكيميائية الخطرة؟ ٦) ما أنواع المخاطر HAZARDS؟ ٧) ما هو تعريف المكان المحصور أو الضيق Confined Space مع ذكر أمثلة عليها؟",
+   "options": [],
+   "context": [
+    "Midterm Exam، Special Topic 1 (Safety Engineering)، Third year power mechanical engineering، Date 20/11/2024، Time 60 Minutes."
+   ]
+  },
+  {
+   "paper_id": "el1-mid-2024-ans",
+   "number": 1,
+   "text": "Question One (١٥ درجة) — ١٥ بند اختيار من متعدد: الغرض الأساسي من OSHA، مثال على خطر فيزيائي، أول خطوة في الإخلاء، ارتفاع الحماية من السقوط في التشييد، معنى Means of Egress، أقل عرض لمخرج، تعريف confined space، اختبار الجو قبل الدخول، مستوى الأكسجين المسموح، المستند اللي بيوضح مخاطر المواد الكيميائية، أقل ارتفاع للدرابزين، معنى PPE، المسؤول عن السلامة في العمل، عدد أقسام SDS، ولون HMIS للخطر الصحي.",
+   "options": [],
+   "context": [
+    "Midterm Exam — Model Answer، Special Topic 1 (Safety Engineering)، Date 12/11/2024، Time 90 Minutes."
+   ]
+  },
+  {
+   "paper_id": "el1-mid-2024-ans",
+   "number": 2,
+   "text": "Question Two (٥ درجات) — ٤ أسئلة: ماذا تعني NFPA؟ ما الغرض الأساسي من نظام NFPA للملصقات؟ كم عدد الأقسام الملوّنة في ملصق NFPA واذكرها؟ اذكر أنواع المخالفات المختلفة في OSHA.",
+   "options": [],
+   "context": [
+    "Midterm Exam — Model Answer، Special Topic 1 (Safety Engineering)، Date 12/11/2024، Time 90 Minutes."
+   ]
+  }
+ ]
+}
