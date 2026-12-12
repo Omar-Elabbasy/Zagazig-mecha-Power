@@ -146,6 +146,43 @@
     "exams/papers/heat/heat-comp-rev-2-p-14.jpg",
     "exams/papers/heat/heat-comp-rev-2-p-15.jpg"
    ]
+  },
+  {
+   "id": "heat-final-2020",
+   "title": "فاينل ٢٢ يناير ٢٠٢٠",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٢ يناير ٢٠٢٠",
+   "pages": 18,
+   "pdf": "exams/papers/heat/heat-comp-rev-3.pdf",
+   "question_count": 60,
+   "note": "فاينل ٢٢ يناير ٢٠٢٠ — ٦٠ بند اختيار من متعدد، والمدة ٣ ساعات. المصدر كتاب مراجعة مطبوع (Final Revision 2022/2023 — «Final Exam 2020»)، مش السكان الأصلي للورقة: التاريخ والمدة مطبوعين في هيدر الورقة جوه الكتاب («Final Exam — Date: 22/1/2020، Time: 3 hr»)، ومفيش عليها هيدر جامعة. الإجابة الصح معلّمة في الكتاب بمربع رمادي على كل سؤال — الإجابات مش متنقلة. صفحات ٨–١٨ من الملف فيها الحل التفصيلي. الاختيار (d) في سؤال ٢٠ مطبوع في الأصل بنقطتين «0..4» وسيبناه زي ما هو. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "الأسئلة والحل من كتاب المراجعة (PDF)",
+     "file": "exams/papers/heat/heat-comp-rev-3.pdf"
+    }
+   ],
+   "images": [
+    "exams/papers/heat/heat-comp-rev-3-p-01.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-02.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-03.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-04.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-05.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-06.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-07.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-08.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-09.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-10.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-11.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-12.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-13.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-14.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-15.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-16.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-17.jpg",
+    "exams/papers/heat/heat-comp-rev-3-p-18.jpg"
+   ]
   }
  ]
 }
