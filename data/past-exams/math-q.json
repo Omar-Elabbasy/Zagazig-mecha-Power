@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12T11:41:57",
- "question_count": 382,
- "paper_count": 10,
+ "question_count": 404,
+ "paper_count": 11,
  "papers": [
   {
    "id": "math-mid-2018",
@@ -142,6 +142,19 @@
    "read_from": "image",
    "note": "ورقة قسم الهندسة المدنية (EMP 102a) — نفس المقرر — زي ما هي في الأصل.",
    "pdf": "exams/papers/math/math-final-2022.pdf"
+  },
+  {
+   "id": "math-mid-2023",
+   "title": "ميد ٢٢/١١/٢٠٢٣",
+   "date": "٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Engineering Mathematics",
+   "pages": 3,
+   "question_count": 22,
+   "read_from": "image",
+   "note": "سكان الورقة فيه علامات قلم من طالب جانب الاختيارات (صح/غلط) — مش جزء من الورقة ومتنقلتش. الاختيارين (a) و(d) في سؤال ١٦ مطبوعين بنفس الشكل، والخيارات في سؤال ٤ مكتوبة بحرف v بدل y في (a) و(d) — منقولين زي ما هما.",
+   "pdf": "exams/papers/math/math-mid-2023.pdf"
   }
  ],
  "questions": [
@@ -11220,10 +11233,648 @@
    "context": [
     "(XVI) Given: ∮_C (10y + √x)dx + (15x + e^(10y))dy where C is a square with vertices A(0,0), B(15,0), C(15,15) and D(0,15)"
    ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "The differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Linear ordinary differential equation."
+    },
+    {
+     "key": "b",
+     "text": "Nonlinear Partial differential equation."
+    },
+    {
+     "key": "c",
+     "text": "Linear Partial differential equation"
+    },
+    {
+     "key": "d",
+     "text": "Nonlinear ordinary differential equation."
+    }
+   ],
+   "context": [
+    "(I) Given: d⁶u/dx⁶ + (d²u/dx²)³ + 16xu = cos(5x)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The differential equation have",
+   "options": [
+    {
+     "key": "a",
+     "text": "Order = 6 and Degree = 3"
+    },
+    {
+     "key": "b",
+     "text": "Order = 6 and Degree = 1"
+    },
+    {
+     "key": "c",
+     "text": "Order = 3 and Degree = 1"
+    },
+    {
+     "key": "d",
+     "text": "Order = 3 and Degree = 6"
+    }
+   ],
+   "context": [
+    "(I) Given: d⁶u/dx⁶ + (d²u/dx²)³ + 16xu = cos(5x)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "This d. e. is considered as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous d. e."
+    },
+    {
+     "key": "b",
+     "text": "Separable d. e."
+    },
+    {
+     "key": "c",
+     "text": "Linear d. e."
+    },
+    {
+     "key": "d",
+     "text": "Exact d. e"
+    }
+   ],
+   "context": [
+    "(II) For the d. e. 2 dy/dx + 5y tan x = 3 sin 2x"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "The transformation relation which used to reduce the equation to separable form is",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y/x ---> dv/dx = x du/dx"
+    },
+    {
+     "key": "b",
+     "text": "u = y/x ---> dx/dy = x du/dx + u"
+    },
+    {
+     "key": "c",
+     "text": "u = x/y ---> dx/dy = y du/dy + u"
+    },
+    {
+     "key": "d",
+     "text": "u = x/y ---> dv/dx = y du/dy"
+    }
+   ],
+   "context": [
+    "(III) Solve the following homogenous d.e.: (7xy⁹ + 16y¹⁰sec(x/y))dy − 7y¹⁰dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "The separable equation will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "7y dy = −16sec u du"
+    },
+    {
+     "key": "b",
+     "text": "(1/7y)dy = (1/16sec u)du"
+    },
+    {
+     "key": "c",
+     "text": "(1/7x)dx = (1/16sec u)du"
+    },
+    {
+     "key": "d",
+     "text": "7x dx = 16sec u du"
+    }
+   ],
+   "context": [
+    "(III) Solve the following homogenous d.e.: (7xy⁹ + 16y¹⁰sec(x/y))dy − 7y¹⁰dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "The general solution of the d. e. is",
+   "options": [
+    {
+     "key": "a",
+     "text": "16y = 7cos(x/y) + C"
+    },
+    {
+     "key": "b",
+     "text": "16lnx = 7cos(x/y) + C"
+    },
+    {
+     "key": "c",
+     "text": "16lny = 7sin(x/y) + C"
+    },
+    {
+     "key": "d",
+     "text": "16x = 7sin(x/y) + C"
+    }
+   ],
+   "context": [
+    "(III) Solve the following homogenous d.e.: (7xy⁹ + 16y¹⁰sec(x/y))dy − 7y¹⁰dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "If y(π/2) = 1, then the value of the constant C is",
+   "options": [
+    {
+     "key": "a",
+     "text": "C=7.217"
+    },
+    {
+     "key": "b",
+     "text": "C=16"
+    },
+    {
+     "key": "c",
+     "text": "C=18.12"
+    },
+    {
+     "key": "d",
+     "text": "C=-7"
+    }
+   ],
+   "context": [
+    "(III) Solve the following homogenous d.e.: (7xy⁹ + 16y¹⁰sec(x/y))dy − 7y¹⁰dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "The integrating factor μ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = cos(7x)"
+    },
+    {
+     "key": "b",
+     "text": "μ = 1/cos(7x)"
+    },
+    {
+     "key": "c",
+     "text": "μ = tan(7x)"
+    },
+    {
+     "key": "d",
+     "text": "μ = 7x"
+    }
+   ],
+   "context": [
+    "(IV) For the linear differential equation: dy/dx + 7tan(7x)y = 147cos²(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "The solution of the differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "7xy = 7x + C"
+    },
+    {
+     "key": "b",
+     "text": "tan(7x)y = cos(7x) + C"
+    },
+    {
+     "key": "c",
+     "text": "y = 21sin(7x) + C"
+    },
+    {
+     "key": "d",
+     "text": "(1/cos(7x))y = 21sin(7x) + C"
+    }
+   ],
+   "context": [
+    "(IV) For the linear differential equation: dy/dx + 7tan(7x)y = 147cos²(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "If y(0)=1, the constant C is",
+   "options": [
+    {
+     "key": "a",
+     "text": "C = 7"
+    },
+    {
+     "key": "b",
+     "text": "C = 1"
+    },
+    {
+     "key": "c",
+     "text": "C = 21"
+    },
+    {
+     "key": "d",
+     "text": "C = 0"
+    }
+   ],
+   "context": [
+    "(IV) For the linear differential equation: dy/dx + 7tan(7x)y = 147cos²(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "Three of the roots of the characteristic equation are",
+   "options": [
+    {
+     "key": "a",
+     "text": "−11, −10i, −10i"
+    },
+    {
+     "key": "b",
+     "text": "−11, 10, 10"
+    },
+    {
+     "key": "c",
+     "text": "−1, −1, 10"
+    },
+    {
+     "key": "d",
+     "text": "1, −10, −10"
+    }
+   ],
+   "context": [
+    "(V) Given: (D − 1)(D + 11)(D² + 11D + 10)²y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "The Homogenous solution of the LDE contains the term",
+   "options": [
+    {
+     "key": "a",
+     "text": "c₁e¹⁰ˣ + (c₂ + c₃x)eˣ"
+    },
+    {
+     "key": "b",
+     "text": "c₁e⁻¹⁰ˣ + (c₂ + c₃x)eˣ"
+    },
+    {
+     "key": "c",
+     "text": "c₁eˣ + (c₂ + c₃x)e⁻ˣ"
+    },
+    {
+     "key": "d",
+     "text": "c₁eˣ + c₂cos(10x) + c₃sin(10x)"
+    }
+   ],
+   "context": [
+    "(V) Given: (D − 1)(D + 11)(D² + 11D + 10)²y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "The Laplace transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 7(11(s+19)/((s+19)²+121) + 17(s+19)/((s+19)²+289))"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = −(11/((s+19)²+121) + 17/((s+19)²+289))"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 7(11/((s+19)²+121) + 17/((s+19)²+289))"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 7(11s/((s+19)²+121) + 17s/((s+19)²+289))"
+    }
+   ],
+   "context": [
+    "(VI) Given the signal f(t) = 14e⁻¹⁹ᵗsin(14t)cos(3t)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "The condition to apply Laplace transform to this function is",
+   "options": [
+    {
+     "key": "a",
+     "text": "lim t→∞ 14(e¹⁰ᵗ − e¹⁸ᵗ)/t is not exist"
+    },
+    {
+     "key": "b",
+     "text": "lim t→0 14(e¹⁰ᵗ − e¹⁸ᵗ) is exist"
+    },
+    {
+     "key": "c",
+     "text": "lim t→∞ 14(e¹⁰ᵗ − e¹⁸ᵗ)/t is exist"
+    },
+    {
+     "key": "d",
+     "text": "lim t→0 14(e¹⁰ᵗ − e¹⁸ᵗ)/t is exist"
+    }
+   ],
+   "context": [
+    "(VII) Given the function f(t) = 14(e¹⁰ᵗ − e¹⁸ᵗ)/t"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "The Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "14ln((s+18)/(s+10))"
+    },
+    {
+     "key": "b",
+     "text": "7ln((s²+18)/(s²+10))"
+    },
+    {
+     "key": "c",
+     "text": "14ln((s−18)/(s−10))"
+    },
+    {
+     "key": "d",
+     "text": "7ln((s²−18)/(s²−10))"
+    }
+   ],
+   "context": [
+    "(VII) Given the function f(t) = 14(e¹⁰ᵗ − e¹⁸ᵗ)/t"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/3)e⁹ᵗ sin(3t)u(t−5)"
+    },
+    {
+     "key": "b",
+     "text": "e⁹ᵗ⁻⁴⁵ sin(3t−27)u(t−5)"
+    },
+    {
+     "key": "c",
+     "text": "(1/3)e⁹ᵗ⁻⁴⁵ cos(3t−27)u(t−5)"
+    },
+    {
+     "key": "d",
+     "text": "(1/3)e⁹ᵗ⁻⁴⁵ sin(3t−27)u(t−5)"
+    }
+   ],
+   "context": [
+    "(VIII) Given the function F(S) = e⁻⁵ˢ/((S−9)²+9)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "By applying the complete square",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(S) = (3S−36)/((S+2)²+4)"
+    },
+    {
+     "key": "b",
+     "text": "F(S) = 3S/((S−10)²+100)"
+    },
+    {
+     "key": "c",
+     "text": "F(S) = (3S−36)/((S−2)²−4)"
+    },
+    {
+     "key": "d",
+     "text": "F(S) = (3S−36)/((S−2)²+100)"
+    }
+   ],
+   "context": [
+    "(IX) Given F(S) = (3S−36)/(S²−4S+104)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "The inverse Laplace is",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 3e²ᵗ[cos10t − sin10t]"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 3e¹⁰ᵗ[cos2t − sin2t]"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 3e²ᵗ cos10t"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 3e⁻²ᵗ[cosh10t − sinh10t]"
+    }
+   ],
+   "context": [
+    "(IX) Given F(S) = (3S−36)/(S²−4S+104)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = −8e⁻⁴ᵗ sin(9t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 8e⁻⁴ᵗcos(9t)/t"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = −8e⁻⁴ᵗsin(9t)/t"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 8e⁻⁴ᵗsin(9t)/t"
+    }
+   ],
+   "context": [
+    "(X) Given the function F(S) = 8tan⁻¹((S+4)/9)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "The area of this region can be calculated with horizontal strips as",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫_{25/x}^{x}∫₅^12 ρt dy dx"
+    },
+    {
+     "key": "b",
+     "text": "∫₅^12∫_{25/y}^{y} dx dy"
+    },
+    {
+     "key": "c",
+     "text": "∫₅^12∫_{25/x}^{x} dy dx"
+    },
+    {
+     "key": "d",
+     "text": "∫_{25/y}^{y}∫₅^12 dx dy"
+    }
+   ],
+   "context": [
+    "(XI) For the region bounded by yx = 25, y = x and y = 12, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "The first moment about x-axis can be calculated as",
+   "options": [
+    {
+     "key": "a",
+     "text": "∫₅^12∫_{25/y}^{y} ρty dx dy"
+    },
+    {
+     "key": "b",
+     "text": "∫_{25/x}^{x}∫₅^12 ρtx² dy dx"
+    },
+    {
+     "key": "c",
+     "text": "∫₅^12∫_{25/x}^{x} ρtx dy dx"
+    },
+    {
+     "key": "d",
+     "text": "∫_{25/y}^{y}∫₅^12 ρty² dx dy"
+    }
+   ],
+   "context": [
+    "(XI) For the region bounded by yx = 25, y = x and y = 12, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2023",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٣",
+   "paper_date": "٢٠٢٣",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "After integration, the first moment about x-axis equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "7ρty"
+    },
+    {
+     "key": "b",
+     "text": "ρt"
+    },
+    {
+     "key": "c",
+     "text": "−359.3ρt"
+    },
+    {
+     "key": "d",
+     "text": "359.3ρt"
+    }
+   ],
+   "context": [
+    "(XI) For the region bounded by yx = 25, y = x and y = 12, assume constant thickness and density"
+   ]
   }
  ],
  "notes": [
-  "الصفحة فيها ١٠ أوراق رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، ميد ٠٩/١١/٢٠١٩ (نموذج ٧١٨٠)، فاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢)، ميد ١٢/١٢/٢٠٢٠ (نموذج ٧٠٠١)، ميد ٢٨/١١/٢٠٢١ (نموذج ٧٠٠٤)، فاينل ٢٧/٠٢/٢٠٢١ (نموذج ٧٠٥٤ — ٥٤ سؤال)، وفاينل ١٥/٠١/٢٠٢٢ (نموذج ٧٠٠٢ — ٤٥ سؤال). التلاتة الأخيرين ورقة قسم مدني/ميكانيكا EMP 102a لنفس المقرر. لسه فاضل: ميد ٢٢/١١/٢٠٢٣. كل الأسئلة اتقرت من صور الورق الأصلية.",
+  "الصفحة فيها ١١ ورقة رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، ميد ٠٩/١١/٢٠١٩ (نموذج ٧١٨٠)، فاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢)، ميد ١٢/١٢/٢٠٢٠ (نموذج ٧٠٠١)، ميد ٢٨/١١/٢٠٢١ (نموذج ٧٠٠٤)، فاينل ٢٧/٠٢/٢٠٢١ (نموذج ٧٠٥٤ — ٥٤ سؤال)، فاينل ١٥/٠١/٢٠٢٢ (نموذج ٧٠٠٢ — ٤٥ سؤال)، وميد ٢٢/١١/٢٠٢٣ (نموذج ٧٠٢٢ — ٢٢ سؤال). الورق اللي كوده EMP 102a ورقة قسم مدني/ميكانيكا لنفس المقرر. كل الأسئلة اتقرت من صور الورق الأصلية.",
   "الاختيارات في الورقة دي معادلات مطبوعة كصور، فاتكتبت هنا كنص رياضي (كسور وأسس وأقواس) بنفس ترتيبها. الأجزاء اللي كانت مش واضحة في السكان سيبتها زي ما هي مطبوعة.",
   "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة.",
   "فاينل ٢٧/٠٢/٢٠٢١: خيارات سؤال ٢٧ مطبوعة في الأصل بكسر مكسور (البسط ظاهر 12! والمقام s^12) — منقولة زي ما هي ومحاولة تصحيحها هتبقى تخمين. سؤال ٢٨ في الورق فيه كلمة Error حمراء مطبوعة جوّه نص السؤال، مش جزء من المسألة."
