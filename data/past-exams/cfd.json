@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 89,
+ "paper_count": 4,
+ "question_count": 171,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -39,6 +39,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-final-2022.pdf",
    "note": "فاينل من ٨ صفحات، ورق مطبوع فيه طبقة نص فاتنقل بالحرف من غير إجابات. الهيدر بيقول No. of Questions: 3 وTotal Score: 100: السؤال الأول ٦٠ اختيار من متعدد (٦٠ درجة)، والتاني مسألة حيطة + قراءة كود MATLAB (٢٠ درجة)، والتالت ٣ أجزاء نظرية/تصميم (٢٠ درجة). الاختيارات اتفصلت بند بند زي باقي المواد. البنود 37–44 بتخص شكل سريان على ريشة NACA 0012، والبنود 45–53 بتخص ٤ أشكال لحل معادلة الموجة بأرقام كورت، والبنود 54–60 بتخص شكل لوح ألومنيوم مربع 10 cm × 10 cm — الأشكال دي مطبوعة في الورقة ومش متنقلة، والسؤال محال عليها. في البند ٥ حروف الاختيارات مطبوعة (a) (c) (c) (d) — تكرار حرف c زي ما هو في الأصل. وفي البند ٥٦ الاختيارين (c) و(d) مكتوبين «None» و«None of the above» — زي ما هما. السكان عليه علامات صح بخط اليد (حل طالب) ومتنقلتش."
+  },
+  {
+   "id": "cfd-final-2020",
+   "title": "فاينل ٥/١/٢٠٢٠ — MPE 424 Computational Methods",
+   "date": "5/1/2020",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 8,
+   "question_count": 82,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-final-2020.pdf",
+   "note": "الورقة ٨ صفحات + ورقة إجابات (A. Sheet)، والهيدر بيقول No. of Questions: 3 وTotal Score: 100: السؤال الأول ٨٠ بند (٨٠ درجة)، والسؤال التاني والتالت مسألتين (١٠ + ١٠ درجات). أغلب معادلات الورقة وأشكالها مطبوعة صور، فاتقرت من صور الصفحات نفسها واتنقلت زي ما هي. الأشكال نفسها (الشبكات، رسم الحلين Solution (1) و(2)، رسم Lax-Wendroff، حزمة الأنابيب في 47، أشكال 44–46 و49، وشبكة 6×6 في السؤال ٣) مطبوعة في الورقة ومش متنقلة. البنود 65–80 صح/خطأ، والورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False. في البند 40 الاختيار التالت مطبوع (a) Y-momentum بدل (c) — زي ما هو في الأصل. السكان فيه تظليل برتقالي على اختيارات الطالب، وده متنقلش."
   }
  ],
  "questions": [
@@ -2332,6 +2344,2087 @@
     "الجزء الأول على شكل لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم (صفحة ٧).",
     "الجزء الثالث: معادلة الموجة المعدلة مطبوعة بالتفصيل في صفحة ٨، والمعادلة اللي فوق إعادة كتابة تقريبية ليها بنفس الحدود؛ الشكل المطبوع هو المرجع.",
     "في آخر الورقة: End of Exam — You may need some of these formulas — Speed of Sound = √(γRT)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 1,
+   "text": "In a linear PDE, there is ………of the dependent variable or its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Product"
+    },
+    {
+     "key": "b",
+     "text": "No product"
+    },
+    {
+     "key": "c",
+     "text": "Addition"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 2,
+   "text": "In a non Linear PDE, there is product of the………..and/or of its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dependent constant"
+    },
+    {
+     "key": "b",
+     "text": "variable"
+    },
+    {
+     "key": "c",
+     "text": "dependent variable"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 3,
+   "text": "The general form of the 2nd Order PDEs is given by: A ∂²∅/∂x² + B ∂²∅/∂x∂y + … + D ∂∅/∂x + E ∂∅/∂y + F∅ + G = 0",
+   "options": [
+    {
+     "key": "a",
+     "text": "C ∂∅/∂y"
+    },
+    {
+     "key": "b",
+     "text": "H ∂²∅/∂y²"
+    },
+    {
+     "key": "c",
+     "text": "C ∂²∅/∂y²"
+    },
+    {
+     "key": "d",
+     "text": "C∅"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 4,
+   "text": "For an Elliptic PDE…………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²-4AC<0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≤ 0"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 5,
+   "text": "For Parabolic PDE…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "C²-4AB=0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC=0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B>4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 6,
+   "text": "For Hyperbolic PDE…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²-4DC> 0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC> 0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B>4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 7,
+   "text": "The equation y ∂²u/∂x² + ∂²u/∂y² = 0 for y < 0 is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 8,
+   "text": "The equation (1 − M²) ∂²∅/∂x² + ∂²∅/∂y² = 0 for M = 1 is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "Mixed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 9,
+   "text": "The general form of the system of first order PDEs is given by: … + [A] ∂∅/∂x + [B] ∂∅/∂y + ∅ = 0 (أول المعادلة مقطوع في الورقة زي ما هو مطبوع)",
+   "options": [
+    {
+     "key": "a",
+     "text": "x"
+    },
+    {
+     "key": "b",
+     "text": "∂∅/∂z"
+    },
+    {
+     "key": "c",
+     "text": "∂∅/∂t"
+    },
+    {
+     "key": "d",
+     "text": "∂²∅/∂x²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 10,
+   "text": "An initial condition is a requirement for which the dependent variable is specified at ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Some boundary state"
+    },
+    {
+     "key": "b",
+     "text": "Some initial state"
+    },
+    {
+     "key": "c",
+     "text": "any state"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 11,
+   "text": "A boundary condition is a requirement that the …………..must satisfy on the boundary of the domain of the PDE",
+   "options": [
+    {
+     "key": "a",
+     "text": "variable"
+    },
+    {
+     "key": "b",
+     "text": "the dependent variable or its derivatives"
+    },
+    {
+     "key": "c",
+     "text": "the derivative"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 12,
+   "text": "The first forward difference approximation of ∂f/∂x of order (∆X):",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i+1 − f_i)/∆X + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − f_i−1)/∆X + o(∆X)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−1 + f_i)/∆X"
+    },
+    {
+     "key": "d",
+     "text": "(f_i−1 + f_i+1)/2∆X"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 13,
+   "text": "The central difference approximation of ∂f/∂x is of order………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "∆X"
+    },
+    {
+     "key": "b",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "c",
+     "text": "(∆X)²"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 14,
+   "text": "The backward difference approximation of ∂²f/∂x² is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i − 2f_i−1)/(∆X)² + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − 2f_i−1 + f_i−2)/(∆X)² + o(∆X)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−2 + f_i − f_i−1)/(∆X)²"
+    },
+    {
+     "key": "d",
+     "text": "(f_i − f_i−1)/∆X + o(∆X)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 15,
+   "text": "The operator ∆²x f_i is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "−2f_i+1 + f_i"
+    },
+    {
+     "key": "b",
+     "text": "f_i+2 + f_i+3 − f_i"
+    },
+    {
+     "key": "c",
+     "text": "f_i+2 − 2f_i+1 + f_i"
+    },
+    {
+     "key": "d",
+     "text": "f_i+1 + f_i−1"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 16,
+   "text": "The mixed operator (∆x∇x)² f_i is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f_i+2 − 4f_i−1 + f_i−2 + 6f_i"
+    },
+    {
+     "key": "b",
+     "text": "f_i+2 − 4f_i+1 + 6f_i − 4f_i−1 + f_i−2"
+    },
+    {
+     "key": "c",
+     "text": "6f_i − f_i+2 + f_i−2"
+    },
+    {
+     "key": "d",
+     "text": "f_i+1 + f_i−1 − f_i−2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 17,
+   "text": "The forward difference approximation of order (∆X) for ∂⁴f/∂x⁴ is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/(∆X)⁴)[f_i+4 − 4f_i+3 + 6f_i+2 − 4f_i+1 + f_i]"
+    },
+    {
+     "key": "b",
+     "text": "(1/(∆X)³)[f_i+4 − 3f_i+3 + 6f_i+2 + f_i]"
+    },
+    {
+     "key": "c",
+     "text": "(1/(∆X)⁴)[2f_i+4 − 4f_i+3 + 6f_i+2 + 4f_i+1 − f_i]"
+    },
+    {
+     "key": "d",
+     "text": "(1/(∆X)³)[f_i+4 − f_i−2 + 6f_i+2 + f_i]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 18,
+   "text": "The Taylor Series expansion up to the 2nd order of f(x + ∆x, y + ∆y) is of order……….…",
+   "options": [
+    {
+     "key": "a",
+     "text": "(∆X, ∆y)"
+    },
+    {
+     "key": "b",
+     "text": "((∆X)², ∆y)"
+    },
+    {
+     "key": "c",
+     "text": "((∆X)³, (∆y)³)"
+    },
+    {
+     "key": "d",
+     "text": "(∆X, (∆y)²)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 19,
+   "text": "The accurate expression for the 1st forward difference approximation is of order …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "(∆X)²"
+    },
+    {
+     "key": "b",
+     "text": "∆X"
+    },
+    {
+     "key": "c",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "d",
+     "text": "(∆X)⁴"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 20,
+   "text": "The central difference approximation for ∂²f/∂x² is of order………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "∆X ∆y"
+    },
+    {
+     "key": "b",
+     "text": "(∆X)²"
+    },
+    {
+     "key": "c",
+     "text": "(∆X ∆y)²"
+    },
+    {
+     "key": "d",
+     "text": "(∆X)³"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 21,
+   "text": "Nine-point formula of elliptic PDE is ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "seventh-order"
+    },
+    {
+     "key": "b",
+     "text": "fourth-order"
+    },
+    {
+     "key": "c",
+     "text": "second-order"
+    },
+    {
+     "key": "d",
+     "text": "first-order"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 22,
+   "text": "To solve a system of simultaneous linear algebraic equations, ……….. can be used as a direct method.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Cramer's rule"
+    },
+    {
+     "key": "b",
+     "text": "Up-wind method"
+    },
+    {
+     "key": "c",
+     "text": "Fourier method"
+    },
+    {
+     "key": "d",
+     "text": "iterative method"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 23,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α (u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² : This equation is ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "comples"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 24,
+   "text": "شكل الشبكة (صفحة ٢): مستويين زمنيين n وn+1/2 وn+1، والنقاط i−1 وi وi+1، و∆X و∆t/2 — This graph represents ………….method.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Down-wind"
+    },
+    {
+     "key": "b",
+     "text": "Crank-Nicolson"
+    },
+    {
+     "key": "c",
+     "text": "Goodyear"
+    },
+    {
+     "key": "d",
+     "text": "Richardson"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 25,
+   "text": "شكل الشبكة (صفحة ٢): شبكة مشوهة على شكل ربع دايرة — This grid is called …………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "structured"
+    },
+    {
+     "key": "b",
+     "text": "curved"
+    },
+    {
+     "key": "c",
+     "text": "biased"
+    },
+    {
+     "key": "d",
+     "text": "unstructured"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 26,
+   "text": "∂²u/∂x² + ∂²u/∂y² = f(x, y) : This equation is called …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Poisson"
+    },
+    {
+     "key": "b",
+     "text": "Runge-kutta"
+    },
+    {
+     "key": "c",
+     "text": "Laplace"
+    },
+    {
+     "key": "d",
+     "text": "Heat dissipation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 27,
+   "text": "Five-point formula is based on …………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "forward differencing"
+    },
+    {
+     "key": "b",
+     "text": "No differencing"
+    },
+    {
+     "key": "c",
+     "text": "backward differencing"
+    },
+    {
+     "key": "d",
+     "text": "central differencing"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 28,
+   "text": "شكل الشبكة (صفحة ٢): نقطة واحدة 'n+1' Unknown فوق، وثلاث نقط 'n' Known تحت (i−1, i, i+1) — This graph represents an ………….formulation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "implicit"
+    },
+    {
+     "key": "c",
+     "text": "PDE"
+    },
+    {
+     "key": "d",
+     "text": "Non-Uniform"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 29,
+   "text": "u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n) : This equation is ………………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "ODE"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "implicit"
+    },
+    {
+     "key": "d",
+     "text": "explicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 30,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Third order"
+    },
+    {
+     "key": "b",
+     "text": "first order"
+    },
+    {
+     "key": "c",
+     "text": "second order"
+    },
+    {
+     "key": "d",
+     "text": "fifth order"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 31,
+   "text": "The unsteady heat conduction equation is …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "hyperbolic"
+    },
+    {
+     "key": "b",
+     "text": "elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Parabolic"
+    },
+    {
+     "key": "d",
+     "text": "unstable"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 32,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "one-space dimension"
+    },
+    {
+     "key": "b",
+     "text": "three-dimensional"
+    },
+    {
+     "key": "c",
+     "text": "ODE"
+    },
+    {
+     "key": "d",
+     "text": "multi-dimensional"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 33,
+   "text": "شكل الشبكة (صفحة ٣): نقط i−1 وi وi+1 على المستوى n المعروف، ونقطة واحدة 'n+1' غير معروفة فوق — This graph represents an ………….formulation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "implicit"
+    },
+    {
+     "key": "c",
+     "text": "modified"
+    },
+    {
+     "key": "d",
+     "text": "oblique"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 34,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α[β(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² + (1 − β)(u_i+1^n − 2u_i^n + u_i−1^n)/(∆x)²] : The Beta formulation is conditionally stable when",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5 ≤ β ≤ 1"
+    },
+    {
+     "key": "b",
+     "text": "0 ≤ β < 0.5"
+    },
+    {
+     "key": "c",
+     "text": "0 ≤ β ≤ 2"
+    },
+    {
+     "key": "d",
+     "text": "1.5 ≤ β ≤ 4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 35,
+   "text": "(u_i,j^(n+1) − u_i,j^n)/∆t = α[(u_i+1,j^n − 2u_i,j^n + u_i−1,j^n)/(∆x)² + (u_i,j+1^n − 2u_i,j^n + u_i,j−1^n)/(∆y)²] : For the unsteady heat conduction equation in two-space dimensions, with dx = α ∆t/(∆x)², dy = α ∆t/(∆y)², the stability condition is ……………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "(dx + dy) ≤ 2"
+    },
+    {
+     "key": "b",
+     "text": "(dx + dy) ≤ 0.5"
+    },
+    {
+     "key": "c",
+     "text": "dx ≤ 0.1"
+    },
+    {
+     "key": "d",
+     "text": "(dx + dy) ≤ 4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 36,
+   "text": "DuFort-Frankel method is ……… stable.",
+   "options": [
+    {
+     "key": "a",
+     "text": "conditionally"
+    },
+    {
+     "key": "b",
+     "text": "never"
+    },
+    {
+     "key": "c",
+     "text": "unconditionally"
+    },
+    {
+     "key": "d",
+     "text": "sometimes"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 37,
+   "text": "Laplace's equation is ………….. PDE",
+   "options": [
+    {
+     "key": "a",
+     "text": "parabolic"
+    },
+    {
+     "key": "b",
+     "text": "hyperbolic"
+    },
+    {
+     "key": "c",
+     "text": "elliptic"
+    },
+    {
+     "key": "d",
+     "text": "unknown"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 38,
+   "text": "Five-point formula of elliptic PDE is …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "first-order accurate"
+    },
+    {
+     "key": "b",
+     "text": "second-order accurate"
+    },
+    {
+     "key": "c",
+     "text": "not defined"
+    },
+    {
+     "key": "d",
+     "text": "not accurate"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 39,
+   "text": "Consider the general conservation (transport) equation for the property ∅: ∂/∂t ∫_V ρ∅ dV + ∮_A ρ∅V·dA = ∮_A Γ∅ ∇∅·dA + ∫_V S∅ dV (الحدود معلّمة Unsteady, 1, 2, 3 في الورقة). The terms 1, 2 and 3 refer (in order) to ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Diffusion, generation, convection"
+    },
+    {
+     "key": "b",
+     "text": "Diffusion, convection, generation"
+    },
+    {
+     "key": "c",
+     "text": "advection, diffusion, generation"
+    },
+    {
+     "key": "d",
+     "text": "Generation, diffusion, convection"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 40,
+   "text": "When the transported quantity ∅ = h (the enthalpy), the transport equation represents the …..equation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "x-momentum"
+    },
+    {
+     "key": "b",
+     "text": "Continuity"
+    },
+    {
+     "key": "c",
+     "text": "Y-momentum"
+    },
+    {
+     "key": "d",
+     "text": "Energy"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 41,
+   "text": "Ansys/Fluent is based on the ……technique",
+   "options": [
+    {
+     "key": "a",
+     "text": "Finite Difference"
+    },
+    {
+     "key": "b",
+     "text": "Finite Volume"
+    },
+    {
+     "key": "c",
+     "text": "Finite Element"
+    },
+    {
+     "key": "d",
+     "text": "Galerkin"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 42,
+   "text": "Where will the computational domain begin and end depends on all of the following EXCEPT:",
+   "options": [
+    {
+     "key": "a",
+     "text": "the availability of the boundary condition information"
+    },
+    {
+     "key": "b",
+     "text": "the mesh type you will use"
+    },
+    {
+     "key": "c",
+     "text": "the types of boundary conditions you will use"
+    },
+    {
+     "key": "d",
+     "text": "the computational resources you have"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 43,
+   "text": "شكل الشبكة (صفحة ٤): شبكة مركبة من مناطق بأحجام مختلفة — This mesh is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Structured"
+    },
+    {
+     "key": "b",
+     "text": "Unstructured"
+    },
+    {
+     "key": "c",
+     "text": "Hybrid"
+    },
+    {
+     "key": "d",
+     "text": "Multi-block structured"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 44,
+   "text": "For figure (i), what is Not Good about this mesh?",
+   "options": [
+    {
+     "key": "a",
+     "text": "It is structured"
+    },
+    {
+     "key": "b",
+     "text": "it has highly skewed elements"
+    },
+    {
+     "key": "c",
+     "text": "it has sudden changes in volume"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 44–46 على ٣ أشكال مطبوعة في صفحة ٤: (i) خلايا جنب بعض بأحجام متغيرة، (ii) عنصر مستطيل بنسبة δx/δy، (iii) عنصر مشوه (skewed)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 45,
+   "text": "For figure (ii), the ratio δx/δy is called …….. , and it is always recommended to be …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Aspect Ratio – as high as possible"
+    },
+    {
+     "key": "b",
+     "text": "Aspect Ratio – close to one"
+    },
+    {
+     "key": "c",
+     "text": "Skewness – as high as possible"
+    },
+    {
+     "key": "d",
+     "text": "Skewness – close to one"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 44–46 على ٣ أشكال مطبوعة في صفحة ٤: (i) خلايا جنب بعض بأحجام متغيرة، (ii) عنصر مستطيل بنسبة δx/δy، (iii) عنصر مشوه (skewed)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 46,
+   "text": "For figure (iii), the element shown is not good because….",
+   "options": [
+    {
+     "key": "a",
+     "text": "too stretched"
+    },
+    {
+     "key": "b",
+     "text": "too skewed"
+    },
+    {
+     "key": "c",
+     "text": "too small"
+    },
+    {
+     "key": "d",
+     "text": "triangular"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 44–46 على ٣ أشكال مطبوعة في صفحة ٤: (i) خلايا جنب بعض بأحجام متغيرة، (ii) عنصر مستطيل بنسبة δx/δy، (iii) عنصر مشوه (skewed)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 47,
+   "text": "What Boundary condition may be used to simplify the following physical domain of a tube bundle to the corresponding computational domain? (شكل حزمة أنابيب: The Physical Domain وThe Computational domain، صفحة ٤)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Symmetry only"
+    },
+    {
+     "key": "b",
+     "text": "Periodic only"
+    },
+    {
+     "key": "c",
+     "text": "Symmetry or Periodic"
+    },
+    {
+     "key": "d",
+     "text": "none of them"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 48,
+   "text": "For the numerical solution to provide useful engineering results, the solution has to be …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Converged and Mesh-dependent"
+    },
+    {
+     "key": "b",
+     "text": "Converged and Mesh-Independent"
+    },
+    {
+     "key": "c",
+     "text": "single-precision"
+    },
+    {
+     "key": "d",
+     "text": "Both (a) and (c)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 49,
+   "text": "Which of the following physical domains can be simplified using the Symmetry BC?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Domain (i) only"
+    },
+    {
+     "key": "b",
+     "text": "Domain (i) and Domain (ii)"
+    },
+    {
+     "key": "c",
+     "text": "All the three domains"
+    },
+    {
+     "key": "d",
+     "text": "none of the them"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "شكل البند 49 (صفحة ٥): (i) قناة بجدارين باردين وسهم لتحت، (ii) دائرة بأسهم على المحيط، (iii) صفوف زعانف مائلة."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 50,
+   "text": "It would be wise to enlarge the size of your computational domain around the object…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "to verify that there are no significant pressure gradients normal to any of the boundaries"
+    },
+    {
+     "key": "b",
+     "text": "to enforce the flow to be symmetric around your object"
+    },
+    {
+     "key": "c",
+     "text": "to reduce the computational resources needed for the simulation"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 51,
+   "text": "Simulating turbulent flows in Fluent requires",
+   "options": [
+    {
+     "key": "a",
+     "text": "activating a turbulence model"
+    },
+    {
+     "key": "b",
+     "text": "selecting a near-wall modeling approach"
+    },
+    {
+     "key": "c",
+     "text": "providing inlet boundary conditions for turbulence"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 52,
+   "text": "Convergence is reached when:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Changes in solution variables from one iteration to the next are negligible"
+    },
+    {
+     "key": "b",
+     "text": "Overall property conservation is achieved"
+    },
+    {
+     "key": "c",
+     "text": "Quantities of interest (e.g. drag, pressure drop) have reached steady values"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 53,
+   "text": "The primary advantage of the method of Characteristics …. ",
+   "options": [
+    {
+     "key": "a",
+     "text": "it easily solves nonlinear hyperbolic equations"
+    },
+    {
+     "key": "b",
+     "text": "it reduces the governing PDE into ODE along the characteristics"
+    },
+    {
+     "key": "c",
+     "text": "it works better in 3D complicated problems"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 54,
+   "text": "∂u/∂t = −a ∂u/∂x : This equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "First-order nonlinear wave equation"
+    },
+    {
+     "key": "b",
+     "text": "second-order nonlinear wave equation"
+    },
+    {
+     "key": "c",
+     "text": "First-order linear wave equation"
+    },
+    {
+     "key": "d",
+     "text": "second-order linear wave equation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 55,
+   "text": "∂u/∂t = −a ∂u/∂x : This equation has a solution that propagates a long…..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Right-Running Characteristic (for a < 0)"
+    },
+    {
+     "key": "b",
+     "text": "Left-Running characteristic (for a < 0)"
+    },
+    {
+     "key": "c",
+     "text": "Right-Running characteristic (for a = 0)"
+    },
+    {
+     "key": "d",
+     "text": "no specific direction"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 56,
+   "text": "Consider the modified equation of the first order linear wave equation produced from a certain FD formulation: ∂u/∂t = −a ∂u/∂x + (a∆x/2)(1 − c) ∂²u/∂x² − (a(∆x)²/6)(2c² − 3c + 1) ∂³u/∂x³ + … The dominating error term is…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "second derivative and the FD formulation is second order accurate"
+    },
+    {
+     "key": "b",
+     "text": "third derivative and the FD formulation is second order accurate"
+    },
+    {
+     "key": "c",
+     "text": "second derivative and the FD formulation is first order accurate"
+    },
+    {
+     "key": "d",
+     "text": "third derivative and the method is first order accurate"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 57,
+   "text": "The coefficient of the dominating error term is…..",
+   "options": [
+    {
+     "key": "a",
+     "text": "–a"
+    },
+    {
+     "key": "b",
+     "text": "a(∆x/2)(1 − c)"
+    },
+    {
+     "key": "c",
+     "text": "−a((∆x)²/6)(2c² − 3c + 1)"
+    },
+    {
+     "key": "d",
+     "text": "1"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 58,
+   "text": "Which of the following statements is correct about the two solutions?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1) is produced by an explicit first-order accurate FD formulation while solution (2) is produced by an explicit second-order accurate FD formulation"
+    },
+    {
+     "key": "b",
+     "text": "Solution (1) is produced by an explicit first-order accurate FD formulation while solution (2) is produced by an implicit first-order accurate FD formulation"
+    },
+    {
+     "key": "c",
+     "text": "Solution (2) is produced by an explicit first-order accurate FD formulation while solution (1) is produced by an explicit second-order accurate FD formulation"
+    },
+    {
+     "key": "d",
+     "text": "Both solutions are produced by an implicit first-order accurate FD formulation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 58–61 على شكلين في صفحة ٦: Solution (1) وSolution (2) لحل معادلة الموجة من الدرجة الأولى مع الحل المضبوط عند t = 0.5 sec لأرقام كورت مختلفة."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 59,
+   "text": "Comparing both solutions (1) and (2) to the provided exact solution, we can state that …..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1) is more dissipative than solution (2)"
+    },
+    {
+     "key": "b",
+     "text": "Solution (1) is less dissipative than solution (2)"
+    },
+    {
+     "key": "c",
+     "text": "Solution (1) is more dispersive than solution (2)"
+    },
+    {
+     "key": "d",
+     "text": "Solution (1) is less dispersive than solution (2)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 58–61 على شكلين في صفحة ٦: Solution (1) وSolution (2) لحل معادلة الموجة من الدرجة الأولى مع الحل المضبوط عند t = 0.5 sec لأرقام كورت مختلفة."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 60,
+   "text": "At Courant number C=1, minimum error is produced from",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1)"
+    },
+    {
+     "key": "b",
+     "text": "solution (2)"
+    },
+    {
+     "key": "c",
+     "text": "Both Solutions"
+    },
+    {
+     "key": "d",
+     "text": "none of the solutions"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 58–61 على شكلين في صفحة ٦: Solution (1) وSolution (2) لحل معادلة الموجة من الدرجة الأولى مع الحل المضبوط عند t = 0.5 sec لأرقام كورت مختلفة."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 61,
+   "text": "To enhance the accuracy of the solution, one needs to …. ",
+   "options": [
+    {
+     "key": "a",
+     "text": "switch to a second-order accurate method"
+    },
+    {
+     "key": "b",
+     "text": "coarsen the grid (reduce no. of cells)"
+    },
+    {
+     "key": "c",
+     "text": "add a damping term"
+    },
+    {
+     "key": "d",
+     "text": "switch to a first-order accurate method"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 58–61 على شكلين في صفحة ٦: Solution (1) وSolution (2) لحل معادلة الموجة من الدرجة الأولى مع الحل المضبوط عند t = 0.5 sec لأرقام كورت مختلفة."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 62,
+   "text": "As time passes, the solution becomes…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "more dissipative"
+    },
+    {
+     "key": "b",
+     "text": "more dispersive"
+    },
+    {
+     "key": "c",
+     "text": "less dissipative"
+    },
+    {
+     "key": "d",
+     "text": "less dispersive"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 62–64 على شكل في صفحة ٦: حل معادلة الموجة الخطية بعد t = 1 sec بمخطط Lax-Wendroff مع الحل المضبوط."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 63,
+   "text": "Based on the behaviour of the solution, one can conclude that the Lax-Wendroff (LW) scheme is …",
+   "options": [
+    {
+     "key": "a",
+     "text": "Second-order accurate"
+    },
+    {
+     "key": "b",
+     "text": "first order accurate"
+    },
+    {
+     "key": "c",
+     "text": "has a dominating error term with even derivative"
+    },
+    {
+     "key": "d",
+     "text": "both (a) and (c)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 62–64 على شكل في صفحة ٦: حل معادلة الموجة الخطية بعد t = 1 sec بمخطط Lax-Wendroff مع الحل المضبوط."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 64,
+   "text": "Dissipation errors tend to ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "smear gradients"
+    },
+    {
+     "key": "b",
+     "text": "reduce amplitude"
+    },
+    {
+     "key": "c",
+     "text": "create oscillations in the solution"
+    },
+    {
+     "key": "d",
+     "text": "both (a) and (b)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 62–64 على شكل في صفحة ٦: حل معادلة الموجة الخطية بعد t = 1 sec بمخطط Lax-Wendroff مع الحل المضبوط."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 65,
+   "text": "β = ∆x/∆y is the ratio of step size",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 66,
+   "text": "شكل الشبكة (صفحة ٧): شبكة منتظمة متقاربة — This mesh is structured.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 67,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² : This equation is forward in time and central in space.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 68,
+   "text": "For implicit formulation of parabolic PDE, the set of algebraic equations are put in matrix form.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 69,
+   "text": "u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n) : This equation is backward in time and central in space:",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 70,
+   "text": "For parabolic PDE, Richardson method is implicit.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 71,
+   "text": "For parabolic PDE, Crank-Nicolson method is implicit.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 72,
+   "text": "Elements of the structured grid are triangular.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 73,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α[β(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² + (1 − β)(u_i+1^n − 2u_i^n + u_i−1^n)/(∆x)²] : The Beta formulation is unconditionally stable when 0.5 ≤ β ≤ 1",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 74,
+   "text": "Jacobi iteration method is a direct method to solve a system of simultaneous linear algebraic equations.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 75,
+   "text": "شكل النقاط (صفحة ٧): شبكة عليها i−2 وi−1 وi وi+1 وi+2 وj+1 وj+2 وj−1 وj−2 — These grid points represent an implicit formula for solving elliptic PDE.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 76,
+   "text": "Boundary Layer equations are elliptic.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 77,
+   "text": "Symmetric geometry does not guarantee symmetric flow.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 78,
+   "text": "Converged solution is always a correct one",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 79,
+   "text": "The second-order accurate schemes possesses a dominant odd-order derivative in their modified equation",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 80,
+   "text": "For linear hyperbolic equations, the explicit formulations provide better solutions than implicit methods.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٨٠ درجة).",
+    "البنود 65–80: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 81,
+   "text": "Solve the following problem in the answer booklet: Consider the wall described in the below figure. Assume the left surface is insulated and the right surface is subject to a constant temperature of 100 °C. The governing equation to be solved is the unsteady one-dimensional heat conduction equation, which in Cartesian coordinates is ∂T/∂t = α ∂²T/∂x². Use the FTCS technique to find the temperature distribution inside the wall; taking the step sizes as Δx = 0.05 m, and Δt = 0.01 s, with L = 0.25 m.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (٢): Solve the following problem in the answer booklet (١٠ درجات).",
+    "شكل الحيطة مطبوع في صفحة ٨: السطح الشمال Insulated surface، والسطح اليمين عند Ts، والحيطة من x = 0 لـ x = L، وفوق السؤال الصيغة u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2020",
+   "number": 82,
+   "text": "Solve the following problem in the answer booklet. (a) Use the \"five-point formula\" [ (u_i+1,j − 2u_i,j + u_i−1,j)/(∆x)² + (u_i,j+1 − 2u_i,j + u_i,j−1)/(∆y)² = 0 ] of Laplace's equation to find the values of the non-dimensional variable \"u\" inside the shown domain with Dirichlet boundary conditions as: x = 0: u = u2 = 100 — y = 0: u = u1 = 150 — x = L: u = u4 = 500 — y = H: u = u3 = 600. (b) Describe how to develop a computer program to solve the problem of (a).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (٣): Solve the following problem in the answer booklet (١٠ درجات).",
+    "شكل الشبكة 6 × 6 مرسوم مع السؤال في صفحة ٨، وعليه مواضع u1 (تحت) وu2 (شمال) وu3 (فوق) وu4 (يمين). آخر الورقة: End of Exam."
    ]
   }
  ],
