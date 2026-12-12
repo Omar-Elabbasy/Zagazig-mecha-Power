@@ -58,6 +58,20 @@
      "slug": "fluid-1",
      "papers": "data/past-exams-papers/fluid-1.json",
      "papers_slug": "fluid-1"
+    },
+    {
+     "course": "اللغة الانجليزية الفنية (2)",
+     "term": "الترم الثاني",
+     "slug": "english",
+     "papers": "data/past-exams-papers/english.json",
+     "papers_slug": "english"
+    },
+    {
+     "course": "نظرية الانشاءات",
+     "term": "الترم الثاني",
+     "slug": "structure",
+     "papers": "data/past-exams-papers/structure.json",
+     "papers_slug": "structure"
     }
    ]
   },
