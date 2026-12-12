@@ -10,9 +10,22 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 108,
- "paper_count": 7,
+ "question_count": 168,
+ "paper_count": 8,
  "papers": [
+  {
+   "id": "final-2021",
+   "title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "date": "23/2/2021",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "برمجة حاسب (أ) / الحاسبات والبرمجة (2) — كود 100",
+   "pages": 8,
+   "question_count": 60,
+   "read_from": "images",
+   "note": "الورقة نسخة «بالحل» — الإجابات الصحيحة معلّمة باللون الأحمر في الورقة ومش منقولة، الأسئلة والاختيارات (أ إلى e) بس. الأسئلة ٤٠ إلى ٤٥ كلها على نفس البرنامج المطبوع في الورقة (الكيان shape1 اللي بيتحرك مع كل ضغطة على الزر) والبرنامج مكتوب في السؤال ٤٠. الغلاف مكتوب عليه عدد الصفحات ١٠ والـ PDF ٨ صفحات. في سؤال ٣٦ الاختيار d مطبوع فاضي في الورقة. في سؤال ١١ الاختيار a مطبوع «ثواني» بس من غير رقم (وهو معلّم كإجابة باللون الأحمر في الورقة).",
+   "pdf": "exams/papers/programming/prog-final-2021.pdf"
+  },
   {
    "id": "final-2023",
    "title": "فاينل ١٣/٦/٢٠٢٣",
@@ -106,6 +119,1866 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "أي من هذه الأوامر تعبر عن دالة صندوق الادخال:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Msgbox\"hello\""
+    },
+    {
+     "key": "b",
+     "text": "inputbox(\"please enter your new data\")"
+    },
+    {
+     "key": "c",
+     "text": "Input(\"please enter your new data\")"
+    },
+    {
+     "key": "d",
+     "text": "Inputboxbox(\"please enter your new data\",\"input\""
+    },
+    {
+     "key": "e",
+     "text": "b&d"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "عند عرض نص علي لافته كان حجم النص عرضة كبير ولكي يشغل عدة مستور يتم ضبط الخصائص الاتية:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Multiline & Autosize"
+    },
+    {
+     "key": "b",
+     "text": "Wordwrap&Autosize"
+    },
+    {
+     "key": "c",
+     "text": "Scrollbars & Autosize"
+    },
+    {
+     "key": "d",
+     "text": "Multiline & Scrollbars"
+    },
+    {
+     "key": "e",
+     "text": "Multiline & Word Wrap"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "الخاصية غير المشتركة لكل الكيانات:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Top"
+    },
+    {
+     "key": "b",
+     "text": "Height"
+    },
+    {
+     "key": "c",
+     "text": "Text"
+    },
+    {
+     "key": "d",
+     "text": "Width"
+    },
+    {
+     "key": "e",
+     "text": "Name"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "لإضافة عنصر في صندوق القوائم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Clear"
+    },
+    {
+     "key": "b",
+     "text": "Add"
+    },
+    {
+     "key": "c",
+     "text": "AddItem"
+    },
+    {
+     "key": "d",
+     "text": "Removeitem"
+    },
+    {
+     "key": "e",
+     "text": "Rm item"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "ما هو الابياز الذي يساوي هذه الأوامر:\nText1.left=1000\nText1.top=1000",
+   "options": [
+    {
+     "key": "a",
+     "text": "Text1.print 1000,1000"
+    },
+    {
+     "key": "b",
+     "text": "Text1.move 1000,1000"
+    },
+    {
+     "key": "c",
+     "text": "Text1.top 1000,1000"
+    },
+    {
+     "key": "d",
+     "text": "Text1.left 1000,1000"
+    },
+    {
+     "key": "e",
+     "text": "No Answer"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "أي من هذه الاختبارات تعد من الأحداث events:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Move"
+    },
+    {
+     "key": "b",
+     "text": "Textbox"
+    },
+    {
+     "key": "c",
+     "text": "Click"
+    },
+    {
+     "key": "d",
+     "text": "DClick"
+    },
+    {
+     "key": "e",
+     "text": "c&d"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "أي من الأوامر الاتية تستخدم لرسم مربع اخر طول ضلعه ٢ علي متحكم صندوق رسومات:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Line (0,0)-(2,2) Vbred, BF"
+    },
+    {
+     "key": "b",
+     "text": "Picture1.Line (0,0)-(2,2), red, BF"
+    },
+    {
+     "key": "c",
+     "text": "Picture1.Line (0,0)-(2,2), Vbred, BF"
+    },
+    {
+     "key": "d",
+     "text": "Form1.Line (0,0)-(2,2), Vbred, BF"
+    },
+    {
+     "key": "e",
+     "text": "Picture1.Line (0,2)-(0,2), Vbred, BF"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "لحذف المجلد \"d:\\file\":",
+   "options": [
+    {
+     "key": "a",
+     "text": "Kill \"d:\\file\""
+    },
+    {
+     "key": "b",
+     "text": "Delete \"d:\\file\""
+    },
+    {
+     "key": "c",
+     "text": "Remove \"d:\\file\""
+    },
+    {
+     "key": "d",
+     "text": "RmDir \"d:\\file\""
+    },
+    {
+     "key": "e",
+     "text": "None of these"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "ما الناتج من هذا البرنامج:\nSt1=\"Hello world\"\nStr2= Mid(str1,2,3)\nPrint Str2",
+   "options": [
+    {
+     "key": "a",
+     "text": "llo"
+    },
+    {
+     "key": "b",
+     "text": "ell"
+    },
+    {
+     "key": "c",
+     "text": "Hel"
+    },
+    {
+     "key": "d",
+     "text": "Hello"
+    },
+    {
+     "key": "e",
+     "text": "World"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "يتم تشغيل ساعة التوقيت عند:",
+   "options": [
+    {
+     "key": "a",
+     "text": "الضغط علي النموذج"
+    },
+    {
+     "key": "b",
+     "text": "تحميل النموذج"
+    },
+    {
+     "key": "c",
+     "text": "الضغط علي زر او امر"
+    },
+    {
+     "key": "d",
+     "text": "الضغط على مساحة التوقيت"
+    },
+    {
+     "key": "e",
+     "text": "تحريك النموذج"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "تعمل ساعة التوقيت لمدة:",
+   "options": [
+    {
+     "key": "a",
+     "text": "ثواني"
+    },
+    {
+     "key": "b",
+     "text": "٥٠ ثانية"
+    },
+    {
+     "key": "c",
+     "text": "٥٠٠ ثانية"
+    },
+    {
+     "key": "d",
+     "text": "٥٠٠٠ ثانية"
+    },
+    {
+     "key": "e",
+     "text": "٥ دقائق"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "بعد مرور المدة المحددة يتم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "تغيير يسار النموذج الى 3000 وقمة النموذج الي 2000"
+    },
+    {
+     "key": "b",
+     "text": "تغيير يسار النموذج الى 3000 وقمة صندوق نصوص الى ٢٠٠٠"
+    },
+    {
+     "key": "c",
+     "text": "تغيير مسار النموذج الي ٣٠٠٠ وقمة النموذج الي ٣٠٠٠"
+    },
+    {
+     "key": "d",
+     "text": "تغيير يسار النموذج الى ٣٠٠٠ وقمة صندوق نصوص الى ٣٠٠٠"
+    },
+    {
+     "key": "e",
+     "text": "تغيير عرض النموذج الى ٢٠٠٠ و ارتفاع النموذج الى ٣٠٠٠"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "اي من الطرق الاتية تستخدم لنسخ الصور والأشكال:",
+   "options": [
+    {
+     "key": "a",
+     "text": "paint"
+    },
+    {
+     "key": "b",
+     "text": "paintpicture"
+    },
+    {
+     "key": "c",
+     "text": "copy"
+    },
+    {
+     "key": "d",
+     "text": "copypictured"
+    },
+    {
+     "key": "e",
+     "text": "pastepicture"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "لرسم نصف دائرة متصلة بخطين من المركز للبداية والنهاية:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Circle(1000,1000), 500, -3.14, -6.28"
+    },
+    {
+     "key": "b",
+     "text": "Circle(1000,1000), 500, 3.14, 6.28"
+    },
+    {
+     "key": "c",
+     "text": "Circle(1000,1000), 500, 180, 360"
+    },
+    {
+     "key": "d",
+     "text": "Circle(1000,1000), 500, -180, -360"
+    },
+    {
+     "key": "e",
+     "text": "Circle(1000,1000), 500, -1.57, -3.14"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "لحذف عنصر من صندوق القوائم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Clear"
+    },
+    {
+     "key": "b",
+     "text": "Cleartem"
+    },
+    {
+     "key": "c",
+     "text": "Remove"
+    },
+    {
+     "key": "d",
+     "text": "Removeitem"
+    },
+    {
+     "key": "e",
+     "text": "Run item"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "ما ناتج هذا الأمر:\nInstr(\"Hello first year\", \"rst\")",
+   "options": [
+    {
+     "key": "a",
+     "text": "6"
+    },
+    {
+     "key": "b",
+     "text": "7"
+    },
+    {
+     "key": "c",
+     "text": "8"
+    },
+    {
+     "key": "d",
+     "text": "9"
+    },
+    {
+     "key": "e",
+     "text": "10"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "لعمل مفتاح وصول لرؤوس القوائم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "ضع & قبل الحرف المراد تفعيله"
+    },
+    {
+     "key": "b",
+     "text": "ضع & بعد الحرف المراد تفعيله المراد عمله"
+    },
+    {
+     "key": "c",
+     "text": "ضع _ بعد الحرف المراد تفعيله المراد عمله"
+    },
+    {
+     "key": "d",
+     "text": "ضع _ قبل الحرف المراد تفعيله عمله"
+    },
+    {
+     "key": "e",
+     "text": "ضع & قبل وبعد الحرف المراد تفعيله"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "أي من الخصائص الاتية لمتحكم شريط التمرير:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Min, Max"
+    },
+    {
+     "key": "b",
+     "text": "Small change, large change"
+    },
+    {
+     "key": "c",
+     "text": "Scrollbars"
+    },
+    {
+     "key": "d",
+     "text": "a&b"
+    },
+    {
+     "key": "e",
+     "text": "a&b&c"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "أي من الخصائص الاتية غير متاحة للصندوق الموحد combobox:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Style"
+    },
+    {
+     "key": "b",
+     "text": "Text"
+    },
+    {
+     "key": "c",
+     "text": "Multiselect"
+    },
+    {
+     "key": "d",
+     "text": "List"
+    },
+    {
+     "key": "e",
+     "text": "Enabled"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "أي من الأسماء الاتية يمكن استخدام كأسم لمتغير:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Sa_12"
+    },
+    {
+     "key": "b",
+     "text": "% Sa_12"
+    },
+    {
+     "key": "c",
+     "text": "12_ma"
+    },
+    {
+     "key": "d",
+     "text": "ma_12#"
+    },
+    {
+     "key": "e",
+     "text": "112"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "اختار الابياز المناسب لنسخ محتوي ملف داخل ملف اخر:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Copy \"d:\\x.txt\",\"d: \\y.txt\""
+    },
+    {
+     "key": "b",
+     "text": "FileCopy \"d:\\x.txt\",\"d: \\y.txt\""
+    },
+    {
+     "key": "c",
+     "text": "copyfile \"d:\\x.txt\",\"d: \\y.txt\""
+    },
+    {
+     "key": "d",
+     "text": "Fileclear \"d:\\x.txt\",\"d: \\y.txt\""
+    },
+    {
+     "key": "e",
+     "text": "kill \"d:\\x.txt\",\"d: \\y.txt\""
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "أي من هذه الاختيارات تعد من الطرق methods:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Additem"
+    },
+    {
+     "key": "b",
+     "text": "print"
+    },
+    {
+     "key": "c",
+     "text": "list"
+    },
+    {
+     "key": "d",
+     "text": "a&b"
+    },
+    {
+     "key": "e",
+     "text": "a&c"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "لنسخ صورة من متحكم الصور الي النموذج:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Form1.picture=image1.picture"
+    },
+    {
+     "key": "b",
+     "text": "Image1.picture = form1.picture"
+    },
+    {
+     "key": "c",
+     "text": "Copy(formal.pictures, Image1.picture"
+    },
+    {
+     "key": "d",
+     "text": "Copypicture(form1 ,image1)"
+    },
+    {
+     "key": "e",
+     "text": "Copypicture(image1 , form1)"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "اي من الاوامر الاتية صحيحة للإعلان عن متغير مركب اي اعلان عن تركية جديدة:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dim x as integer"
+    },
+    {
+     "key": "b",
+     "text": "Dim x as double"
+    },
+    {
+     "key": "c",
+     "text": "x%"
+    },
+    {
+     "key": "d",
+     "text": "Dim x as student"
+    },
+    {
+     "key": "e",
+     "text": "Dim x as Boolean"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "المتحكم الذي يستخدم لإظهار نص ولكن لا يمكن للمستخدم تغييره بصورة مباشرة:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Textbox"
+    },
+    {
+     "key": "b",
+     "text": "label"
+    },
+    {
+     "key": "c",
+     "text": "a&b"
+    },
+    {
+     "key": "d",
+     "text": "command button"
+    },
+    {
+     "key": "e",
+     "text": "none of these"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "المتحكم الذي يمكنه عرض ما يحتويه مجلد من ملفات:",
+   "options": [
+    {
+     "key": "a",
+     "text": "File listbox"
+    },
+    {
+     "key": "b",
+     "text": "Dirlistbox"
+    },
+    {
+     "key": "c",
+     "text": "Drive listbox"
+    },
+    {
+     "key": "d",
+     "text": "a&b"
+    },
+    {
+     "key": "e",
+     "text": "none of these"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "الحلقة التكرارية التي تنفذ مرة واحدة علي الأقل:",
+   "options": [
+    {
+     "key": "a",
+     "text": "For ….. Next"
+    },
+    {
+     "key": "b",
+     "text": "Do…. loop while"
+    },
+    {
+     "key": "c",
+     "text": "Do while …..loop"
+    },
+    {
+     "key": "d",
+     "text": "Do until ….. Loop"
+    },
+    {
+     "key": "e",
+     "text": "While…. Wend"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "يتم فتح الملف \"d:\\file.dat\" للقراءة منه:",
+   "options": [
+    {
+     "key": "a",
+     "text": "For input"
+    },
+    {
+     "key": "b",
+     "text": "For output"
+    },
+    {
+     "key": "c",
+     "text": "For read"
+    },
+    {
+     "key": "d",
+     "text": "For append"
+    },
+    {
+     "key": "e",
+     "text": "For random"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "أي من المتحكمات الاتية تظهر عليه الصورة كاملة دائما:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Form"
+    },
+    {
+     "key": "b",
+     "text": "Image control"
+    },
+    {
+     "key": "c",
+     "text": "Picture box control"
+    },
+    {
+     "key": "d",
+     "text": "a&b"
+    },
+    {
+     "key": "e",
+     "text": "a&c"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "إعادة تسمية ملف باسم جديد يستخدم الابياز الاتي:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Name oldname,newname"
+    },
+    {
+     "key": "b",
+     "text": "Rename oldname As newname"
+    },
+    {
+     "key": "c",
+     "text": "Rmvnaneoldname As newname"
+    },
+    {
+     "key": "d",
+     "text": "Rename oldname, newname"
+    },
+    {
+     "key": "e",
+     "text": "Name oldname As newname"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "من اهم الخصائص المرتبطة به timer:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Enabled"
+    },
+    {
+     "key": "b",
+     "text": "Interval"
+    },
+    {
+     "key": "c",
+     "text": "Multiselect"
+    },
+    {
+     "key": "d",
+     "text": "a&b"
+    },
+    {
+     "key": "e",
+     "text": "text"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "للتعامل مع عدد معين من المتغيرات من نفس النوعية أي من هذه الأوامر صحيحة:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dim ArrayName (1 To 10) integer"
+    },
+    {
+     "key": "b",
+     "text": "ArrayName (1 To 10) As integer"
+    },
+    {
+     "key": "c",
+     "text": "Dim ArrayName==(1:10) As int"
+    },
+    {
+     "key": "d",
+     "text": "Dim ArrAvName (1 To 10) As integer"
+    },
+    {
+     "key": "e",
+     "text": "Dim ArrayName =(1 To 10) As integer"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "بناء على ما تقدم ما هو المنتج من هذا البرنامج\nPrivate sub form_click( )\nDim x,y as single\nX=form1.scalewidth\nY=form1.scaleheight\nForm1.drawwidth=3\nLine(0,0)-(x,y),vbred\nEnd sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "رسم خط من نقطة البداية (0,0) الى نقطة إحداثياتها الطول و العرض."
+    },
+    {
+     "key": "b",
+     "text": "رسم خط من نقطة البداية (0,0) الى نقطة إحداثياتها ضعف الطول و العرض للنموذج."
+    },
+    {
+     "key": "c",
+     "text": "رسم خط من نقطة البداية (0,0) الى نقطة إحداثياتها الطول وضعف العرض للنموذج"
+    },
+    {
+     "key": "d",
+     "text": "رسم خط من نقطة البداية (0,0) الى نقطة إحداثياتها ثلاث اضاف الطول و العرض للنموذج"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "ما يقوم به هذا المقطع من البرنامج :\nPrivate sub command1_click( )\nFor i = 0 To listnames.ListCount-1\nCombo1.additem listnames.List(i)\nNext i\nEnd sub\nحيث يضم صندوق قوائم باسم listnames قائمة بأسماء الطلاب",
+   "options": [
+    {
+     "key": "a",
+     "text": "عرض اسماء الطلاب على نموذج"
+    },
+    {
+     "key": "b",
+     "text": "عرض اسماء الطلاب في صندوق موحد عند الضغط على زر"
+    },
+    {
+     "key": "c",
+     "text": "عرض اسماء الطلاب في صندوق قوائم عند الضغط علي زر"
+    },
+    {
+     "key": "d",
+     "text": "الحلقة التكرارية يلزم أن تبدأ بالقيمة 1 لنقل جميع العناصر"
+    },
+    {
+     "key": "e",
+     "text": "عرض اسماء الطلاب في صندوق نصوص عند الضغط علي زر"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "ما هو ناتج هذا البرنامج\nPrivate sub command1_click( )\nDim x, y, s As String\nx = \"I like Egypt my country\"\ny= \"very much\"\ns=Mid(x, 14, 10)\nPrint s\nText1.Text = y\nEnd sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "يقوم البرنامج بطباعة كلمة my country في صندوق نصوص وطباعة Egypt على النموذج عند الضغط علي زر."
+    },
+    {
+     "key": "b",
+     "text": "يقوم البرنامج بطباعة كلمة my country على النموذج وطباعة very much على صندوق نصوص عند الضغط علي زر."
+    },
+    {
+     "key": "c",
+     "text": "يقوم البرنامج بطباعة كلمة my country في صندوق نصوص وطباعة very much على النموذج عند الضغط علي زر."
+    },
+    {
+     "key": "d",
+     "text": "يقوم البرنامج بطباعة كلمة my country على النموذج وطباعة Egypt my country في صندوق نصوص عند الضغط علي زر."
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "عند تحريك صندوق نصوص على النموذج في مسافة افقية ١٠ سم ومسافة رأسية ٥ سم باستخدام شريط تمرير افقي ورأسي هذا معناه أن:",
+   "options": [
+    {
+     "key": "a",
+     "text": "المسافة الافقية = ٥٦٦٩ تويب والمسافة الرأسية = ٢٨٣٤ تويب"
+    },
+    {
+     "key": "b",
+     "text": "المسافة الافقية = ٦٦٦٩ تويب والمسافة الرأسية = ٣٨٣٤ تويب"
+    },
+    {
+     "key": "c",
+     "text": "المسافة الافقية = ٢٨٣٤ تويب والمسافة الرأسية = تويب"
+    },
+    {
+     "key": "d",
+     "text": "(الاختيار ده مطبوع فاضي في الورقة)"
+    },
+    {
+     "key": "e",
+     "text": "المسافة الافقية = ٥ والمسافة الرأسية = ١٠"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "ماذا ينتج عن تنفيذ الابيازات\nPrivate Sub Command2_Click( )\nLine (1500, 500)-(1000,1000)\nLine (1500, 500)-(1000,1000) , B\nEnd sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "رسم مربع مع احد اقطاره"
+    },
+    {
+     "key": "b",
+     "text": "رسم مستطيل مع خطين متقاطعين"
+    },
+    {
+     "key": "c",
+     "text": "رسم مستطيل مع احد اقطاره"
+    },
+    {
+     "key": "d",
+     "text": "رسم مستطيل مع قطريه"
+    },
+    {
+     "key": "e",
+     "text": "رسم مربع مع قطريه"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "ما يقوم به هذا البرنامج\nPrivate Sub Form_Load( )\nTimer1.Interval = 1000\nTimer1.Enabled = True\nLabel2.Caption = 0\nLabel1.Caption = 5\nEnd sub\nPrivate Sub Timer1_Timer( )\nLabel2.Caption = Label2.Caption+1\nIf (Label2.Caption = 60) then\nLabel1.Caption = Label1.Caption + 1\nLabel2.caption = 0\nEnd if\nEnd sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "عد تصاعدي بدءا من الدقيقة ٦ ويعرض label1 الثواني و label2 الدقائق."
+    },
+    {
+     "key": "b",
+     "text": "عد تنازلي بدءا من الدقيقة ٥ ويعرض label2 الثواني و label1 الدقائق."
+    },
+    {
+     "key": "c",
+     "text": "عد تنازلي بدءا من الدقيقة ٦ ويعرض label2 الدقائق و label1 الثواني."
+    },
+    {
+     "key": "d",
+     "text": "عد تصاعدي بدءا من الدقيقة ٥ ويعرض label2 الثواني و label1 الدقائق."
+    },
+    {
+     "key": "e",
+     "text": "عد تصاعدي بدءا من الدقيقة ٦ ويعرض label2 الثواني و label1 الدقائق."
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "من الخصائص الهامة والمعروفة عند انشاء شريط قوائم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Enabled and visible"
+    },
+    {
+     "key": "b",
+     "text": "Text and Backcolor"
+    },
+    {
+     "key": "c",
+     "text": "Forecolor and move"
+    },
+    {
+     "key": "d",
+     "text": "No answer"
+    },
+    {
+     "key": "e",
+     "text": "Interval"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "(بناء على برنامج الكيان shape1 المتحرك) عند تشغيل البرنامج يكون مكان shape1 على النموذج:",
+   "options": [
+    {
+     "key": "a",
+     "text": "في أقصى اليمن لأعلى"
+    },
+    {
+     "key": "b",
+     "text": "في أقصى اليسار لأعلى"
+    },
+    {
+     "key": "c",
+     "text": "في منتصف النموذج"
+    },
+    {
+     "key": "d",
+     "text": "في أقصى اليمن الاسفل"
+    },
+    {
+     "key": "e",
+     "text": "في أقصى اليسار لأسفل"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "(نفس البرنامج) في هذا البرنامج ينحرك الكيان shape1:",
+   "options": [
+    {
+     "key": "a",
+     "text": "من اعلى الي اسفل"
+    },
+    {
+     "key": "b",
+     "text": "من أسفل الي أعلى"
+    },
+    {
+     "key": "c",
+     "text": "من اليسار الي اليمين"
+    },
+    {
+     "key": "d",
+     "text": "من اليمن إلى اليسار"
+    },
+    {
+     "key": "e",
+     "text": "من اسفل الي اعلى ثم من أعلى الي اسفل"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "(نفس البرنامج) كم عدد المرات التي تضغط على command1 الي ان يقف البرنامج:",
+   "options": [
+    {
+     "key": "a",
+     "text": "٢"
+    },
+    {
+     "key": "b",
+     "text": "٩"
+    },
+    {
+     "key": "c",
+     "text": "١٨"
+    },
+    {
+     "key": "d",
+     "text": "٢٧"
+    },
+    {
+     "key": "e",
+     "text": "٣٦"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "(نفس البرنامج) كم عدد مرات الضغط على الزر من بداية تنفيذ البرنامج التي تصل فيه قيمة top- للكيان shape1 الى ۸۰۰:",
+   "options": [
+    {
+     "key": "a",
+     "text": "ثمان مرات"
+    },
+    {
+     "key": "b",
+     "text": "سبع مرات"
+    },
+    {
+     "key": "c",
+     "text": "ست مرات"
+    },
+    {
+     "key": "d",
+     "text": "خمس مرات"
+    },
+    {
+     "key": "e",
+     "text": "اربع مرات"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "(نفس البرنامج) في بداية تنفيذ البرنامج يكون موضع المتحكم shape1 علي النموذج:",
+   "options": [
+    {
+     "key": "a",
+     "text": "على بعد 1800 من حافة النموذج العليا"
+    },
+    {
+     "key": "b",
+     "text": "على بعد 1600 من حافة النموذج العليا"
+    },
+    {
+     "key": "c",
+     "text": "على بعد 1400 من حافة النموذج العليا"
+    },
+    {
+     "key": "d",
+     "text": "على بعد 1200 من حافة النموذج العليا"
+    },
+    {
+     "key": "e",
+     "text": "على بعد ١٠٠٠ حافة النموذج العليا"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "(نفس البرنامج) يكون عدد مرات الضغط على الزر ليتحرك الشكل shape1 من اعلى الي اسفل:",
+   "options": [
+    {
+     "key": "a",
+     "text": "خمسة عشر مرة"
+    },
+    {
+     "key": "b",
+     "text": "ستة عشر مرة"
+    },
+    {
+     "key": "c",
+     "text": "سبعة عشر مرة"
+    },
+    {
+     "key": "d",
+     "text": "ثمانية عشر مرة"
+    },
+    {
+     "key": "e",
+     "text": "عشرين مرة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "خاصية ال sorted من الخصائص المتحكم صندوق القائمة listbox التي يتم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "ضبطها في وضع التصميم فقط لترتيب العناصر ايجابيا"
+    },
+    {
+     "key": "b",
+     "text": "يمكن ضبطها في وضع التصميم فقط لترتيب نوع العناصر وتركيبها"
+    },
+    {
+     "key": "c",
+     "text": "يمكن ضبطها في وضع التصميم فقط لضبط العناصر في أكثر من متحكم"
+    },
+    {
+     "key": "d",
+     "text": "ضبطها في وضع التصميم و التشغيل لترتيب العناصر"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "47",
+   "text": "خاصية Backcolor من الخصائص التي تغير في:",
+   "options": [
+    {
+     "key": "a",
+     "text": "لون الخلفية للمتحكم"
+    },
+    {
+     "key": "b",
+     "text": "لون خط المستخدم في الكتابة على المتحكم"
+    },
+    {
+     "key": "c",
+     "text": "لون خلفية النموذج وصندوق النصوص فقط"
+    },
+    {
+     "key": "d",
+     "text": "لون خلفية اللافتة فقط"
+    },
+    {
+     "key": "e",
+     "text": "لون خلفية صندوق النصوص فقط"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "هذا الرمز يستخدم في انشاء صندوق رسائل ويعبر عن:\n(رمز vbCritical المطبوع في الورقة)",
+   "options": [
+    {
+     "key": "a",
+     "text": "عرض رسالة تنويه عن حدوث خطأ جميع يستلزم انهاء البرنامج"
+    },
+    {
+     "key": "b",
+     "text": "لعرض سؤال يترتب عليه تنفيذ باقي البرنامج"
+    },
+    {
+     "key": "c",
+     "text": "تستخدم لإعلام المستخدم بحالة البرنامج"
+    },
+    {
+     "key": "d",
+     "text": "رسالة تستخدم مع دوال الادخال"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "ما الفرق بين كلا من الخاصية Scroll,Scrollbars:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Scrollbars تمكن المستخدم من عرض نص اكبر من مساحة صندوق النصوص بإضافة شريط تمرير اما Scroll حدث يتم اثاره عند سحب المؤشر."
+    },
+    {
+     "key": "b",
+     "text": "Scroll تمكن المستخدم من عرض نص اكبر من الصندوق بإضافة شريط تمرير اما Scroll حدث يتم اثاره عند سحب المؤشر."
+    },
+    {
+     "key": "c",
+     "text": "Scroll تمكن المستخدم من عرض نص اكبر من مساحة اللافتة بإضافة شريط التمرير اما scrollbars حدث يتم اثاره عند سحب المؤشر"
+    },
+    {
+     "key": "d",
+     "text": "لا توجد اجابة صحيحة"
+    },
+    {
+     "key": "e",
+     "text": "Scroll متحكم اما scrollbars حدث"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "ما هي أهم دوال الادخال والإخراج التي تتعامل مع الملفات التتابعية:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Get and put"
+    },
+    {
+     "key": "b",
+     "text": "Print,lineinput"
+    },
+    {
+     "key": "c",
+     "text": "Write, input"
+    },
+    {
+     "key": "d",
+     "text": "b&c"
+    },
+    {
+     "key": "e",
+     "text": "a&c"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "ما يقوم به هذا المقطع من البرنامج :\nPrivate Sub List1_Click( )\nFor i=1To 5\nX=List1.List(List1.ListIndex)\nMsgbox \"you are select\" & x\nNext i\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "عرض العنصر المختار من صندوق القوائم List1 على النموذج."
+    },
+    {
+     "key": "b",
+     "text": "عرض العنصر المختار من صندوق القوائم List1 على صندوق الرسائل"
+    },
+    {
+     "key": "c",
+     "text": "عرض العنصر المختار من صندوق القوائم List1 على النموذج خمس مرات ."
+    },
+    {
+     "key": "d",
+     "text": "عرض العنصر المختار من صندوق قوائم رسائل خمس مرات"
+    },
+    {
+     "key": "e",
+     "text": "عرض العنصر المختار علي صندوق ادخال"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "ما معنى هذا الاعلان\nStatic var1, var2 As Integer",
+   "options": [
+    {
+     "key": "a",
+     "text": "الاعلان عن المتغيرين var1,var2 كمتغيرين صحيحين"
+    },
+    {
+     "key": "b",
+     "text": "الاعلان عن المتغيرين var1,var2 كمتغيرين صحيحين يمكن الاحتفاظ بقيمة المتغيرين لحين تنفيذ الاجراء مرة اخرى"
+    },
+    {
+     "key": "c",
+     "text": "الاعلان عن المتغيرين var1,var2 كمتغيرين صحيحين وثابتين"
+    },
+    {
+     "key": "d",
+     "text": "الاعلان عن المتغيرين var1,var2 كمتغيرين صحيحين وعامة داخل البرنامج"
+    },
+    {
+     "key": "e",
+     "text": "الاعلان عن var1, var2 كمتغير صحيح"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "تقوم هذه الإيعازات برسم:\nLine(1000,500)-(1000,800)\nLine- (600,800)\nLine-(1000-500)",
+   "options": [
+    {
+     "key": "a",
+     "text": "مثلث متساوي الاضلاع"
+    },
+    {
+     "key": "b",
+     "text": "مثلث قائم الزاوية عند النقطة (١٠٠٠،٨٠٠)"
+    },
+    {
+     "key": "c",
+     "text": "مثلث قائم الزاوية عند النقطة (600,800)"
+    },
+    {
+     "key": "d",
+     "text": "مثلث متساوي الساقين رأسه عند النقطة (1000,500)"
+    },
+    {
+     "key": "e",
+     "text": "مثلث قائم الزاوية عند النقطة (1000,500)"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "الدوال المستخدمة للقراءة و الدوال المستخدمة للكتابة داخل ملف عشوائي هم:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Get, put,print"
+    },
+    {
+     "key": "b",
+     "text": "Input,lineinput,get"
+    },
+    {
+     "key": "c",
+     "text": "Put,print, write"
+    },
+    {
+     "key": "d",
+     "text": "Get,put"
+    },
+    {
+     "key": "e",
+     "text": "Line,input, input, write, print"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "بناء على ما تقدم يتم ضبط مكان النموذج عند :\nPrivate Sub Form_load( )\nCommand1 = Click\nEnd Sub\nPrivate Sub Command1_Click\nForm1.top=1000\nForm1.left=1000\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "نقر الاوامر Command1 فقط"
+    },
+    {
+     "key": "b",
+     "text": "نقر النموذج فقط"
+    },
+    {
+     "key": "c",
+     "text": "عند تغير الاوامر او حدث تحميل النموذج"
+    },
+    {
+     "key": "d",
+     "text": "ليس هناك علاقة بين الاجرائين"
+    },
+    {
+     "key": "e",
+     "text": "بعد نقر كلا من الزر والنموذج معا"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "ما هو ناتج هذا البرنامج\nPrivate sub form_load( )\nFillstyle=0\nFillcolor=vbred\nDrawwidth=4\nCircle(100,100),600,vbyellow\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "رسم دائرة نصف قطرها ١٠٠ ومركزها ١٠٠،١٠٠ ولونها أحمر من الخارج فقط"
+    },
+    {
+     "key": "b",
+     "text": "رسم دائرة نصف قطرها ٦٠٠ ومركزها ١٠٠،١٠٠ ولونها أصفر من الخارج فقط"
+    },
+    {
+     "key": "c",
+     "text": "رسم دائرة نصف قطرها ٦٠٠ ومركزها ١٠٠،١٠٠ ولونها أصفر من الخارج و مملوءة باللون الأحمر فقط"
+    },
+    {
+     "key": "d",
+     "text": "رسم دائرة نصف قطرها 600 ومركزها 100 و 100 ولونها أحمر من الخارج و مملوءة باللون الأصفر فقط"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "ما هو ناتج هذا البرنامج\nPrivate sub form_load( )\nFile1.path=\"c:\\new\"\nFile1.pattern=\"*.jpg\"\nEnd sub\nPicture1.picture = loadpicture(File1.path&\"\\\"&File1.filename)\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "عرض الصور ذات الامتداد \"JPG\" فقط من داخل المجلد new ثم عرض الصورة المختارة علي متحكم الرسومات"
+    },
+    {
+     "key": "b",
+     "text": "عرض الصور ذات الامتداد \"JPG\" فقط من داخل المجلد ثم عرض الصورة المختارة علي متحكم صور"
+    },
+    {
+     "key": "c",
+     "text": "عرض الصور ذات الامتداد \"JPG\" فقط من داخل المجلد ثم عرض الصورة المختارة علي متحكم صور عند الضغط علي زر"
+    },
+    {
+     "key": "d",
+     "text": "عرض الصور ذات الامتداد \"JPG\" فقط من داخل المجلد ثم عرض الصورة المختارة علي صندوق نصوص"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "58",
+   "text": "صندوق الرسائل الموضح تكون دالته على النحو:\n(صندوق بعنوان confirm_message فيه رسالة are you sure to delete this important file وأزرار Yes و No و Cancel)",
+   "options": [
+    {
+     "key": "a",
+     "text": "MsgBox(\"Are you sure to delete this important a file\")"
+    },
+    {
+     "key": "b",
+     "text": "MsgBox(\"are you sure to delete this important file\", vbYesNo + vbQuestion, \"My program\")"
+    },
+    {
+     "key": "c",
+     "text": "MsgBox(vbYesNo, \"Are you sure you want to exit\")"
+    },
+    {
+     "key": "d",
+     "text": "MsgBox(vbYesNo My program, Are you sure you want to exit)"
+    },
+    {
+     "key": "e",
+     "text": "MsgBox(\"are you sure to delete this importante file\",vbYesNoCancel+ vbCritical, \"confirm message\")"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "59",
+   "text": "وضع نتيجة هذه الإيعازات:\nPrivate Sub Command1_Click( )\nOpen \"d:\\xx.txt\" For Input As #1\nDo while Not EOF(1)\nLine Input #1, x\nPrint x\nLoop\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "قراءة سطر من الملف و عرضه على الشاشة"
+    },
+    {
+     "key": "b",
+     "text": "قراءة ملف عشوائي كامل وطباعته على النموذج"
+    },
+    {
+     "key": "c",
+     "text": "قراءة ملف تتابعي كامل وطباعته على النموذج"
+    },
+    {
+     "key": "d",
+     "text": "قراءة السطر الأول فقط من ملف تتابعي وطباعته على النموذج"
+    },
+    {
+     "key": "e",
+     "text": "قراءة السطر الأول من ملف عشوائي وطباعته على النموذج"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "paper_date": "23/2/2021",
+   "paper_kind": "final",
+   "number": "60",
+   "text": "ما هو ناتج هذا البرنامج\nPrivate Sub form_click( )\nDim x, y, i As Integer\nForm1.DrawWidth=4\nFor i =1 To 100\nx = Width * Rnd\ny = Height * Rnd\nPSet (x, y), vbGreen\nNext i\nEnd Sub",
+   "options": [
+    {
+     "key": "a",
+     "text": "يتم عرض مجموعة نقط عشوائية خضراء اللون عددها 100 لا تزيد قيمة احد احداثيها عن عرض النهر عند الضغط على النموذج."
+    },
+    {
+     "key": "b",
+     "text": "يتم عرض مجموعة نقط عشوائية خضراء اللون عددها 100 لا تزيد قيمة احد احداثيها عن ارتفاع النموذج عند الضغط على النموذج ."
+    },
+    {
+     "key": "c",
+     "text": "يتم عرض مجموعة نقط عشوائية خضراء اللون عددها 100 لا تزيد قيمة احد احداثيها عن طول النموذج والآخر عن عرض النموذج عند الضغط على النموذج."
+    },
+    {
+     "key": "d",
+     "text": "يتم عرض مجموعة نقط عشوائية خضراء اللون عددها 100 لا تزيد قيمة احد احداثيها عن ارتفاع النموذج والآخر عن عرض النموذج عند الضغط على النموذج"
+    },
+    {
+     "key": "e",
+     "text": "لا توجد اجابة صحيحة"
+    }
+   ],
+   "context": []
+  },
   {
    "paper_id": "final-2023",
    "paper_title": "فاينل ١٣/٦/٢٠٢٣",
@@ -2363,11 +4236,11 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٧ أوراق من ٨ على صفحة المادة (ميد ٢٠١٣، ميد ٩/١١/٢٠١٧، ميد ١٥/١١/٢٠١٨، ميد ٢٠١٩/٢٠٢٠، ميد ١٢/٢٠٢٠، ميد ٤/٤/٢٠٢٣، فاينل ١٣/٦/٢٠٢٣). الباقي: فاينل ٢٣/٢/٢٠٢١. أوراق البرمجة اللي مكتوب عليها «بالحل» أو «نموذج الإجابة» متفرغة الأسئلة بس من غير الحلول.",
+  "الملف بيغطي الـ٨ أوراق كلها على صفحة المادة (ميد ٢٠١٣، ميد ٩/١١/٢٠١٧، ميد ١٥/١١/٢٠١٨، ميد ٢٠١٩/٢٠٢٠، ميد ١٢/٢٠٢٠، ميد ٤/٤/٢٠٢٣، فاينل ١٣/٦/٢٠٢٣، فاينل ٢٣/٢/٢٠٢١) — ١٦٨ سؤال. أوراق البرمجة اللي مكتوب عليها «بالحل» أو «نموذج الإجابة» متفرغة الأسئلة بس من غير الحلول.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. الورقة دي نموذج إجابة، بس الإجابات اللي فيها بخط اليد ومش منقولة في الملف — الملف فيه الأسئلة بس.",
   "سؤال 3.b محتاج كود البرنامج اللي في صفحة ٣ من الورقة، والكود مش ممكن يتكتب نص هنا.",
   "الورقتين فيهم كود برمجي (2-1، 2-ب، و3-ب) والكود مش ممكن يتكتب نص هنا — لازم يتشاف من صورة الورقة.",
   "ميد ٢٠١٣: سؤال «زيادة عرض صندوق نصوص Text1 بمقدار كذا تويب كل ٠٫١ ثانية» مسيبناه بره الملف، لأن مقدار التويب في النص المطبوع طلع أرقام عربية معكوسة ومش متأكدين من قيمته."
  ],
- "all_pages": 29
+ "all_pages": 37
 }
