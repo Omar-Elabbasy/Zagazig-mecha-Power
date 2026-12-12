@@ -122,6 +122,35 @@
    "note": "فاينل ٢٦/٥/٢٠١٩ — ٥ أسئلة اختيار من متعدد (٨٠ بند) على ١٠ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Fourth، Course Name: Aerodynamics، Exam: Final-Term Exam، Date: 26/5/2019، Time: 3 hrs.، No. of Pages: 10، No. of Questions: 5، Full Mark: 100، M1». الورقة عليها علامات الإجابة الصحيحة بالقلم الأحمر والأصفر — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد."
   },
   {
+   "id": "comp-aerodynamics-final-2",
+   "title": "تجميعة فاينل (٢) — الديناميكا الهوائية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 3,
+   "pdf": "exams/papers/aerodynamics/comp-aerodynamics-final-2.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-01.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-02.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-2-p-03.jpg"
+   ]
+  },
+  {
+   "id": "comp-aerodynamics-final",
+   "title": "تجميعة فاينل — الديناميكا الهوائية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/aerodynamics/comp-aerodynamics-final.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-01.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-02.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-03.jpg",
+    "exams/papers/aerodynamics/comp-aerodynamics-final-p-04.jpg"
+   ]
+  },
+  {
    "id": "aero-mid-2019",
    "title": "ميد ٢٤/٤/٢٠١٩",
    "kind": "mid",

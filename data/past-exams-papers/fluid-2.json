@@ -169,6 +169,36 @@
    "question_count": 4
   },
   {
+   "id": "comp-fluid-mid-25",
+   "title": "تجميعة ميد ٢٥ — الموائع (2)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/fluid-2/comp-fluid-mid-25.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/fluid-2/comp-fluid-mid-25-p-01.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-25-p-02.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-25-p-03.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-25-p-04.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-25-p-05.jpg"
+   ]
+  },
+  {
+   "id": "comp-fluid-mid",
+   "title": "تجميعة ميد — الموائع (2)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 3,
+   "pdf": "exams/papers/fluid-2/comp-fluid-mid.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/fluid-2/comp-fluid-mid-p-01.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-p-02.jpg",
+    "exams/papers/fluid-2/comp-fluid-mid-p-03.jpg"
+   ]
+  },
+  {
    "id": "fluid2-final-2018",
    "title": "فاينل ٩/١/٢٠١٨ — نموذج ١",
    "kind": "final",

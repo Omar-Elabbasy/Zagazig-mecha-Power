@@ -157,6 +157,22 @@
    ]
   },
   {
+   "id": "comp-turbo-1-mid",
+   "title": "تجميعة ميد — التربومشينري 1",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-1/comp-turbo-1-mid.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/turbo-1/comp-turbo-1-mid-p-01.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-mid-p-02.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-mid-p-03.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-mid-p-04.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-mid-p-05.jpg"
+   ]
+  },
+  {
    "id": "turbo1-final-2021",
    "title": "فاينل ١٥/٦/٢٠٢١",
    "kind": "final",
@@ -184,6 +200,24 @@
     "exams/papers/turbo-1/turbo1-final-2017-p-03.jpg"
    ],
    "note": "فاينل ١٣/٦/٢٠١٧ — ٥ أسئلة على ٣ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)». الممتحنين: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim."
+  },
+  {
+   "id": "comp-turbo-1-final",
+   "title": "تجميعة فاينل — التربومشينري 1",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 7,
+   "pdf": "exams/papers/turbo-1/comp-turbo-1-final.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/turbo-1/comp-turbo-1-final-p-01.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-02.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-03.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-04.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-05.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-06.jpg",
+    "exams/papers/turbo-1/comp-turbo-1-final-p-07.jpg"
+   ]
   }
  ]
 }

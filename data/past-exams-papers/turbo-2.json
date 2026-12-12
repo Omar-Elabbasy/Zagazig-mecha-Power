@@ -172,6 +172,23 @@
    "note": "الملف ٥ صفحات: ورقة الأسئلة + حلول مطبوعة. صفحة الأسئلة فيها السؤال الوحيد بأجزائه A و B متنقل."
   },
   {
+   "id": "turbo-comp-mid",
+   "title": "تجميعة ميد — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-2/turbo-comp-mid.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/turbo-2/turbo-comp-mid-p-01.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-02.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-03.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-04.jpg",
+    "exams/papers/turbo-2/turbo-comp-mid-p-05.jpg"
+   ]
+  },
+  {
    "id": "turbo-final-2020",
    "title": "فاينل يناير ٢٠٢٠",
    "kind": "final",
@@ -212,6 +229,23 @@
     "exams/papers/turbo/turbo-final-2018-p-02.jpg"
    ],
    "note": "الهيدر مكتوب فيه Fluid Machinery II والسنة 2017-2018 من غير شهر امتحان. ٥ أسئلة على صفحتين، عليهم شخبطة طالب مش متنقلة. الأسئلة كلها متنقلة في صفحة الأسئلة. الملف تحت exams/papers/turbo/."
+  },
+  {
+   "id": "turbo-comp-final",
+   "title": "تجميعة فاينل — مراجعة ZigZag",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢٦",
+   "pages": 5,
+   "pdf": "exams/papers/turbo-2/turbo-comp-final.pdf",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وسكاشن وملخصات للمادة، سايبينها زي ما هي في مكانها جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
+   "images": [
+    "exams/papers/turbo-2/turbo-comp-final-p-01.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-02.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-03.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-04.jpg",
+    "exams/papers/turbo-2/turbo-comp-final-p-05.jpg"
+   ]
   }
  ]
 }
