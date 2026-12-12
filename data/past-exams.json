@@ -336,9 +336,10 @@
     {
      "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
      "term": "الترم الأول",
-     "slug": "elective-1",
+     "slug": "elective-1-q",
      "papers": "data/past-exams-papers/elective-1.json",
-     "papers_slug": "elective-1"
+     "papers_slug": "elective-1",
+     "data": "data/past-exams/elective-1-q.json"
     },
     {
      "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
