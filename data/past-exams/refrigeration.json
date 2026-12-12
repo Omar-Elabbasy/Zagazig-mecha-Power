@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 12,
+ "paper_count": 4,
+ "question_count": 24,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -41,6 +41,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2025.pdf",
    "note": "فاينل ١١ يناير ٢٠٢٥ — ٤ أسئلة (20/20/25/25). اسم المقرر في الهيدر مطبوع «Refrigeration and A/C (1)». الورقة ناقصة من الآخر: الملف فيه صفحتين، والترويسة مطبوع فيها «No. of Pages: (4)» والفوتر في الصفحة ٢ مطبوع «Page 2 of 3» — الصفحة (الصفحات) الباقية مش موجودة في الملف. الصفحة اللي عندنا بتنتهي بـ«Good Luck» و«يجب تسليم الخرائط مع كراسة الإجابة»، فممكن تكون دي آخر ورقة فعلاً، لكن مش مؤكد. سكان صور وعليها شخبطة طالب بالقلم مش متنقلة."
+  },
+  {
+   "id": "refrig-mid-2025",
+   "title": "ميد ١٧ نوفمبر ٢٠٢٤ — Refrigeration and A/C (1)",
+   "date": "١٧ نوفمبر ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 2,
+   "question_count": 12,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-mid-2025.pdf",
+   "note": "ميد ١٧/١١/٢٠٢٤ — سؤالين مسائل + ١٠ بنود اختيار من متعدد (السؤال ٣ «Choose the correct answer»)، وساعة ونص، وجداول الفريون مسموحة. سكان صور والقراءة من الصور، والصفحة الأولى فيها أثر طباعة مزدوجة (نسخة باهتة من نفس الصفحة ورا النص) — مش ورقة تانية. مفيش حلول مطبوعة على الورقة."
   }
  ],
  "questions": [
@@ -152,6 +164,294 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322/MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 11-1-2025 — Time: 3 hrs. — No. of Questions: (4) — No. of Pages: (4)."
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 1,
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions."
+   ],
+   "text": "Q1: Refrigerant-134a enters the compressor of a refrigerator as superheated vapor at 0.14 MPa and -10°C at a rate of 0.05 kg/s and leaves at 0.8 MPa and 50°C. The refrigerant is cooled in the condenser to 26°C and 0.72 MPa and is throttled to 0.15 MPa. Disregarding any heat transfer and pressure drops in the connecting lines between the components, determine (a) the rate of heat removal from the refrigerated space and the power input to the compressor, (b) the isentropic efficiency of the compressor, and (c) the coefficient of performance of the refrigerator."
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 2,
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions."
+   ],
+   "text": "Q2: A system operates with R-134a at a condenser temperature of 30°C and an evaporator temperature of −15°C. The refrigerant leaves the evaporator and enters the compressor at −1°C. Liquid refrigerant enters the expansion valve at 28°C. Pressure drop through the suction and discharge valves are 2.5 and 5 N/cm². The compressor is a four-cylinder, V-type, single-acting direct driven by an electric motor at 875 rpm. If the compressor volumetric efficiency is 77%, the system refrigeration capacity is 18 kW, bore to stroke ratio is 1.4, and compression is isentropic. Determine a) Compressor bore and stroke, b) Compressor piston speed, c) COP of the system."
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 3,
+   "text": "Q3 (بند 1): Which of the following is not a refrigeration process?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Cooling water by mixing it with ice"
+    },
+    {
+     "key": "B",
+     "text": "Cooling human beings using a ceiling fan"
+    },
+    {
+     "key": "C",
+     "text": "Cooling water by creating a vacuum over it"
+    },
+    {
+     "key": "D",
+     "text": "Cooling hot water by mixing it with tap water"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 1 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 4,
+   "text": "Q3 (بند 2): Which unit measures the heat removal rate in refrigeration?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Joules"
+    },
+    {
+     "key": "B",
+     "text": "BTU"
+    },
+    {
+     "key": "C",
+     "text": "Ton of Refrigeration (TR)"
+    },
+    {
+     "key": "D",
+     "text": "Calories"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 2 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 5,
+   "text": "Q3 (بند 3): The Clausius statement of the second law of thermodynamics states that:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Heat can flow from a colder to a hotter body without external work"
+    },
+    {
+     "key": "B",
+     "text": "Energy cannot be transferred between objects"
+    },
+    {
+     "key": "C",
+     "text": "It is impossible to transfer heat from a cold body to a warm one without work"
+    },
+    {
+     "key": "D",
+     "text": "The entropy of a system decreases naturally"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 3 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 6,
+   "text": "Q3 (بند 4): What is the COP of a refrigeration system if the work input is 80 kJ/kg and the refrigeration effect produced is 160 kJ/kg?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "0.5"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 4 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 7,
+   "text": "Q3 (بند 5): What is the power input to the motor in an air conditioning unit rated at 40 TR with 95% efficiency?",
+   "options": [
+    {
+     "key": "A",
+     "text": "50 kW"
+    },
+    {
+     "key": "B",
+     "text": "45.6 kW"
+    },
+    {
+     "key": "C",
+     "text": "48 kW"
+    },
+    {
+     "key": "D",
+     "text": "60 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 5 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 8,
+   "text": "Q3 (بند 6): In a Carnot cycle operating between 305 K and 260 K, what is the COP when used as a refrigerating machine?",
+   "options": [
+    {
+     "key": "A",
+     "text": "6.1"
+    },
+    {
+     "key": "B",
+     "text": "5.2"
+    },
+    {
+     "key": "C",
+     "text": "4.2"
+    },
+    {
+     "key": "D",
+     "text": "3.6"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 6 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 9,
+   "text": "Q3 (بند 7): What is the coefficient of performance of a Carnot refrigeration cycle that absorbs heat at 270 K and rejects it at 300 K?",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "6.5"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 7 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 10,
+   "text": "Q3 (بند 8): If a cold storage is maintained at -5°C while the surroundings are at 35°C, and the heat leakage is 29 kW, what is the COP of an ideal refrigeration plant working between these temperatures?",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 8 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 11,
+   "text": "Q3 (بند 9): How much power is required to drive a cold storage refrigeration plant with an actual COP one third of an ideal plant's COP of 6?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.83 kW"
+    },
+    {
+     "key": "B",
+     "text": "5.67 kW"
+    },
+    {
+     "key": "C",
+     "text": "10 kW"
+    },
+    {
+     "key": "D",
+     "text": "14.5 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 9 من ١٠)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2025",
+   "number": 12,
+   "text": "Q3 (بند 10): In a refrigeration cycle working on the Carnot cycle with a requirement of 1.5 kW per ton of refrigeration, what is the temperature of the sink if the temperature of the refrigerator is -40°C?",
+   "options": [
+    {
+     "key": "A",
+     "text": "10°C"
+    },
+    {
+     "key": "B",
+     "text": "20°C"
+    },
+    {
+     "key": "C",
+     "text": "5°C"
+    },
+    {
+     "key": "D",
+     "text": "15°C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE322 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 17/11/2024 — Time: Hour and half — No. of Pages: 2 — Dr. Mohamed Nasser & Dr. Mohamed Khairy. ومطبوع فوق: Refrigerant charts are allowed. Answer all questions.",
+    "السؤال ٣ — Choose the correct answer (بند 10 من ١٠)"
    ]
   }
  ],

@@ -49,16 +49,18 @@
   },
   {
    "id": "refrig-mid-2025",
-   "title": "ميد ١٧/١١/٢٠٢٤",
+   "title": "ميد ١٧ نوفمبر ٢٠٢٤",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٤",
+   "date": "١٧ نوفمبر ٢٠٢٤",
    "pages": 2,
    "pdf": "exams/papers/refrigeration/refrig-mid-2025.pdf",
    "images": [
     "exams/papers/refrigeration/refrig-mid-2025-p-01.jpg",
     "exams/papers/refrigeration/refrig-mid-2025-p-02.jpg"
-   ]
+   ],
+   "question_count": 12,
+   "note": "سؤالين مسائل + ١٠ بنود اختيار من متعدد، ١٢ سؤال متنقل. الصفحة ١ فيها أثر طباعة مزدوجة (سكان)."
   },
   {
    "id": "refrig-final-2023",
