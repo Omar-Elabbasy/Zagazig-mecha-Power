@@ -5,6 +5,12 @@
    "id": "first",
    "subjects": [
     {
+     "course": "الهندسة الكهربية والإلكترونية — أسئلة السنين",
+     "term": "الترم الأول",
+     "slug": "electronics-circuits-q",
+     "data": "data/past-exams/electronics-circuits-q.json"
+    },
+    {
      "course": "الديناميكا الحرارية (1)",
      "term": "الترم الأول",
      "slug": "aldynamyka-alhraryh-1",
