@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 44,
- "paper_count": 2,
+ "question_count": 155,
+ "paper_count": 4,
  "papers": [
   {
    "id": "math-mid-2018",
@@ -38,6 +38,32 @@
    "read_from": "image",
    "note": "نفس أسئلة النموذج ٧٠٩٥ بأرقام واختيارات مختلفة.",
    "pdf": "exams/papers/math/math-mid-2018.pdf"
+  },
+  {
+   "id": "math-final-2018",
+   "title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "date": "٢٩/١٢/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Engineering Mathematics",
+   "pages": 6,
+   "question_count": 55,
+   "read_from": "image",
+   "note": "٣ اختيارات ناقصة: السؤال ٤٧ اختياراته (c) و(d) مقصوصة عند حافة الورقة، والسؤال ٣٨ اختياره (c) مقصوص عند الحافة — التلاتة اتسابوا بره.",
+   "pdf": "exams/papers/math/math-final-2018.pdf"
+  },
+  {
+   "id": "math-final-2018-b",
+   "title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "date": "٢٩/١٢/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Engineering Mathematics",
+   "pages": 6,
+   "question_count": 56,
+   "read_from": "image",
+   "note": "السؤال ٤٧ اختياراته مقصوصة عند حافة الورقة فاتساب بره.",
+   "pdf": "exams/papers/math/math-final-2018.pdf"
   }
  ],
  "questions": [
@@ -1316,10 +1342,3229 @@
    "context": [
     "(X) For the periodic function f(t) = 4(t+π) if -π ≤ t < 0 , and 4π if 0 ≤ t ≤ π"
    ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "The differential equation 2 dy/dx + 13y tan x = 6 sin 2x is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ordinary, NonLinear d. e of Order 4 and degree 1"
+    },
+    {
+     "key": "b",
+     "text": "Partial, NonLinear d. e of Order 4 and degree 1"
+    },
+    {
+     "key": "c",
+     "text": "Ordinary, Linear d. e of Order 1 and degree 2"
+    },
+    {
+     "key": "d",
+     "text": "Partial, Linear d. e of Order 1 and degree 2"
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "The differential equation d⁴u/dx⁴ + 6u(du/dx)² + e^3x = 8 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous d. e."
+    },
+    {
+     "key": "b",
+     "text": "Separable d. e."
+    },
+    {
+     "key": "c",
+     "text": "Linear d. e."
+    },
+    {
+     "key": "d",
+     "text": "Exact d. e"
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "The differential equation 2 dy/dx = 13x/y⁶ is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reducible to Exact d. e. with an integrating factor"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous d. e."
+    },
+    {
+     "key": "c",
+     "text": "Linear d. e."
+    },
+    {
+     "key": "d",
+     "text": "Separable d. e."
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "The transformation relation which used to reduce the equation to separable form is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y/x → dx/dy = x du/dx + u"
+    },
+    {
+     "key": "b",
+     "text": "u = x/y → dx/dy = y du/dy + u"
+    },
+    {
+     "key": "c",
+     "text": "u = y/x → dy/dx = x du/dx"
+    },
+    {
+     "key": "d",
+     "text": "u = x/y → dy/dx = y du/dy"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (8xy⁶ + 12y⁷ sec(x/y))dy - 8y⁷dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "The separable equation will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "8x dx = 12 sec u du"
+    },
+    {
+     "key": "b",
+     "text": "8y dy = -12 sec u du"
+    },
+    {
+     "key": "c",
+     "text": "(1/8y)dy = (1/(12 sec u))du"
+    },
+    {
+     "key": "d",
+     "text": "(1/8x)dx = (1/(12 sec u))du"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (8xy⁶ + 12y⁷ sec(x/y))dy - 8y⁷dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "The general solution of the d. e. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "12 ln x = 8 cos(x/y) + C"
+    },
+    {
+     "key": "b",
+     "text": "12 ln y = 8 sin(x/y) + C"
+    },
+    {
+     "key": "c",
+     "text": "12x = 8 sin(x/y) + C"
+    },
+    {
+     "key": "d",
+     "text": "12y = 8 cos(x/y) + C"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (8xy⁶ + 12y⁷ sec(x/y))dy - 8y⁷dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "If y(π/2) = 1, then the value of the constant C is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "C=10.84"
+    },
+    {
+     "key": "b",
+     "text": "C=12"
+    },
+    {
+     "key": "c",
+     "text": "C=-8"
+    },
+    {
+     "key": "d",
+     "text": "C=5.413"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (8xy⁶ + 12y⁷ sec(x/y))dy - 8y⁷dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "The transformation to get the Linear form of the equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y^-5"
+    },
+    {
+     "key": "b",
+     "text": "u = y^5"
+    },
+    {
+     "key": "c",
+     "text": "u = y^-4"
+    },
+    {
+     "key": "d",
+     "text": "u = y^4"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 25y - 5 dy/dx = 3y⁵e^5x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "The solution takes the form μu = ∫μQ(x)dx + C, where μ equal:",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = -20x"
+    },
+    {
+     "key": "b",
+     "text": "μ = 20x"
+    },
+    {
+     "key": "c",
+     "text": "μ = e^-20x"
+    },
+    {
+     "key": "d",
+     "text": "μ = e^20x"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 25y - 5 dy/dx = 3y⁵e^5x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "The general solution of the d. e. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y⁴ = (12/125)e^5x + Ce^-20x"
+    },
+    {
+     "key": "b",
+     "text": "y⁴ = e^20x + Ce^-20x"
+    },
+    {
+     "key": "c",
+     "text": "y^-4 = e^5x + Ce^20x"
+    },
+    {
+     "key": "d",
+     "text": "y^-4 = (12/125)e^5x + Ce^-20x"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 25y - 5 dy/dx = 3y⁵e^5x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "To reduce the order d²y/dx² it is replaced with:",
+   "options": [
+    {
+     "key": "a",
+     "text": "d²y/dx² = u du/dy"
+    },
+    {
+     "key": "b",
+     "text": "d²y/dx² = u du/dx"
+    },
+    {
+     "key": "c",
+     "text": "d²y/dx² = u"
+    },
+    {
+     "key": "d",
+     "text": "d²y/dx² = du/dx"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 5y d²y/dx² = (10+(dy/dx)⁵)/((dy/dx)³)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "After reduction the order and solve the obtained equation, the solution u is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = (C₁y - 10)^(1/5)"
+    },
+    {
+     "key": "b",
+     "text": "u = (C₁y + 8)^(1/5)"
+    },
+    {
+     "key": "c",
+     "text": "u = (C₁y - 8)^(1/5)"
+    },
+    {
+     "key": "d",
+     "text": "u = (C₁y - 10)⁵"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 5y d²y/dx² = (10+(dy/dx)⁵)/((dy/dx)³)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "Then, the general solution will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = (5/(4C₁))(C₁y + 8)^(4/5) + C₂"
+    },
+    {
+     "key": "b",
+     "text": "x = (5/(4C₁))(C₁y - 8)^(5) + C₂"
+    },
+    {
+     "key": "c",
+     "text": "x = (5/(4C₁))(C₁y - 10)^(4/5) + C₂"
+    },
+    {
+     "key": "d",
+     "text": "x = (5/(4C₁))(C₁y + 10)^(4/5) + C₂"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 5y d²y/dx² = (10+(dy/dx)⁵)/((dy/dx)³)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 6e^4x + 11 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "The homogenous solution of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = C₁e^4x + C₂ + C₃e^x + C₄x"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁e^4x + C₂ + C₃x + C₄x²"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁e^-4x + C₂ + C₃e^x + C₄x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁e^-4x + C₂ + C₃x"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 6e^4x + 11 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "The particular solution due to the presence of the term (6e^4x) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp₁ = (1/16)x²e^4x"
+    },
+    {
+     "key": "b",
+     "text": "yp₁ = (3/32)xe^4x"
+    },
+    {
+     "key": "c",
+     "text": "yp₁ = (3/32)e^4x"
+    },
+    {
+     "key": "d",
+     "text": "yp₁ = (3/32)x²e^4x"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 6e^4x + 11 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "The particular solution due to the presence of the term (11 sin x) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp₂ = (11/17) sin x"
+    },
+    {
+     "key": "b",
+     "text": "yp₂ = (44/17) cos x"
+    },
+    {
+     "key": "c",
+     "text": "yp₂ = (11/17) sin x - (44/17) cos x"
+    },
+    {
+     "key": "d",
+     "text": "yp₂ = 11 sin x + 44 cos x"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 6e^4x + 11 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Homogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: dy/dx + 4y = 23 cot(2x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "The homogenous solution (yh) of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = e^2x(C₁ + C₂x)"
+    },
+    {
+     "key": "b",
+     "text": "Yh = e^-2x(C₁ + C₂x)"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁cos2x + C₂sin2x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁e^-2x + C₂e^2x"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: dy/dx + 4y = 23 cot(2x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "The particular solution of the L.D.E takes the form (yp = u y₁ + v y₂), where u is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = -(23/4)x"
+    },
+    {
+     "key": "b",
+     "text": "u = -(23/4)e^2x"
+    },
+    {
+     "key": "c",
+     "text": "u = -(23/4)cos2x"
+    },
+    {
+     "key": "d",
+     "text": "u = -(23/4) sin 2x"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: dy/dx + 4y = 23 cot(2x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "And, v is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = -(23/4)(ln|sec2x + cot2x|)"
+    },
+    {
+     "key": "b",
+     "text": "yp = -(23/4)(ln|sec2x + tan2x|)"
+    },
+    {
+     "key": "c",
+     "text": "yp = -(23/4)(ln|csc2x + cot2x|)"
+    },
+    {
+     "key": "d",
+     "text": "yp = -(23/4)(ln|csc2x + tan2x|)"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: dy/dx + 4y = 23 cot(2x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Homogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 4xD + 4)y = 4 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "The relation which is used in the equation to transform x²D² is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "x²D² = D_t(D_t² - 1)"
+    },
+    {
+     "key": "b",
+     "text": "x²D² = D_t"
+    },
+    {
+     "key": "c",
+     "text": "x²D² = D_t² - D_t"
+    },
+    {
+     "key": "d",
+     "text": "x²D² = D_t² - 1"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 4xD + 4)y = 4 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "The homogenous solution of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = e^4x(C₁ + C₂x)"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁e^-4x + C₂e^-x"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁e^4x + C₂e^x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁x⁴ + C₂x"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 4xD + 4)y = 4 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "The particular solution of the L. D. E. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = 1x² + (5/2)x + 21/8"
+    },
+    {
+     "key": "b",
+     "text": "yp = 2 - 20 ln x + 16 ln²x"
+    },
+    {
+     "key": "c",
+     "text": "yp = 2 - 20x + 16x²"
+    },
+    {
+     "key": "d",
+     "text": "yp = 1 ln²x + (5/2) ln x + 21/8"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 4xD + 4)y = 4 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "By eliminating the variable x from the system, the equation of the variable y will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(D_t² - 18D_t)y = 35e^t"
+    },
+    {
+     "key": "b",
+     "text": "(D_t² + 3D_t)y = 18e^t"
+    },
+    {
+     "key": "c",
+     "text": "(D_t² + 9D_t)y = 35e^t"
+    },
+    {
+     "key": "d",
+     "text": "(D_t² - 9D_t)y = 35e^t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 3x - 18y = 11e^t , dy/dt - x + 6y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "The homogenous solution (yh) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = C₁ + C₂e^18t"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁ + C₂e^-3t"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁ + C₂e^-9t"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁ + C₂e^9t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 3x - 18y = 11e^t , dy/dt - x + 6y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "The particular solution (yp) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = (7/2)e^t"
+    },
+    {
+     "key": "b",
+     "text": "yp = (7/2)t²e^t"
+    },
+    {
+     "key": "c",
+     "text": "yp = 35e^t"
+    },
+    {
+     "key": "d",
+     "text": "yp = (7/2)te^t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 3x - 18y = 11e^t , dy/dt - x + 6y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "The homogenous solution (xh) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "xh = 6C₁ + (-3C₂)e^-3t + 6e^t"
+    },
+    {
+     "key": "b",
+     "text": "xh = 6C₁ + (-3C₂)e^-9t"
+    },
+    {
+     "key": "c",
+     "text": "xh = C₁ + (-3C₂)te^18t"
+    },
+    {
+     "key": "d",
+     "text": "xh = 6C₁ + (-3C₂)e^9t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 3x - 18y = 11e^t , dy/dt - x + 6y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "The condition to apply Laplace transform to this function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "lim t→0 12(e^15t - e^12t)/t is not exist"
+    },
+    {
+     "key": "b",
+     "text": "lim t→0 12(e^15t - e^12t) is exist"
+    },
+    {
+     "key": "c",
+     "text": "lim t→0 12(e^15t - e^12t)/t is exist"
+    },
+    {
+     "key": "d",
+     "text": "lim t→∞ 12(e^15t - e^12t)/t is exist"
+    }
+   ],
+   "context": [
+    "(IX) Given the function f(t) = 12(e^15t - e^12t)/t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "The Laplace Transform is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "12 ln((s+12)/(s+15))"
+    },
+    {
+     "key": "b",
+     "text": "12 ln((s²+12)/(s²+15))"
+    },
+    {
+     "key": "c",
+     "text": "12 ln((s-12)/(s-15))"
+    },
+    {
+     "key": "d",
+     "text": "12 ln((s-12)/(s²-15))"
+    }
+   ],
+   "context": [
+    "(IX) Given the function f(t) = 12(e^15t - e^12t)/t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "The function f(t) can be rewritten in unit step function form as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 5t² + (6 sin(πt) + 5t²)u(t-π)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 5t² + (6 sin t - 5t²)u(t+π)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (6 sin t - 5t²)u(t-π)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 5t² + (6 sin t - 5t²)u(t-π)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 5t² if t < π , and 6 sin t if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "The Laplace transform of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 10/s³ + (6/(s²+1) - 10/s³ - 10π/s² - 5π²/s)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = e^-s(6/(s²+1) - 20/s³ - 10π/s² - 5π²/s)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 10/s³ + e^-πs(6/(s²+1) - 10/s³ - 10π/s² - 5π²/s)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 10/s³ + e^-πs(6/(s²+1) - 10/s³)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 5t² if t < π , and 6 sin t if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "The inverse Laplace of F(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (4 + 2sin(3t) - e^5t)/t"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (4 + 2cos(3t) - e^5t)/t"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 4 + 2cos(3t) - e^5t"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (-4 - 2cos(3t) + e^5t)/t"
+    }
+   ],
+   "context": [
+    "(XI) Given the function F(s) = ln((s-5)/(s²(s²+9)))"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "The complete square form is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 4s/((s²+8)²+25)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 4/((s-8)²+25)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 4s/((s+8)²+25)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 4/((s+8)²-25)"
+    }
+   ],
+   "context": [
+    "(XII) Given the function F(s) = 4s/(s² + 16s + 89)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "The Inverse Laplace Transform is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 4e^-8t cos(5t) - (32/5)e^-8t sin(5t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 4e^-8t cos(5t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 4e^8t cos(5t) + (32/5)e^8t sin(5t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (32/5)e^-8t sin(5t)"
+    }
+   ],
+   "context": [
+    "(XII) Given the function F(s) = 4s/(s² + 16s + 89)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "The Laplace Transform of the equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 10e^-5s/(s(s-4)(s-8))"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 10e^5s/(s(s+4)(s+8))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 10/(s(s-4)(s-8))"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 10e^-5s/((s-4)(s-8))"
+    }
+   ],
+   "context": [
+    "(XIII) Given the equation with zero initial conditions: d²y/dt² - 12 dy/dt + 32y = 10u(t-5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "The solution y(t) is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (-5/8 e^4(t-5) + 5/16 e^8(t-5))u(t-5)"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = (5/16 - 5/8 e^4(t+5) + 5/16 e^8(t+5))u(t+5)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = (5/16 - 5/8 e^4t + 5/16 e^8t)"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = (5/16 - 5/8 e^4(t-5) + 5/16 e^8(t-5))u(t-5)"
+    }
+   ],
+   "context": [
+    "(XIII) Given the equation with zero initial conditions: d²y/dt² - 12 dy/dt + 32y = 10u(t-5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "This function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "periodic and odd"
+    },
+    {
+     "key": "b",
+     "text": "not periodic and neither even nor odd"
+    },
+    {
+     "key": "c",
+     "text": "periodic and even"
+    },
+    {
+     "key": "d",
+     "text": "periodic and neither even nor odd"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12 + 6t if -4 ≤ t < 0 , and 12 - 6t if 0 ≤ t ≤ 4"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "The period of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "period = 4π"
+    },
+    {
+     "key": "b",
+     "text": "period = 4"
+    },
+    {
+     "key": "c",
+     "text": "period = 8"
+    },
+    {
+     "key": "d",
+     "text": "period = 2π"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12 + 6t if -4 ≤ t < 0 , and 12 - 6t if 0 ≤ t ≤ 4"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "Fourier constant a_n is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a_n = (2/4)∫₀⁴(12-6t)sin(nπt/4)dt"
+    },
+    {
+     "key": "b",
+     "text": "a_n = (2/4)∫₀⁴(12-6t)cos(nπt/4)dt"
+    },
+    {
+     "key": "c",
+     "text": "a_n = (1/4)∫₋₄⁴(12-6t)cos(nπt/4)dt"
+    },
+    {
+     "key": "d",
+     "text": "a_n = (2/4)∫₋₄⁰(12-6t)cos(nπt/4)dt"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12 + 6t if -4 ≤ t < 0 , and 12 - 6t if 0 ≤ t ≤ 4"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "Fourier constants are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a₀ = 0, b_n = 0, a_n = 96/(πn)² , n = 1,3,5,…"
+    },
+    {
+     "key": "b",
+     "text": "a₀ = 0, a_n = 0, b_n = 96/(πn)² , n = 1,3,5,…"
+    },
+    {
+     "key": "c",
+     "text": "a₀ = 0, b_n = 0, a_n = 48/(πn) , n = 1,3,5,…"
+    },
+    {
+     "key": "d",
+     "text": "a₀ = 48, b_n = 0, a_n = 96/(πn)² , n = 1,3,5,…"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12 + 6t if -4 ≤ t < 0 , and 12 - 6t if 0 ≤ t ≤ 4"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "Fourier series is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 24 + Σ_{n=1,3,5,…} 48/(πn) cos(nπt/4)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = Σ_{n=1,2,3,…} 96/(πn)² sin(nπt/4)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = Σ_{n=1,3,5,…} 96/(πn)² cos(nπt/4)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 24 + Σ_{n=1,3,5,…} 96/(πn)² sin(nπt/4)"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 12 + 6t if -4 ≤ t < 0 , and 12 - 6t if 0 ≤ t ≤ 4"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "So we need to change the order of integration as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫₀⁴∫_y⁵ 6y e^(x³/4) dy dx"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫_y⁴∫₀⁴ 6y e^(x³/4) dy dx"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫₀⁴∫₀ˣ 6y e^(x³/4) dy dx"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫₀⁴∫₀⁴ 6y e^(x³/4) dy dx"
+    }
+   ],
+   "context": [
+    "(XV) The integration I = ∫₀⁴∫_y⁴ 6y e^(x³/4) dx dy cannot be evaluated in this order of integration"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "This integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1(e^4² + 1)"
+    },
+    {
+     "key": "b",
+     "text": "24(e⁴ - 1)"
+    },
+    {
+     "key": "c",
+     "text": "4(e^4² - 1)"
+    },
+    {
+     "key": "d",
+     "text": "4e^4²"
+    }
+   ],
+   "context": [
+    "(XV) The integration I = ∫₀⁴∫_y⁴ 6y e^(x³/4) dx dy cannot be evaluated in this order of integration"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "The area of this region equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "area = 245/162"
+    },
+    {
+     "key": "b",
+     "text": "area = 49/54"
+    },
+    {
+     "key": "c",
+     "text": "area = 162/49"
+    },
+    {
+     "key": "d",
+     "text": "area = 49/162"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 3x and y² = 7x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "The moment of inertia about x axis can be calculated as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ixx = ∫₀³∫_{y²/7}^{y/3}(ρtx²)dxdy"
+    },
+    {
+     "key": "b",
+     "text": "Ixx = ∫₀³∫_{y²/7}^{y/3}(ρty²)dxdy"
+    },
+    {
+     "key": "c",
+     "text": "Ixx = ∫₀³∫_y^{y²/7}(ρty²)dxdy"
+    },
+    {
+     "key": "d",
+     "text": "Ixx = ∫₀³∫_y^{y³/3}(ρty²)dxdy"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 3x and y² = 7x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "If ρt = 100 the moment of inertia about x axis equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ixx = 148.2"
+    },
+    {
+     "key": "b",
+     "text": "Ixx = 49.4"
+    },
+    {
+     "key": "c",
+     "text": "Ixx = 98.81"
+    },
+    {
+     "key": "d",
+     "text": "Ixx = 24.7"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 3x and y² = 7x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "We use the polar coordinates as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫₀^π∫₀² 4r dr dθ"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫₀^π∫₀² 4r² dr dθ"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫₀^{π/2}∫₀² 4r dr dθ"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫₀^{2π}∫₀² 4r² dr dθ"
+    }
+   ],
+   "context": [
+    "(XVII) To compute the integral I = ∫₋₂⁰∫₀^√(2²-x²) 4√(x²+y²) dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "This integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = (32/3)π"
+    },
+    {
+     "key": "b",
+     "text": "I = 32π"
+    },
+    {
+     "key": "c",
+     "text": "I = 16π"
+    },
+    {
+     "key": "d",
+     "text": "I = 8π"
+    }
+   ],
+   "context": [
+    "(XVII) To compute the integral I = ∫₋₂⁰∫₀^√(2²-x²) 4√(x²+y²) dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "This integration can be calculated by the line integration as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_line = ∫₀⁶(8x + 4)dx + ∫₀⁶(10y - 12)dy + ∫₀⁶(20x - 2)dx"
+    },
+    {
+     "key": "b",
+     "text": "I_line = ∫₀⁶(8x - 4)dx + ∫₀⁶(10y + 3x - 6)dy + ∫₀⁶(20x - 2)dx"
+    },
+    {
+     "key": "c",
+     "text": "I_line = ∫₀⁶(8x + 4)dx + ∫₀⁶(10y + 12)dy + ∫₀⁶(20x - 2)dx"
+    },
+    {
+     "key": "d",
+     "text": "I_line = ∫₀⁶(8x - y + 4)dx + ∫₀⁶(10y + 12)dy + ∫₀⁶(20x - 2)dx"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(10y + 3x - 6)dy + (8x - y + 4)dx around a triangle with vertices (0,0), (6,0) and (6,6)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "This integration can be calculated by Green as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_Green = ∫₀⁶∫₀ˣ 4dy dx"
+    },
+    {
+     "key": "b",
+     "text": "I_Green = ∫₀⁶∫₀ˣ 2dy dx"
+    },
+    {
+     "key": "c",
+     "text": "I_Green = ∫₀⁶∫₀ˣ -2dy dx"
+    },
+    {
+     "key": "d",
+     "text": "I_Green = ∫₀⁶∫₀^y 2dy dx"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(10y + 3x - 6)dy + (8x - y + 4)dx around a triangle with vertices (0,0), (6,0) and (6,6)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "The value of this integration using the line integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_line = 72"
+    },
+    {
+     "key": "b",
+     "text": "I_line = 18"
+    },
+    {
+     "key": "c",
+     "text": "I_line = 144"
+    },
+    {
+     "key": "d",
+     "text": "I_line = 36"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(10y + 3x - 6)dy + (8x - y + 4)dx around a triangle with vertices (0,0), (6,0) and (6,6)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "The value of this integration using Green equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_Green = 72"
+    },
+    {
+     "key": "b",
+     "text": "I_Green = 18"
+    },
+    {
+     "key": "c",
+     "text": "I_Green = 144"
+    },
+    {
+     "key": "d",
+     "text": "I_Green = 36"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(10y + 3x - 6)dy + (8x - y + 4)dx around a triangle with vertices (0,0), (6,0) and (6,6)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٣",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "This means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Green theory is verified and I_line = I_Green = 36"
+    },
+    {
+     "key": "b",
+     "text": "Green theory is verified and I_line = I_Green = 72"
+    },
+    {
+     "key": "c",
+     "text": "Green theory is not verified and I_line ≠ I_Green"
+    },
+    {
+     "key": "d",
+     "text": "Green theory is verified and I_line = I_Green = 144"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(10y + 3x - 6)dy + (8x - y + 4)dx around a triangle with vertices (0,0), (6,0) and (6,6)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "The differential equation d⁵u/dx⁵ + 7u(du/dx)⁵ + e^8x = 25 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Partial, Linear d. e of Order 1 and degree 5"
+    },
+    {
+     "key": "b",
+     "text": "Partial, NonLinear d. e of Order 5 and degree 1"
+    },
+    {
+     "key": "c",
+     "text": "Ordinary, Linear d. e of Order 1 and degree 5"
+    },
+    {
+     "key": "d",
+     "text": "Ordinary, NonLinear d. e of Order 5 and degree 1"
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "The differential equation 10 dy/dx + 11y tan x = 10 sin 2x is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Separable d. e."
+    },
+    {
+     "key": "b",
+     "text": "Exact d. e"
+    },
+    {
+     "key": "c",
+     "text": "Linear d. e."
+    },
+    {
+     "key": "d",
+     "text": "Homogenous d. e."
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "The differential equation 10 dy/dx = 11x/y^10 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reducible to Exact d. e. with an integrating factor"
+    },
+    {
+     "key": "b",
+     "text": "Linear d. e."
+    },
+    {
+     "key": "c",
+     "text": "Separable d. e."
+    },
+    {
+     "key": "d",
+     "text": "Homogenous d. e."
+    }
+   ],
+   "context": [
+    "(I) Classify the following differential equation"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "The transformation relation which used to reduce the equation to separable form is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = x/y → dx/dy = y du/dy + u"
+    },
+    {
+     "key": "b",
+     "text": "u = y/x → dy/dx = x du/dx"
+    },
+    {
+     "key": "c",
+     "text": "u = y/x → dx/dy = x du/dx + u"
+    },
+    {
+     "key": "d",
+     "text": "u = x/y → dy/dx = y du/dy"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (7xy² + 10y³ sec(x/y))dy - 7y³dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "The separable equation will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "7y dy = -10 sec u du"
+    },
+    {
+     "key": "b",
+     "text": "(1/7y)dy = (1/(10 sec u))du"
+    },
+    {
+     "key": "c",
+     "text": "(1/7x)dx = (1/(10 sec u))du"
+    },
+    {
+     "key": "d",
+     "text": "7x dx = 10 sec u du"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (7xy² + 10y³ sec(x/y))dy - 7y³dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "The general solution of the d. e. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "10 ln y = 7 sin(x/y) + C"
+    },
+    {
+     "key": "b",
+     "text": "10x = 7 sin(x/y) + C"
+    },
+    {
+     "key": "c",
+     "text": "10 ln x = 7 cos(x/y) + C"
+    },
+    {
+     "key": "d",
+     "text": "10y = 7 cos(x/y) + C"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (7xy² + 10y³ sec(x/y))dy - 7y³dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "If y(π/2) = 1, then the value of the constant C is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "C=-7"
+    },
+    {
+     "key": "b",
+     "text": "C=10"
+    },
+    {
+     "key": "c",
+     "text": "C=8.7"
+    },
+    {
+     "key": "d",
+     "text": "C=4.511"
+    }
+   ],
+   "context": [
+    "(II) Solve the following homogenous d.e: (7xy² + 10y³ sec(x/y))dy - 7y³dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "The transformation to get the Linear form of the equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y^-4"
+    },
+    {
+     "key": "b",
+     "text": "u = y^5"
+    },
+    {
+     "key": "c",
+     "text": "u = y^-5"
+    },
+    {
+     "key": "d",
+     "text": "u = y^4"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 20y - 4 dy/dx = 3y⁵e^3x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "The solution takes the form μu = ∫μQ(x)dx + C, where μ equal:",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = 20x"
+    },
+    {
+     "key": "b",
+     "text": "μ = e^20x"
+    },
+    {
+     "key": "c",
+     "text": "μ = -20x"
+    },
+    {
+     "key": "d",
+     "text": "μ = e^-20x"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 20y - 4 dy/dx = 3y⁵e^3x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "The general solution of the d. e. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y⁴ = (3/23)e^3x + Ce^-20x"
+    },
+    {
+     "key": "b",
+     "text": "y^-4 = e^3x + Ce^20x"
+    },
+    {
+     "key": "c",
+     "text": "y⁴ = e^20x + Ce^-20x"
+    },
+    {
+     "key": "d",
+     "text": "y^-4 = (3/23)e^3x + Ce^-20x"
+    }
+   ],
+   "context": [
+    "(III) Solve the following nonlinear (Bernoulli) d.e: 20y - 4 dy/dx = 3y⁵e^3x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "To reduce the order d²y/dx² it is replaced with:",
+   "options": [
+    {
+     "key": "a",
+     "text": "d²y/dx² = du/dx"
+    },
+    {
+     "key": "b",
+     "text": "d²y/dx² = u du/dy"
+    },
+    {
+     "key": "c",
+     "text": "d²y/dx² = u du/dx"
+    },
+    {
+     "key": "d",
+     "text": "d²y/dx² = u"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 4y d²y/dx² = (10+(dy/dx)⁴)/((dy/dx)²)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "After reduction the order and solve the obtained equation, the solution u is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = (C₁y - 10)^(1/4)"
+    },
+    {
+     "key": "b",
+     "text": "u = (C₁y + 8)^(1/4)"
+    },
+    {
+     "key": "c",
+     "text": "u = (C₁y - 8)^(1/4)"
+    },
+    {
+     "key": "d",
+     "text": "u = (C₁y - 10)⁴"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 4y d²y/dx² = (10+(dy/dx)⁴)/((dy/dx)²)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "Then, the general solution will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = (4/(3C₁))(C₁y - 8)^(4/3) + C₂"
+    },
+    {
+     "key": "b",
+     "text": "x = (4/(3C₁))(C₁y + 8)^(4/3) + C₂"
+    },
+    {
+     "key": "c",
+     "text": "x = (4/(3C₁))(C₁y + 10)^(4/3) + C₂"
+    },
+    {
+     "key": "d",
+     "text": "x = (4/(3C₁))(C₁y - 10)^(4/3) + C₂"
+    }
+   ],
+   "context": [
+    "(IV) Reduce the order of the following d.e. then find the general solution: 4y d²y/dx² = (10+(dy/dx)⁴)/((dy/dx)²)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Homogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Homogenous L. D. E with constant coefficient"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 8e^4x + 9 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "The homogenous solution of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = C₁e^-4x + C₂ + C₃e^x + C₄x"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁e^4x + C₂ + C₃e^x + C₄x"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁e^-4x + C₂ + C₃x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁e^4x + C₂ + C₃x + C₄x²"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 8e^4x + 9 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "The particular solution due to the presence of the term (8e^4x) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp₁ = (1/8)e^4x"
+    },
+    {
+     "key": "b",
+     "text": "yp₁ = (1/8)xe^4x"
+    },
+    {
+     "key": "c",
+     "text": "yp₁ = (1/8)x²e^4x"
+    },
+    {
+     "key": "d",
+     "text": "yp₁ = (1/12)x²e^4x"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 8e^4x + 9 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "The particular solution due to the presence of the term (9 sin x) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp₂ = (36/17)cos x"
+    },
+    {
+     "key": "b",
+     "text": "yp₂ = 9 sin x + 36 cos x"
+    },
+    {
+     "key": "c",
+     "text": "yp₂ = (9/17) sin x"
+    },
+    {
+     "key": "d",
+     "text": "yp₂ = (9/17) sin x - (36/17) cos x"
+    }
+   ],
+   "context": [
+    "(V) For the following Linear d.e: (D⁴ - 4D³)y = 8e^4x + 9 sin x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Homogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: d²y/dx² + 49y = 13 cot(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "The homogenous solution (yh) of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = e^7x(C₁ + C₂x)"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁e^-7x + C₂e^7x"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁cos7x + C₂sin7x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = e^-7x(C₁ + C₂x)"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: d²y/dx² + 49y = 13 cot(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "The particular solution of the L.D.E takes the form (yp = u y₁ + v y₂), where u is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = -(13/49)x"
+    },
+    {
+     "key": "b",
+     "text": "u = -(13/49)sin7x"
+    },
+    {
+     "key": "c",
+     "text": "u = -(13/49)cos7x"
+    },
+    {
+     "key": "d",
+     "text": "u = -(13/49)e^7x"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: d²y/dx² + 49y = 13 cot(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "And, v is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = -(13/49)(ln|sec7x + tan7x|)"
+    },
+    {
+     "key": "b",
+     "text": "yp = -(13/49)(ln|csc7x + tan7x|)"
+    },
+    {
+     "key": "c",
+     "text": "yp = -(13/49)(ln|csc7x + cot7x|)"
+    },
+    {
+     "key": "d",
+     "text": "yp = -(13/49)(ln|sec7x + cot7x|)"
+    }
+   ],
+   "context": [
+    "(VI) Solve the following Linear differential equation: d²y/dx² + 49y = 13 cot(7x)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "This equation is considered as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nonhomogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous L. D. E with constant coefficient"
+    },
+    {
+     "key": "c",
+     "text": "Nonhomogenous L. D. E with variable coefficient"
+    },
+    {
+     "key": "d",
+     "text": "Homogenous L. D. E with variable coefficient"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 2xD + 2)y = 7 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "The relation which is used in the equation to transform x²D² is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "x²D² = D_t² - D_t"
+    },
+    {
+     "key": "b",
+     "text": "x²D² = D_t(D_t² - 1)"
+    },
+    {
+     "key": "c",
+     "text": "x²D² = D_t² - 1"
+    },
+    {
+     "key": "d",
+     "text": "x²D² = D_t"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 2xD + 2)y = 7 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "The homogenous solution of the L.D.E is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = C₁x² + C₂x"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁e^2x + C₂e^x"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁e^-2x + C₂e^-x"
+    },
+    {
+     "key": "d",
+     "text": "Yh = e^2x(C₁ + C₂x)"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 2xD + 2)y = 7 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "The particular solution of the L. D. E. is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = (7/2) ln²x + (21/2) ln x + 49/4"
+    },
+    {
+     "key": "b",
+     "text": "yp = (7/2)x² + (21/2)x + 49/4"
+    },
+    {
+     "key": "c",
+     "text": "yp = 2 - 21x + 14x²"
+    },
+    {
+     "key": "d",
+     "text": "yp = 2 - 21 ln x + 14 ln²x"
+    }
+   ],
+   "context": [
+    "(VII) Solve the following Linear differential equation: (x²D² - 2xD + 2)y = 7 ln² x"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "By eliminating the variable x from the system, the equation of the variable y will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(D_t² + 4D_t)y = 24e^t"
+    },
+    {
+     "key": "b",
+     "text": "(D_t² + 9D_t)y = 35e^t"
+    },
+    {
+     "key": "c",
+     "text": "(D_t² - 9D_t)y = 35e^t"
+    },
+    {
+     "key": "d",
+     "text": "(D_t² - 20D_t)y = 35e^t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 4x - 20y = 5e^t , dy/dt - x + 5y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "The homogenous solution (yh) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Yh = C₁ + C₂e^-9t"
+    },
+    {
+     "key": "b",
+     "text": "Yh = C₁ + C₂e^9t"
+    },
+    {
+     "key": "c",
+     "text": "Yh = C₁ + C₂e^-4t"
+    },
+    {
+     "key": "d",
+     "text": "Yh = C₁ + C₂e^20t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 4x - 20y = 5e^t , dy/dt - x + 5y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "The particular solution (yp) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "yp = (7/2)e^t"
+    },
+    {
+     "key": "b",
+     "text": "yp = 35e^t"
+    },
+    {
+     "key": "c",
+     "text": "yp = (7/2)te^t"
+    },
+    {
+     "key": "d",
+     "text": "yp = (7/2)t²e^t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 4x - 20y = 5e^t , dy/dt - x + 5y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "The homogenous solution (xh) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "xh = 5C₁ + (-4C₂)e^-4t + 6e^t"
+    },
+    {
+     "key": "b",
+     "text": "xh = 5C₁ + (-4C₂)e^9t"
+    },
+    {
+     "key": "c",
+     "text": "xh = 5C₁ + (-4C₂)e^-9t"
+    },
+    {
+     "key": "d",
+     "text": "xh = C₁ + (-4C₂)te^20t"
+    }
+   ],
+   "context": [
+    "(VIII) Solve the following system of Linear differential equation: dx/dt + 4x - 20y = 5e^t , dy/dt - x + 5y = 6e^t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "The condition to apply Laplace transform to this function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "lim t→∞ 8(e^9t - e^6t)/t is exist"
+    },
+    {
+     "key": "b",
+     "text": "lim t→0 8(e^9t - e^6t) is exist"
+    },
+    {
+     "key": "c",
+     "text": "lim t→0 8(e^9t - e^6t)/t is not exist"
+    },
+    {
+     "key": "d",
+     "text": "lim t→0 8(e^9t - e^6t)/t is exist"
+    }
+   ],
+   "context": [
+    "(IX) Given the function f(t) = 8(e^9t - e^6t)/t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "The Laplace Transform is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "8 ln((s²+6)/(s²+9))"
+    },
+    {
+     "key": "b",
+     "text": "8 ln((s-6)/(s-9))"
+    },
+    {
+     "key": "c",
+     "text": "8 ln((s-6)/(s²-9))"
+    },
+    {
+     "key": "d",
+     "text": "8 ln((s+6)/(s+9))"
+    }
+   ],
+   "context": [
+    "(IX) Given the function f(t) = 8(e^9t - e^6t)/t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "The function f(t) can be rewritten in unit step function form as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (9 sin t - 8t²)u(t-π)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 8t² + (9 sin(πt) + 8t²)u(t-π)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 8t² + (9 sin t - 8t²)u(t+π)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 8t² + (9 sin t - 8t²)u(t-π)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 8t² if t < π , and 9 sin t if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "The Laplace transform of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = e^-s(9s/(s²+1) - 32/s³ - 16π/s² - 8π²/s)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 16/s³ + e^-πs(9/(s²+1) - 16/s³)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 16/s³ + e^-πs(9/(s²+1) - 16/s³ - 16π/s² - 8π²/s)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 16/s³ + (9/(s²+1) - 16/s³ - 16π/s² - 8π²/s)"
+    }
+   ],
+   "context": [
+    "(X) Given the function f(t) = 8t² if t < π , and 9 sin t if π ≤ t"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "The inverse Laplace of F(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 5 + 2cos(3t) - e^8t"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (5 + 2sin(3t) - e^8t)/t"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (-5 - 2cos(3t) + e^8t)/t"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (5 + 2cos(3t) - e^8t)/t"
+    }
+   ],
+   "context": [
+    "(XI) Given the function F(s) = ln((s-8)/(s²(s²+9)))"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "The complete square form is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 8s/((s+2)²+49)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 8/((s+2)²-49)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 8s/((s+2)²+49)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 8/((s-2)²+49)"
+    }
+   ],
+   "context": [
+    "(XII) Given the function F(s) = 8s/(s² + 4s + 53)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "The Inverse Laplace Transform is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (16/7)e^-2t sin(7t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 8e^-2t cos(7t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 8e^2t cos(7t) + (16/7)e^2t sin(7t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 8e^-2t cos(7t) - (16/7)e^-2t sin(7t)"
+    }
+   ],
+   "context": [
+    "(XII) Given the function F(s) = 8s/(s² + 4s + 53)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "The Laplace Transform of the equation is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 7e^-9s/((s-5)(s-9))"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 7e^9s/(s(s+5)(s+9))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 7/(s(s-5)(s-9))"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 7e^9s/((s-5)(s-9))"
+    }
+   ],
+   "context": [
+    "(XIII) Given the equation with zero initial conditions: d²y/dt² - 14 dy/dt + 45y = 7u(t-9)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "Using partial fraction Y(s) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = (7/45·1/s - 7/20·1/(s-5) + 7/36·1/(s-9))e^-9s"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = (7/45·1/s - 7/20·1/(s+5) + 7/36·1/(s-9))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = (-7/20·1/s + 7/36·1/(s-9))e^-9s"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = (7/45·1/s - 7/20·1/(s+5) + 7/36·1/(s+9))e^9s"
+    }
+   ],
+   "context": [
+    "(XIII) Given the equation with zero initial conditions: d²y/dt² - 14 dy/dt + 45y = 7u(t-9)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "The solution y(t) is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (-7/20 e^5(t-9) + 7/36 e^9(t-9))u(t-9)"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = (7/45 - 7/20 e^5(t+9) + 7/36 e^9(t+9))u(t+9)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = (7/45 - 7/20 e^5(t-9) + 7/36 e^9(t-9))u(t-9)"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = (7/45 - 7/20 e^5t + 7/36 e^9t)"
+    }
+   ],
+   "context": [
+    "(XIII) Given the equation with zero initial conditions: d²y/dt² - 14 dy/dt + 45y = 7u(t-9)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "This function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "periodic and neither even nor odd"
+    },
+    {
+     "key": "b",
+     "text": "periodic and odd"
+    },
+    {
+     "key": "c",
+     "text": "not periodic and neither even nor odd"
+    },
+    {
+     "key": "d",
+     "text": "periodic and even"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 18 + 12t if -3 ≤ t < 0 , and 18 - 12t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "The period of f(t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "period = 3π"
+    },
+    {
+     "key": "b",
+     "text": "period = 3"
+    },
+    {
+     "key": "c",
+     "text": "period = 2π"
+    },
+    {
+     "key": "d",
+     "text": "period = 6"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 18 + 12t if -3 ≤ t < 0 , and 18 - 12t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "Fourier constant a_n is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a_n = (2/3)∫₀³(18-12t)cos(nπt/3)dt"
+    },
+    {
+     "key": "b",
+     "text": "a_n = (2/3)∫₀³(18-12t)sin(nπt/3)dt"
+    },
+    {
+     "key": "c",
+     "text": "a_n = (1/3)∫₋₃³(18-12t)cos(nπt/3)dt"
+    },
+    {
+     "key": "d",
+     "text": "a_n = (2/3)∫₋₃⁰(18-12t)cos(nπt/3)dt"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 18 + 12t if -3 ≤ t < 0 , and 18 - 12t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "Fourier constants are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a₀ = 72, b_n = 0, a_n = 144/(πn)² , n = 1,3,5,…"
+    },
+    {
+     "key": "b",
+     "text": "a₀ = 0, b_n = 0, a_n = 72/(πn) , n = 1,3,5,…"
+    },
+    {
+     "key": "c",
+     "text": "a₀ = 0, a_n = 0, b_n = 144/(πn)² , n = 1,3,5,…"
+    },
+    {
+     "key": "d",
+     "text": "a₀ = 0, b_n = 0, a_n = 144/(πn)² , n = 1,3,5,…"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 18 + 12t if -3 ≤ t < 0 , and 18 - 12t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "Fourier series is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = Σ_{n=1,3,5,…} 144/(πn)² cos(nπt/3)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 36 + Σ_{n=1,3,5,…} 144/(πn)² sin(nπt/3)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 36 + Σ_{n=1,3,5,…} 72/(πn) cos(nπt/3)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = Σ_{n=1,2,3,…} 144/(πn)³ sin(nπt/3)"
+    }
+   ],
+   "context": [
+    "(XIV) For the periodic function f(t) = 18 + 12t if -3 ≤ t < 0 , and 18 - 12t if 0 ≤ t ≤ 3"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "So we need to change the order of integration as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫_y³∫₀³ 19y e^(x³/3) dy dx"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫₀³∫_y⁵ 19y e^(x³/3) dy dx"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫₀³∫₀ˣ 19y e^(x³/3) dy dx"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫₀³∫₀³ 19y e^(x³/3) dy dx"
+    }
+   ],
+   "context": [
+    "(XV) The integration I = ∫₀³∫_y³ 19y e^(x³/3) dx dy cannot be evaluated in this order of integration"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "This integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "57(e³ - 1)"
+    },
+    {
+     "key": "b",
+     "text": "(19/6)(e³ + 1)"
+    },
+    {
+     "key": "c",
+     "text": "(19/2)(e³² - 1)"
+    },
+    {
+     "key": "d",
+     "text": "(19/2)e³²"
+    }
+   ],
+   "context": [
+    "(XV) The integration I = ∫₀³∫_y³ 19y e^(x³/3) dx dy cannot be evaluated in this order of integration"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "The area of this region equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "area = 32/3"
+    },
+    {
+     "key": "b",
+     "text": "area = 15/32"
+    },
+    {
+     "key": "c",
+     "text": "area = 3/32"
+    },
+    {
+     "key": "d",
+     "text": "area = 3/8"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 4x and y² = 6x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "The moment of inertia about x axis can be calculated as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ixx = ∫₀^{3/2}∫_y^{y/4}(ρty²)dxdy"
+    },
+    {
+     "key": "b",
+     "text": "Ixx = ∫₀^{3/2}∫_{y²/6}^{y/4}(ρtx²)dxdy"
+    },
+    {
+     "key": "c",
+     "text": "Ixx = ∫₀^{3/2}∫_{y²/6}^{y/4}(ρty²)dxdy"
+    },
+    {
+     "key": "d",
+     "text": "Ixx = ∫₀^{3/2}∫_y^{y²/6}(ρty²)dxdy"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 4x and y² = 6x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "If ρt = 100 the moment of inertia about x axis equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ixx = 6.328"
+    },
+    {
+     "key": "b",
+     "text": "Ixx = 18.98"
+    },
+    {
+     "key": "c",
+     "text": "Ixx = 12.66"
+    },
+    {
+     "key": "d",
+     "text": "Ixx = 3.164"
+    }
+   ],
+   "context": [
+    "(XVI) For the region bounded by y = 4x and y² = 6x, assume constant thickness and density"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "We use the polar coordinates as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = ∫₀^π∫₀³ 5r² dr dθ"
+    },
+    {
+     "key": "b",
+     "text": "I = ∫₀^π∫₀³ 5r dr dθ"
+    },
+    {
+     "key": "c",
+     "text": "I = ∫₀^{π/2}∫₀³ 5r dr dθ"
+    },
+    {
+     "key": "d",
+     "text": "I = ∫₀^{2π}∫₀³ 5r² dr dθ"
+    }
+   ],
+   "context": [
+    "(XVII) To compute the integral I = ∫₋₃³∫₀^√(3²-x²) 5√(x²+y²) dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "This integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I = (45/2)π"
+    },
+    {
+     "key": "b",
+     "text": "I = 135π"
+    },
+    {
+     "key": "c",
+     "text": "I = 45π"
+    },
+    {
+     "key": "d",
+     "text": "I = (135/2)π"
+    }
+   ],
+   "context": [
+    "(XVII) To compute the integral I = ∫₋₃³∫₀^√(3²-x²) 5√(x²+y²) dy dx"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "This integration can be calculated by the line integration as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_line = ∫₀⁵(9x - y + 4)dx + ∫₀⁵(5y + 9)dy + ∫₀⁵(16x - 2)dx"
+    },
+    {
+     "key": "b",
+     "text": "I_line = ∫₀⁵(9x + 4)dx + ∫₀⁵(5y + 9)dy + ∫₀⁵(16x - 2)dx"
+    },
+    {
+     "key": "c",
+     "text": "I_line = ∫₀⁵(9x + 4)dx + ∫₀⁵(5y - 9)dy + ∫₀⁵(16x - 2)dx"
+    },
+    {
+     "key": "d",
+     "text": "I_line = ∫₀⁵(9x - 4)dx + ∫₀⁵(5y + 3x - 6)dy + ∫₀⁵(16x - 2)dx"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(5y + 3x - 6)dy + (9x - y + 4)dx around a triangle with vertices (0,0), (5,0) and (5,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "This integration can be calculated by Green as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_Green = ∫₀⁵∫₀^y -4dy dx"
+    },
+    {
+     "key": "b",
+     "text": "I_Green = ∫₀⁵∫₀^x -2dy dx"
+    },
+    {
+     "key": "c",
+     "text": "I_Green = ∫₀⁵∫₀^x 4dy dx"
+    },
+    {
+     "key": "d",
+     "text": "I_Green = ∫₀⁵∫₀^x 2dy dx"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(5y + 3x - 6)dy + (9x - y + 4)dx around a triangle with vertices (0,0), (5,0) and (5,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "The value of this integration using the line integration equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_line = 25"
+    },
+    {
+     "key": "b",
+     "text": "I_line = 50"
+    },
+    {
+     "key": "c",
+     "text": "I_line = 12.5"
+    },
+    {
+     "key": "d",
+     "text": "I_line = 100"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(5y + 3x - 6)dy + (9x - y + 4)dx around a triangle with vertices (0,0), (5,0) and (5,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "The value of this integration using Green equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "I_Green = 25"
+    },
+    {
+     "key": "b",
+     "text": "I_Green = 50"
+    },
+    {
+     "key": "c",
+     "text": "I_Green = 12.5"
+    },
+    {
+     "key": "d",
+     "text": "I_Green = 100"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(5y + 3x - 6)dy + (9x - y + 4)dx around a triangle with vertices (0,0), (5,0) and (5,5)"
+   ]
+  },
+  {
+   "paper_id": "math-final-2018-b",
+   "paper_title": "فاينل ٢٩/١٢/٢٠١٨ — نموذج ٧٠٣٤",
+   "paper_date": "٢٩/١٢/٢٠١٨",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "This means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Green theory is verified and I_line = I_Green = 100"
+    },
+    {
+     "key": "b",
+     "text": "Green theory is verified and I_line = I_Green = 50"
+    },
+    {
+     "key": "c",
+     "text": "Green theory is not verified and I_line ≠ I_Green"
+    },
+    {
+     "key": "d",
+     "text": "Green theory is verified and I_line = I_Green = 25"
+    }
+   ],
+   "context": [
+    "(XVIII) For the integral ∮(5y + 3x - 6)dy + (9x - y + 4)dx around a triangle with vertices (0,0), (5,0) and (5,5)"
+   ]
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ٥ على صفحة المادة: ميد ١٠/١١/٢٠١٨ بنموذجيه — ٧٠٩٥ (٢٢ سؤال) و٧٠٩٦ (٢٢ سؤال)، نفس الأسئلة بأرقام واختيارات مختلفة. باقي أوراق الرياضة (فاينل ٢٠٢١ و٢٠١٩ و٢٠١٨، وميد ٢٠٢٣ اللي مفيهوش طبقة نص خالص) لسه متفَرّغتش.",
+  "الصفحة فيها دلوقتي ورقتين من أوراق الرياضة (٢٠١٨): ميد ١٠/١١/٢٠١٨ بنموذجيه ٧٠٩٥ و٧٠٩٦، وفاينل ٢٩/١٢/٢٠١٨ بنموذجيه ٧٠٣٣ و٧٠٣٤. لسه فاضل: فاينل ٢٠٢١، فاينل ٢٠١٩، وميد ٢٠٢٣ (الورقة الأخيرة مفيهاش طبقة نص خالص). كل الأسئلة اتقرت من صور الورق الأصلية لأن المعادلات صور مش نص.",
   "الاختيارات في الورقة دي معادلات مطبوعة كصور، فاتكتبت هنا كنص رياضي (كسور وأسس وأقواس) بنفس ترتيبها. الأجزاء اللي كانت مش واضحة في السكان سيبتها زي ما هي مطبوعة.",
   "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة."
  ],
