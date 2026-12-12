@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 155,
- "paper_count": 12,
+ "question_count": 159,
+ "paper_count": 13,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -146,6 +146,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-final-2016.pdf",
    "note": "فاينل من ٣٣ صفحة: أول ٣ صفحات ورقة الامتحان المطبوعة، والباقي (٣٠ صفحة) حل بخط اليد. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date : 5-6-2016 — Time : 3 hours — No. of Questions : 4 — No. of Pages : 3. مكتوب «Assume any missed data»، والورقة ٤ أسئلة: Q1 (٢٧ درجة) حمل تبريد قاعة مكيفة، Q2 (٢٨) دكتات وكويلات، Q3 (٢٥) COP لدورة حرارية ونظام مشترك بخار، Q4 (٢٠) دورة امتصاص Li-Br بجدول بخار مشبع. الحلول متنقلتش."
+  },
+  {
+   "id": "ac-final-2015",
+   "title": "فاينل ٧/٦/٢٠١٥ — Refrigeration and A/C (2)",
+   "date": "7/6/2015",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 22,
+   "question_count": 4,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-final-2015.pdf",
+   "note": "فاينل من ٢٢ صفحة: أول ٣ صفحات ورقة الامتحان المطبوعة (الصفحة ٣ فيها الرسم Fig.1 لمسقط الأدوار)، والباقي (١٩ صفحة) حل بخط اليد. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date : 7-6-2015 — Time : 3 hours — No. of Questions : 4 — No. of Pages : 3. مكتوب «Assume any missed data»، والورقة مترابطة: Q2 و Q3 بيقولوا «Using results from (Q1)» و«Using results from (Q1 & Q2)». الحلول متنقلتش."
   }
  ],
  "questions": [
@@ -4010,6 +4022,66 @@
     "90 °C: 70.18 kPa — 377.04 — 2282.49 — 2659.53",
     "105 °C: 120.82 kPa — 440.15 — 2243.7 — 2683.8",
     "توقيع الورقة: Good Luck — Prof. Sayed Ahmed & Prof. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2015",
+   "number": 1,
+   "text": "Calculate the cooling load for [Room 1], as shown in Fig.1, with the following data:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 7-6-2015 — 3 hours — 4 questions — 3 pages — Assume any missed data.",
+    "السؤال الأول (٢٥ درجة).",
+    "Indoor conditions are at 24 °C DBT & 50 % RH.",
+    "Outdoor conditions are at 35 °C DBT & 26 °C WBT.",
+    "Occupancy 15 persons each emits 132 W sensible and 80 W latent heat.",
+    "The rate of ventilation is 5 (L/s)/person.",
+    "Lighting is 3000 W.",
+    "The spaces above ceiling and below floor are at 29 °C.",
+    "The U value for walls, floor, ceiling, glass, and doors are 1.4, 1.84, 1.84, 6 and 3.2 W/m²K respectively.",
+    "The shading coefficient SC = 0.53 and solar intensity for glass q_glass = 500 W/m².",
+    "Take 8 °C temperature difference due to the sun rays for walls.",
+    "Supply temperature = 15 °C.",
+    "The ceiling height is 4 m.",
+    "Take the temperature difference for the adjoining building = 5 °C.",
+    "Fig.1 (صفحة ٣): مسقط فيه Room 1 وRoom 2 وRoom 3 وRoom 4 وحواليهم Corridor، و4 Glass windows 2m×2m و4 Doors 1m×2m، وأبعاد 5 m × 10 m، ومعاه Volume damper وOutside air وCooling coil.",
+    "جدول أطوال الدكتات: a-b 6 m، b-c 3 m، c-d 7 m، d-e 6 m، d-f 6 m، c-g 6 m، b-h 6 m."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2015",
+   "number": 2,
+   "text": "Using results from (Q1); Determine the cooling coil capacity required for the four rooms if; The summer A/C system is designed based on by-passed approach, as shown in Fig.1, such that the outside air is mixed with 50% of return air before passing over cooling and dehumidifying coil. The cooled and dehumidified air is then mixed with the by-passed reminder part of return air before being supplied to the space. The air conditioning load is estimated to be [4 kW, gain] sensible and [2 kW, gain] latent for each room (2, 3, and 4) which are maintained at [24 °C DBT & 50 % RH] whereas their supply temperature = 15 °C. Note: Each room (2, 3, and 4) contains 22 persons and the rate of ventilation is 8 (L/s)/person.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 7-6-2015 — 3 hours — 4 questions — 3 pages — Assume any missed data.",
+    "السؤال الثاني (٢٥ درجة) — بيعتمد على نتايج السؤال الأول."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2015",
+   "number": 3,
+   "text": "Using results from (Q1 & Q2); Design the supply and return duct systems, shown in Fig.1, for circular duct by using the equal friction method. The loss of pressure in the AHU is [135 Pa]. Take the pressure loss of each diffuser as [10 Pa]. Assume that, the velocity in the main supply and main return duct is equal to 10 and 7 m/s, respectively. Use the equivalent length approach to account the fitting loss guided with sample duct system given and calculate the total pressure loss of the supply duct system.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 7-6-2015 — 3 hours — 4 questions — 3 pages — Assume any missed data.",
+    "السؤال الثالث (٢٥ درجة) — بيعتمد على نتايج السؤالين الأول والتاني.",
+    "الرسم وجدول أطوال الدكتات في Fig.1 صفحة ٣."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2015",
+   "number": 4,
+   "text": "(a) Deduce the COP relation of an ideal heat-operated refrigeration cycle and calculate it when receives the energizing heat from a solar collector at a temperature of 70 °C, performs refrigeration at 15 °C, and rejects heat to atmosphere at a temperature of 40 °C. (b) A combined absorption and vapor compression system is energized with high-pressure steam that undergoes the following conditions through the steam turbine and the absorption unit (see table). The COP of the vapor-compression unit is [3.6], and the COP_abs of the absorption unit is [0.7]. What is (a) the total refrigerating capacity and (b) the COP of the combined system?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 7-6-2015 — 3 hours — 4 questions — 3 pages — Assume any missed data.",
+    "السؤال الرابع (٢٥ درجة).",
+    "جدول الحالات:",
+    "Entering turbine: Pressure 1500 kPa — Enthalpy 3080 kJ/kg — Flow rate 1.2 kg/s.",
+    "Leaving turbine and entering absorption unit: Pressure 100 kPa — Enthalpy 2675 kJ/kg — Flow rate 1.2 kg/s.",
+    "Condensate leaving absorption unit: Pressure 100 kPa — Enthalpy 419 kJ/kg — Flow rate 1.2 kg/s.",
+    "توقيع الورقة: Good Luck."
    ]
   }
  ],
