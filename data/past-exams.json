@@ -215,9 +215,10 @@
     {
      "course": "مبادئ علم الفلزات",
      "term": "الترم الأول",
-     "slug": "metallurgy",
+     "slug": "metallurgy-q",
      "papers": "data/past-exams-papers/metallurgy.json",
-     "papers_slug": "metallurgy"
+     "papers_slug": "metallurgy",
+     "data": "data/past-exams/metallurgy-q.json"
     },
     {
      "course": "أسس التصميم",
