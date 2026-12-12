@@ -1,0 +1,86 @@
+{
+ "subject": {
+  "name_ar": "الرسم الهندسي",
+  "name_en": "Mechanical Drawing",
+  "code": "DPE 102",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/engineering-drawing.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 4,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "mid-2024",
+   "title": "ميد ٣٠/٣/٢٠٢٤",
+   "date": "30/3/2024",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanical Drawing — DPE 102",
+   "pages": 2,
+   "question_count": 4,
+   "read_from": "image",
+   "note": "الورقة ٤ أسئلة بصفحتين، والصفحة الأولى رسومات القطع. الدرجة الكلية ٢٠ والزمن ٧٥ دقيقة.",
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2024.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "mid-2024",
+   "paper_title": "ميد ٣٠/٣/٢٠٢٤",
+   "paper_date": "30/3/2024",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Q#1: Detailed of Parts of the BELT ROLLER SUPPORT assembly are given in the next page; parts of the mechanism are listed in the following table: Draw the following to a full size: 1. Complete sectional front assembly view. Don't forget to draw the: Bill of Material, Balloons, Main Dimensions.\n(جدول القطع في الورقة: Base 1، Bracket 2، Shaft 1، Bush 1، Roller 1، Screw DIN 7894 M12*20 عدد 4)",
+   "options": [],
+   "context": [
+    "Midterm Exam — DPE 102"
+   ]
+  },
+  {
+   "paper_id": "mid-2024",
+   "paper_title": "ميد ٣٠/٣/٢٠٢٤",
+   "paper_date": "30/3/2024",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "Q#2: For Ø60 H11/f5. Determine the system of fit, the characteristics values (tolerance, max and min allowances). Neat sketch is needed.\n(جداول قيم الانحرافات والتفاوتات في الورقة)",
+   "options": [],
+   "context": [
+    "Midterm Exam — DPE 102"
+   ]
+  },
+  {
+   "paper_id": "mid-2024",
+   "paper_title": "ميد ٣٠/٣/٢٠٢٤",
+   "paper_date": "30/3/2024",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "Q#3: For the body shown, draw the welding symbols for: 1. part A is welded to part C with fillet weld of size 5 mm (arrow side), and single U weld of size 7 mm (other side), this welding is field one. 2. Part B is welded to part C with electrical spot welding with strength of 1000 N, number of spots is 6, and pitch of 5mm.",
+   "options": [],
+   "context": [
+    "Midterm Exam — DPE 102"
+   ]
+  },
+  {
+   "paper_id": "mid-2024",
+   "paper_title": "ميد ٣٠/٣/٢٠٢٤",
+   "paper_date": "30/3/2024",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "Q#4: 1. Mention the most important information that must be included in the working drawing. 2. Mention the steps and commands necessary to draw the BUSH (in Q 1) using SolidWorks.",
+   "options": [],
+   "context": [
+    "Midterm Exam — DPE 102"
+   ]
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ٨ أوراق على صفحة المادة: ميد ٣٠/٣/٢٠٢٤ (٤ أسئلة). باقي أوراق الرسم لسه متفَرّغتش.",
+  "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
+  "جداول الانحرافات والتفاوتات في سؤال ٢ مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
+ ],
+ "all_pages": 2
+}
