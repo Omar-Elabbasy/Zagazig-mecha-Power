@@ -410,7 +410,8 @@
      "term": "الترم الأول",
      "slug": "qadaya",
      "papers": "data/past-exams-papers/qadaya.json",
-     "papers_slug": "qadaya"
+     "papers_slug": "qadaya-papers",
+     "data": "data/past-exams/qadaya.json"
     },
     {
      "course": "تصميم المبادلات الحرارية (Heat Exchanger Design)",

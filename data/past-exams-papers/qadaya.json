@@ -23,26 +23,16 @@
   },
   {
    "id": "qadaya-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل يناير ٢٠٢٦ (Model B)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
+   "date": "يناير ٢٠٢٦",
    "pages": 1,
    "pdf": "exams/papers/qadaya/qadaya-final-2026.pdf",
    "images": [
     "exams/papers/qadaya/qadaya-final-2026-p-01.jpg"
-   ]
-  },
-  {
-   "id": "qadaya-final-2026-img",
-   "title": "فاينل ٢٠٢٦ — صورة",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 1,
-   "images": [
-    "exams/papers/qadaya/qadaya-final-2026-img-p-01.jpg"
-   ]
+   ],
+   "note": "نفس الورقة كانت منزّلة مرتين (PDF وصورة) فبقوا مدخل واحد بزرار تحميل للصورة. خانة Course Name في الـPDF طالعة غلط والصورة فيها «القضايا المعاصرة». الأسئلة التلاتة متنقلة في صفحة الأسئلة."
   }
  ]
 }
