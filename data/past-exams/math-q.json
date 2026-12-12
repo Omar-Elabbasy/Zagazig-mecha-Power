@@ -6,12 +6,12 @@
   "year": 1,
   "year_ar": "الفرقة الأولى",
   "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
-  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/exams/first.html",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/ryadyat-hndsyh-3.html#exams",
   "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 22,
- "paper_count": 1,
+ "question_count": 44,
+ "paper_count": 2,
  "papers": [
   {
    "id": "math-mid-2018",
@@ -24,6 +24,19 @@
    "question_count": 22,
    "read_from": "image",
    "note": "الورقة فيها نموذجين (٧٠٩٥ و٧٠٩٦) بنفس الأسئلة وأرقام مختلفة؛ الملف ده فيه النموذج ٧٠٩٥ بس (٢٢ سؤال). النموذج التاني لسه.",
+   "pdf": "exams/papers/math/math-mid-2018.pdf"
+  },
+  {
+   "id": "math-mid-2018-b",
+   "title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "date": "١٠/١١/٢٠١٨",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Engineering Mathematics",
+   "pages": 6,
+   "question_count": 22,
+   "read_from": "image",
+   "note": "نفس أسئلة النموذج ٧٠٩٥ بأرقام واختيارات مختلفة.",
    "pdf": "exams/papers/math/math-mid-2018.pdf"
   }
  ],
@@ -665,10 +678,648 @@
    "context": [
     "(X) For the periodic function f(t) = 6(t+π) if -π ≤ t < 0 , and 7π if 0 ≤ t ≤ π"
    ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Determine if the differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Partial, NonLinear d. e"
+    },
+    {
+     "key": "b",
+     "text": "Partial, Linear d. e"
+    },
+    {
+     "key": "c",
+     "text": "Ordinary, NonLinear d. e"
+    },
+    {
+     "key": "d",
+     "text": "Ordinary, Linear d. e"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: d⁸y/dx⁸ + (x¹⁰/e^10x)⁹ (dy/dx)⁹ + xy = 17"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The differential equation is of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Order 1 and degree 9"
+    },
+    {
+     "key": "b",
+     "text": "Order 8 and degree 9"
+    },
+    {
+     "key": "c",
+     "text": "Order 8 and degree 1"
+    },
+    {
+     "key": "d",
+     "text": "Order 8 and degree 10"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: d⁸y/dx⁸ + (x¹⁰/e^10x)⁹ (dy/dx)⁹ + xy = 17"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "The suitable methods which are used to solve the given equation",
+   "options": [
+    {
+     "key": "a",
+     "text": "Integrating factor method and Linear method"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous equation method and Integrating factor method"
+    },
+    {
+     "key": "c",
+     "text": "Only, Integrating factor method"
+    },
+    {
+     "key": "d",
+     "text": "Integrating factor method and Separation method"
+    }
+   ],
+   "context": [
+    "(II) Find the general solution for (2x²y³ + 7x)dx + (3x³y² + 9xe^2y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "If the integrating factor method is used to solve the given equation, the differentiate function My is",
+   "options": [
+    {
+     "key": "a",
+     "text": "My = 6x³y"
+    },
+    {
+     "key": "b",
+     "text": "My = 6x²y² + 7"
+    },
+    {
+     "key": "c",
+     "text": "My = 6x²y²"
+    },
+    {
+     "key": "d",
+     "text": "My = 6x³y + 18xe^2y"
+    }
+   ],
+   "context": [
+    "(II) Find the general solution for (2x²y³ + 7x)dx + (3x³y² + 9xe^2y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "And the integrating factor will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = e^x"
+    },
+    {
+     "key": "b",
+     "text": "μ = e^y"
+    },
+    {
+     "key": "c",
+     "text": "μ = x"
+    },
+    {
+     "key": "d",
+     "text": "μ = 1/x"
+    }
+   ],
+   "context": [
+    "(II) Find the general solution for (2x²y³ + 7x)dx + (3x³y² + 9xe^2y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "The general solution is u(x, y) = u1(x, y) + f(y) = C, where",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(y) = 0"
+    },
+    {
+     "key": "b",
+     "text": "f(y) = 7x"
+    },
+    {
+     "key": "c",
+     "text": "f(y) = (9/2)e^2y"
+    },
+    {
+     "key": "d",
+     "text": "f(y) = 3x²y³"
+    }
+   ],
+   "context": [
+    "(II) Find the general solution for (2x²y³ + 7x)dx + (3x³y² + 9xe^2y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "Get the value of Constant C, if y(1) = 0 as",
+   "options": [
+    {
+     "key": "a",
+     "text": "C = 33.25"
+    },
+    {
+     "key": "b",
+     "text": "C = 0"
+    },
+    {
+     "key": "c",
+     "text": "C = 11.5"
+    },
+    {
+     "key": "d",
+     "text": "C = 40.25"
+    }
+   ],
+   "context": [
+    "(II) Find the general solution for (2x²y³ + 7x)dx + (3x³y² + 9xe^2y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "The substitution which is used to reduce the order is",
+   "options": [
+    {
+     "key": "a",
+     "text": "d²y/dx² = u"
+    },
+    {
+     "key": "b",
+     "text": "d²y/dx² = u du/dy"
+    },
+    {
+     "key": "c",
+     "text": "d²y/dx² = u du/dx"
+    },
+    {
+     "key": "d",
+     "text": "d²y/dx² = du/dx"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for x⁷ d²y/dx² + x⁶ dy/dx = 9x⁶lnx + 5x⁷"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "After reduction the order and solve the obtained equation, the solution u is",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = 9xlnx - 9x + (5/2)x² + C₁"
+    },
+    {
+     "key": "b",
+     "text": "u = 9lnx - 9 + (5/2)x + C₁/x"
+    },
+    {
+     "key": "c",
+     "text": "u = 9lnx + 9x + 5x² + C₁"
+    },
+    {
+     "key": "d",
+     "text": "u = lnx + 9x² + 5 + C₁x"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for x⁷ d²y/dx² + x⁶ dy/dx = 9x⁶lnx + 5x⁷"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "And the general solution is",
+   "options": [
+    {
+     "key": "a",
+     "text": "y = 9x - 18x²lnx + (5/4)x + C₁lnx + C₂x"
+    },
+    {
+     "key": "b",
+     "text": "y = 9xlnx - 18x² + (5/4)x + C₁x + C₂lnx"
+    },
+    {
+     "key": "c",
+     "text": "y = 9xlnx - 18x + (5/4)x² + C₁lnx + C₂"
+    },
+    {
+     "key": "d",
+     "text": "y = 9lnx - 18 + (5/2)x² + C₁x + C₂"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for x⁷ d²y/dx² + x⁶ dy/dx = 9x⁶lnx + 5x⁷"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "The L.D.E is classified as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous with variable coefficients"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous with constant coefficients"
+    },
+    {
+     "key": "c",
+     "text": "Non Homogenous with variable coefficients"
+    },
+    {
+     "key": "d",
+     "text": "Non Homogenous with constant coefficients"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following differential equation ((D² + 121)(D² + 17D + 16))y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "The L.D.E has 4 roots, two roots of them are",
+   "options": [
+    {
+     "key": "a",
+     "text": "m₁ = -16 , m₂ = -1"
+    },
+    {
+     "key": "b",
+     "text": "m₁ = 16 , m₂ = 1"
+    },
+    {
+     "key": "c",
+     "text": "m₁ = 11 , m₂ = 11"
+    },
+    {
+     "key": "d",
+     "text": "m₁ = 121i , m₂ = -121i"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following differential equation ((D² + 121)(D² + 17D + 16))y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "The general solution of the L.D.E is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y = C₁e^-16x + C₂e^-x + C₃cos(121x) + C₄sin(121)x"
+    },
+    {
+     "key": "b",
+     "text": "Y = C₁e^-121x + C₂e^x + C₃e^11x + C₄e^-11x"
+    },
+    {
+     "key": "c",
+     "text": "Y = C₁e^-16x + C₂e^-x + C₃cos(11x) + C₄sin(11x)"
+    },
+    {
+     "key": "d",
+     "text": "Y = C₁e^-16x + C₂xe^x + C₃cos(11x) + C₄sin(11x)"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following differential equation ((D² + 121)(D² + 17D + 16))y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "The Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "5.5( 6!/(s²-3)⁷ + 6!/(s+3)⁷ )"
+    },
+    {
+     "key": "b",
+     "text": "5.5( 7!/(s-3)⁷ + 7!/(s+3)⁷ )"
+    },
+    {
+     "key": "c",
+     "text": "5.5( 6!/(s-3)⁷ + 6!/(s+3)⁷ )"
+    },
+    {
+     "key": "d",
+     "text": "5.5( 7!/(s-3)⁶ + 7!/(s+3)⁶ )"
+    }
+   ],
+   "context": [
+    "(V) Given the function f(t) = 11t⁶cosh(3t)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "The Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "9((s-8)²-9)/((s-8)²-9)²"
+    },
+    {
+     "key": "b",
+     "text": "18(s-8)/((s-8)²+9)²"
+    },
+    {
+     "key": "c",
+     "text": "9((s-8)²-9)/((s-8)²+9)²"
+    },
+    {
+     "key": "d",
+     "text": "9((s+8)²-9)/((s+8)²+9)²"
+    }
+   ],
+   "context": [
+    "(VI) Given the function f(t) = 9te^8t cos(3t)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(39/8)t sin(8t)"
+    },
+    {
+     "key": "b",
+     "text": "(39/8) sin(8t)/t"
+    },
+    {
+     "key": "c",
+     "text": "39t sin(8t)"
+    },
+    {
+     "key": "d",
+     "text": "(39/8) sin(8t)"
+    }
+   ],
+   "context": [
+    "(VII) Given the function F(s) = 78s/(s²+64)²"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(t-18)¹³/13! · u(t-18)"
+    },
+    {
+     "key": "b",
+     "text": "(t-18)¹³/13! · e^22(t-18) · u(t-18)"
+    },
+    {
+     "key": "c",
+     "text": "e^22(t-18) · u(t-18)"
+    },
+    {
+     "key": "d",
+     "text": "(t²-18)¹³/13! · e^22(t-18)"
+    }
+   ],
+   "context": [
+    "(VIII) Given the function F(s) = e^-18s/(s-22)¹⁴"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "The Laplace Transform of the equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = (10s+7e^-10s)/(s²+16)"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 7e^10s/(s²-16)"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 10s/(s²-16)"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = (10s+7e^-10s)/(s²-16)"
+    }
+   ],
+   "context": [
+    "(IX) Given the following equation dy/dt - 16 ∫₀ᵗ y(t)dt = 7u(t-10), y(0) = 10"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "The solution y(t) is given by",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (10cosh(4t-40) + (7/4)sinh(4t-40))u(t-10)"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = 10cos(4t) + (7/4)sin(4t-40)u(t-10)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = 10cosh(4t) + (7/4)sinh(4t)"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = 10cosh(4t) + (7/4)sinh(4t-40)u(t-10)"
+    }
+   ],
+   "context": [
+    "(IX) Given the following equation dy/dt - 16 ∫₀ᵗ y(t)dt = 7u(t-10), y(0) = 10"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "This function is",
+   "options": [
+    {
+     "key": "a",
+     "text": "periodic and neither even nor odd"
+    },
+    {
+     "key": "b",
+     "text": "periodic and even"
+    },
+    {
+     "key": "c",
+     "text": "periodic and odd"
+    },
+    {
+     "key": "d",
+     "text": "not periodic and neither even nor odd"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 4(t+π) if -π ≤ t < 0 , and 4π if 0 ≤ t ≤ π"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "The Fourier constant b_n is given by",
+   "options": [
+    {
+     "key": "a",
+     "text": "b_n = 4∫₋π⁰ (t+π)dt + 4π∫₀^π sin(nt)dt"
+    },
+    {
+     "key": "b",
+     "text": "b_n = (4/π)∫₋π⁰ (t+π)sin(nt)dt + 4∫₀^π sin(nt)dt"
+    },
+    {
+     "key": "c",
+     "text": "b_n = (4/π)∫₋π^π (t+π)sin(nt)dt + 4∫₋π^π sin(nt)dt"
+    },
+    {
+     "key": "d",
+     "text": "b_n = (4/π)∫₋π⁰ (t+π)cos(nt)dt + 4∫₀^π cos(nt)dt"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 4(t+π) if -π ≤ t < 0 , and 4π if 0 ≤ t ≤ π"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2018-b",
+   "paper_title": "ميد ١٠/١١/٢٠١٨ — نموذج ٧٠٩٦",
+   "paper_date": "١٠/١١/٢٠١٨",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "The Fourier constant a_n equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "a_n = 4/(πn²) , n = 2,4,6,…"
+    },
+    {
+     "key": "b",
+     "text": "a_n = 8/(πn) , n = 1,3,5,…"
+    },
+    {
+     "key": "c",
+     "text": "a_n = 4/n² , n = 1,3,5,…"
+    },
+    {
+     "key": "d",
+     "text": "a_n = 8/(πn²) , n = 1,3,5,…"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 4(t+π) if -π ≤ t < 0 , and 4π if 0 ≤ t ≤ π"
+   ]
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ٥ على صفحة المادة: ميد ١٠/١١/٢٠١٨ — النموذج ٧٠٩٥ (٢٢ سؤال اختيار من متعدد). نفس الورقة فيها نموذج تاني (٧٠٩٦) بنفس الأسئلة وأرقام مختلفة، ولسه متفَرّغش.",
+  "الملف بيغطي ورقة واحدة من ٥ على صفحة المادة: ميد ١٠/١١/٢٠١٨ بنموذجيه — ٧٠٩٥ (٢٢ سؤال) و٧٠٩٦ (٢٢ سؤال)، نفس الأسئلة بأرقام واختيارات مختلفة. باقي أوراق الرياضة (فاينل ٢٠٢١ و٢٠١٩ و٢٠١٨، وميد ٢٠٢٣ اللي مفيهوش طبقة نص خالص) لسه متفَرّغتش.",
   "الاختيارات في الورقة دي معادلات مطبوعة كصور، فاتكتبت هنا كنص رياضي (كسور وأسس وأقواس) بنفس ترتيبها. الأجزاء اللي كانت مش واضحة في السكان سيبتها زي ما هي مطبوعة.",
   "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة."
  ],

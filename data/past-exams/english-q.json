@@ -6,12 +6,12 @@
   "year": 1,
   "year_ar": "الفرقة الأولى",
   "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
-  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/english.html#exams",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/allgh-alanjlyzyh-alfnyh-2.html#exams",
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 35,
- "paper_count": 1,
+ "question_count": 70,
+ "paper_count": 2,
  "papers": [
   {
    "id": "final-2023",
@@ -25,6 +25,19 @@
    "read_from": "image",
    "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتساب بره لأن مواضع الحروف تحت الكلمات مش مقروءة بثقة.",
    "pdf": "exams/papers/english/final-2023.pdf"
+  },
+  {
+   "id": "final-2021",
+   "title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "date": "15/6/2021",
+   "kind": "final",
+   "kind_ar": "فاينل (الترم الثاني)",
+   "course": "Technical English — 101",
+   "pages": 6,
+   "question_count": 35,
+   "read_from": "image",
+   "note": "الورقة ٦ صفحات و٣ أسئلة. صفحة ٣ من السكان نصها تالف، فأسئلة ١-٥ من قسم القواعد مش موجودة في الملف. قسم Find the mistake اتساب بره.",
+   "pdf": "exams/papers/english/final-2021.pdf"
   }
  ],
  "questions": [
@@ -1012,12 +1025,958 @@
    "context": [
     "Question No.3 Language Focus — A: Choose the best answer"
    ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 1,
+   "text": "Cybernetics is the study of control processes in all of the systems EXCEPT",
+   "options": [
+    {
+     "key": "a",
+     "text": "ecological"
+    },
+    {
+     "key": "b",
+     "text": "biological"
+    },
+    {
+     "key": "c",
+     "text": "mechanical"
+    },
+    {
+     "key": "d",
+     "text": "electronic"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 2,
+   "text": "According to the passage, the word \"cybernetics\" was coined from the Greek word meaning",
+   "options": [
+    {
+     "key": "a",
+     "text": "information"
+    },
+    {
+     "key": "b",
+     "text": "automatic"
+    },
+    {
+     "key": "c",
+     "text": "pilot"
+    },
+    {
+     "key": "d",
+     "text": "regulator"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 3,
+   "text": "According to the passage, cybernetics is primarily concerned with systems that",
+   "options": [
+    {
+     "key": "a",
+     "text": "are controlled by humans"
+    },
+    {
+     "key": "b",
+     "text": "analyze flows of information"
+    },
+    {
+     "key": "c",
+     "text": "are self-regulating"
+    },
+    {
+     "key": "d",
+     "text": "have wide-reaching applications"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 4,
+   "text": "According to the passage, how is a regulation accomplished?",
+   "options": [
+    {
+     "key": "a",
+     "text": "By modifying and correcting production procedures"
+    },
+    {
+     "key": "b",
+     "text": "By feeding information to the regulatory device"
+    },
+    {
+     "key": "c",
+     "text": "By analyzing the flow of information to the organism"
+    },
+    {
+     "key": "d",
+     "text": "By making modifications in cybernetic principles"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 5,
+   "text": "According to the passage, what makes a system automatic and self-regulating?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Information"
+    },
+    {
+     "key": "b",
+     "text": "Production procedures"
+    },
+    {
+     "key": "c",
+     "text": "human control"
+    },
+    {
+     "key": "d",
+     "text": "feedback"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 6,
+   "text": "The word \"instantaneous\" in line 15 is closest in meaning to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "eventual"
+    },
+    {
+     "key": "b",
+     "text": "temporary"
+    },
+    {
+     "key": "c",
+     "text": "spontaneous"
+    },
+    {
+     "key": "d",
+     "text": "delayed"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 7,
+   "text": "Which of the following is NOT mentioned as an area in which cybernetics has applications?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Technology"
+    },
+    {
+     "key": "b",
+     "text": "Engineering"
+    },
+    {
+     "key": "c",
+     "text": "Philosophy"
+    },
+    {
+     "key": "d",
+     "text": "Education"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 8,
+   "text": "According to the passage, automation in industry is primarily used in producing",
+   "options": [
+    {
+     "key": "a",
+     "text": "large quantities of a single unit"
+    },
+    {
+     "key": "b",
+     "text": "everyday household products"
+    },
+    {
+     "key": "c",
+     "text": "small amounts of many different products"
+    },
+    {
+     "key": "d",
+     "text": "high-tech surgical instrument"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 9,
+   "text": "According to the passage, automation is extremely important when the top priority is ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "efficiency"
+    },
+    {
+     "key": "b",
+     "text": "speed"
+    },
+    {
+     "key": "c",
+     "text": "convenience"
+    },
+    {
+     "key": "d",
+     "text": "safety"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": 10,
+   "text": "The word \"accomplished\" in line 15 is closest in meaning to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Commenced"
+    },
+    {
+     "key": "b",
+     "text": "achieved"
+    },
+    {
+     "key": "c",
+     "text": "forfeited"
+    },
+    {
+     "key": "d",
+     "text": "identified"
+    }
+   ],
+   "context": [
+    "قطعة القراءة (Reading Comprehension) كاملة في صفحة ١ من الورقة على صفحة المادة.",
+    "Question No.1 — Reading Comprehension"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-1",
+   "text": "A glacier is a huge mass of ice that moves slowly over land.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-2",
+   "text": "A change in the rainfall patterns is one of the consequences of global warming.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-3",
+   "text": "The amount of carbon dioxide in the atmosphere is highly associated with the destruction of rainforests.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-4",
+   "text": "Natural gas is produced by methods that are classified as mining.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-5",
+   "text": "The naturally occurring substances are divided into metalliferous ores and metalliferous minerals.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-6",
+   "text": "Building and ornamental stones are included under metalliferous ores.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-7",
+   "text": "Few minerals are found in veins.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-8",
+   "text": "Platinum is often found in placers.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-9",
+   "text": "Piston cylinder pumps refer to the reciprocating devices.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "2-10",
+   "text": "Lobe pumps have no resemblance with gear pumps.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Question No.2 — Content Focus: True (A) or False (B)"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-6",
+   "text": "Among the most revealing aspects of mining towns.......their paucity of public open space.",
+   "options": [
+    {
+     "key": "a",
+     "text": "was"
+    },
+    {
+     "key": "b",
+     "text": "were"
+    },
+    {
+     "key": "c",
+     "text": "it was"
+    },
+    {
+     "key": "d",
+     "text": "so"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-7",
+   "text": "Not only ........more brittle than hard maples, but they are also less able to withstand high winds.",
+   "options": [
+    {
+     "key": "a",
+     "text": "soft maples are"
+    },
+    {
+     "key": "b",
+     "text": "they are soft maples"
+    },
+    {
+     "key": "c",
+     "text": "soft maples"
+    },
+    {
+     "key": "d",
+     "text": "are soft maples"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-8",
+   "text": "Nuclear engines operate without air and consume ....... fuel than do other engines.",
+   "options": [
+    {
+     "key": "a",
+     "text": "much less"
+    },
+    {
+     "key": "b",
+     "text": "most"
+    },
+    {
+     "key": "c",
+     "text": "much"
+    },
+    {
+     "key": "d",
+     "text": "most of the"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-9",
+   "text": "This metal has a.............. high resistance.",
+   "options": [
+    {
+     "key": "a",
+     "text": "compare"
+    },
+    {
+     "key": "b",
+     "text": "compares"
+    },
+    {
+     "key": "c",
+     "text": "comparison"
+    },
+    {
+     "key": "d",
+     "text": "comparatively"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-10",
+   "text": "There is a ...........range of uses in electrical engineering.",
+   "options": [
+    {
+     "key": "a",
+     "text": "diversify"
+    },
+    {
+     "key": "b",
+     "text": "diverse"
+    },
+    {
+     "key": "c",
+     "text": "diversity"
+    },
+    {
+     "key": "d",
+     "text": "diversely"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-11",
+   "text": "The area .....a microchip is manufactured must be the cleanest environment possible.",
+   "options": [
+    {
+     "key": "a",
+     "text": "which"
+    },
+    {
+     "key": "b",
+     "text": "whose"
+    },
+    {
+     "key": "c",
+     "text": "where"
+    },
+    {
+     "key": "d",
+     "text": "whom"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-12",
+   "text": "The fewer the number of threads per inch, the ......... texture.",
+   "options": [
+    {
+     "key": "a",
+     "text": "loose fabric is"
+    },
+    {
+     "key": "b",
+     "text": "looser the fabric"
+    },
+    {
+     "key": "c",
+     "text": "fabric has loose"
+    },
+    {
+     "key": "d",
+     "text": "loose fabric"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-13",
+   "text": "Seismic reflection profiling has..... the ocean floor is underlain by a thin layer of nearly transparent sediments.",
+   "options": [
+    {
+     "key": "a",
+     "text": "reveal that"
+    },
+    {
+     "key": "b",
+     "text": "revealed that"
+    },
+    {
+     "key": "c",
+     "text": "the revelation of"
+    },
+    {
+     "key": "d",
+     "text": "revealed about"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-14",
+   "text": "During the early period of ocean navigation, ... any need for sophisticated instruments and techniques.",
+   "options": [
+    {
+     "key": "a",
+     "text": "so that hardly"
+    },
+    {
+     "key": "b",
+     "text": "when there hardly was"
+    },
+    {
+     "key": "c",
+     "text": "hardly was"
+    },
+    {
+     "key": "d",
+     "text": "there was hardly"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-15",
+   "text": "Not until Nellie Taylor Ross was an elected governor of Wyoming in 1924.......as a governor of a U.S. state.",
+   "options": [
+    {
+     "key": "a",
+     "text": "a woman served"
+    },
+    {
+     "key": "b",
+     "text": "a woman serving"
+    },
+    {
+     "key": "c",
+     "text": "to serve a woman"
+    },
+    {
+     "key": "d",
+     "text": "did a woman serve"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-16",
+   "text": "A repeater boosts the electrical signal....... longer cables can be used.",
+   "options": [
+    {
+     "key": "a",
+     "text": "in order to"
+    },
+    {
+     "key": "b",
+     "text": "because of"
+    },
+    {
+     "key": "c",
+     "text": "so that"
+    },
+    {
+     "key": "d",
+     "text": "in case of"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-17",
+   "text": "The Dallas Theater Center presents plays in two buildings, ........was designed by the internationally renowned architect, Frank Lloyd Wright.",
+   "options": [
+    {
+     "key": "a",
+     "text": "which"
+    },
+    {
+     "key": "b",
+     "text": "which one"
+    },
+    {
+     "key": "c",
+     "text": "that which"
+    },
+    {
+     "key": "d",
+     "text": "one of which"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-18",
+   "text": "If water is heated to 212 degrees F., ......... as steam.",
+   "options": [
+    {
+     "key": "a",
+     "text": "it will boil and escape"
+    },
+    {
+     "key": "b",
+     "text": "it is boiling and escaping"
+    },
+    {
+     "key": "c",
+     "text": "it boil and escape"
+    },
+    {
+     "key": "d",
+     "text": "it would boil and escape"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-19",
+   "text": "Oil paints are ..............they have become the most popular painter's colors.",
+   "options": [
+    {
+     "key": "a",
+     "text": "so versatile and durable that"
+    },
+    {
+     "key": "b",
+     "text": "so versatile and durable than"
+    },
+    {
+     "key": "c",
+     "text": "such versatile and durable as"
+    },
+    {
+     "key": "d",
+     "text": "such versatile and durable"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2021",
+   "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
+   "paper_date": "15/6/2021",
+   "paper_kind": "final",
+   "number": "3-20",
+   "text": "He won the World Championship for the third ....... year.",
+   "options": [
+    {
+     "key": "a",
+     "text": "succeed"
+    },
+    {
+     "key": "b",
+     "text": "successor"
+    },
+    {
+     "key": "c",
+     "text": "successive"
+    },
+    {
+     "key": "d",
+     "text": "successful"
+    }
+   ],
+   "context": [
+    "Question No.3 — Language Focus (A): Choose the correct answer"
+   ]
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ورقتين على صفحة المادة: امتحان ٢١/١/٢٠٢٣ (٣٥ سؤال من ٤٥). ورقة فاينال ٢٠٢١ لسه متفَرّغتش.",
+  "الملف بيغطي الورقتين اللي على صفحة المادة: امتحان ٢١/١/٢٠٢٣ (٣٥ سؤال من ٤٥) وفاينال ١٥/٦/٢٠٢١ (٣٥ سؤال). قسم Find the mistake في الورقتين اتساب بره، وصفحة ٣ من فاينال ٢٠٢١ نصها تالف في السكان.",
   "الأسئلة متفَرّغة بالحرف من صور الورقة الأصلية، من غير تعديل، ومفيش إجابات لأنها مش موجودة في الورقة.",
-  "اللي اتساب بره: قسم Language Focus — B (Find the mistake، ١٠ أسئلة) لأن مواضع الحروف A/B/C/D تحت الكلمات مش واضحة في السكان بما يكفي."
+  "اللي اتساب بره: قسم Language Focus — B (Find the mistake، ١٠ أسئلة) لأن مواضع الحروف A/B/C/D تحت الكلمات مش واضحة في السكان بما يكفي.",
+  "فاينال ٢٠٢١: صفحة ٣ من السكان نصها تالف (بلوك رمادي)، وأسئلة ١-٥ من قسم القواعد كانت فيها فمش موجودة في الملف."
  ],
- "all_pages": 4
+ "all_pages": 10
 }

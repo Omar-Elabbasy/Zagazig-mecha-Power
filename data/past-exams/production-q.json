@@ -6,12 +6,12 @@
   "year": 1,
   "year_ar": "الفرقة الأولى",
   "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
-  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/production.html#exams",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/tknwlwjya-alantaj.html#exams",
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 6,
- "paper_count": 1,
+ "question_count": 15,
+ "paper_count": 3,
  "papers": [
   {
    "id": "final-2019",
@@ -25,6 +25,32 @@
    "read_from": "image",
    "note": "الورقة ٦ أسئلة (١٥ درجة لكل سؤال) بصفحتين. اتقرت من صور الصفحات.",
    "pdf": "exams/papers/production/prod-final-2019.pdf"
+  },
+  {
+   "id": "final-makeup-2022",
+   "title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "date": "9/1/2022",
+   "kind": "final",
+   "kind_ar": "فاينل تخلفات",
+   "course": "Production Technology (1) — DPE 121",
+   "pages": 2,
+   "question_count": 5,
+   "read_from": "image",
+   "note": "الورقة ٥ أسئلة (٢٥+٢٠+١٥×٣) بصفحتين. اتقرت من صور الصفحات.",
+   "pdf": "exams/papers/production/prod-final-makeup-2022.pdf"
+  },
+  {
+   "id": "mid-2019",
+   "title": "ميد ١٣/١١/٢٠١٩",
+   "date": "13/11/2019",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Production Technology (1) — DPE 101",
+   "pages": 4,
+   "question_count": 4,
+   "read_from": "image",
+   "note": "الورقة ٤ أسئلة (٨ درجات لكل سؤال) بأربع صفحات، وكل صفحة فيها مكان للإجابة.",
+   "pdf": "exams/papers/production/prod-mid-2019.pdf"
   }
  ],
  "questions": [
@@ -87,12 +113,120 @@
    "text": "السؤال السادس (١٥ درجة):\na) It is required to reduce thickness of a workpiece from 46 mm to 45 mm with grinding operation. The workpiece length is 500 mm, and width is 100 mm. The grinding wheel diameter is 200 mm and width is 30 mm. The machining conditions are: (الجدول في الورقة) Roughing: table speed 10 m/min، infeed 0.1 mm، 90% من التخانة. Finishing: table speed 15 m/min، infeed 0.05 mm، 10% من التخانة. Calculate the machining time for this machining process.\nb) Write short notes about the following (5 only), use neat sketches when necessary: 1. Centerless grinding. 2. Types of zero systems in NC system, give examples. 3. Methods of listing the coordinates positions in NC system, give examples. 4. Wear in the grinding wheel. 5. The effect of grinding wheel's grain size in surface finish and metal removal rate. 6. Types of milling machines.",
    "options": [],
    "context": []
+  },
+  {
+   "paper_id": "final-makeup-2022",
+   "paper_title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "paper_date": "9/1/2022",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "السؤال الأول (٢٥ درجة):\na) State the factors which affect the machinability of metals.\nb) Sketch the surface texture of a machined metallic part.\nc) Name some types of cutting fluids.\nd) Sketch the parting off-tool.\ne) Explain how the heat (Q) generated in metal cutting processes is dissipated?\nf) Sketch the relationship between production rate and the tolerance.\ng) Explain the principal operation of the following machine tools: 1- Turning machine  2- Milling machine  3- Shaper machine\nh) During the machining of steel workpiece using HSS tool the tool life was 25 and 15 min at cutting speed of 100 and 300 m/min respectively. Calculate the cutting speed that will give tool life of 120 min. Using Tayler' equation: V₁/V₂ = (T₂/T₁)ⁿ",
+   "options": [],
+   "context": [
+    "فاينل تخلفات"
+   ]
+  },
+  {
+   "paper_id": "final-makeup-2022",
+   "paper_title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "paper_date": "9/1/2022",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "السؤال الثاني (٢٠ درجة):\na) Define the grinding ratio (GR) and sketch a typical wear curve of the grinding wheel.\nb) State the parameters of the grinding wheel.\nc) Name the different types of the abrasive materials used in grinding wheels.\nd) Sketch a typical structure of grinding wheel.\ne) It is required to determine the machining time for surface grinding of a workpiece with dimensions of 400 mm length, 200 mm width and 41 mm thickness to be with thickness 40 mm only. The used grinding wheel has 200 mm diameter and 20 mm width. The speed of table is 10.0 m/min, and the used infeed per pass is 0.1 mm for roughing and 0.05 mm for finishing. The total depth of cut in roughing is 0.9 mm and 0.1 mm in finishing. Noting that the machining time is to be calculated by: Tₘ = 2L.l.B / (1000 V_w W)",
+   "options": [],
+   "context": [
+    "فاينل تخلفات"
+   ]
+  },
+  {
+   "paper_id": "final-makeup-2022",
+   "paper_title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "paper_date": "9/1/2022",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "السؤال الثالث (١٥ درجة):\na) Describe four methods for holding workpieces on lathe.\nb) Describe three different methods to make a taper using lathe machine tools.\nc) Make a comparison between: i. The shaper and the planer.  ii. Turret lathe and center lathe.\nd) State the advantage of the hydraulic system when used as quick return mechanism.\ne) It is required to reduce a bar's diameter from 150 mm. to 140 mm. The cutting speed = 70 m/min, feed rate = 0.3 mm/rev and depth of cut = 4 mm for rough machining, while speed = 100 m/min, feed = 0.05 mm/rev and depth of cut = 1 mm for finish machining. The bar length is 300 mm. and approach and over travel = 2 mm. Find the machining time required to machine this workpiece.",
+   "options": [],
+   "context": [
+    "فاينل تخلفات"
+   ]
+  },
+  {
+   "paper_id": "final-makeup-2022",
+   "paper_title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "paper_date": "9/1/2022",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "السؤال الرابع (١٥ درجة):\na) How to cold the drill in deep hole in drilling operations.\nb) It is required to remove 5 mm from a workpiece's height with shaper. Workpiece's width is 250 mm. Stroke length is 450 mm., the shaper makes 45 stroke/min, feed rate is 0.2 mm/stroke and cutting angle is 210°. Max. depth of cut is 5 mm. Calculate: Average cutting speed and return speed of the ram. The machining time (take the approach and over travel distance 2 mm). How can the feed be adjusted if the shaper table cross slide lead screw has 6 mm. pitch and tooth wheel of 60 teeth?\nc) Find the number of turns and the number of the gears' teeth, of dividing head, required to make a gear of 227 teeth; The available change gears are; 24, 24, 28, 32, 36, 40, 44, 48, 56, 64, 72 teeth. The available dividing plate has: 15, 16, 17, 18, 19, 20 holes.\nd) Make a comparison between the up and down milling operations.",
+   "options": [],
+   "context": [
+    "فاينل تخلفات"
+   ]
+  },
+  {
+   "paper_id": "final-makeup-2022",
+   "paper_title": "فاينل تخلفات ٩/١/٢٠٢٢",
+   "paper_date": "9/1/2022",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "السؤال الخامس (١٥ درجة):\na) State 5 different operation made with drilling press.\nb) State 4 different operations that can be done with vertical milling machine tool.\nc) Discuss the different types of zero systems that were used in NC machine tool.\nd) Draw the block diagram of an open loop NC lathe.\ne) Describe the standard geometry of twist drill.",
+   "options": [],
+   "context": [
+    "فاينل تخلفات"
+   ]
+  },
+  {
+   "paper_id": "mid-2019",
+   "paper_title": "ميد ١٣/١١/٢٠١٩",
+   "paper_date": "13/11/2019",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Question No.1 (8 marks):\na) State five assembly processes of the manufacturing processes.\nb) Explain the operating principles of the following six machine tools: 1- Planer  2- Shaper  3- Drilling  4- Grinding  5- Milling  6- Lathe\nc) Give three different examples for the three methods in which the tolerances can be specified on the design drawings, assuming that the nominal diameter is 60 mm and the tolerance = 0.02 mm.\nd) Name the production processes that can produce the following surface finishes: 1- Very good  2- Good  3- Medium  4- Poor\ne) Sketch the surface finish of a metallic machined surfaces.",
+   "options": [],
+   "context": [
+    "ميد ١٣/١١/٢٠١٩"
+   ]
+  },
+  {
+   "paper_id": "mid-2019",
+   "paper_title": "ميد ١٣/١١/٢٠١٩",
+   "paper_date": "13/11/2019",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "Question No.2 (8 marks):\na) State the three main objectives of machine tools.\nb) Using neat sketches to show the following geometric attributes (features) of the machined surfaces: 1- Circularity  2- Concentricity  3- Flatness  4- Parallelism\nc) In shaping operations sketch rake angle, clearance angle, and wedge angle of the tool indicating the cutting forces (F and P), shearing zone and chip motion.\nd) Discuss the main factors which affect the rake angle value in metal cutting processes.\ne) A circular steel bar of diameter = 50 mm is being turned with a H.S.S tool having = 18° top rake angle and 6° = front clearance angle. Calculate these angles (rake and clearance) when the tool is 2.0 mm above the center of the work part.",
+   "options": [],
+   "context": [
+    "ميد ١٣/١١/٢٠١٩"
+   ]
+  },
+  {
+   "paper_id": "mid-2019",
+   "paper_title": "ميد ١٣/١١/٢٠١٩",
+   "paper_date": "13/11/2019",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "Question No.3 (8 Marks):\na) Show with neat sketches 4 different methods to hold work parts in turning operations.\nb) Describe with a sketch the different function of the tail stock on the lathe machine.\nc) Determine the number of teeth of the gears for screw cutting train to cut thread of pitch 0.3 mm given that the lathe leadscrew pitch is 4 mm and the available gears have 20 to 120 teeth with step of 5 teeth. Also, draw the screw cutting train.\nd) What is the difference between the center lathe and the turret lathe?",
+   "options": [],
+   "context": [
+    "ميد ١٣/١١/٢٠١٩"
+   ]
+  },
+  {
+   "paper_id": "mid-2019",
+   "paper_title": "ميد ١٣/١١/٢٠١٩",
+   "paper_date": "13/11/2019",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "Question No.4 (8 Marks):\na) Make a comparison between shaper and planer machine tools.\nb) Discuss how to change the stroke length and stroke position in lever rocker arm quick return mechanism in the shaper machine.\nc) It is required to remove 17 mm from the height of a workpiece by a shaper machine. The workpiece width is 250 mm. The stroke length is 450 mm, the shaper makes 45 stroke/min with feed of 0.3 mm/stroke and cutting angle 210°. Take the max. depth of cut equals 5 mm.\nd) Calculate: 1. Average cutting speed and return speed of the ram. 2. The machining time (take the approach and over travel distance 2 mm). 3. How can the feed be adjusted if the shaper table cross slide lead screw has 6 mm. pitch and toothed wheel of 60 teeth?",
+   "options": [],
+   "context": [
+    "ميد ١٣/١١/٢٠١٩"
+   ]
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ٥ أوراق على صفحة المادة: فاينل ٩/١/٢٠١٩ (٦ أسئلة). باقي أوراق الإنتاج لسه متفَرّغتش.",
+  "الملف بيغطي ٣ أوراق من ٥ على صفحة المادة: فاينل ٩/١/٢٠١٩ (٦ أسئلة)، فاينل تخلفات ٩/١/٢٠٢٢ (٥ أسئلة)، وميد ١٣/١١/٢٠١٩ (٤ أسئلة). فاضل ورقتين ميد ٢٠٢٣ (نموذج A1 وC).",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها حل.",
   "أسئلة الرسم (sketches) والجداول محتاجة تشوف الورقة نفسها — الرسم والجدول مش ممكن يتكتبوا نص."
  ],
- "all_pages": 2
+ "all_pages": 8
 }
