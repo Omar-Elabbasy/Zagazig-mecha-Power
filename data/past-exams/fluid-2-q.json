@@ -1,8 +1,8 @@
 {
  "subject": "ميكانيكا الموائع (2) — Fluid Mechanics 2",
  "generated_at": "2026-12-12",
- "paper_count": 6,
- "question_count": 172,
+ "paper_count": 7,
+ "question_count": 176,
  "notes": [
   "امتحانات ميكانيكا الموائع (2) — الفرقة التانية، الترم الأول."
  ],
@@ -88,6 +88,32 @@
      "file": "exams/papers/fluid-2/fluid2-mid-2021-sol.pdf"
     }
    ]
+  },
+  {
+   "id": "fluid2-mid-2020",
+   "title": "ميد ٥/١٢/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 2,
+   "pdf": "exams/papers/fluid-2/fluid2-mid-2020.pdf",
+   "note": "ميد ٥/١٢/٢٠٢٠ — ٤ أسئلة على صفحتين، الدرجة الكلية ٣٠، والمدة ٩٠ دقيقة. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Fluid Mechanics (2)، Exam: Mid Term Exam، Course code: MPE321، Date: 5/12/2020، Time: 90 minutes، No. of Pages: 2، No. of Questions: 4، Full Mark: 30 Mark». النسخة كاملة: صفحتين، والـ٤ أسئلة موجودين كلهم. على الورقة أرقام مكتوبة بالقلم (درجات لكل جزء: ١ لكل جزء في السؤال الأول، وأرقام زي ٥ و٣ عند السؤال التاني، و٢ لكل جزء في السؤال الرابع) — دي مش مطبوعة، فمنقول منها نص الأسئلة بس. كل سؤال مطبوع عليه [8 Marks]، يعني المجموع ٣٢ في حين إن الهيدر بيقول Full Mark 30 Mark — سايبها زي ما هي في الأصل. في الدرايف ملف حلول للورقة دي (٧ صفحات حلول بخط اليد للأسئلة الأربعة)، ومرفوع هنا كزر تحميل تالت على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. وعليه علامة مائية (watermark) باسم المصدر اللي نشره.",
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020.pdf"
+    },
+    {
+     "label": "نسخة تانية (سكان)",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020-b.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020-sol.pdf"
+    }
+   ],
+   "course": "ميكانيكا الموائع (2) — Fluid Mechanics 2",
+   "question_count": 4
   }
  ],
  "questions": [
@@ -2035,6 +2061,36 @@
     "3 î + z ĵ + 0 k̂",
     "1"
    ],
+   "context": []
+  },
+  {
+   "paper_id": "fluid2-mid-2020",
+   "number": 1,
+   "text": "Q1 [٨ درجات] — مركبات سرعة السريان معطاة بـ: u = 2x + 3y + t² و v = e^(3xyt). عند x = 1 m، y = 0، والزمن t = 2 s، عيّن: (a) العجلة المحلية في اتجاهي x وy، (b) العجلة الحملية في اتجاهي x وy، (c) العجلة الجوهرية في اتجاهي x وy، (d) معدل الانفعال الخطي في اتجاهي x وy، (e) التمدد الحجمي، وهل السريان قابل للانضغاط ولا لأ مع الإثبات؟ (f) مركبة الدوران حول محور z، (g) الانفعال الزاوي في المستوى x–y، (h) مقدار متجه الدوّامية، وهل السريان دوّار ولا غير دوّار؟ أثبت إجابتك.",
+   "options": [],
+   "context": [
+    "Zagazig University — Faculty: Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Fluid Mechanics (2)، Exam: Mid Term Exam، Course code: MPE321، Date: 5/12/2020، Time: 90 minutes، No. of Pages: 2، No. of Questions: 4، Full Mark: 30 Mark."
+   ]
+  },
+  {
+   "paper_id": "fluid2-mid-2020",
+   "number": 2,
+   "text": "Q2 [٨ درجات] — مجال سريان غير قابل للانضغاط معطى بـ V = (x²) î − (z²) ĵ − (3xz) k̂، حيث V بالمتر/الثانية و(x, y, z) بالمتر. لو لزوجة المائع 0.04 Pa.s، احسب كل إجهادات اللزوجة (الإجهادات العمودية والقص) عند النقطة (x, y, z) = (3, 2, 1). وعيّن تدرجات الضغط في اتجاهات x وy وz في حالة السريان غير اللزج (inviscid).",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "fluid2-mid-2020",
+   "number": 3,
+   "text": "Q3 [٨ درجات] — مجال سرعة ثنائي الأبعاد موصوف كالتالي: u = x² − y² + x، v = −2xy − y. أثبت إن: (1) السريان غير دوّار (irrotational)، (2) دالة التيار معطاة بـ ψ = x² y − (1/3) y³ + x y، (3) جهد السرعة معطى بـ φ = (1/3) x³ + (1/2)(x² − y²) − x y².",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "fluid2-mid-2020",
+   "number": 4,
+   "text": "Q4 [٨ درجات] — شكل تل خارج من سهل ممكن يتقرّب بالمقطع العلوي لنصف جسم (half body) زي ما في الشكل. ارتفاع التل بيقرب من 60 m، ولما ريح بسرعة 60 km/hr تهب ناحية التل: (1) إيه مقدار سرعة الهواء عند النقطة (2)؟ (2) إيه ارتفاع النقطة (2) فوق السهل؟ (3) إيه فرق الضغط بين النقطة (1) على السهل بعيد عن التل والنقطة (3)؟ (4) إيه فرق الضغط بين النقطة (1) والنقطة (2)؟ خد كثافة الهواء 1.22 kg/m³. (الرسم في صورة الصفحة التانية.)",
+   "options": [],
    "context": []
   }
  ]
