@@ -20,17 +20,18 @@
   },
   {
    "id": "heat2-final-2025",
-   "title": "فاينل ٢٠٢٥",
+   "title": "فاينل ٣ يونيو ٢٠٢٥ (نموذج ١)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
+   "date": "٣ يونيو ٢٠٢٥",
    "pages": 3,
    "pdf": "exams/papers/heat-2/heat2-final-2025.pdf",
    "images": [
     "exams/papers/heat-2/heat2-final-2025-p-01.jpg",
     "exams/papers/heat-2/heat2-final-2025-p-02.jpg",
     "exams/papers/heat-2/heat2-final-2025-p-03.jpg"
-   ]
+   ],
+   "note": "Spring 2025، لائحة سابقة، EMP321، ٣ ساعات، ١٠٠ درجة. خانة عدد الأسئلة في الهيدر شكلها ٥، لكن الصفحات التلاتة فيها ٦ أسئلة مرقّمة من Q1 لـ Q6، ودرجاتهم مجموعها ١٠٠؛ الستة متفرّغين. في Q2 وحدة μ مطبوعة m²/s زي الأصل. جدول NTU والرسومات في صور الورقة، وعلامات القلم مش متفرّغة."
   },
   {
    "id": "heat2-mid-2025",
