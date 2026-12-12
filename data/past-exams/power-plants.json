@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 734,
- "paper_count": 15,
+ "question_count": 784,
+ "paper_count": 16,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -177,6 +177,18 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-mid-2018-m2.pdf",
    "note": "ميدتيرم مطبوع من ٤ صفحات + ورقة إجابة (٧ صفحات في السكان). الهيدر: Course Name Power Plants — Course Code MPE 411 — Level B.Sc. — Mechanical Power Engineering — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (2). ده النموذج التاني لنفس ميدتيرم 12/11/2018: نفس الأسئلة بترتيب مختلف وبعض الخيارات متغيرة الترتيب، وأرقام السؤالين ٢ و٣ مختلفة (100 MW عند 6.6 MPa بدل 300 MW عند 7 MPa). الورقة ٥٠ سؤال: ٤٠ اختيار من متعدد في السؤال ١، ٥ في السؤال ٢، ٥ في السؤال ٣. الأسئلة ٣١–٤٠ محتاجة الرسم التخطيطي لدورة رانكين المعدلة اللي في الورقة. السؤال ١ فقرة ٢٢ مطبوع فيها خيارين بنفس الحرف (b). السؤال ٣ فقرات ٤ و٥ خياراتها مطبوعة فاضية من غير أرقام. الأسئلة متنقلة بالحرف ومفيش إجابات."
+  },
+  {
+   "id": "pp-mid-2018-m3t",
+   "title": "امتحان الميد (Model 3) — 12/11/2018",
+   "date": "12/11/2018",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 7,
+   "question_count": 50,
+   "course": "محطات قوى — MPE 411",
+   "pdf": "exams/papers/power-plants/pp-mid-2018-m3.pdf",
+   "note": "ميدتيرم مطبوع من ٤ صفحات + ورقة إجابة (٧ صفحات في السكان). الهيدر: Course Name Power Plants — Course Code MPE 411 — Level B.Sc. — Mechanical Power Engineering — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3). ده النموذج التالت لنفس ميدتيرم 12/11/2018: نفس بنك الأسئلة بترتيب مختلف والخيارات متغيرة الترتيب في السؤالين ٢ و٣. الورقة ٥٠ سؤال: ٤٠ اختيار من متعدد في السؤال ١، ٥ في السؤال ٢، ٥ في السؤال ٣. الأسئلة ٣١–٤٠ محتاجة الرسم التخطيطي لدورة رانكين المعدلة اللي في الورقة. السؤال ١ فقرة ٦ مطبوع فيها خيارين بنفس الحرف (b). السؤال ٣ فقرات ٤ و٥ خياراتها مطبوعة فاضية من غير أرقام. الأسئلة متنقلة بالحرف ومفيش إجابات."
   }
  ],
  "questions": [
@@ -18222,6 +18234,1368 @@
    "context": [
     "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (2).",
     "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 8 MPa و 480 ℃، وبعد التمدد لـ 700 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 700 kPa، والمياه الخارجة منه سائل مشبع عند 700 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 8 kPa. جدول الإنثالبي: نقطة ١ = 3350، ٢ = 2743، ٣ = 2083، ٤ = 173.8، ٥ = 174.6، ٦ = 697، ٧ = 705 kJ/kg.",
+    "خيارات السؤال مطبوعة (a)(b)(c)(d) من غير أرقام في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 1,
+   "text": "The H2O in the products of combustion at 25 °C will be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "In liquid state"
+    },
+    {
+     "key": "b",
+     "text": "In a Gaseous state"
+    },
+    {
+     "key": "c",
+     "text": "The state will depend on the H2O partial pressure"
+    },
+    {
+     "key": "d",
+     "text": "In a Vapor state"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 2,
+   "text": "In a combustion process of a hydrocarbon, if the air is less than the stoichiometric ratio, the products of combustion will include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "O2"
+    },
+    {
+     "key": "b",
+     "text": "CO"
+    },
+    {
+     "key": "c",
+     "text": "OH"
+    },
+    {
+     "key": "d",
+     "text": "NO"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 3,
+   "text": "In Hydrocarbon combustion:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Carbon satisfies its Oxygen needs first"
+    },
+    {
+     "key": "b",
+     "text": "Hydrogen satisfies it Oxygen needs first"
+    },
+    {
+     "key": "c",
+     "text": "Both satisfy their Oxygen needs equally"
+    },
+    {
+     "key": "d",
+     "text": "Satisfaction of Oxygen need does not depend on the elements it depends on the combustion temperature."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 4,
+   "text": "If the fuel does not include Hydrogen, this means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "It has only lower heating value"
+    },
+    {
+     "key": "b",
+     "text": "It has only higher heating value"
+    },
+    {
+     "key": "c",
+     "text": "It has one heating value"
+    },
+    {
+     "key": "d",
+     "text": "the higher heating value is much higher than the lower heating value."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 5,
+   "text": "If the reactants are at high temperature and the products are at high temperature too this means that:",
+   "options": [
+    {
+     "key": "a",
+     "text": "The enthalpy of reaction will be higher"
+    },
+    {
+     "key": "b",
+     "text": "The enthalpy of reaction will be lower"
+    },
+    {
+     "key": "c",
+     "text": "The enthalpy of reaction does not depends of the temperatures of either reactants or product"
+    },
+    {
+     "key": "d",
+     "text": "The enthalpy of reaction depends only on the temperatures of products"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 6,
+   "text": "In case of stoichiometric combustion of Carbon Monoxide leads to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "The volume of the products is larger than the volume of reactants"
+    },
+    {
+     "key": "b",
+     "text": "The volume of the products is less than the volume of reactants"
+    },
+    {
+     "key": "c",
+     "text": "There is no volume change"
+    },
+    {
+     "key": "d",
+     "text": "The volume of Oxygen should be equal to the volume of CO"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 7,
+   "text": "The saturated chain structured Hydrocarbon can be:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Paraffins"
+    },
+    {
+     "key": "b",
+     "text": "Aromatics"
+    },
+    {
+     "key": "c",
+     "text": "Olefin"
+    },
+    {
+     "key": "d",
+     "text": "Cycloparaffin"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 8,
+   "text": "Alcohols is type of Hydrocarbons which their molecular structure include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Nitrogen atom"
+    },
+    {
+     "key": "b",
+     "text": "Hydroxide"
+    },
+    {
+     "key": "c",
+     "text": "Double Joints"
+    },
+    {
+     "key": "d",
+     "text": "Triple Joints"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 9,
+   "text": "The Hydrocarbon C2H2 is known as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ethane"
+    },
+    {
+     "key": "b",
+     "text": "Ethanol"
+    },
+    {
+     "key": "c",
+     "text": "Ethene"
+    },
+    {
+     "key": "d",
+     "text": "Acetylene"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 10,
+   "text": "As the temperature of the products is higher, this means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher enthalpy of reaction"
+    },
+    {
+     "key": "b",
+     "text": "Lower enthalpy of reaction"
+    },
+    {
+     "key": "c",
+     "text": "Higher enthalpy of formation"
+    },
+    {
+     "key": "d",
+     "text": "Lower enthalpy of formation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 11,
+   "text": "In case of the H2O exists in the combustion productions is condensed, this means that the combustion will have:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher enthalpy of reaction"
+    },
+    {
+     "key": "b",
+     "text": "Lower enthalpy of reaction"
+    },
+    {
+     "key": "c",
+     "text": "No change in the enthalpy of reaction"
+    },
+    {
+     "key": "d",
+     "text": "Enthalpy of formation will equal the enthalpy of reaction."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 12,
+   "text": "Enthalpy of formation for elementary molecule has:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Negative value"
+    },
+    {
+     "key": "b",
+     "text": "Zero value"
+    },
+    {
+     "key": "c",
+     "text": "Positive value"
+    },
+    {
+     "key": "d",
+     "text": "May be positive may be negative depending on the material"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 13,
+   "text": "The flame temperature increases if the combustion is carried out at:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Adiabatic condition"
+    },
+    {
+     "key": "b",
+     "text": "Isothermal condition"
+    },
+    {
+     "key": "c",
+     "text": "Constant pressure condition"
+    },
+    {
+     "key": "d",
+     "text": "Constant volume condition"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 14,
+   "text": "The distributed power system has the advantage of:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Rely on few number of large plant"
+    },
+    {
+     "key": "b",
+     "text": "Best for load management"
+    },
+    {
+     "key": "c",
+     "text": "High efficiency"
+    },
+    {
+     "key": "d",
+     "text": "Easier to control and manage."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 15,
+   "text": "A Substation Plant is used for:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Power generation from fossil fuel"
+    },
+    {
+     "key": "b",
+     "text": "Power generation from renewable energy"
+    },
+    {
+     "key": "c",
+     "text": "Voltage reduction"
+    },
+    {
+     "key": "d",
+     "text": "Current reduction"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 16,
+   "text": "Transmission lines are operated on higher voltages to ensure:",
+   "options": [
+    {
+     "key": "a",
+     "text": "High current flow"
+    },
+    {
+     "key": "b",
+     "text": "less transmission losses"
+    },
+    {
+     "key": "c",
+     "text": "To be protected against electricity theft"
+    },
+    {
+     "key": "d",
+     "text": "To be suitable for Alternating Current (AC)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 17,
+   "text": "The capacity per one steam turbine can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "600 MW"
+    },
+    {
+     "key": "b",
+     "text": "1000 MW"
+    },
+    {
+     "key": "c",
+     "text": "1600 MW"
+    },
+    {
+     "key": "d",
+     "text": "2000 MW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 18,
+   "text": "The New Capital Power Plant has four modules, each has the capacity of:",
+   "options": [
+    {
+     "key": "a",
+     "text": "400 MW"
+    },
+    {
+     "key": "b",
+     "text": "800 MW"
+    },
+    {
+     "key": "c",
+     "text": "1200 MW"
+    },
+    {
+     "key": "d",
+     "text": "1600 MW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 19,
+   "text": "In Air the number of Nitrogen Molecules accompany each molecule of Oxygen is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.77"
+    },
+    {
+     "key": "b",
+     "text": "2.77"
+    },
+    {
+     "key": "c",
+     "text": "3.77"
+    },
+    {
+     "key": "d",
+     "text": "4.77"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 20,
+   "text": "For a Hydrocarbon (CαHβ) the number of Oxygen moles necessary for complete combustion is:……",
+   "options": [
+    {
+     "key": "a",
+     "text": "α+β"
+    },
+    {
+     "key": "b",
+     "text": "2α+β/2"
+    },
+    {
+     "key": "c",
+     "text": "α+β/2"
+    },
+    {
+     "key": "d",
+     "text": "α+β/4"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 21,
+   "text": "If the Equivalence Ratio is higher than 1, this means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Combustion is carried at correct A/F ration"
+    },
+    {
+     "key": "b",
+     "text": "Combustion is at lean condition"
+    },
+    {
+     "key": "c",
+     "text": "Combustion is at rich condition"
+    },
+    {
+     "key": "d",
+     "text": "Combustion is at Stoichiometric condition"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 22,
+   "text": "Comparing Steam power plant with combined cycle power plant, steam power plant is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "More reliable"
+    },
+    {
+     "key": "b",
+     "text": "Less reliable"
+    },
+    {
+     "key": "c",
+     "text": "Same reliability"
+    },
+    {
+     "key": "d",
+     "text": "Can not be compared"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 23,
+   "text": "Thermal efficiency of a supercritical steam power plants can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "30%"
+    },
+    {
+     "key": "b",
+     "text": "35%"
+    },
+    {
+     "key": "c",
+     "text": "45%"
+    },
+    {
+     "key": "d",
+     "text": "50%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 24,
+   "text": "Thermal Efficiency of combined cycle power plant can go up to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "40%"
+    },
+    {
+     "key": "b",
+     "text": "50%"
+    },
+    {
+     "key": "c",
+     "text": "60%"
+    },
+    {
+     "key": "d",
+     "text": "65%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 25,
+   "text": "The capacity factor of solar plant in comparison with the wind plants is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "higher"
+    },
+    {
+     "key": "b",
+     "text": "Lower"
+    },
+    {
+     "key": "c",
+     "text": "The same"
+    },
+    {
+     "key": "d",
+     "text": "Can not be compared"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 26,
+   "text": "When it is mentioned that the fuel can release 40,000 kJ/kg is this indication of its:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Lower heating value"
+    },
+    {
+     "key": "b",
+     "text": "Higher heating value"
+    },
+    {
+     "key": "c",
+     "text": "Heat of reaction"
+    },
+    {
+     "key": "d",
+     "text": "Enthalpy of formation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 27,
+   "text": "Which of the following is not considered a renewable energy:",
+   "options": [
+    {
+     "key": "a",
+     "text": "wind energy"
+    },
+    {
+     "key": "b",
+     "text": "Solar energy"
+    },
+    {
+     "key": "c",
+     "text": "Hydro energy"
+    },
+    {
+     "key": "d",
+     "text": "Nuclear energy"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 28,
+   "text": "High voltage is in the range of:",
+   "options": [
+    {
+     "key": "a",
+     "text": "220 kV - 500 kV"
+    },
+    {
+     "key": "b",
+     "text": "33 kV - 66 kV"
+    },
+    {
+     "key": "c",
+     "text": "11 kV - 22 kV"
+    },
+    {
+     "key": "d",
+     "text": "3.3 kV - 20 kV"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 29,
+   "text": "Standard combustion conditions are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "25 °C and 1 Atmosphere"
+    },
+    {
+     "key": "b",
+     "text": "Zero °C and 1 atmosphere"
+    },
+    {
+     "key": "c",
+     "text": "Zero K and 1 atmosphere"
+    },
+    {
+     "key": "d",
+     "text": "100 °C and 1 atmosphere"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 30,
+   "text": "Gas turbine suffers from:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Short start up time"
+    },
+    {
+     "key": "b",
+     "text": "Does not need cooling water"
+    },
+    {
+     "key": "c",
+     "text": "Low thermal efficiency"
+    },
+    {
+     "key": "d",
+     "text": "Does not use solid fuel."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 31,
+   "text": "Compared to a Simple Rankine Cycle working on the same conditions and giving the same output, the heat input of the present cycle is…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "more"
+    },
+    {
+     "key": "b",
+     "text": "less"
+    },
+    {
+     "key": "c",
+     "text": "same"
+    },
+    {
+     "key": "d",
+     "text": "double"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 32,
+   "text": "Point 7 and Point 8 have the same……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "Temperature"
+    },
+    {
+     "key": "c",
+     "text": "Enthalpy"
+    },
+    {
+     "key": "d",
+     "text": "Quality"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 33,
+   "text": "Compared to a Simple Rankine Cycle working on the same conditions, efficiency of the present cycle is higher because of ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Less Heat Transfer irreversibility"
+    },
+    {
+     "key": "b",
+     "text": "Higher average heat input temperature"
+    },
+    {
+     "key": "c",
+     "text": "Less Fuel Input Requirements"
+    },
+    {
+     "key": "d",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 34,
+   "text": "Sometimes, the pump work in the cycle is neglected because……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "the pump work in not considered in efficiency of vapour power cycle"
+    },
+    {
+     "key": "b",
+     "text": "the pump work is not sensitive to variation in operating conditions"
+    },
+    {
+     "key": "c",
+     "text": "the pump work is very small compared to the turbine work"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 35,
+   "text": "Which of the following contributes to further improvement of the efficiency of this Rankine cycle?",
+   "options": [
+    {
+     "key": "a",
+     "text": "reheating of steam at intermediate stage"
+    },
+    {
+     "key": "b",
+     "text": "more regeneration for heating boiler feed water"
+    },
+    {
+     "key": "c",
+     "text": "use of high boiler pressures"
+    },
+    {
+     "key": "d",
+     "text": "all of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 36,
+   "text": "What is an actual turbine inlet temperature in this Rankine cycle?",
+   "options": [
+    {
+     "key": "a",
+     "text": "800 °C"
+    },
+    {
+     "key": "b",
+     "text": "850 °C"
+    },
+    {
+     "key": "c",
+     "text": "550 °C"
+    },
+    {
+     "key": "d",
+     "text": "1150 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 37,
+   "text": "The Rankine cycle represented in the above schematic is called………. Rankine Cycle",
+   "options": [
+    {
+     "key": "a",
+     "text": "Simple"
+    },
+    {
+     "key": "b",
+     "text": "Regenrative"
+    },
+    {
+     "key": "c",
+     "text": "Reheat"
+    },
+    {
+     "key": "d",
+     "text": "Saturated"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 38,
+   "text": "The Feed Water Heater used is of type…..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Open FWH with direct mixing"
+    },
+    {
+     "key": "b",
+     "text": "Closed FWH with drain pumped forward"
+    },
+    {
+     "key": "c",
+     "text": "Deaerating open heater"
+    },
+    {
+     "key": "d",
+     "text": "Closed FWH with drain cascaded backward"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 39,
+   "text": "The fraction of the total steam flow extracted, y, can be calculated from the relation……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "y = (h2-h7)/(h6-h5)"
+    },
+    {
+     "key": "b",
+     "text": "y = (h2-h6)/(h7-h5)"
+    },
+    {
+     "key": "c",
+     "text": "0 = y(h2-h7)+(h5-h6)"
+    },
+    {
+     "key": "d",
+     "text": "y = h6/h5"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 40,
+   "text": "If the Feed Water Heater is removed, the pump specific work will ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "not change"
+    },
+    {
+     "key": "b",
+     "text": "Increase"
+    },
+    {
+     "key": "c",
+     "text": "Decrease"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (١): اختر الإجابة الصحيحة.",
+    "الأسئلة من ٣١ لـ ٤٠ بتشاور على الرسم التخطيطي لدورة رانكين المعدلة المطبوع في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 41,
+   "text": "The specific enthalpy of steam at turbine inlet = …………. [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "3411"
+    },
+    {
+     "key": "b",
+     "text": "3381"
+    },
+    {
+     "key": "c",
+     "text": "3431"
+    },
+    {
+     "key": "d",
+     "text": "3451"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٢): استخدم جداول أو رسومات البخار — محطة بخارية ٣٠٠ MW تعمل على دورة رانكين مثالية بسيطة. البخار يدخل التوربينة عند 7 MPa و 500 °C ويُبرَّد في المكثف عند ضغط 10 kPa لحد التشبع."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 42,
+   "text": "The specific enthalpy of steam at turbine exit = …………. [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "2131"
+    },
+    {
+     "key": "b",
+     "text": "2173"
+    },
+    {
+     "key": "c",
+     "text": "2113"
+    },
+    {
+     "key": "d",
+     "text": "2153"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٢): استخدم جداول أو رسومات البخار — محطة بخارية ٣٠٠ MW تعمل على دورة رانكين مثالية بسيطة. البخار يدخل التوربينة عند 7 MPa و 500 °C ويُبرَّد في المكثف عند ضغط 10 kPa لحد التشبع."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 43,
+   "text": "The quality of the steam at the turbine exit =……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.8099"
+    },
+    {
+     "key": "b",
+     "text": "0.8499"
+    },
+    {
+     "key": "c",
+     "text": "0.8199"
+    },
+    {
+     "key": "d",
+     "text": "0.8699"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٢): استخدم جداول أو رسومات البخار — محطة بخارية ٣٠٠ MW تعمل على دورة رانكين مثالية بسيطة. البخار يدخل التوربينة عند 7 MPa و 500 °C ويُبرَّد في المكثف عند ضغط 10 kPa لحد التشبع."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 44,
+   "text": "The specific enthalpy of steam at condenser exit = ……… [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "161.7"
+    },
+    {
+     "key": "b",
+     "text": "171.7"
+    },
+    {
+     "key": "c",
+     "text": "181.7"
+    },
+    {
+     "key": "d",
+     "text": "191.7"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٢): استخدم جداول أو رسومات البخار — محطة بخارية ٣٠٠ MW تعمل على دورة رانكين مثالية بسيطة. البخار يدخل التوربينة عند 7 MPa و 500 °C ويُبرَّد في المكثف عند ضغط 10 kPa لحد التشبع."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 45,
+   "text": "The specific enthalpy of steam at boiler inlet = …………. [kJ/kg]",
+   "options": [
+    {
+     "key": "a",
+     "text": "178.8"
+    },
+    {
+     "key": "b",
+     "text": "198.8"
+    },
+    {
+     "key": "c",
+     "text": "188.7"
+    },
+    {
+     "key": "d",
+     "text": "168.9"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٢): استخدم جداول أو رسومات البخار — محطة بخارية ٣٠٠ MW تعمل على دورة رانكين مثالية بسيطة. البخار يدخل التوربينة عند 7 MPa و 500 °C ويُبرَّد في المكثف عند ضغط 10 kPa لحد التشبع."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 46,
+   "text": "The Back Work ratio",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.43%"
+    },
+    {
+     "key": "b",
+     "text": "0.34%"
+    },
+    {
+     "key": "c",
+     "text": "0.47%"
+    },
+    {
+     "key": "d",
+     "text": "0.49%"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 4 MPa و 400 ℃، وبعد التمدد لـ 400 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 400 kPa، والمياه الخارجة منه سائل مشبع عند 400 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 10 kPa. جدول الإنثالبي: نقطة ١ = 3214، ٢ = 2686، ٣ = 2145، ٤ = 191.8، ٥ = 192.2، ٦ = 604.7، ٧ = 608.6 kJ/kg."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 47,
+   "text": "The fraction of the total steam flow extracted equals……",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.1645"
+    },
+    {
+     "key": "b",
+     "text": "0.1662"
+    },
+    {
+     "key": "c",
+     "text": "0.1671"
+    },
+    {
+     "key": "d",
+     "text": "0.1654"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 4 MPa و 400 ℃، وبعد التمدد لـ 400 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 400 kPa، والمياه الخارجة منه سائل مشبع عند 400 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 10 kPa. جدول الإنثالبي: نقطة ١ = 3214، ٢ = 2686، ٣ = 2145، ٤ = 191.8، ٥ = 192.2، ٦ = 604.7، ٧ = 608.6 kJ/kg."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 48,
+   "text": "The thermal efficiency of the cycle…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.354"
+    },
+    {
+     "key": "b",
+     "text": "0.374"
+    },
+    {
+     "key": "c",
+     "text": "0.394"
+    },
+    {
+     "key": "d",
+     "text": "0.40"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 4 MPa و 400 ℃، وبعد التمدد لـ 400 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 400 kPa، والمياه الخارجة منه سائل مشبع عند 400 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 10 kPa. جدول الإنثالبي: نقطة ١ = 3214، ٢ = 2686، ٣ = 2145، ٤ = 191.8، ٥ = 192.2، ٦ = 604.7، ٧ = 608.6 kJ/kg."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 49,
+   "text": "If the net power output of the cycle is 100 MW, the mass flow rate of steam entering the high pressure turbine will be …………… [kg/h]",
+   "options": [
+    {
+     "key": "a",
+     "text": ""
+    },
+    {
+     "key": "b",
+     "text": ""
+    },
+    {
+     "key": "c",
+     "text": ""
+    },
+    {
+     "key": "d",
+     "text": ""
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 4 MPa و 400 ℃، وبعد التمدد لـ 400 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 400 kPa، والمياه الخارجة منه سائل مشبع عند 400 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 10 kPa. جدول الإنثالبي: نقطة ١ = 3214، ٢ = 2686، ٣ = 2145، ٤ = 191.8، ٥ = 192.2، ٦ = 604.7، ٧ = 608.6 kJ/kg.",
+    "خيارات السؤال مطبوعة (a)(b)(c)(d) من غير أرقام في الورقة."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2018-m3t",
+   "number": 50,
+   "text": "The mass flow rate of the cooling water required in the condenser if the allowable increase in the water temperature is 10 °C ………… [kg/h]",
+   "options": [
+    {
+     "key": "a",
+     "text": ""
+    },
+    {
+     "key": "b",
+     "text": ""
+    },
+    {
+     "key": "c",
+     "text": ""
+    },
+    {
+     "key": "d",
+     "text": ""
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Power Plants — MPE 411 — Term No. Four — Mid Term Exam — Date 12-11-2018 — Time 90 min — No. of Questions 3, Model (3).",
+    "السؤال (٣): دورة تجديدية بالبخار. البخار يخرج من الغلاية ويدخل التوربينة عند 4 MPa و 400 ℃، وبعد التمدد لـ 400 kPa يُستخرج جزء من البخار لتسخين مياه التغذية في سخان مفتوح عند 400 kPa، والمياه الخارجة منه سائل مشبع عند 400 kPa. البخار يخرج من المكثف سائل مشبع، والبخار غير المستخرج يتمدد لـ 10 kPa. جدول الإنثالبي: نقطة ١ = 3214، ٢ = 2686، ٣ = 2145، ٤ = 191.8، ٥ = 192.2، ٦ = 604.7، ٧ = 608.6 kJ/kg.",
     "خيارات السؤال مطبوعة (a)(b)(c)(d) من غير أرقام في الورقة."
    ]
   }
