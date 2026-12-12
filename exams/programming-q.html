@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أسئلة السنين — برمجة الحاسب (2) — أسئلة السنين — مرجع ميكانيكا باور الزقازيق</title>
-<meta name="description" content="18 سؤال من أسئلة سنين برمجة الحاسب (2) — أسئلة السنين — الفرقة الأولى — هندسة القوى الميكانيكية جامعة الزقازيق.">
+<meta name="description" content="27 سؤال من أسئلة سنين برمجة الحاسب (2) — أسئلة السنين — الفرقة الأولى — هندسة القوى الميكانيكية جامعة الزقازيق.">
 <meta property="og:title" content="أسئلة السنين — برمجة الحاسب (2) — أسئلة السنين — مرجع ميكانيكا باور الزقازيق">
-<meta property="og:description" content="18 سؤال من أسئلة سنين برمجة الحاسب (2) — أسئلة السنين — الفرقة الأولى — هندسة القوى الميكانيكية جامعة الزقازيق.">
+<meta property="og:description" content="27 سؤال من أسئلة سنين برمجة الحاسب (2) — أسئلة السنين — الفرقة الأولى — هندسة القوى الميكانيكية جامعة الزقازيق.">
 <meta property="og:type" content="website">
 <script>(function(){try{var t=localStorage.getItem('zmp:theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.backgroundColor=t==='dark'?'#0C161C':'#F5F7F9'}catch(e){}})()</script>
 <meta name="color-scheme" content="light dark">
@@ -56,16 +56,18 @@
       <span class="current">برمجة الحاسب (2) — أسئلة السنين</span>
     </nav>
     <h1>أسئلة السنين — برمجة الحاسب (2) — أسئلة السنين</h1>
-    <p class="lede">18 سؤال من ورقتين، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
+    <p class="lede">27 سؤال من 4 أوراق، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
   </div>
 </section>
 
 <div class="term-nav q-filter">
   <div class="wrap">
     <span class="label">الورقة:</span>
-    <button type="button" class="pill active" data-paper="all">كل الأوراق <span class="count">18</span></button>
+    <button type="button" class="pill active" data-paper="all">كل الأوراق <span class="count">27</span></button>
       <button type="button" class="pill" data-paper="mid-2023">ميد ٦/٤/٢٠٢٣ — نموذج الإجابة <span class="count">11</span></button>
       <button type="button" class="pill" data-paper="mid-2019">ميد ٢٠١٩/٢٠٢٠ <span class="count">7</span></button>
+      <button type="button" class="pill" data-paper="mid-2017">ميد ٩/١١/٢٠١٧ — نموذج الإجابة <span class="count">6</span></button>
+      <button type="button" class="pill" data-paper="mid-2013">ميد ٢٠١٣ — بالحل <span class="count">3</span></button>
   </div>
 </div>
 
@@ -75,8 +77,8 @@
     <input id="qSearch" type="search" placeholder="دوّر في نص السؤال أو الخيارات" autocomplete="off" aria-label="بحث في الأسئلة">
     <button type="button" class="cs-clear" id="qClear" hidden>مسح</button>
   </div>
-  <div class="cs-bar"><span id="qCount">18 سؤال</span></div>
-  <p class="q-hint">الملف بيغطي ورقتين من ٨ أوراق على صفحة المادة: ميد ٦/٤/٢٠٢٣ (١١ سؤال) وميد ٢٠١٩/٢٠٢٠ (٧ أسئلة). باقي أوراق البرمجة لسه متفَرّغتش.</p>
+  <div class="cs-bar"><span id="qCount">27 سؤال</span></div>
+  <p class="q-hint">الملف بيغطي ٤ أوراق من ٨ على صفحة المادة: ميد ٦/٤/٢٠٢٣ (١١ سؤال)، ميد ٢٠١٩/٢٠٢٠ (٧ أسئلة)، ميد ٩/١١/٢٠١٧ (٦ أسئلة)، ميد ٢٠١٣ (٣ أسئلة). باقي أوراق البرمجة (فاينل ٢٠٢٣ و٢٠٢١، ميد ٢٠٢٠ و٢٠١٨) لسه متفَرّغتش.</p>
   <p class="cs-empty" id="qEmpty" hidden>مفيش سؤال فيه الكلمة دي. جرّب كلمة أقصر.</p>
 
   <div id="qList">
@@ -228,6 +230,91 @@
         <div class="q-head"><span class="q-num">3-ب</span><span class="q-tag">ميد</span></div>
         <div class="q-ctx">السؤال الثالث</div>
         <p class="q-text">الشكل المقابل يوضح نموذجا لاستطلاع الرأي لطلاب الفرقة الأولى عن فهم الأجزاء المختلفة في مادة البرمجة المرئية، بحيث يستقبل البرنامج اسم الطالب من خلال صندوق نصوص Text1، ويتم اختيار أحد الأقسام العلمية باستخدام أزرار البدائل Option Buttons بأسماء opt1 و opt2 و opt3، وكذلك يستطيع الطالب اختيار الأجزاء التي تم فهمها من خلال صناديق مراجعة Check Box بأسماء chk1 و chk2 و chk3 و chk4 و chk5، ويظهر ناتج الاستطلاع على صندوق رسائل MsgBox. المطلوب كتابة الشفرة لتظهور الناتج عند الضغط على زر Submit.</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+  </section>
+
+  <section class="q-paper" id="p-mid-2017">
+    <div class="section-head">
+      <div>
+        <h2>ميد ٩/١١/٢٠١٧ — نموذج الإجابة</h2>
+        <p>6 سؤال · 4 صفحة · ٩/١١/٢٠١٧</p>
+      </div>
+      <a class="q-dl" href="../exams/papers/programming/prog-mid-2017.pdf" download type="application/pdf"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10.5"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg><span>تحميل PDF</span></a>
+    </div>
+    
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">1</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">أ) أي من أسماء المتحكمات الآتية غير مسموح به في الفيجوال بيسك؟ مع ذكر السبب. (المتحكمات: cmdRun — lbl%Total — 5txtSalary — Command_1 — list 123)</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">2</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">ب) لدينا برنامج لعمل إزاحة shift مرة واحدة ناحية اليمين أو اليسار لخانات الشفرة الثنائية لرقم عشري صحيح موجود داخل مربع نص، وإخراج الناتج بالصورة العشرية على اللافتة، بحيث يتضمن البرنامج زر لعملية الإزاحة ناحية اليمين وآخر للإزاحة ناحية اليسار. المطلوب: رسم النموذج بالمتحكمات المطلوبة وتحديد الخصائص المناسبة للمتحكمات مع كتابة الكود المناسب. (ملحوظة: الإزاحة ناحية اليسار يمكن أن تتم عن طريق عملية الضرب، والإزاحة ناحية اليمين عن طريق القسمة)</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">3</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">السؤال الثاني — أ) ما هي أهم خصائص وأحداث ساعة التوقيت Timer؟</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">4</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">ب) لدينا برنامج ساعة رقمية يمكن المستخدم من عرض الوقت على اللافتة مع تحديثه تلقائياً كل ثانية، بحيث يتضمن البرنامج صندوق مراجعة CheckBox يمكن من خلاله اختيار إما إظهار أو إخفاء الوقت، وساعة توقيت لتحديث الوقت، وزر يقوم بتعطيل أو تفعيل ساعة التوقيت. أيضاً عند تعطيل ساعة التوقيت يتم مسح محتويات اللافتة. المطلوب: رسم النموذج بالمتحكمات المطلوبة وتحديد الخصائص المناسبة للمتحكمات مع كتابة الكود المناسب.</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">5</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">السؤال الثالث — أ) خاصية من خصائص بند القائمة Menu تتيح تنفيذ إجراء حدث النقر عليه Click باستخدام لوحة المفاتيح. ما هي هذه الخاصية؟ وضح بمثال.</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2017">
+        <div class="q-head"><span class="q-num">6</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">ب) لدينا برنامج للتحويل بين الوحدات كما بالشكل (أ)، يحتوي على ثلاثة صناديق قوائم ListBox وزر. صندوق القائمة الأول خاص بالفئة ويحتوي على عنصرين هما الطول والمساحة، وبمجرد اختيار أي من هذين العنصرين يتم ملء عناصر صندوقي القائمة الباقيين بالوحدات المناسبة (مثال: المساحة ← متر مربع، كيلومتر مربع...)، ويمكن للمستخدم التحويل من وحدة إلى أخرى عن طريق الاختيار من صندوقي القائمة الأخيرين، وعند الضغط على زر تحويل تظهر رسالة توضح للمستخدم أنه اختار التحويل من وحدة كذا إلى وحدة كذا. المطلوب: إكمال الأجزاء التي تحتوي على نقاط فقط في الكود المعطى في الصفحة التالية.</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+  </section>
+
+  <section class="q-paper" id="p-mid-2013">
+    <div class="section-head">
+      <div>
+        <h2>ميد ٢٠١٣ — بالحل</h2>
+        <p>3 سؤال · 3 صفحة · ٢٠١٣</p>
+      </div>
+      <a class="q-dl" href="../exams/papers/programming/prog-mid-2013.pdf" download type="application/pdf"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10.5"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg><span>تحميل PDF</span></a>
+    </div>
+    
+      <article class="q-card" data-p="mid-2013">
+        <div class="q-head"><span class="q-num">1</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">إستنتج ما يقوم به البرنامج التالي إجمالاً: (الكود المطبوع في الورقة)</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2013">
+        <div class="q-head"><span class="q-num">2</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">وضح كيف يمكن ضبط خصائص شريطي التمرير أفقي ورأسي بحيث يتم ضبط عرض وإرتفاع صندوق نصوص Text1 عند نقر أطراف الشريطين. أكتب الإيعازات المطلوبة في إطار إجراءات الأحداث المناسبة.</p>
+        <ol class="q-opts"></ol>
+        
+      </article>
+      <article class="q-card" data-p="mid-2013">
+        <div class="q-head"><span class="q-num">3</span><span class="q-tag">ميد</span></div>
+        
+        <p class="q-text">يراد عرض قائمة بأسماء أفراد على صندوق قوائم List1 في وضع التشغيل بحيث يخير المستخدم بين رغبته في إدخال اسم جديد أولاً باستخدام صندوق رسائل MsgBox، فإذا كانت الإجابة بنعم يتم إدخال الاسم من خلال صندوق إدخال ثم نقله إلى صندوق القوائم، ثم يعاد السؤال مرة أخرى وهكذا إلى أن تكون الإجابة بلا فيتم إنهاء البرنامج.</p>
         <ol class="q-opts"></ol>
         
       </article>
