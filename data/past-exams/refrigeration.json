@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 14,
- "question_count": 142,
+ "paper_count": 15,
+ "question_count": 147,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -185,6 +185,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2014.pdf",
    "note": "فاينل ٢٣/١/٢٠١٤ — ٦ أسئلة (10/15/5/15/20/15)، ٣ ساعات، MPE323. الهيدر مطبوع «No. of Pages : 4» بس اللي موجود في الملف من الورقة المطبوعة صفحتين بس (صفحة ١ و٢)، والباقي (من صفحة ٣ لـ ١٩) حل بخط اليد — يعني صفحتين مطبوعين من الورقة ناقصين من السكان، وده غالبًا اللي كان فيهم رسمات السؤال ٦ (Figs 1 to 6) — الرسمات مش موجودة في الملف ونص السؤال بس اللي اتنقل. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا؛ الحلول مش متنقلة."
+  },
+  {
+   "id": "refrig-final-2011",
+   "title": "فاينل ١١ يناير ٢٠١١ — Air conditioning control (1)",
+   "date": "١١ يناير ٢٠١١",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 23,
+   "question_count": 5,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2011.pdf",
+   "note": "فاينل ١١/١/٢٠١١ — ٥ أسئلة (20/15/20/10/15)، ٣ ساعات، الدرجة الكلية ٨٠، والورقة المطبوعة صفحتين. الهيدر مطبوع فيه Course Name: Air conditioning control (1) وCourse Code: MPE23، والكود مختلف عن باقي أوراق الفولدر (Refrigeration and A/C (1) MPE323) — الورقة سايباها في التبريد حسب مكانها في الفولدر، والكود المطبوع مسجل هنا زي ما هو. خانة No. of parts مطبوعة فاضية. الملف ٢٣ صفحة: الورقة المطبوعة أول صفحتين، وباقي الصفحات مش متنقلة. الصفحات من ٣ لـ ٢٣ حل بخط اليد للورقة (مكتوب عليها Refrigeration & A/C — final term 2010/2011). الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا؛ الحلول مش متنقلة."
   }
  ],
  "questions": [
@@ -3243,6 +3255,51 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2011",
+   "number": 1,
+   "text": "Q1: (20 marks) An ammonia two stage vapour compression system with water intercooler has: Refrigeration capacity = 50 kW, Condenser pressure = 15 bar, Evaporator pressure = 1.5 bar, Intercooler pressure = 5 bar, R717 is cooled to 32 °C in the water intercooler and subcooled as liquid to 30 °C. the suction temperature of the low stage compressor is −10 °C. Assuming isentropic compression calculate: (1) The mass flow rate of R717 (kg/s). (2) The Power required (kW). (3) The COP of the system. (4) The heat rejected at the condenser (kW). (5) The heat rejected at the intercooler (kW).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2011",
+   "number": 2,
+   "text": "Q2: (15 marks) 2000 liters of partially frozen ice-cream at −4 °C are entering a hardening room 3 m × 5 m × 3 m height each day. Hardening is completed and the temperature of the ice cream is lowered to −28 °C. the walls, including floor and ceiling, are insulated with 150 mm of polyurethane (k = 0.025 W/m.K) and the overall thickness of the walls is 250 mm. The ambient temperature is 32 °C and the RH is 50 %. Assume the average density of ice cream is 0.6 kg/L, the average specific heat below freezing is 2.1 kJ/kgK, and the average latent heat per kg is 233 kJ. Determine the average hourly load based on 18 h operation.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2011",
+   "number": 3,
+   "text": "Q3: (20 Marks) A reciprocating vapour compression system uses R134a as a refrigerant. Condensation temperature is 50 °C. the subcooled liquid refrigerant leaves the air-cooled condenser at 48 °C and evaporates at 5 °C. the motor efficiency of the hermetic compressor is 85 %. The compression process is isentropic and the refrigerant vapour enters the compressor at dry saturated state. The mass flow rate of the refrigerant is 1 kg/s and the outdoor temperature is 32 °C, base CTD = 16.7 K. Determine: (1) The rated capacity of the air-cooled condenser. (2) The HRF for this refrigeration system. (3) The COP of the system. (4) The temperature of air leaving the condenser and the face velocity, if the condenser face area is 2 m² and air is circulated at 9 m³/s.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2011",
+   "number": 4,
+   "text": "Q4: (10 marks) Describe the step by step design procedure for a capillary tube based on isenthalpic assumption.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2011",
+   "number": 5,
+   "text": "Q5: (15 marks) (a) Explain with a neat sketch the various processes with different spray water temperature in air washer. (b) 10 m³/min of air stream at d.b.t = 33 °C and w = 0.014 kg/kg dry air are mixed with another air stream at w.b.t = 15 °C and v = 0.85 m³/kg with the same flow rate. The obtained mixture is then cooled and dehumidified to d.b.t = 10 °C and w = 0.008 kg/kg dry air. Determine: (1) The removed heat (kW). (2) The removed moisture (kg/s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
    ]
   }
  ],
