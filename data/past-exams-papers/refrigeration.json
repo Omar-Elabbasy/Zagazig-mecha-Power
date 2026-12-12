@@ -120,6 +120,10 @@
    "note": "٥٠ سؤال MCQ على ٤ مسائل، بنص مطبوع مش سكان. في الفولدر نسخة مصورة تانية لنفس الورقة (مطبوع فيها Date: 9-3-2021 بدل 2-3-2021) وهي زرار تحميل تاني مش إدخال لوحده.",
    "downloads": [
     {
+     "label": "الورقة الأصلية",
+     "file": "exams/papers/refrigeration/refrig-final-2020-2021.pdf"
+    },
+    {
      "label": "نسخة تانية من نفس الورقة (سكان مصور، مطبوع فيها Date: 9-3-2021)",
      "file": "exams/papers/refrigeration/refrig-final-2020-2021-b.pdf"
     }
@@ -311,34 +315,13 @@
    "question_count": 5,
    "downloads": [
     {
+     "label": "الورقة الأصلية",
+     "file": "exams/papers/refrigeration/refrig-final-2015.pdf"
+    },
+    {
      "label": "الورقة — نسخة تانية (الاسم في الفولدر: refrig-final-2015-2016)",
      "file": "exams/papers/refrigeration/refrig-final-2015-2016.pdf"
     }
-   ]
-  },
-  {
-   "id": "refrig-final-2015-2016",
-   "title": "فاينل ٢٠١٥/٢٠١٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠١٥",
-   "pages": 13,
-   "pdf": "exams/papers/refrigeration/refrig-final-2015-2016.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-01.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-02.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-03.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-04.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-05.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-06.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-07.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-08.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-09.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-10.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-11.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-12.jpg",
-    "exams/papers/refrigeration/refrig-final-2015-2016-p-13.jpg"
    ]
   },
   {
