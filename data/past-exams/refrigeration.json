@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 10,
- "question_count": 120,
+ "paper_count": 11,
+ "question_count": 125,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -131,6 +131,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2018-2019.pdf",
    "note": "فاينل ٢٩/١٢/٢٠١٨ — ٤ أسئلة (15/15/20/30)، ٣ ساعات، والورقة المطبوعة صفحتين. الملف ١٦ صفحة: الصفحتين الأولانيين هما الورقة المطبوعة، والباقي حل بخط اليد للطالب ورسمات فريون — مش متنقلة. السؤال ٤ فيه رسمين مطبوعين (Fig. 1 و Fig. 2) بضغوط وΔT=8 K — الرسمين في صورة الورقة والقيم المطبوعة اتنقلت."
+  },
+  {
+   "id": "refrig-final-2017",
+   "title": "فاينل ٤ يناير ٢٠١٧ — Refrigeration and A/C (1)",
+   "date": "٤ يناير ٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 19,
+   "question_count": 5,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2017.pdf",
+   "note": "فاينل ٤/١/٢٠١٧ — ٥ أسئلة (15/15/20/10/20)، ٣ ساعات، والورقة المطبوعة ٣ صفحات. الملف ١٩ صفحة: أول ٣ صفحات هي الورقة المطبوعة، والباقي (١٦ صفحة) حل بخط اليد — مش متنقل. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. السؤال ٣ رسم الدورة (Compressor [1] و [2]، Flash Intercooler، Condenser P = 10 bar، Evaporator [1] P = 2 bar، النقاط ١–٨) مطبوع في صفحة ٢، والسؤال ٤ جدول خواص R22 عند ٤٠/٣٠/٢٠/١٠ °م اتنقل في سياق السؤال."
   }
  ],
  "questions": [
@@ -2986,6 +2998,53 @@
    "context": [
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 29-12-2018 — Time: 3 hours — No. of Questions: 4 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
     "الرسمين المطبوعين: Condenser P = 10 bar، Flash gas removal، Compressor [1] و Compressor [2]، ΔT = 8 K، Evaporator [1] P = 1 bar — الاتنين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2017",
+   "number": 1,
+   "text": "Q1: (15 marks) An ice making plant, using [R717] simple vapor compression cycle, produces [7 tons] of ice per day at [−23 °C] from water at [19 °C]. The evaporating and condensing temperatures are [−20 °C] and [40 °C] respectively. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. The liquid refrigerant is sub-cooled to [20 °C] before entering the expansion valve. The vapor is [−15 °C] when it leaves the evaporator and enters the compressor. The compressor has [two-cylinders] and [volumetric efficiency = 85 %] when running at 320 r.p.m. Assume that the compression is isentropic. Draw the [p-h & T-S schematic diagrams] for the system and determine: i. The refrigerant mass flow rate. ii. The compressor power. iii. The COP. iv. The volumetric displacement, L, and D. Assuming [L = 1.2D]. Take: Cice = 2 (kJ/kg. K), Latent heat of water freezing = 334 (kJ/kg)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2017",
+   "number": 2,
+   "text": "Q2: (15 marks) [300 m³] of air are supplied per minute from outdoor at conditions of [40 °C DBT] and [50 % RH] to an air-conditioning room. The air is dehumidified by a first cooling coil, having a coil sensible heat factor CSHF of [0.65] and contact factor of [0.7], and then by a chemical dehumidifier [h=constant]. Air then is passed over a second cooling coil whose (CSHF) = 0.5 and contact factor [0.7]. Air leaves the second cooling coil at [20 °C DBT and 48 % RH]. Calculate: • The capacities of the two cooling coils. • The mass of water-vapor removed per second. • The conditions of air leaving the first cooling coil and chemical dehumidifier. • The surface temperature of second cooling coil.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2017",
+   "number": 3,
+   "text": "Q3: (20 marks) Draw the p-h schematic diagram for a refrigeration installation using [R134a], with one evaporator of [8 TR] as described in the figure below and then calculate: 1. The mass flow rate for evaporator. 2. The compressor power [assume compression follows isentropic compression]. 3. The COP.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan.",
+    "رسم الدورة المطبوع في صفحة ٢: Compressor [1] و Compressor [2]، Flash Intercooler، Condenser P = 10 bar، Evaporator [1] P = 2 bar، والنقاط من ١ لـ ٨ موزعة على الدورة — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2017",
+   "number": 4,
+   "text": "Q4: (10 marks) A capillary tube in a one-ton [R22] air conditioner has a bore of [2.3] mm. saturated liquid from the condenser enters at a temperature of [40 °C] and flows adiabatically through the tube until its temperature is [10 °C]. Determine its length. Assume: • Simple saturated cycle. • The mass flow rate is [0.024 kg/s]. • The intermediate section at [40 °C, 30 °C, 20 °C, and 10 °C], and the following data are given:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan.",
+    "جدول الخواص المطبوع: Point No. 1/2/3/4 — T [°C] = 40 / 30 / 20 / 10 — P [kPa] = 1533.5 / 1191.9 / 909.9 / 680.7 — v [m³/kg] = 0.00178 / 0.00332 / 0.00561 / 0.00904 — μ [Pa.s] = 131.5×10⁻⁶ / 137.9×10⁻⁶ / 144.4×10⁻⁶ / 151.1×10⁻⁶."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2017",
+   "number": 5,
+   "text": "Q5: (20 marks) A holding cooler of 7 m × 10 m × 4 m height is to be used for fresh beef storage. [3500 kg] of the product enters the cooler at [10 °C] and are cooled to the storage temperature of [−5 °C] each day. All the walls are partitions adjacent to unconditioned spaces of 30 °C with 50 % R.H except the east wall (7 m × 4 m) which is adjacent to a chilling room maintained at the same inside design temperature. • Wall construction is 100 mm cinderblock insulated with 100 mm of corkboard equivalent [insulation k factor = 0.045 W/m.K]. • The floor, located over an unconditioned space, is a 125 mm concrete slab insulated with 100 mm corkboard equivalent and finished with 75 mm of concrete. • The ceiling situated under an unconditioned space, is a 100 mm concrete slab, 100 mm wood sleeper and insulated with the equivalent of 100 mm corkboard. • Two persons of 0.4 (kW/person) and one battery operated lift-truck of [4 kW] work in the space during the loading periods (4 h/day), usage in average. • The lighting load is 500 W and the lights are in use 4 h/day. Take: Latent heat of fresh beef long storage = 3.95 (kJ/kg). Compute the cooling load in kW based on [20] h/day operating time for the equipment.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 4-1-2017 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 3 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan."
    ]
   }
  ],
