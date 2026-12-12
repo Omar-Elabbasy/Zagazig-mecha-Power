@@ -27,6 +27,29 @@
    "pdf": "exams/papers/production/prod-mid-2023-a1.pdf"
   },
   {
+   "id": "mid-2023-c",
+   "title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "date": "3/1/2023",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "DPE 101 — Production Technology (1)",
+   "pages": 8,
+   "question_count": 80,
+   "read_from": "image",
+   "note": "نفس امتحان ميد ٣/١/٢٠٢٣ اللي عليه كارت نموذج A1، بس ده النموذج (C) وكامل ٨٠ سؤال (٨٠ درجة). اتقرت من صور الصفحات الثمانية. سؤال ٦٥ وسؤال ٧٨ نفس النص بالحرف — زي ما هما في الأصل. سؤال ٤٢ الخيارين (a) و(c) مطبوعين بنفس الكلمة، وسؤال ٧٩ الخيار (c) مطبوع «a and d». في الورقة علامات قلم ومسائل محلولة بخط اليد على الهوامش — مش متنقلة، ومفيش إجابات.",
+   "pdf": "exams/papers/production/prod-mid-2023-c.pdf",
+   "images": [
+    "exams/papers/production/prod-mid-2023-c-p-01.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-02.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-03.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-04.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-05.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-06.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-07.jpg",
+    "exams/papers/production/prod-mid-2023-c-p-08.jpg"
+   ]
+  },
+  {
    "id": "final-2019",
    "title": "فاينل ٩/١/٢٠١٩",
    "date": "9/1/2019",
@@ -1373,6 +1396,2304 @@
    ]
   },
   {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "A cutting tool without clearance angle causes ………… on the workpiece surface.",
+   "options": [
+    {
+     "key": "a",
+     "text": "cracks"
+    },
+    {
+     "key": "b",
+     "text": "oxidation"
+    },
+    {
+     "key": "c",
+     "text": "rubbing"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The shown figure refers to ………………tolerance.",
+   "options": [
+    {
+     "key": "a",
+     "text": "balanced unilateral"
+    },
+    {
+     "key": "b",
+     "text": "balanced bilateral"
+    },
+    {
+     "key": "c",
+     "text": "limits dimensions"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ],
+   "note": "السؤال فيه رسم أسطوانة مكتوب عليها +0.005 و -0.005 — الرسم موجود في الورقة نفسها."
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "……………refers to the common direction of the surface texture.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Roughness"
+    },
+    {
+     "key": "b",
+     "text": "Waviness"
+    },
+    {
+     "key": "c",
+     "text": "Lay"
+    },
+    {
+     "key": "d",
+     "text": "Flaw"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "For surface roughness assessment, Lm is equal to cut-off length multiplied by ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "25"
+    },
+    {
+     "key": "b",
+     "text": "20"
+    },
+    {
+     "key": "c",
+     "text": "15"
+    },
+    {
+     "key": "d",
+     "text": "5"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "………………is the angle between the flank face and the tangent to w.p surface.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Clearance angle"
+    },
+    {
+     "key": "b",
+     "text": "Rake angle"
+    },
+    {
+     "key": "c",
+     "text": "Wedge angle"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "Rake angle converts the chip from continuous to discontinuous one.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "As the cutting speed increases, the tool life ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "increases"
+    },
+    {
+     "key": "b",
+     "text": "decreases"
+    },
+    {
+     "key": "c",
+     "text": "remains constant"
+    },
+    {
+     "key": "d",
+     "text": "material removal rate"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "The clearance angle in machining flat surfaces is ………along the machined surface.",
+   "options": [
+    {
+     "key": "a",
+     "text": "varying up"
+    },
+    {
+     "key": "b",
+     "text": "varying down"
+    },
+    {
+     "key": "c",
+     "text": "constant"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "……………… is a function of both rake angle and cutting and thrust forces.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Friction force"
+    },
+    {
+     "key": "b",
+     "text": "Shear force"
+    },
+    {
+     "key": "c",
+     "text": "Both [a] and [b]"
+    },
+    {
+     "key": "d",
+     "text": "None of [a] and [b]"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "Oblique cutting include a radial force.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "In turning, if the feed direction is at 45° to w.p axis, the resulting machined surface is ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "flat"
+    },
+    {
+     "key": "b",
+     "text": "cylindrical"
+    },
+    {
+     "key": "c",
+     "text": "conical"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "Tool travel in when using compound rest is unlimited.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "When holding a workpiece between two centers, we need a …………for fixation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "locking nut"
+    },
+    {
+     "key": "b",
+     "text": "wrench"
+    },
+    {
+     "key": "c",
+     "text": "power screw"
+    },
+    {
+     "key": "d",
+     "text": "catch plate"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "In the center lathe, the idler gear is used to give the driver gear the ………direction of rotation of the driven gear.",
+   "options": [
+    {
+     "key": "a",
+     "text": "same"
+    },
+    {
+     "key": "b",
+     "text": "opposite"
+    },
+    {
+     "key": "c",
+     "text": "may [a] or [b]"
+    },
+    {
+     "key": "d",
+     "text": "none of [a] and [b]"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "Incorrect tool setting can lead to non-straight taper.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "A lubricant should have a low specific heat.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "Tool materials include ……………………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "high speed steel"
+    },
+    {
+     "key": "b",
+     "text": "cast iron"
+    },
+    {
+     "key": "c",
+     "text": "cemented carbide"
+    },
+    {
+     "key": "d",
+     "text": "both [a] and [c]"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "A magnetic chuck is used to hold …………………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "a rotating w.p"
+    },
+    {
+     "key": "b",
+     "text": "a reciprocating w.p"
+    },
+    {
+     "key": "c",
+     "text": "both [a] and [b]"
+    },
+    {
+     "key": "d",
+     "text": "none of [a] and [b]"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "Nominal surface is the product surface that it is intended to be without …………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "waviness"
+    },
+    {
+     "key": "b",
+     "text": "roughness"
+    },
+    {
+     "key": "c",
+     "text": "flaw"
+    },
+    {
+     "key": "d",
+     "text": "lay"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "…………………represent the core of the material.",
+   "options": [
+    {
+     "key": "a",
+     "text": "surface texture"
+    },
+    {
+     "key": "b",
+     "text": "altered layer"
+    },
+    {
+     "key": "c",
+     "text": "substrate"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "…………………………consists of the maximum and minimum allowed dimensions.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Bilateral tolerance"
+    },
+    {
+     "key": "b",
+     "text": "Unilateral tolerance"
+    },
+    {
+     "key": "c",
+     "text": "Limit dimensions"
+    },
+    {
+     "key": "d",
+     "text": "None of the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "The stylus instrument consists of a cone shaped ………stylus traversing the rough surface.",
+   "options": [
+    {
+     "key": "a",
+     "text": "high speed steel"
+    },
+    {
+     "key": "b",
+     "text": "low carbon steel"
+    },
+    {
+     "key": "c",
+     "text": "gold"
+    },
+    {
+     "key": "d",
+     "text": "diamond"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "23",
+   "text": "Continuous chip with built-up edge results from ………………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "tool wear"
+    },
+    {
+     "key": "b",
+     "text": "high temperature"
+    },
+    {
+     "key": "c",
+     "text": "high pressure"
+    },
+    {
+     "key": "d",
+     "text": "both [b] and [c]"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "24",
+   "text": "Dynamometer is used to calculate …………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "F and N"
+    },
+    {
+     "key": "b",
+     "text": "Fs and Fn"
+    },
+    {
+     "key": "c",
+     "text": "Fc and Ft"
+    },
+    {
+     "key": "d",
+     "text": "all the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "25",
+   "text": "A work holding method that is used to hold a hollow w.p is …………………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "three-jaw chuck"
+    },
+    {
+     "key": "b",
+     "text": "four-jaw chuck"
+    },
+    {
+     "key": "c",
+     "text": "mandrel"
+    },
+    {
+     "key": "d",
+     "text": "all the previous"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "26",
+   "text": "The chip thickness after the cut",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.3 mm"
+    },
+    {
+     "key": "b",
+     "text": "0.5 mm"
+    },
+    {
+     "key": "c",
+     "text": "0.7 mm"
+    },
+    {
+     "key": "d",
+     "text": "0.9 mm"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "An orthogonal cutting operation is performed using a rake angle of 20°, t0=0.3 mm, and w=4 mm. The chip thickness ratio is measured after cut to be 0.77. Determine the following five items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "27",
+   "text": "The shear angle",
+   "options": [
+    {
+     "key": "a",
+     "text": "40.35°"
+    },
+    {
+     "key": "b",
+     "text": "44.48°"
+    },
+    {
+     "key": "c",
+     "text": "50°"
+    },
+    {
+     "key": "d",
+     "text": "54.25°"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "An orthogonal cutting operation is performed using a rake angle of 20°, t0=0.3 mm, and w=4 mm. The chip thickness ratio is measured after cut to be 0.77. Determine the following five items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "28",
+   "text": "The friction angle",
+   "options": [
+    {
+     "key": "a",
+     "text": "21.04°"
+    },
+    {
+     "key": "b",
+     "text": "23.42°"
+    },
+    {
+     "key": "c",
+     "text": "24.87°"
+    },
+    {
+     "key": "d",
+     "text": "25.34°"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "An orthogonal cutting operation is performed using a rake angle of 20°, t0=0.3 mm, and w=4 mm. The chip thickness ratio is measured after cut to be 0.77. Determine the following five items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "29",
+   "text": "The coefficient of friction",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.68"
+    },
+    {
+     "key": "b",
+     "text": "0.58"
+    },
+    {
+     "key": "c",
+     "text": "0.48"
+    },
+    {
+     "key": "d",
+     "text": "0.38"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "An orthogonal cutting operation is performed using a rake angle of 20°, t0=0.3 mm, and w=4 mm. The chip thickness ratio is measured after cut to be 0.77. Determine the following five items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "30",
+   "text": "The shear strain.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.47"
+    },
+    {
+     "key": "b",
+     "text": "2.47"
+    },
+    {
+     "key": "c",
+     "text": "1.47"
+    },
+    {
+     "key": "d",
+     "text": "3.47"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "An orthogonal cutting operation is performed using a rake angle of 20°, t0=0.3 mm, and w=4 mm. The chip thickness ratio is measured after cut to be 0.77. Determine the following five items:"
+   ],
+   "note": "الخيار (c) مطبوع تحت علامات قلم في السكان، والمقروء منه 1.47 زي الخيار (a) — الرقم المطبوع مش مقروء بثقة."
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "31",
+   "text": "The depth of cut",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.2 mm"
+    },
+    {
+     "key": "b",
+     "text": "4 cm"
+    },
+    {
+     "key": "c",
+     "text": "4 mm"
+    },
+    {
+     "key": "d",
+     "text": "4.5 mm"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A work bar 160 mm in diameter and 1300 mm length is chucked in an engine lathe and supported at the opposite end using a live center. A 900 mm portion of the bar length is to be turned to a diameter of 152 mm in one pass at a speed of 140 m/min and a feed of 0.45 mm/rev. Determine the following three items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "32",
+   "text": "The cutting time",
+   "options": [
+    {
+     "key": "a",
+     "text": "7.18 min"
+    },
+    {
+     "key": "b",
+     "text": "15.24 min"
+    },
+    {
+     "key": "c",
+     "text": "7.18 sec"
+    },
+    {
+     "key": "d",
+     "text": "18.35 min"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A work bar 160 mm in diameter and 1300 mm length is chucked in an engine lathe and supported at the opposite end using a live center. A 900 mm portion of the bar length is to be turned to a diameter of 152 mm in one pass at a speed of 140 m/min and a feed of 0.45 mm/rev. Determine the following three items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "33",
+   "text": "The metal removal rate.",
+   "options": [
+    {
+     "key": "a",
+     "text": "252*10^5 mm³/min"
+    },
+    {
+     "key": "b",
+     "text": "252*10^3 mm³/min"
+    },
+    {
+     "key": "c",
+     "text": "352*10^3 mm³/min"
+    },
+    {
+     "key": "d",
+     "text": "252*10^3 mm³/sec"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A work bar 160 mm in diameter and 1300 mm length is chucked in an engine lathe and supported at the opposite end using a live center. A 900 mm portion of the bar length is to be turned to a diameter of 152 mm in one pass at a speed of 140 m/min and a feed of 0.45 mm/rev. Determine the following three items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "34",
+   "text": "The number of driver gear teeth",
+   "options": [
+    {
+     "key": "a",
+     "text": "80"
+    },
+    {
+     "key": "b",
+     "text": "60"
+    },
+    {
+     "key": "c",
+     "text": "40"
+    },
+    {
+     "key": "d",
+     "text": "20"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "Consider an engine lathe whose leadscrew is of 5 mm pitch cutting a thread of 1 mm pitch, and let the tool moves along the work 50 mm. For these conditions, the workpiece must revolve 50 times and the leadscrew must revolve 10 times. Determine the following two items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "35",
+   "text": "The number of driven gear teeth",
+   "options": [
+    {
+     "key": "a",
+     "text": "100"
+    },
+    {
+     "key": "b",
+     "text": "80"
+    },
+    {
+     "key": "c",
+     "text": "60"
+    },
+    {
+     "key": "d",
+     "text": "40"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "Consider an engine lathe whose leadscrew is of 5 mm pitch cutting a thread of 1 mm pitch, and let the tool moves along the work 50 mm. For these conditions, the workpiece must revolve 50 times and the leadscrew must revolve 10 times. Determine the following two items:"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "36",
+   "text": "Spiral flutes in drills, which are used (or acts) as ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "passage ways for chip extraction"
+    },
+    {
+     "key": "b",
+     "text": "the rake face of the tool"
+    },
+    {
+     "key": "c",
+     "text": "each of a and b"
+    },
+    {
+     "key": "d",
+     "text": "no one of a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "37",
+   "text": "If the flutes size in drill is small, the thickness of the web increases that makes the tool …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "being stronger"
+    },
+    {
+     "key": "b",
+     "text": "being weaker"
+    },
+    {
+     "key": "c",
+     "text": "more smart"
+    },
+    {
+     "key": "d",
+     "text": "more effective"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "38",
+   "text": "Soft or spot facing is a related operation to shaping process and is (similar to milling) used to …",
+   "options": [
+    {
+     "key": "a",
+     "text": "smoothing outer localized area"
+    },
+    {
+     "key": "b",
+     "text": "smoothing all surfaces"
+    },
+    {
+     "key": "c",
+     "text": "making threads"
+    },
+    {
+     "key": "d",
+     "text": "lubricating the surface"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "39",
+   "text": "Twist drill has internal holes to make ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "cold air pumped into the hole near the drill point"
+    },
+    {
+     "key": "b",
+     "text": "To remove additional chips"
+    },
+    {
+     "key": "c",
+     "text": "cutting fluid pumped into the hole near the drill point"
+    },
+    {
+     "key": "d",
+     "text": "the tool more effective."
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "40",
+   "text": "Friction in drilling results from …",
+   "options": [
+    {
+     "key": "a",
+     "text": "outside surface of the drill with formed hole only"
+    },
+    {
+     "key": "b",
+     "text": "chips removed with flutes only"
+    },
+    {
+     "key": "c",
+     "text": "both a and b"
+    },
+    {
+     "key": "d",
+     "text": "no one of a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "41",
+   "text": "Calculate the cutting time for drilling a hole with 40 mm diam. in a plate of 50 mm thickness. The cutting speed is 20 m/min., feed is 0.4 mm/rev., and point angle of the drill is 120°",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.43 min."
+    },
+    {
+     "key": "b",
+     "text": "0.62 min."
+    },
+    {
+     "key": "c",
+     "text": "0.97 min."
+    },
+    {
+     "key": "d",
+     "text": "1.36 min."
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "42",
+   "text": "The shown picture represents a machining operation related to drilling process, called …",
+   "options": [
+    {
+     "key": "a",
+     "text": "tapping"
+    },
+    {
+     "key": "b",
+     "text": "counterboring"
+    },
+    {
+     "key": "c",
+     "text": "tapping"
+    },
+    {
+     "key": "d",
+     "text": "countersinking"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ],
+   "note": "السؤال فيه رسم — موجود في الورقة نفسها. الخيارين (a) و(c) مطبوعين بنفس الكلمة «tapping» — زي ما هو في الأصل."
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "43",
+   "text": "The shaping machine is used to machine flat metal surfaces, especially where ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "a little amount of metal has to be removed"
+    },
+    {
+     "key": "b",
+     "text": "a smooth surface is required."
+    },
+    {
+     "key": "c",
+     "text": "a complicated shape is required."
+    },
+    {
+     "key": "d",
+     "text": "a large amount of metal has to be removed"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "44",
+   "text": "In shaping and slotting, the tool is ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "reciprocating and the workpiece is fed into the cutting tool"
+    },
+    {
+     "key": "b",
+     "text": "stationary and the workpiece reciprocates"
+    },
+    {
+     "key": "c",
+     "text": "reciprocating and the workpiece rotates"
+    },
+    {
+     "key": "d",
+     "text": "a and c"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "45",
+   "text": "The rotating drill feeds in a stationary workpiece, as the ………………",
+   "options": [
+    {
+     "key": "a",
+     "text": "feed is perpendicular to tool axis"
+    },
+    {
+     "key": "b",
+     "text": "feed is parallel to tool axis"
+    },
+    {
+     "key": "c",
+     "text": "no one of a and b"
+    },
+    {
+     "key": "d",
+     "text": "sometimes a or b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "46",
+   "text": "The hole depth is limited to ……………… the drill diameter",
+   "options": [
+    {
+     "key": "a",
+     "text": "twice"
+    },
+    {
+     "key": "b",
+     "text": "five times"
+    },
+    {
+     "key": "c",
+     "text": "four times"
+    },
+    {
+     "key": "d",
+     "text": "two and half"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "47",
+   "text": "The material of the twist drill is HSS and ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "the outer shell is hardened while the inner core is relatively tough"
+    },
+    {
+     "key": "b",
+     "text": "each of the outer shell and inner core are relatively tough"
+    },
+    {
+     "key": "c",
+     "text": "the outer shell is tough while the inner core is hard."
+    },
+    {
+     "key": "d",
+     "text": "each of the outer shell and the inner core are hardened."
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "48",
+   "text": "In general, tool reciprocates ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "horizontally in the shaping and vertically in slotting"
+    },
+    {
+     "key": "b",
+     "text": "vertically in the shaping and horizontally in slotting"
+    },
+    {
+     "key": "c",
+     "text": "horizontally in shaping and slotting"
+    },
+    {
+     "key": "d",
+     "text": "vertically in shaping and in slotting"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "49",
+   "text": "In planing, the tool is ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "reciprocating and workpiece is stationary"
+    },
+    {
+     "key": "b",
+     "text": "reciprocating and workpiece rotates"
+    },
+    {
+     "key": "c",
+     "text": "stationary and workpiece rotates"
+    },
+    {
+     "key": "d",
+     "text": "stationary and the workpiece reciprocates"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "50",
+   "text": "Gear shapers are driven by ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "a gear and pinion assembly"
+    },
+    {
+     "key": "b",
+     "text": "outer gear and inner gear assembly"
+    },
+    {
+     "key": "c",
+     "text": "a gear and rack assembly"
+    },
+    {
+     "key": "d",
+     "text": "two outer gears assembly"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "51",
+   "text": "Large workpieces for shapers may be ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "hold by hand"
+    },
+    {
+     "key": "b",
+     "text": "hold between two jaws"
+    },
+    {
+     "key": "c",
+     "text": "hold by a machine vice"
+    },
+    {
+     "key": "d",
+     "text": "clamped directly to the machine table (with clamp and T-bolts fitted in the table)"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "52",
+   "text": "A shaper working on a 500 mm stroke length makes 40 cycles per minute with feed of 0.25 mm per stroke. The path of driving pin in the cutting stroke is through 230°. If this shaper is used to machine a steel workpieces with 110 mm wide. The transverse approach of the cutting tool from the workpiece w1 equals over-travel distance w2 = 8 mm. (i) Calculate the ratio of cutting time to return time.",
+   "options": [
+    {
+     "key": "a",
+     "text": "7/5"
+    },
+    {
+     "key": "b",
+     "text": "23/13"
+    },
+    {
+     "key": "c",
+     "text": "11/9"
+    },
+    {
+     "key": "d",
+     "text": "23/15"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "53",
+   "text": "For data in the last problem, (ii) Calculate the cutting and return times",
+   "options": [
+    {
+     "key": "a",
+     "text": "23 / 1440 and 13 / 1440"
+    },
+    {
+     "key": "b",
+     "text": "23 / 1560 and 17 / 1560"
+    },
+    {
+     "key": "c",
+     "text": "21 / 1440 and 17 / 1440"
+    },
+    {
+     "key": "d",
+     "text": "19 / 1440 and 11 / 1440"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A shaper working on a 500 mm stroke length makes 40 cycles per minute with feed of 0.25 mm per stroke. The path of driving pin in the cutting stroke is through 230°. If this shaper is used to machine a steel workpieces with 110 mm wide. The transverse approach of the cutting tool from the workpiece w1 equals over-travel distance w2 = 8 mm."
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "54",
+   "text": "For data in the last problem, (iii) calculate the average cutting and return speeds, m / min.",
+   "options": [
+    {
+     "key": "a",
+     "text": "22.7 and 42.3"
+    },
+    {
+     "key": "b",
+     "text": "27.2 and 44.2"
+    },
+    {
+     "key": "c",
+     "text": "44.6 and 59.4"
+    },
+    {
+     "key": "d",
+     "text": "31.3 and 55.38"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A shaper working on a 500 mm stroke length makes 40 cycles per minute with feed of 0.25 mm per stroke. The path of driving pin in the cutting stroke is through 230°. If this shaper is used to machine a steel workpieces with 110 mm wide. The transverse approach of the cutting tool from the workpiece w1 equals over-travel distance w2 = 8 mm."
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "55",
+   "text": "For data in the last problem, (iv) Calculate the machining time, min..",
+   "options": [
+    {
+     "key": "a",
+     "text": "11.2"
+    },
+    {
+     "key": "b",
+     "text": "12.6"
+    },
+    {
+     "key": "c",
+     "text": "15.6"
+    },
+    {
+     "key": "d",
+     "text": "18.8"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023",
+    "A shaper working on a 500 mm stroke length makes 40 cycles per minute with feed of 0.25 mm per stroke. The path of driving pin in the cutting stroke is through 230°. If this shaper is used to machine a steel workpieces with 110 mm wide. The transverse approach of the cutting tool from the workpiece w1 equals over-travel distance w2 = 8 mm."
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "56",
+   "text": "Milling is a machining process, which is performed with a ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "rotary cutter with several cutting edges"
+    },
+    {
+     "key": "b",
+     "text": "rotary cutter with two cutting edges"
+    },
+    {
+     "key": "c",
+     "text": "single point tool"
+    },
+    {
+     "key": "d",
+     "text": "a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "57",
+   "text": "The axis of rotation of the milling cutting tool is ………to feed direction.",
+   "options": [
+    {
+     "key": "a",
+     "text": "parallel"
+    },
+    {
+     "key": "b",
+     "text": "inclined"
+    },
+    {
+     "key": "c",
+     "text": "perpendicular"
+    },
+    {
+     "key": "d",
+     "text": "skew directed"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "58",
+   "text": "The depth of cut in the horizontal milling machine is controlled by …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "raising the saddle"
+    },
+    {
+     "key": "b",
+     "text": "raising the workpart only"
+    },
+    {
+     "key": "c",
+     "text": "lowering the arbor fixing spindle"
+    },
+    {
+     "key": "d",
+     "text": "raising the knee and table subassembly"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "59",
+   "text": "Slitting milling is the operation of ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "finishing the work piece"
+    },
+    {
+     "key": "b",
+     "text": "making groove in the work piece"
+    },
+    {
+     "key": "c",
+     "text": "cutting the work piece into two parts"
+    },
+    {
+     "key": "d",
+     "text": "making slots in the work piece"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "60",
+   "text": "Side milling can be performed by using slab (peripheral) and face milling cutter. However, cutting depth is more limited in the case of using …………… according to some machine parts size.",
+   "options": [
+    {
+     "key": "a",
+     "text": "slab milling"
+    },
+    {
+     "key": "b",
+     "text": "face milling"
+    },
+    {
+     "key": "c",
+     "text": "drilling"
+    },
+    {
+     "key": "d",
+     "text": "sloter"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "61",
+   "text": "In ………milling, the action of the cutter helps to feed the work forward and takes most of the load off the feed mechanism.",
+   "options": [
+    {
+     "key": "a",
+     "text": "up cut"
+    },
+    {
+     "key": "b",
+     "text": "down cut"
+    },
+    {
+     "key": "c",
+     "text": "up and down cut"
+    },
+    {
+     "key": "d",
+     "text": "saddle"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "62",
+   "text": "In vertical milling machine, the depth of cut is controlled by ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "raising knee and table subassembly"
+    },
+    {
+     "key": "b",
+     "text": "raising or lowering the spindle"
+    },
+    {
+     "key": "c",
+     "text": "a or b"
+    },
+    {
+     "key": "d",
+     "text": "no a nor b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "63",
+   "text": "………has two sets of fixing holes so that it can be set with its jaws either parallel or perpendicular to the travel of the machine table.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Swivel base vice"
+    },
+    {
+     "key": "b",
+     "text": "Magnetic table"
+    },
+    {
+     "key": "c",
+     "text": "Plain machine vice"
+    },
+    {
+     "key": "d",
+     "text": "a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "64",
+   "text": "The use of carbide-tipped milling cutters for production milling is to achieve ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "high rates of material removal"
+    },
+    {
+     "key": "b",
+     "text": "machining of high strength materials"
+    },
+    {
+     "key": "c",
+     "text": "a and / or b"
+    },
+    {
+     "key": "d",
+     "text": "no one of a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "65",
+   "text": "Machine control unit; is a microcomputer that stores the program, converting the commands to signals, send it to the machine elements and control the machine action. It consists of ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "hardware"
+    },
+    {
+     "key": "b",
+     "text": "software"
+    },
+    {
+     "key": "c",
+     "text": "a and b"
+    },
+    {
+     "key": "d",
+     "text": "no one of them"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "66",
+   "text": "Power transmitted in upright drill press by ……drive",
+   "options": [
+    {
+     "key": "a",
+     "text": "V-belt"
+    },
+    {
+     "key": "b",
+     "text": "chain-belt"
+    },
+    {
+     "key": "c",
+     "text": "flat belt"
+    },
+    {
+     "key": "d",
+     "text": "gear"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "67",
+   "text": "In Gang drill many spindles share a common worktable, and ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "all spindles are powered and controlled together"
+    },
+    {
+     "key": "b",
+     "text": "each spindle is powered and controlled separately"
+    },
+    {
+     "key": "c",
+     "text": "all spindles are powered together but controlled separately"
+    },
+    {
+     "key": "d",
+     "text": "each spindle is powered separately but all controlled together"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "68",
+   "text": "The planning machine can machine ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "heavy and short workpieces"
+    },
+    {
+     "key": "b",
+     "text": "heavy and long workpieces"
+    },
+    {
+     "key": "c",
+     "text": "small and short workpieces"
+    },
+    {
+     "key": "d",
+     "text": "small and long workpieces"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "69",
+   "text": "In shaping process, the tool cuts ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "in each of forward stroke and return stroke"
+    },
+    {
+     "key": "b",
+     "text": "only in return stroke followed by the idle forward stroke"
+    },
+    {
+     "key": "c",
+     "text": "in forward stroke and sometimes in return stroke"
+    },
+    {
+     "key": "d",
+     "text": "only in forward stroke followed by the idle return stroke"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "70",
+   "text": "In shapers, as a crank and slotted arm mechanism is used, a variable cutting speed (Vc) and variable return speed (Vr) of the tool results. Always the ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "speed has its maximum value at the beginning or at the end of the stroke"
+    },
+    {
+     "key": "b",
+     "text": "speed has its minimum value at the middle of the stroke."
+    },
+    {
+     "key": "c",
+     "text": "speed has its maximum value at the beginning and end of the stroke and reaches its minimum value in the middle of the stroke."
+    },
+    {
+     "key": "d",
+     "text": "speed has its minimum value at the beginning and end of the stroke and reaches its maximum value in the middle of the stroke"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "71",
+   "text": "In general, tool reciprocates ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "horizontally in the shaping and vertically in slotting"
+    },
+    {
+     "key": "b",
+     "text": "vertically in the shaping and horizontally in slotting"
+    },
+    {
+     "key": "c",
+     "text": "horizontally in shaping and slotting"
+    },
+    {
+     "key": "d",
+     "text": "vertically in shaping and in slotting"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "72",
+   "text": "To drive the drill forward into the hole (penetration), ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "a lateral force is required"
+    },
+    {
+     "key": "b",
+     "text": "a large thrust force is required"
+    },
+    {
+     "key": "c",
+     "text": "no thrust force is required"
+    },
+    {
+     "key": "d",
+     "text": "a small thrust force is required"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "73",
+   "text": "A radial drilling machine is used to drill holes in",
+   "options": [
+    {
+     "key": "a",
+     "text": "small workpieces"
+    },
+    {
+     "key": "b",
+     "text": "large work pieces"
+    },
+    {
+     "key": "c",
+     "text": "round work pieces"
+    },
+    {
+     "key": "d",
+     "text": "profile work pieces"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "74",
+   "text": "The teeth of the milling cutter enter and exit the work during each revolution. This interrupted cutting action subjects the teeth to ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "smooth continual forces"
+    },
+    {
+     "key": "b",
+     "text": "repeated impact force"
+    },
+    {
+     "key": "c",
+     "text": "gradual increased force"
+    },
+    {
+     "key": "d",
+     "text": "lateral force"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "75",
+   "text": "In slotting or slot milling, the width of the cutter is ……the work piece width for creating a slot in the workpart.",
+   "options": [
+    {
+     "key": "a",
+     "text": "equal to"
+    },
+    {
+     "key": "b",
+     "text": "less than"
+    },
+    {
+     "key": "c",
+     "text": "larger than"
+    },
+    {
+     "key": "d",
+     "text": "double"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "76",
+   "text": "Form milling produces curved profiles using cutters that have specially shaped teeth can be achieved by the use of …………… machine / machines.",
+   "options": [
+    {
+     "key": "a",
+     "text": "vertical milling"
+    },
+    {
+     "key": "b",
+     "text": "horizontal milling"
+    },
+    {
+     "key": "c",
+     "text": "horizontal and vertical milling"
+    },
+    {
+     "key": "d",
+     "text": "milling and sloter"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "77",
+   "text": "In ………the cutter does not rub as each tooth starts to cut. This reduces the risk of chatter and prolongs the cutter life.",
+   "options": [
+    {
+     "key": "a",
+     "text": "up cut milling"
+    },
+    {
+     "key": "b",
+     "text": "down cut milling"
+    },
+    {
+     "key": "c",
+     "text": "up and down cut milling"
+    },
+    {
+     "key": "d",
+     "text": "saddle milling"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "78",
+   "text": "Machine control unit; is a microcomputer that stores the program, converting the commands to signals, send it to the machine elements and control the machine action. It consists of ……………",
+   "options": [
+    {
+     "key": "a",
+     "text": "hardware"
+    },
+    {
+     "key": "b",
+     "text": "software"
+    },
+    {
+     "key": "c",
+     "text": "a and b"
+    },
+    {
+     "key": "d",
+     "text": "no one of them"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ],
+   "note": "السؤال ده مطبوع بنفس نص سؤال ٦٥ بالحرف في الورقة — زي ما هو في الأصل."
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "79",
+   "text": "One type of movement of tool or table in NC Systems machine tools is continuous path movement which is called ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "positioning system"
+    },
+    {
+     "key": "b",
+     "text": "contouring system"
+    },
+    {
+     "key": "c",
+     "text": "a and d"
+    },
+    {
+     "key": "d",
+     "text": "no one of a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ],
+   "note": "الخيار (c) مطبوع «a and d» في الورقة — زي ما هو في الأصل."
+  },
+  {
+   "paper_id": "mid-2023-c",
+   "paper_title": "ميد ٣/١/٢٠٢٣ — نموذج C",
+   "paper_date": "3/1/2023",
+   "paper_kind": "mid",
+   "number": "80",
+   "text": "The controls in Numerical Control system are ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Closed loops system"
+    },
+    {
+     "key": "b",
+     "text": "Open loops system"
+    },
+    {
+     "key": "c",
+     "text": "a and b"
+    },
+    {
+     "key": "d",
+     "text": "no one of a and b"
+    }
+   ],
+   "context": [
+    "Mid Term Exam — DPE 101 — Model (C) — 3-1-2023"
+   ]
+  },
+  {
    "paper_id": "final-2019",
    "paper_title": "فاينل ٩/١/٢٠١٩",
    "paper_date": "9/1/2019",
@@ -1542,7 +3863,7 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٤ أوراق من ٦ على صفحة المادة: فاينل ٩/١/٢٠١٩، فاينل تخلفات ٩/١/٢٠٢٢، ميد ١٣/١١/٢٠١٩، وميد ٣/١/٢٠٢٣ نموذج A1 (٤٥ سؤال من ٨٠ — الأولانيين رسومات ضاعت من الـPDF). الباقي: ميد ٣/١/٢٠٢٣ نموذج C والتجميعة.",
+  "الملف بيغطي ٥ أوراق من ٦ على صفحة المادة: فاينل ٩/١/٢٠١٩، فاينل تخلفات ٩/١/٢٠٢٢، ميد ١٣/١١/٢٠١٩، ميد ٣/١/٢٠٢٣ نموذج A1 (٤٥ سؤال من ٨٠ — أول ٣٥ سؤال رسوماتهم ضاعت من الـPDF)، وميد ٣/١/٢٠٢٣ نموذج C (٨٠ سؤال كامل). الباقي: تجميعة انتاج.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها حل.",
   "أسئلة الرسم (sketches) والجداول محتاجة تشوف الورقة نفسها — الرسم والجدول مش ممكن يتكتبوا نص."
  ],
