@@ -10,9 +10,22 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 84,
- "paper_count": 3,
+ "question_count": 174,
+ "paper_count": 4,
  "papers": [
+  {
+   "id": "final-2023",
+   "title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "date": "3/6/2023",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Fluid Mechanics (1)",
+   "pages": 9,
+   "question_count": 90,
+   "read_from": "images",
+   "note": "٩٠ سؤال اختيار من متعدد على ٩ صفحات. الورقة اللي عندنا عليها علامات وإجابات طالب بالقلم الأحمر — مش منقولة هنا، الأسئلة بس. الورقة نفسها فيها سؤال ١ و٢ و٣ و٤ وبعدين ٦ (مفيش سؤال ٥ مطبوع) — زي ما هي. صفحة ٩ في آخر الورقة فيها جدول الخشونة و Moody chart المرفقين بالسؤال ٧. سؤال ١٥ لـ٩٠ محتاجين الرسومات اللي في الورقة.",
+   "pdf": "exams/papers/fluid-1/fl1-final-2023.pdf"
+  },
   {
    "id": "mid-2021",
    "title": "ميد ٢٣/٦/٢٠٢١",
@@ -54,6 +67,2616 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "When one end of a tube of small radius, capillary tube, is dipped into a liquid and if the contact angle is greater than 90°, the liquid",
+   "options": [
+    {
+     "key": "a",
+     "text": "rises"
+    },
+    {
+     "key": "b",
+     "text": "positive"
+    },
+    {
+     "key": "c",
+     "text": "adhesive"
+    },
+    {
+     "key": "d",
+     "text": "negative"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "The predicted pressure increase inside a soap bubble is",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΔP_bubble = 2σ/D"
+    },
+    {
+     "key": "b",
+     "text": "ΔP_bubble = σ/D"
+    },
+    {
+     "key": "c",
+     "text": "ΔP_bubble = 2σ/R"
+    },
+    {
+     "key": "d",
+     "text": "ΔP_bubble = 4σ/D"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "The surface tension rise or fall in Capillary tube is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "σ = 4 hρg D / cos θ"
+    },
+    {
+     "key": "b",
+     "text": "σ = h cos θ / ρg D"
+    },
+    {
+     "key": "c",
+     "text": "σ = 2 h cos θ / ρg D"
+    },
+    {
+     "key": "d",
+     "text": "σ = ρg h D / 4 cos θ"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "The dimensions of kinematic viscosity is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "kg/m²s"
+    },
+    {
+     "key": "b",
+     "text": "m².s⁻¹"
+    },
+    {
+     "key": "c",
+     "text": "L² T⁻¹"
+    },
+    {
+     "key": "d",
+     "text": "Ns¹m⁻²"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "In a stationery vertical plate, the jet after striking the plate will move ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "In opposite direction"
+    },
+    {
+     "key": "b",
+     "text": "Along the plate"
+    },
+    {
+     "key": "c",
+     "text": "Perpendicular to the plate"
+    },
+    {
+     "key": "d",
+     "text": "Parallel to the plate"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "Buoyant force is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "Resultant force acting on a floating body"
+    },
+    {
+     "key": "b",
+     "text": "Equal to the volume of liquid displaced"
+    },
+    {
+     "key": "c",
+     "text": "Force necessary to keep a body in equilibrium"
+    },
+    {
+     "key": "d",
+     "text": "The resultant force on a body due to the fluid surrounding it"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "Metacenter is the point of intersection of ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "Vertical upward force through c.g. of body and center line of body"
+    },
+    {
+     "key": "b",
+     "text": "Buoyant force and the centerline of body"
+    },
+    {
+     "key": "c",
+     "text": "Midpoint between c.g. and center of buoyancy"
+    },
+    {
+     "key": "d",
+     "text": "All of the given"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "The two important forces for a floating body are",
+   "options": [
+    {
+     "key": "a",
+     "text": "Buoyant and gravity forces"
+    },
+    {
+     "key": "b",
+     "text": "Buoyant and pressure forces"
+    },
+    {
+     "key": "c",
+     "text": "Buoyant and inertial forces"
+    },
+    {
+     "key": "d",
+     "text": "Inertial and pressure forces"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "The horizontal component of buoyant force is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "Negligible"
+    },
+    {
+     "key": "b",
+     "text": "Same as buoyant force"
+    },
+    {
+     "key": "c",
+     "text": "Same as the pressure force"
+    },
+    {
+     "key": "d",
+     "text": "Zero"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "Piezometer is used to measure",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure in a pipe, channels etc."
+    },
+    {
+     "key": "b",
+     "text": "Atmospheric pressure"
+    },
+    {
+     "key": "c",
+     "text": "Differential pressure between points"
+    },
+    {
+     "key": "d",
+     "text": "Very low pressures"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "If no resistance is encountered by displacement, such a substance is known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fluid"
+    },
+    {
+     "key": "b",
+     "text": "gas"
+    },
+    {
+     "key": "c",
+     "text": "perfect solid"
+    },
+    {
+     "key": "d",
+     "text": "ideal fluid"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "A body floats in a stable equilibrium",
+   "options": [
+    {
+     "key": "a",
+     "text": "when its metacentric height is zero"
+    },
+    {
+     "key": "b",
+     "text": "when the metacenter is above C.G."
+    },
+    {
+     "key": "c",
+     "text": "when its C.G. is below its center of buoyancy"
+    },
+    {
+     "key": "d",
+     "text": "metacenter has nothing to do with position of C.G. for determining stability"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "When a ship leaves a river and enters the sea",
+   "options": [
+    {
+     "key": "a",
+     "text": "It will depend on the type of the ship"
+    },
+    {
+     "key": "b",
+     "text": "There will be no change in the draft."
+    },
+    {
+     "key": "c",
+     "text": "It will sink a little"
+    },
+    {
+     "key": "d",
+     "text": "It will rise a little"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "Manometer is used to measure ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "pressure in pipes and channels etc."
+    },
+    {
+     "key": "b",
+     "text": "pressure difference between two points"
+    },
+    {
+     "key": "c",
+     "text": "atmospheric pressure"
+    },
+    {
+     "key": "d",
+     "text": "very low pressure"
+    }
+   ],
+   "context": [
+    "Question 1 (from 1 to 14) — (14 mark) — Solve the following MCQ's questions (one mark each)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "A water jet is deflected 50° by a stationary vane as shown in the figure. The incoming jet has a speed of 320 cm/s and a diameter of 2.5 cm. Solve the following MCQ's problems. Neglect the influence of gravity. You can assume any missing date.\n15. The control volume in this problem is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "deforming"
+    },
+    {
+     "key": "b",
+     "text": "fixed"
+    },
+    {
+     "key": "c",
+     "text": "movable"
+    },
+    {
+     "key": "d",
+     "text": "quadratic"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "16. The vector form of momentum equation is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΣF⃗ = d/dt ∫cv v ρ dV + Σcs ṁi vi − Σcs ṁo vo"
+    },
+    {
+     "key": "b",
+     "text": "ΣF⃗ = d/dt ∫cv v ρ dV + Σcs ṁo vo + Σcs ṁi vi"
+    },
+    {
+     "key": "c",
+     "text": "ΣF⃗ = d/dt ∫cv v ρ dV + Σcs ṁo vo − Σcs ṁi vi"
+    },
+    {
+     "key": "d",
+     "text": "ΣF⃗ = d/dt ∫cv v ρ dS + Σcs ṁo vo − Σcs ṁi vi"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "17. The mass flow rate is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "1570 g/s"
+    },
+    {
+     "key": "b",
+     "text": "157 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "15.7 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "157 g/s"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "18. The volume flow rate is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "157 m³/s"
+    },
+    {
+     "key": "b",
+     "text": "1.57 liter/s"
+    },
+    {
+     "key": "c",
+     "text": "1.57 m³/s"
+    },
+    {
+     "key": "d",
+     "text": "15.7 cm³/s"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "19. Momentum outflow vector is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "ṁ vo sin50 î − ṁ vo cos50 ĵ"
+    },
+    {
+     "key": "b",
+     "text": "ṁ vo cos50 î − ṁ vi sin50 ĵ"
+    },
+    {
+     "key": "c",
+     "text": "ṁ vo cos50 î + ṁ vo sin50 ĵ"
+    },
+    {
+     "key": "d",
+     "text": "ṁ vo cos50 î − ṁ vo sin50 ĵ"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "20. Momentum inflow vector is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.23 î"
+    },
+    {
+     "key": "b",
+     "text": "5.026 î"
+    },
+    {
+     "key": "c",
+     "text": "3.23 ĵ"
+    },
+    {
+     "key": "d",
+     "text": "−5.026 î"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "21. The horizontal component of the total force is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.8 N"
+    },
+    {
+     "key": "b",
+     "text": "3.85 N"
+    },
+    {
+     "key": "c",
+     "text": "4.25 N"
+    },
+    {
+     "key": "d",
+     "text": "5.026 N"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "22. The vertical component of the total force is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.8 N"
+    },
+    {
+     "key": "b",
+     "text": "3.85 N"
+    },
+    {
+     "key": "c",
+     "text": "4.25 N"
+    },
+    {
+     "key": "d",
+     "text": "5.026 N"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "23. The total force of the jet on the vane is ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "−2.51 N"
+    },
+    {
+     "key": "b",
+     "text": "4.25 N"
+    },
+    {
+     "key": "c",
+     "text": "−4.25 N"
+    },
+    {
+     "key": "d",
+     "text": "2.51 N"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "24. The pressure force is zero because ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "The inlet and the outlets pressures are atmospheric."
+    },
+    {
+     "key": "b",
+     "text": "Fx = p2A2 cos 50 − p1A1 cos 0"
+    },
+    {
+     "key": "c",
+     "text": "Fy = p2A2 sin 50 − p1A1 sin 0"
+    },
+    {
+     "key": "d",
+     "text": "both inlet and outlet pressures are equal to zero"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "25. The relation between inlet and outlet velocities are ______",
+   "options": [
+    {
+     "key": "a",
+     "text": "V1 = V2 = 0.0"
+    },
+    {
+     "key": "b",
+     "text": "V1 > V2"
+    },
+    {
+     "key": "c",
+     "text": "V1 = V2"
+    },
+    {
+     "key": "d",
+     "text": "V1 < V2"
+    }
+   ],
+   "context": [
+    "Question 2 (from 15 to 25) — (11 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "3-I: A closed cylindrical tank 2 m diameter and 4 m height with axis vertical contains 3 m depth of water. Air at a pressure of 0.6 kPa. is pumped into the cylinder above the liquid surface.\n26. The total pressure at the bottom is ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "30.030 kPa"
+    },
+    {
+     "key": "b",
+     "text": "130.430 kPa"
+    },
+    {
+     "key": "c",
+     "text": "29.430 kPa"
+    },
+    {
+     "key": "d",
+     "text": "101.6 kPa"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "27. The total force on the bottom is ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "409.55 KN"
+    },
+    {
+     "key": "b",
+     "text": "92.41 KN"
+    },
+    {
+     "key": "c",
+     "text": "94.34 KN"
+    },
+    {
+     "key": "d",
+     "text": "319.02 KN"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "28. The acting force on the vertical wall of the tank due to air pressure is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.20 KN"
+    },
+    {
+     "key": "b",
+     "text": "4.80 KN"
+    },
+    {
+     "key": "c",
+     "text": "2.40 KN"
+    },
+    {
+     "key": "d",
+     "text": "44.0 KN"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "29. The acting force on the vertical wall of the tank due to water is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "-88.29 KN"
+    },
+    {
+     "key": "b",
+     "text": "4.80 KN"
+    },
+    {
+     "key": "c",
+     "text": "49.15 KN"
+    },
+    {
+     "key": "d",
+     "text": "88.29 KN"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "30. The resultant force on the wall is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "83.49 KN"
+    },
+    {
+     "key": "b",
+     "text": "88.29 KN"
+    },
+    {
+     "key": "c",
+     "text": "90.09 KN"
+    },
+    {
+     "key": "d",
+     "text": "− 39.345 KN"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "31. The location of the resultant force on the wall from the bottom of the tank is ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "108.65 cm"
+    },
+    {
+     "key": "b",
+     "text": "290 cm"
+    },
+    {
+     "key": "c",
+     "text": "210 cm"
+    },
+    {
+     "key": "d",
+     "text": "190 cm"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "3-II: A piston of 7.5 cm diameter and 0.4 m length is constrained to move coaxially in a cylinder of 79 mm diameter, the annular space between the piston and cylinder being filled with oil having viscosity of 0.10 Ns/m. assuming that fluid velocity in the axial direction varies linearly across the annulus. Assume the piston's velocity is 2 m/s. Solve the following MCQ's\n32. The shear stress between the cylinder and the piston is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "100 N/m²"
+    },
+    {
+     "key": "b",
+     "text": "80 N/m²"
+    },
+    {
+     "key": "c",
+     "text": "75 N/m²"
+    },
+    {
+     "key": "d",
+     "text": "50 N/m²"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "33. The shear area is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "94.3 m²"
+    },
+    {
+     "key": "b",
+     "text": "943 cm²"
+    },
+    {
+     "key": "c",
+     "text": "9.43 m²"
+    },
+    {
+     "key": "d",
+     "text": "9.43 cm²"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "34. The axial force required to move the piston with the given speed is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.143 N"
+    },
+    {
+     "key": "b",
+     "text": "6.286 N"
+    },
+    {
+     "key": "c",
+     "text": "3.00 N"
+    },
+    {
+     "key": "d",
+     "text": "9.425 N"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "35. In this problem, the velocity gradient is equal ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "The axial velocity per unit time"
+    },
+    {
+     "key": "b",
+     "text": "The radial velocity per axial distance"
+    },
+    {
+     "key": "c",
+     "text": "the axial velocity per radial distance"
+    },
+    {
+     "key": "d",
+     "text": "the axial velocity per axial distance"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "36. In this problem, the oil deforms continuously under the application of ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "pressure gradient"
+    },
+    {
+     "key": "b",
+     "text": "velocity deformation"
+    },
+    {
+     "key": "c",
+     "text": "shear stress"
+    },
+    {
+     "key": "d",
+     "text": "change of volume"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "3-I (مطبوعة كده في الورقة، والمقصود 3-III): An isosceles triangular plate of base 60 cm and height 60 cm when it is immersed vertically in an oil of density equal 900 kg/m³. The base of the plate is located at 30 cm under the free surface of oil.\n37. The center of gravity is located at ------------ from the water surface",
+   "options": [
+    {
+     "key": "a",
+     "text": "50 cm"
+    },
+    {
+     "key": "b",
+     "text": "30 cm"
+    },
+    {
+     "key": "c",
+     "text": "60 cm"
+    },
+    {
+     "key": "d",
+     "text": "20 cm"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "38. The pressure force on the triangle is ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "794.6 N"
+    },
+    {
+     "key": "b",
+     "text": "794.6 kPa"
+    },
+    {
+     "key": "c",
+     "text": "4.4144 KN"
+    },
+    {
+     "key": "d",
+     "text": "4.4144 kPa"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "39. The distance between the center of pressure and the center of gravity is ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5 m"
+    },
+    {
+     "key": "b",
+     "text": "0.4 m"
+    },
+    {
+     "key": "c",
+     "text": "4.0 cm"
+    },
+    {
+     "key": "d",
+     "text": "3.0 cm"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "40. The pressure of the oil on the triangle surface is ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.59 kPa"
+    },
+    {
+     "key": "b",
+     "text": "794.6 pa"
+    },
+    {
+     "key": "c",
+     "text": "4.415 kPa"
+    },
+    {
+     "key": "d",
+     "text": "102.59 kPa"
+    }
+   ],
+   "context": [
+    "Question 3 (from 26 to 40) — (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "On the curved portion AB of radius R = 4m shown in the given figure, the density of sea water and oil are 1025 and 850 kg/m³, respectively. Consider 1 m width perpendicular to paper and EB is located at 15 m below DC. Solve the following MCQ's problems\n41. The horizontal component of the force acting on the curve portion AB due to sea water is ------",
+   "options": [
+    {
+     "key": "a",
+     "text": "598.714 KN"
+    },
+    {
+     "key": "b",
+     "text": "567.018 KN"
+    },
+    {
+     "key": "c",
+     "text": "683.757 KN"
+    },
+    {
+     "key": "d",
+     "text": "734.567 KN"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "42. Line of action of this horizontal force due to sea water is located at ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "17.9216 m from the top and towards left"
+    },
+    {
+     "key": "b",
+     "text": "17.9216 m from the bottom towards right"
+    },
+    {
+     "key": "c",
+     "text": "17.0784 m from the top and towards left"
+    },
+    {
+     "key": "d",
+     "text": "17.0784 m from the top and towards right"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "43. The horizontal component of the force acting on the curve portion AB due to oil is ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "567.018 KN"
+    },
+    {
+     "key": "b",
+     "text": "506.018 KN"
+    },
+    {
+     "key": "c",
+     "text": "683.757 KN"
+    },
+    {
+     "key": "d",
+     "text": "598.714 KN"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "44. Line of action of this horizontal force due to oil is located at ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "17.0784 m from the bottom and towards left"
+    },
+    {
+     "key": "b",
+     "text": "17.9216 m from the bottom towards right"
+    },
+    {
+     "key": "c",
+     "text": "17.9216 m from the top and towards left"
+    },
+    {
+     "key": "d",
+     "text": "17.0784 m from the top and towards right"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "45. The vertical force due to sea water on AB curve",
+   "options": [
+    {
+     "key": "a",
+     "text": "729.673 KN upward"
+    },
+    {
+     "key": "b",
+     "text": "598.714 KN downward"
+    },
+    {
+     "key": "c",
+     "text": "695.094 KN upward"
+    },
+    {
+     "key": "d",
+     "text": "567.018 KN downward"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "46. The vertical force due to oil on AB curve",
+   "options": [
+    {
+     "key": "a",
+     "text": "675.094 KN upward"
+    },
+    {
+     "key": "b",
+     "text": "605.095 KN downward"
+    },
+    {
+     "key": "c",
+     "text": "929.673 KN downward"
+    },
+    {
+     "key": "d",
+     "text": "729.673 KN downward"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "47",
+   "text": "47. The total horizontal force on AB curve",
+   "options": [
+    {
+     "key": "a",
+     "text": "12.45868 KN to the right"
+    },
+    {
+     "key": "b",
+     "text": "116.739 KN to the left"
+    },
+    {
+     "key": "c",
+     "text": "116.739 KN to the right"
+    },
+    {
+     "key": "d",
+     "text": "12.45868 KN to the left"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "48. The total vertical force on AB curve",
+   "options": [
+    {
+     "key": "a",
+     "text": "124.578 KN upward"
+    },
+    {
+     "key": "b",
+     "text": "12.4458 KN upward"
+    },
+    {
+     "key": "c",
+     "text": "124.578 KN downward"
+    },
+    {
+     "key": "d",
+     "text": "12.458 KN downward"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "49. The total force on the curve AB due to both water and oil is -------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "R = 217.4 KN"
+    },
+    {
+     "key": "b",
+     "text": "R = 177.4 KN"
+    },
+    {
+     "key": "c",
+     "text": "R = 317.4 KN"
+    },
+    {
+     "key": "d",
+     "text": "R = 117.4 KN"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "50. The direction of the resultant force is --------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "173.9°"
+    },
+    {
+     "key": "b",
+     "text": "θ = 133.14°"
+    },
+    {
+     "key": "c",
+     "text": "θ = 46.86°"
+    },
+    {
+     "key": "d",
+     "text": "θ = 83.9°"
+    }
+   ],
+   "context": [
+    "Question 4 (from 41 to 50) — (10 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "51. If a liquid enters a pipe of diameter d with a velocity v, what will it's velocity at the exit if the diameter reduces to 0.25d?",
+   "options": [
+    {
+     "key": "a",
+     "text": "v"
+    },
+    {
+     "key": "b",
+     "text": "0.5v"
+    },
+    {
+     "key": "c",
+     "text": "16v"
+    },
+    {
+     "key": "d",
+     "text": "64v"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "52. Two pipes, each of diameter d, converge to form a pipe of diameter D. What should be the relation between d and D such that the velocity in the third pipe becomes half of that in each of the two pipes?",
+   "options": [
+    {
+     "key": "a",
+     "text": "D = d/2"
+    },
+    {
+     "key": "b",
+     "text": "D = d/3"
+    },
+    {
+     "key": "c",
+     "text": "D = d/4"
+    },
+    {
+     "key": "d",
+     "text": "D = d/5"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "53. Which of the following physical quantities remains conserved in the continuity equation in a compressed liquid flow?",
+   "options": [
+    {
+     "key": "a",
+     "text": "mass"
+    },
+    {
+     "key": "b",
+     "text": "energy"
+    },
+    {
+     "key": "c",
+     "text": "moment"
+    },
+    {
+     "key": "d",
+     "text": "charge"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "54. Horizontal tube of the non-uniform cross-section has radii of 0.1 m and 0.05 m respectively at M and N. For a streamline flow of liquid the rate of liquid flow is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "greater at M than at N"
+    },
+    {
+     "key": "b",
+     "text": "greater a N than at M."
+    },
+    {
+     "key": "c",
+     "text": "same at M and N"
+    },
+    {
+     "key": "d",
+     "text": "continuously changes with time."
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "55. Bernoulli's theorem state that the pressure energy, kinetic energy, datum energy at any point of the fluids is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "High"
+    },
+    {
+     "key": "b",
+     "text": "Constant"
+    },
+    {
+     "key": "c",
+     "text": "Low"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "56. For the hydraulic power generation system in the figure, turbine efficiency = 0.75 and generator efficiency = 0.92, then the overall efficiency is ---------",
+   "options": [
+    {
+     "key": "a",
+     "text": "73%"
+    },
+    {
+     "key": "b",
+     "text": "71%"
+    },
+    {
+     "key": "c",
+     "text": "69%"
+    },
+    {
+     "key": "d",
+     "text": "63%"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "57. For the fan in the figure, the mechanical efficiency of the fan equal to --------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "80%"
+    },
+    {
+     "key": "b",
+     "text": "60%"
+    },
+    {
+     "key": "c",
+     "text": "72%"
+    },
+    {
+     "key": "d",
+     "text": "50%"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "58",
+   "text": "58. Orifice meter, venture, and nozzle, are called ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "obstruction flow meters."
+    },
+    {
+     "key": "b",
+     "text": "flow velocity meters"
+    },
+    {
+     "key": "c",
+     "text": "pressure drop meters"
+    },
+    {
+     "key": "d",
+     "text": "temperature meters"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "59",
+   "text": "59. Head loss due to friction in pipe is called ----------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "major frictional loss"
+    },
+    {
+     "key": "b",
+     "text": "minor frictional loss"
+    },
+    {
+     "key": "c",
+     "text": "entry loss"
+    },
+    {
+     "key": "d",
+     "text": "exit loss"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "60",
+   "text": "60. A liquid flows through two similar pipes 1 and 2. If the ratio of their flow velocities v1: v2 be 2:5, what will be the ratio of the head loss in the two pipes?",
+   "options": [
+    {
+     "key": "a",
+     "text": "3:2"
+    },
+    {
+     "key": "b",
+     "text": "9:4"
+    },
+    {
+     "key": "c",
+     "text": "4:25"
+    },
+    {
+     "key": "d",
+     "text": "4:9"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "61",
+   "text": "61. If there are n variables in a dimensionally homogeneous equation and if these variables contain m primary dimensions, then the variables can be grouped into how many non-dimensional parameters?",
+   "options": [
+    {
+     "key": "a",
+     "text": "m"
+    },
+    {
+     "key": "b",
+     "text": "n-m"
+    },
+    {
+     "key": "c",
+     "text": "n-2m"
+    },
+    {
+     "key": "d",
+     "text": "n"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "62",
+   "text": "62. An ideal gas is flowing through a pipe of varying cross section area, the velocity of flowing liquid:",
+   "options": [
+    {
+     "key": "a",
+     "text": "will remains constant through the pipe."
+    },
+    {
+     "key": "b",
+     "text": "will increase where cross section area decreased."
+    },
+    {
+     "key": "c",
+     "text": "will decrease where cross section area increased."
+    },
+    {
+     "key": "d",
+     "text": "initially will be maximum and later decrease continuously."
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "63",
+   "text": "63. On which of the following principle does Pitot Tube work?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hazen Williams equation"
+    },
+    {
+     "key": "b",
+     "text": "Darcy Weisbach equation"
+    },
+    {
+     "key": "c",
+     "text": "Bernoulli's equation"
+    },
+    {
+     "key": "d",
+     "text": "All of these"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "64",
+   "text": "64. The total energy in Bernoulli's theorem is sum of ----------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "Thermal energy, datum energy, potential energy"
+    },
+    {
+     "key": "b",
+     "text": "Kinetic energy, potential energy, pressure energy"
+    },
+    {
+     "key": "c",
+     "text": "Potential energy, thermal energy, resonance energy"
+    },
+    {
+     "key": "d",
+     "text": "Thermal energy, Datum energy, Frictional energy"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "65",
+   "text": "65. Why do we need a model analysis?",
+   "options": [
+    {
+     "key": "a",
+     "text": "For determining the dimensions"
+    },
+    {
+     "key": "b",
+     "text": "To provide a safe design"
+    },
+    {
+     "key": "c",
+     "text": "To check the shear stress"
+    },
+    {
+     "key": "d",
+     "text": "To check the thermal diffusity"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "66",
+   "text": "66. Which is dimensionless?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Energy / Work"
+    },
+    {
+     "key": "b",
+     "text": "Velocity / Acceleration"
+    },
+    {
+     "key": "c",
+     "text": "Force / Acceleration"
+    },
+    {
+     "key": "d",
+     "text": "Volume / Area"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "67",
+   "text": "67. What are the dimensions of A/B in the relation F=Ax+BP, where F is the force, x is distance and t is time?",
+   "options": [
+    {
+     "key": "a",
+     "text": "L⁻¹T²"
+    },
+    {
+     "key": "b",
+     "text": "L⁻¹T"
+    },
+    {
+     "key": "c",
+     "text": "LT⁻²"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "68",
+   "text": "68. Which of the following is a dimensionless equation?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reynold's equation"
+    },
+    {
+     "key": "b",
+     "text": "Euler's equation"
+    },
+    {
+     "key": "c",
+     "text": "Weber's equation"
+    },
+    {
+     "key": "d",
+     "text": "All of the given"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "69",
+   "text": "69. A model of with same shape is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "Geometric similarity"
+    },
+    {
+     "key": "b",
+     "text": "Kinematic similarity"
+    },
+    {
+     "key": "c",
+     "text": "Dynamic similarity"
+    },
+    {
+     "key": "d",
+     "text": "Conditional similarity"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "70",
+   "text": "70. The thrust developed by a rocket is given by F=mv+AP1-P2 where m is the mass flow rate of the gas ejected, v is the velocity of the gas, A is area of cross-section of the nozzle, P1 and P2 are the pressure of exhaust gas and surrounding atmosphere. The formula is dimensionally ----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "correct"
+    },
+    {
+     "key": "b",
+     "text": "wrong"
+    },
+    {
+     "key": "c",
+     "text": "sometimes wrong and sometimes correct"
+    },
+    {
+     "key": "d",
+     "text": "data is not adequate"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "71",
+   "text": "71. The pressure of the liquid flowing through the divergent portion of a venture-meter ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "remains constant"
+    },
+    {
+     "key": "b",
+     "text": "increases"
+    },
+    {
+     "key": "c",
+     "text": "decreases"
+    },
+    {
+     "key": "d",
+     "text": "depends upon mass of liquid"
+    }
+   ],
+   "context": [
+    "Questions 6 (from 51 to 71) — (21 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "72",
+   "text": "For the shown pipeline of new commercial steel with 150 mm diameter, water with ν = 0.45 × 10⁻⁶ m²/s is flowing with a flow rate of 0.15 m³/s. If the pressure P_A = 7500 kPa, find the outlet pressure P_B (1 mile =1610 m). See attached table and chart.\n72. The velocity in the pipeline is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "8.94 m/s"
+    },
+    {
+     "key": "b",
+     "text": "8.49 m/s"
+    },
+    {
+     "key": "c",
+     "text": "8.50 m/s2"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "73",
+   "text": "73. The Reynold's number for this flow is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.83 × 10⁶"
+    },
+    {
+     "key": "b",
+     "text": "8.23 × 10⁶"
+    },
+    {
+     "key": "c",
+     "text": "2.83 x 10⁴"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "74",
+   "text": "74. The friction coefficient for the flow in pipe length is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.015"
+    },
+    {
+     "key": "b",
+     "text": "0.15"
+    },
+    {
+     "key": "c",
+     "text": "0.0015"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "75",
+   "text": "75. The major friction loss for the pipe line is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "716.4 m"
+    },
+    {
+     "key": "b",
+     "text": "6.6 m"
+    },
+    {
+     "key": "c",
+     "text": "709.8 m"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "76",
+   "text": "76. The static head for the pipe line is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "716.4 m"
+    },
+    {
+     "key": "b",
+     "text": "6.6 m"
+    },
+    {
+     "key": "c",
+     "text": "709.8 m"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "77",
+   "text": "77. The minor friction loss for the pipe line is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "716.4 m"
+    },
+    {
+     "key": "b",
+     "text": "6.6 m"
+    },
+    {
+     "key": "c",
+     "text": "709.8 m"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "78",
+   "text": "78. The total friction loss for the pipe line is -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "716.4 m"
+    },
+    {
+     "key": "b",
+     "text": "6.6 m"
+    },
+    {
+     "key": "c",
+     "text": "709.8 m"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-A (from 72 to 78)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "79",
+   "text": "Water moves steadily through the turbine shown at the rate of 220 L/s. The pressures at points (1) and (2) are 170 kPa gage and -20 kPa gage, respectively.\n79. The velocity at point (1) is ___________ m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "7"
+    },
+    {
+     "key": "b",
+     "text": "1.75"
+    },
+    {
+     "key": "c",
+     "text": "49"
+    },
+    {
+     "key": "d",
+     "text": "49000"
+    }
+   ],
+   "context": [
+    "Questions 7-B (from 79 to 81)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "80",
+   "text": "80. The velocity at point (2) is ___________ m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "7"
+    },
+    {
+     "key": "b",
+     "text": "1.75"
+    },
+    {
+     "key": "c",
+     "text": "49"
+    },
+    {
+     "key": "d",
+     "text": "49000"
+    }
+   ],
+   "context": [
+    "Questions 7-B (from 79 to 81)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "81",
+   "text": "81. The theoretical power delivered to the turbine from the water is ___________ watt.",
+   "options": [
+    {
+     "key": "a",
+     "text": "7"
+    },
+    {
+     "key": "b",
+     "text": "1.75"
+    },
+    {
+     "key": "c",
+     "text": "49"
+    },
+    {
+     "key": "d",
+     "text": "49000"
+    }
+   ],
+   "context": [
+    "Questions 7-B (from 79 to 81)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "82",
+   "text": "Water is to be delivered from a reservoir through a pipe to a lower level and discharged into the air, as shown in fig. The head loss in the entire system is 11.58 m. (d = 50 mm, Q = 0.00631 m³/s)\n82. Water velocity in the pipe is ___________ m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.214"
+    },
+    {
+     "key": "b",
+     "text": "12.2"
+    },
+    {
+     "key": "c",
+     "text": "32.14"
+    },
+    {
+     "key": "d",
+     "text": "1.22"
+    }
+   ],
+   "context": [
+    "Questions 7-C (from 82 to 85)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "83",
+   "text": "83. The vertical distance between the point of water discharge and the water surface in the reservoir is ___________ m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.214"
+    },
+    {
+     "key": "b",
+     "text": "12.2"
+    },
+    {
+     "key": "c",
+     "text": "32.14"
+    },
+    {
+     "key": "d",
+     "text": "1.22"
+    }
+   ],
+   "context": [
+    "Questions 7-C (from 82 to 85)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "84",
+   "text": "84. The water velocity at water surface is --------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "equal to zero"
+    },
+    {
+     "key": "b",
+     "text": "not equal to zero"
+    },
+    {
+     "key": "c",
+     "text": "equal to atmospheric"
+    },
+    {
+     "key": "d",
+     "text": "not equal to atmospheric"
+    }
+   ],
+   "context": [
+    "Questions 7-C (from 82 to 85)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "85",
+   "text": "85. The pressure at water surface is --------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "equal to zero"
+    },
+    {
+     "key": "b",
+     "text": "not equal to zero"
+    },
+    {
+     "key": "c",
+     "text": "equal to atmospheric"
+    },
+    {
+     "key": "d",
+     "text": "not equal to atmospheric"
+    }
+   ],
+   "context": [
+    "Questions 7-C (from 82 to 85)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "86",
+   "text": "From the figure which shows the flow across hydraulic turbine (h = 10 m, m = 2 kg/s):\n86. In the absence of any changes in flow velocity and elevation, the power produced by an ideal hydraulic turbine is ------------",
+   "options": [
+    {
+     "key": "a",
+     "text": "almost zero"
+    },
+    {
+     "key": "b",
+     "text": "inversely proportional to the pressure drop of water across the turbine"
+    },
+    {
+     "key": "c",
+     "text": "proportional to the pressure drop of water across the turbine"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-D (from 86 to 90)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "87",
+   "text": "87. The ideal power produced by hydraulic turbine is ___________",
+   "options": [
+    {
+     "key": "a",
+     "text": "mgh"
+    },
+    {
+     "key": "b",
+     "text": "gh"
+    },
+    {
+     "key": "c",
+     "text": "mġ"
+    },
+    {
+     "key": "d",
+     "text": "none of the given"
+    }
+   ],
+   "context": [
+    "Questions 7-D (from 86 to 90)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "88",
+   "text": "88. The flow across the hydraulic turbine is considered ___________ flow.",
+   "options": [
+    {
+     "key": "a",
+     "text": "un-steady"
+    },
+    {
+     "key": "b",
+     "text": "transient"
+    },
+    {
+     "key": "c",
+     "text": "laminar"
+    },
+    {
+     "key": "d",
+     "text": "steady"
+    }
+   ],
+   "context": [
+    "Questions 7-D (from 86 to 90)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "89",
+   "text": "89. The value of produced power by the hydraulic turbine is ___________ kW at: overall turbine efficiency =100%, mass flow rate m = 2 kgs, steady water head in the dam H = 10 m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "196"
+    },
+    {
+     "key": "b",
+     "text": "176"
+    },
+    {
+     "key": "c",
+     "text": "0.196"
+    },
+    {
+     "key": "d",
+     "text": "0.176"
+    }
+   ],
+   "context": [
+    "Questions 7-D (from 86 to 90)"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٣/٦/٢٠٢٣ — نموذج ١",
+   "paper_date": "3/6/2023",
+   "paper_kind": "final",
+   "number": "90",
+   "text": "90. The value of produced power by the hydraulic turbine is ___________ kW at: overall turbine efficiency = 90%, mass flow rate m = 2 kgs, steady water head in the dam H = 10 m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "196"
+    },
+    {
+     "key": "b",
+     "text": "176"
+    },
+    {
+     "key": "c",
+     "text": "0.196"
+    },
+    {
+     "key": "d",
+     "text": "0.176"
+    }
+   ],
+   "context": [
+    "Questions 7-D (from 86 to 90)"
+   ]
+  },
   {
    "paper_id": "mid-2021",
    "paper_title": "ميد ٢٣/٦/٢٠٢١",
@@ -2057,11 +4680,11 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٣ أوراق من ٧ على صفحة المادة: ميد ٢٣/٦/٢٠٢١ (٢٥ سؤال)، ميد ١٠/٤/٢٠٢٢ (٤٠ سؤال اختيار من متعدد)، وفاينل ٢٥/٥/٢٠٢٤ (١٨ جزء سؤال). باقي أوراق الموائع (فاينل ٢٠٢٣ و٢٠٢١) لسه متفَرّغتش.",
+  "الملف بيغطي ٤ أوراق من ٦ على صفحة المادة: ميد ٢٣/٦/٢٠٢١، ميد ١٠/٤/٢٠٢٢، فاينل ٢٥/٥/٢٠٢٤، وفاينل ٣/٦/٢٠٢٣ نموذج ١ (٩٠ سؤال). الباقي: فاينل ٢٣/٦/٢٠٢١ والتجميعتين. أسئلة الاختيار من متعدد اللي فيها رسومات أو جداول محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها مفتاح (العلامات اللي عليها بخط اليد مش منقولة).",
   "سؤال ١٤ فيه جزئين I و II والاختيارات بتقارن بينهم، فاتكتب زي ما هو في الورقة.",
   "ميد ١٠/٤/٢٠٢٢: الورقة فيها علامات اختيار طالب (نقط زرقا) على بعض الاختيارات، ودي مش مفتاح إجابة رسمي، فمسيبتها بره الملف — الملف فيه الأسئلة والاختيارات بس.",
   "فاينل ٢٥/٥/٢٠٢٤ سؤال ٦: قيمة اللزوجة مطبوعة «ν = 0.45 x 10⁶ m²/s» والأس مش واضح في السكان لو سالب — منقول زي ما هو مطبوع في الورقة، راجعها من الأصل."
  ],
- "all_pages": 3
+ "all_pages": 20
 }
