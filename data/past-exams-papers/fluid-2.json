@@ -47,7 +47,9 @@
     "exams/papers/fluid-2/fluid2-mid-2023-p-01.jpg",
     "exams/papers/fluid-2/fluid2-mid-2023-p-02.jpg",
     "exams/papers/fluid-2/fluid2-mid-2023-p-03.jpg"
-   ]
+   ],
+   "note": "ميد ٢٢/١١/٢٠٢٣ — ٤٥ درجة على ٣ صفحات، والمدة ساعة ونص. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power، Course Name: Fluid Mechanics II، Course code: MPE221، Exam: Mid-Semester, 2023، Date: 22/11/2023، Time: 1.5 hour، No. of Pages: 3، Full Mark: 45 Marks». الورقة مطبوعة ونضيفة من غير حل ولا درجات. ترقيم أسئلة الاختيار من متعدد في السؤال ٢ بيكمّل من ٦ لـ ٢٠ بعد الخمسة بتوع السؤال ١ (زي ما هو في الأصل). في السؤال ٥ الهيدر مطبوع «A pipe having S.G. = 2.8» للخامة، والزيت S.G. = 0.88، والضغوط مطبوعة «91.0 kPa and 60.3 kPa, at B and A, respectively» — منقولين زي ما هما. الرسم بتاع السؤال ٣ في صورة الصفحة التالتة.",
+   "question_count": 23
   },
   {
    "id": "fluid2-final-2022-m1",
