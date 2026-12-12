@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 18,
+ "paper_count": 4,
+ "question_count": 20,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -42,6 +42,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-final-2024.pdf",
    "note": "فاينل ١٣ يناير ٢٠٢٤ — ٦ أسئلة (14/12/14/13/17/14) على صفحتين، ٣ ساعات. الهيدر مطبوع عليه قسم Mechanical Design & Production والكود م.٢٠١، والورقة متحطوطة في مادة الاهتزازات حسب ترتيب فولدراتك. الملف سكان من غير طبقة نص، فاتقرأ من الصور، وفيه شخبطة وحلول مكتوبة بالقلم — **متنقلش**، الأسئلة بس هي اللي اتنقلت. الورقة كلها مسائل وتعريفات من غير اختيارات، ورسوماتها (القرص، الماكينة، البورتين، القضيبين) في صورة الورقة."
+  },
+  {
+   "id": "vib-final-2023",
+   "title": "ميدترم نوفمبر ٢٠٢٣ — Mechanical Vibrations (MDP 322)",
+   "date": "نوفمبر ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 1,
+   "question_count": 2,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-final-2023.pdf",
+   "note": "اسم الملف بيقول final، لكن الهيدر المطبوع بيقول **Midterm Exam — Nov. 2023**، فاتحطت كامتحان ميدترم زي ما الورقة نفسها بتقول: سؤالين (10+10) على صفحة واحدة، ساعة ونص، MDP 322. المفاجأة إن الملف صفحتين: الصفحة التانية مش من الورقة دي — فيها سؤال (4) وسؤال (5) بـ20 درجة لكل واحد (نظام التورشن وربع العربية) من غير أي هيدر ولا تاريخ، فمش متنقلة ومسيبة بره زي ما اتفقنا؛ موجودة في نفس الـPDF لو حبيت تشوفها. الملف سكان من غير طبقة نص وفيه كتابة بالقلم — **متنقلش**، الأسئلة بس."
   }
  ],
  "questions": [
@@ -217,6 +229,26 @@
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
     "الرسم: قضيبين منتظمين m1 و m2، الأول مسنود عند 3L/4 بنابض k1، والتاني على مسند بنوابض k2 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2023",
+   "number": 1,
+   "text": "Question (1) — (10 marks) The column of the water tank shown in figure 1 is of l = 100 m high and is made of reinforced concrete with a tubular cross section of inner diameter d_i = 2.5 m and outer diameter d_o = 3 m. The tank has a mass of m = 275000 kg when filled with water. By neglecting the mass of the column and assuming the Young's modulus of reinforced concrete as E = 30 GPa, determine the following: a) The natural frequency and its period of the transverse vibration of the water tank. b) The vibration response of the water tank due to an initial displacement of 25 cm. Plot the response. c) The maximum values of the velocity and acceleration experienced by the water tank.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Course Code: MDP 322 — Level: 3rd Year — Department: Mech. Design and Prod. — Term No.: 1st — Midterm Exam — Date: Nov. 2023 — Time: 1.5 Hrs. — No. of pages: 1 — No. of questions: 2.",
+    "الرسم (Figure 1): خزان مياه على عمود خرساني طوله l، والقطاع aa بقطر داخلي d_i وخارجي d_o — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2023",
+   "number": 2,
+   "text": "Question (2) — (10 marks) A machine weights 500 N is mounted on a foundation that can be modeled as a spring with equivalent stiffness k = 50 kN/m and a damper with equivalent damping constant c = 400 N.s/m, as shown in figure 2. The machine excited and then starts to vibrate freely. If the initial displacement and velocity of the machine are x₀ = 8 mm and ẋ₀ = −31.392 mm/s, respectively, it is required to: a) Derive the equation of motion that govern the machine vibration. b) Determine the motion frequency and its period. c) Determine the amplitude of the motion. d) Plot the response of the machine.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Course Code: MDP 322 — Level: 3rd Year — Department: Mech. Design and Prod. — Term No.: 1st — Midterm Exam — Date: Nov. 2023 — Time: 1.5 Hrs. — No. of pages: 1 — No. of questions: 2.",
+    "الرسم (Figure 2): كتلة m على نابض k ومخمد c، مع إزاحة x(t) — الرسم في صورة الورقة."
    ]
   }
  ]
