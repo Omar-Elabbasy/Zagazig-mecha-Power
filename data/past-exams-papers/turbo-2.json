@@ -18,23 +18,6 @@
    "note": "الورقة مطبوع في هيدرها (Mid Term Exam- Nov, 2026)، والاسم القديم كان «ميد ٢٠٢٧» على حسب اسم الملف — الاسم والتاريخ اتصححوا من الهيدر. صفحة الأسئلة فيها السؤالين متنقلين."
   },
   {
-   "id": "turbo-comp-final",
-   "title": "تجميعة فاينل — مراجعة ZigZag",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "date": "٢٠٢٦",
-   "pages": 5,
-   "pdf": "exams/papers/turbo-2/turbo-comp-final.pdf",
-   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
-   "images": [
-    "exams/papers/turbo-2/turbo-comp-final-p-01.jpg",
-    "exams/papers/turbo-2/turbo-comp-final-p-02.jpg",
-    "exams/papers/turbo-2/turbo-comp-final-p-03.jpg",
-    "exams/papers/turbo-2/turbo-comp-final-p-04.jpg",
-    "exams/papers/turbo-2/turbo-comp-final-p-05.jpg"
-   ]
-  },
-  {
    "id": "turbo-final-2026",
    "title": "فاينل يناير ٢٠٢٦",
    "kind": "final",
@@ -47,24 +30,7 @@
     "exams/papers/turbo-2/turbo-final-2026-p-02.jpg",
     "exams/papers/turbo-2/turbo-final-2026-p-03.jpg"
    ],
-   "note": "الورقة دي مش ورقة كاملة، فمش متنزّلة في صفحة الأسئلة وموجودة هنا كصور بس: السؤال الأول ناقص من السكان خالص (الملف بيبدأ من «Question 2»)، وصفحة منها عليها برواز غلاف مختلف (Code: MPE423 — End Term Exam — Date: 14/1/2026) وآخرها جدول خصائص الهوا، فمينفعش تتقرا كامتحان كامل. زي ما هي في الأصل، ومش من عندنا."
-  },
-  {
-   "id": "turbo-comp-mid",
-   "title": "تجميعة ميد — مراجعة ZigZag",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "date": "٢٠٢٥",
-   "pages": 5,
-   "pdf": "exams/papers/turbo-2/turbo-comp-mid.pdf",
-   "note": "تجميعة مراجعة من ZigZag Club — فهرس محاضرات وملفات وفيديوهات للمادة، مش ورقة امتحان. حطيناها هنا لأنها في نفس فولدر الامتحانات في الدرايف.",
-   "images": [
-    "exams/papers/turbo-2/turbo-comp-mid-p-01.jpg",
-    "exams/papers/turbo-2/turbo-comp-mid-p-02.jpg",
-    "exams/papers/turbo-2/turbo-comp-mid-p-03.jpg",
-    "exams/papers/turbo-2/turbo-comp-mid-p-04.jpg",
-    "exams/papers/turbo-2/turbo-comp-mid-p-05.jpg"
-   ]
+   "note": "الصفحات كانت مرتّبة غلط في الملف الأصلي فاترتّبت حسب أرقام الصفحات المطبوعة، وفيه هيدرين مطبوعين مختلفين على نفس الورقة، وQuestion 1 مش موجود في السكان."
   },
   {
    "id": "turbo-mid-2025",
@@ -102,22 +68,6 @@
    "note": "٤ أسئلة بدرجات، والسؤال ٣ فيه جزءين مستقلين (3.a) و(3.b) اتفصلوا كسؤالين. الأسئلة في أول صفحات الملف والباقي حلول مطبوعة — الحلول مش متنقلة. الملف تحت exams/papers/turbo/. في السؤال ٢ المعطى المطبوع 250 m/s والحل المطبوع جواه بيستخدم 240 m/s — التناقض مطبوع في الورقة نفسها."
   },
   {
-   "id": "turbo-mid-2023",
-   "title": "ميد ٢٠٢٣ — حل بخط اليد (مركزات طرد مركزي)",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٣",
-   "pages": 4,
-   "pdf": "exams/papers/turbo-2/turbo-mid-2023.pdf",
-   "note": "الملف ده كراسة حلول بخط اليد (٤ صفحات) عنوانها «Mid 2023 << centrifugal compressors >>» — مفيش ورقة أسئلة مطبوعة معاها، ومعطيات المسألة كلها مكتوبة بخط اليد جوه الحل نفسه. فمفيش تفريغ أسئلة هنا، والورقة عايشة في صفحة الورق كصور بس. الحل زي ما هو في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/turbo-2/turbo-mid-2023-p-01.jpg",
-    "exams/papers/turbo-2/turbo-mid-2023-p-02.jpg",
-    "exams/papers/turbo-2/turbo-mid-2023-p-03.jpg",
-    "exams/papers/turbo-2/turbo-mid-2023-p-04.jpg"
-   ]
-  },
-  {
    "id": "turbo-mid-2024",
    "title": "ميد خريف ٢٠٢٣/٢٠٢٤",
    "kind": "mid",
@@ -127,6 +77,17 @@
    "pdf": "exams/papers/turbo-2/turbo-mid-2024.pdf",
    "images": [
     "exams/papers/turbo-2/turbo-mid-2024-p-01.jpg"
+   ],
+   "note": "ميد ٢٠٢٣ — سؤالين: (١) مركز طرد مركزي: تصميم بمعدل تدفق ٧٫٥ كجم/ث، درجة حرارة سكون الدخل ٣٠٠ كلفن، ضغط ١٠٠ كيلوباسكال، زاوية الريشة عند طرف المدخل ٥٠°، نسبة قطر الصرة للطرف ٠٫٥، وريش خارجة قطرية. (٢) ضاغط محوري: درجة رد فعل ٥٠٪، قطر متوسط ٣٦ سم، سرعة ١٨٠٠٠ لفة/دقيقة، ارتفاع ريشة عند الدخول ٦ سم، زوايا هواء ٢٥°، سرعة محورية ١٨٠ م/ث، معامل الشغل ٠٫٨٨، كفاءة المرحلة ٠٫٨٥، والكفاءة الميكانيكية ٠٫٩٦٧. في الدرايف كراسة حلول بخط اليد عنوانها «Mid 2023 << centrifugal compressors >>» — ٤ صفحات، فيها حل السؤالين بالمعطيات دي نفسها، ومرفوعة هنا كزر تحميل تاني على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/turbo-2/turbo-mid-2024.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/turbo-2/turbo-mid-2024-sol.pdf"
+    }
    ]
   },
   {
