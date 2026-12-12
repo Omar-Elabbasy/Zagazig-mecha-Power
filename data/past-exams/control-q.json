@@ -1,0 +1,329 @@
+{
+ "subject": "التحكم في منظومات القوى الميكانيكية — Control",
+ "generated_at": "2026-12-12",
+ "paper_count": 6,
+ "question_count": 27,
+ "notes": [
+  "امتحانات التحكم في منظومات القوى الميكانيكية (DPE 427 / DPE 401 / MEC 202) — الفرقة التالتة، الترم الثاني، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو حلول أو علامات مكتوبة على الأوراق مش منقولة، وملفات الحلول فيها الحلول المطبوعة الأصلية وسايبينها كروت لوحدها."
+ ],
+ "papers": [
+  {
+   "id": "ctrl-oral-2026",
+   "title": "شفوي ١٩/٥/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/control/ctrl-oral-2026.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "شفوي مايو ٢٠٢٦ — ٦ أسئلة، والمدة ساعة ونص، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Department، Third Year Mechanical Power، Mechanical power system control، Time: One and half hour، 3rd year Mechanical power-Mechanical power system Control exam-May 2026 (oral)، والأسماء: M. H. Gobran و M.A. Elgamal، بتاريخ 19/5/2026.",
+   "question_count": 6
+  },
+  {
+   "id": "ctrl-oral-2025",
+   "title": "شفوي ١٩/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "شفوي",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "pdf": "exams/papers/control/ctrl-oral-2025.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "شفوي مايو ٢٠٢٥ — ٦ أسئلة، والمدة ساعة ونص، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Department، Third Year Mechanical Power، Mechanical powers system control، Time: One and half hour، Third year Mechanical power Mechanical powers system Control exam May 2025، والأسماء: M. H. Gobran و A H Hassauen و M.A. Elgamal، بتاريخ 19/5/2025.",
+   "question_count": 6
+  },
+  {
+   "id": "ctrl-final-2023-mecha",
+   "title": "فاينل ١٥/١/٢٠٢٣ — ميكاترونكس",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-final-2023-mecha.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "فاينل ١٥/١/٢٠٢٣ (برنامج الميكاترونكس) — ٦ أسئلة، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Name: Control Theory، Department: Mechatronic Program، Course Code: MEC 202، Level: 200، Final Term Exam، Date: 15/1/2023، Time: 3 hrs، No. of Pages: 2 — وتعليمات الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يتم تصحيح أي إجابات بالقلم الرصاص». الورقة برنامج الميكاترونكس بنفس كود المادة (MEC 202) اللي في امتحانات الميد، وسايبينها زي ما هي في الفولدر.",
+   "question_count": 6
+  },
+  {
+   "id": "ctrl-mid-2019",
+   "title": "ميد ٣٠/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-mid-2019.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "ميد أبريل ٢٠١٩ — ٤ أسئلة (٥ + ٥ + ١٠ + ١٠ = ٣٠ درجة)، والمدة ساعة وربع، والورقة صفحتين. الهيدر المطبوع: DPE 427: Dynamics and control of mechanical systems، April 2019 (power dept.)، Midterm، time:1.15، points 30 — وتعليمات الورقة: «Results and illustrative sketches are highly evaluated».",
+   "question_count": 4
+  },
+  {
+   "id": "ctrl-final-2022-sol",
+   "title": "حل فاينل ١١/٤/٢٠٢٢",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-final-2022-sol.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "حل فاينل ١١/٤/٢٠٢٢ — سؤالين، والدرجة الكلية ٥٠. الهيدر المطبوع: Course: Dynamics and Control of Mechanical/Power Systems (DPE 427/DPE 401)، Date: 11/4/2022، Grade: 50. الملف ده فيه الحلول المطبوعة مع الأسئلة — سايبينه كارت لوحده بعنوان واضح إنه حل، ومش بننقل الحلول في صفحة الأسئلة. ورقة الامتحان الأصلية لوحدها مش موجودة في الفولدر.",
+   "question_count": 2
+  },
+  {
+   "id": "ctrl-mid-2021-sol",
+   "title": "حل ميد ٦/١٢/٢٠٢١",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/control/ctrl-mid-2021-sol.pdf",
+   "course": "التحكم في منظومات القوى الميكانيكية — Control",
+   "note": "حل ميد ٦/١٢/٢٠٢١ — ٣ أسئلة (١٠ درجات لكل سؤال)، والدرجة الكلية ٣٠. الهيدر المطبوع: Course: Control Theory (MEC 202)، Midterm Exam، Date: 6/12/2021، Grade: 30. الملف ده فيه الحلول المطبوعة مع الأسئلة — سايبينه كارت لوحده بعنوان واضح إنه حل، ومش بننقل الحلول في صفحة الأسئلة. ورقة الامتحان الأصلية لوحدها مش موجودة في الفولدر.",
+   "question_count": 3
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 1,
+   "text": "سؤال ١ — نظام ميكانيكي زي في الشكل: النظام بيبدأ من السكون ويتحرك بقوة نبضة وحدة δ(t). إيه الإزاحة X(t)؟",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 2,
+   "text": "سؤال ٢ — نظام unity feedback زي في الشكل: احسب steady state error لما الدخل R = 3/s − 1/s² + 1/(2s³).",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 3,
+   "text": "سؤال ٣ — النظام في الشكل له وحدة step input، وعايزين steady state error = ١٠٪. احسب قيمة K.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 4,
+   "text": "سؤال ٤ — اختصر الـ block diagram للنظام في الشكل.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 5,
+   "text": "سؤال ٥ — احسب مدى قيم k اللي تخلي النظام مستقر، وكمان cross over frequency، لمعادلة الخصائص F(S) = S (S² + S + 1) (S + 4) + K = 0.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2026",
+   "number": 6,
+   "text": "سؤال ٦ — نظام درجة حرية واحدة (spring-mass-damper): صلابة السوسته ٢٠ كيلونيوتن/م، الكتلة ٠٫٠٥ كجم، معامل التخميد ٢٠ نيوتن·ث/م. احسب (أ) التردد الطبيعي غير المخمد بالراديان/ث والهرتز. (ب) معامل التخميد. (ج) التردد الطبيعي المخمد بالراديان/ث والهرتز.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical power system control، Third Year Mechanical Power، May 2026، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 1,
+   "text": "سؤال ١ — فكّ معادلة لابلاس دي إلى كسور جزئية واحصل على الاستجابة الزمنية: Y(S) = 2S / ((S + 1)(S + 2)).",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 2,
+   "text": "سؤال ٢ — احسب دالة التحويل لنظام spring-mass-damper زي في الشكل (قوة f(t)، كتلة m، صلابة k، مخمد c).",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 3,
+   "text": "سؤال ٣ — نظام درجة حرية واحدة: صلابة السوسته ٢٠ كيلونيوتن/م، الكتلة ٠٫٠٥ كجم، معامل التخميد ٢٠ نيوتن·ث/م. احسب (أ) التردد الطبيعي غير المخمد بالراديان/ث والهرتز. (ب) معامل التخميد. (ج) التردد الطبيعي المخمد بالراديان/ث والهرتز.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 4,
+   "text": "سؤال ٤ — افحص استقرار النظام S⁵ + 2S⁴ + 2S³ + 4S² + 4S + 8 باستخدام معيار Routh-Hurwitz.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 5,
+   "text": "سؤال ٥ — احسب معاملات الخطأ الاستاتيكي للموضع (Kp) والسرعة (Kv) والتسارع (Ka) لنظام unity feedback دالة تحويله G(S) = 100 / ((0.1S + 1)(4S + 2))، وكمان الـ steady state error ess لوحدة step input.",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-oral-2025",
+   "number": 6,
+   "text": "سؤال ٦ — نظام من الرتبة التانية بيتحكم في السرعة، بحيث ζ = 0.6 وωn = 5 راديان/ث. احسب المواصفات العابرة لوحدة step input (ωd، Tr، Tp، Np، Ts، وφ).",
+   "options": [],
+   "context": [
+    "Oral Exam، Mechanical powers system control، Third Year Mechanical Power، May 2025، Time one and half hour، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 1,
+   "text": "Question # 1 [١٢ درجة] — (١) احصل على نموذج الحالة (state space) للنظام اللي دالة تحويله Y(s)/U(s) = (5s² + 7s + 9) / (s³ + 8s² + 6s + 2). (٢) احصل على دالة التحويل C(s)/R(s) للنظام في الشكل ١.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 2,
+   "text": "Question # 2 [١٣ درجة] — (١) النظام موصوف بـ ẋ = [[0, 1], [−k, −(k·α)]] x + [[0],[k]] u وy = [1 0] x: احسب دالة التحويل. (٢) نظام الخزانات في الشكل ٢: اكتب معادلات النظام في الزمن وارسم الـ block diagram لما الدخل qᵢ والخرج h₃.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 3,
+   "text": "Question # 3 [٦ درجات] — نظام تحكم زي في الشكل: إيه قيمة كسب المكبر K وثابت التغذية العكسية k_b اللي يدّوا أقصى overshoot M_p = 0.2 وزمن قمة t_p = ١ ثانية؟ واحسب زمن الصعود وزمن الاستقرار.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 4,
+   "text": "Question # 4 [٦ درجات] — حدد معاملات خطأ الموضع والسرعة والتسارع لنظام feedback بتغذية عكسية وحدة دالة تحويله المفتوحة G(s) = 60 / ((1 + 0.1s)(1 + 1.5s))، وكمان الخطأ الاستاتيكي لوحدة step وunit ramp وunit acceleration t²/2.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 5,
+   "text": "Question # 5 [٧ درجات] — نظام تحكم في الموضع عزم قصوره J = 1200 كجم·م² وكسب المتحكم k = 1300 نيوتن·م/دقيقة زي في الشكل. لو النظام اتعمل له critical damping بتغذية عكسية للسرعة الخارجة، احسب الخطأ الاستاتيكي للموضع الناتج عن سرعة دخل ٨ لفة/دقيقة. ولو اتضاف للمتحكم تحكم مشتق بثابت زمني T_d = 0.1 ثانية واتظبطت التغذية العكسية للسرعة لتدّي critical damping، احسب الخطأ الاستاتيكي الجديد.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2023-mecha",
+   "number": 6,
+   "text": "Question # 6 [٦ درجات] — (أ) ارسم الحالات التلاتة لأماكن الأقطاب في مستوى s اللي تخلي نظام الـ feedback في حالة sustain وعلاقتهم بالاستقرار. (ب) استخدم معيار Routh-Hurwitz لتحديد مدى قيم K اللي تستقر بيها النظام المغلق في الشكل، وقيمة K اللي تخلي النظام marginally stable، والـ cross-over frequency المقابلة.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Control Theory MEC 202، Mechatronic Program، Level 200، Date 15/1/2023، Time 3 hrs."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2019",
+   "number": 1,
+   "text": "Question #1 [٥ درجات] — الشكل بيوضح مخطط (physical realization) لنظام تحكم في درجة حرارة غرفة. ارسم الـ block diagram اللي يمثّل العملية، وبيّن العناصر الرئيسية لنظام التحكم بالـ feedback على الرسم.",
+   "options": [],
+   "context": [
+    "Midterm Exam، DPE 427 Dynamics and control of mechanical systems، April 2019 (power dept.)، Time 1.15، Points 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2019",
+   "number": 2,
+   "text": "Question #2 [٥ درجات] — لدالة في مستوى s: F(s) = (5s² + 8s − 5) / (s²(s² + 2s + 5)): (أ) عدّ وحدد الأصفار والأقطاب وارسم أماكنها. (ب) احسب القيم الابتدائية والنهائية. (ج) احسب f(t) وتحقق من النتائج اللي حصلت عليها في (ب).",
+   "options": [],
+   "context": [
+    "Midterm Exam، DPE 427 Dynamics and control of mechanical systems، April 2019 (power dept.)، Time 1.15، Points 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2019",
+   "number": 3,
+   "text": "Question #3 [١٠ درجات] — احصل على دالة التحويل G(s) = C(s)/R(s) لنظام التحكم الممثّل بالـ block diagram في الشكل.",
+   "options": [],
+   "context": [
+    "Midterm Exam، DPE 427 Dynamics and control of mechanical systems، April 2019 (power dept.)، Time 1.15، Points 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2019",
+   "number": 4,
+   "text": "Question #4 [١٠ درجات] — التصميم المفهومي لنظام هيدروليكي للتحكم في سرعة prime mover (محرك أو توربين): سرعة الدخل المطلوبة ωr بتتحدد من موضع الخانق على potentiometer دخل بجهد e_r = k_r·ω_r، والسرعة المتحكَّم فيها ωo بتتقاس بـ tachometer بجهد تغذية عكسية e_o = k_o·ω_o، والمكبر بيحدد جهد الخطأ (e_r − e_o) ويدّي تيار i = k_a(e_r − e_o)، وصمام السيرفو بيدخل سائل هيدروليكي على ناحية من الـ actuator حسب اتجاه التيار، ودالة تحويل صمام السيرفو بين التيار i وإزاحة الـ spool هي X(s) = (ωn²/(s² + 2ζωn s + ωn²)) I(s)، وموضع صمام التحكم في الوقود y_a له m وc وk بحيث تغير تدفق الوقود q_f = k_f·y_a بيغيّر سرعة الـ prime mover، وعزم المحرك T = k_t·q_f، والحمل فيه عزم قصور I واحتكاك لزج بمعامل C: احسب الـ block diagram الممثّل ودالة التحويل الكلية ωo(s)/ωr(s). (ملحوظة: الـ hydraulic actuator له A مساحة المكبس، K_v ميل تدفق صمام الـ spool، وK_p ميل تدفق الضغط.)",
+   "options": [],
+   "context": [
+    "Midterm Exam، DPE 427 Dynamics and control of mechanical systems، April 2019 (power dept.)، Time 1.15، Points 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2022-sol",
+   "number": 1,
+   "text": "Question # 1 — بالنظر للـ block diagram في الشكل ١، احسب دالة التحويل Y(s)/R(s).",
+   "options": [],
+   "context": [
+    "Final Exam — with printed solutions، Dynamics and Control of Mechanical/Power Systems DPE 427/DPE 401، Date 11/4/2022، Grade 50."
+   ]
+  },
+  {
+   "paper_id": "ctrl-final-2022-sol",
+   "number": 2,
+   "text": "Question # 2 — النظام الهيدروليكي في الشكل ٢ (تلات خزانات بمقاطع A₁ وA₂ وA₃ ومقاومات تدفق R₁ وR₂ وR₃، والدخل qᵢ والخرج q_o، ومناسيب السائل h₁ وh₂ وh₃): اكتب معادلات النظام في مجال s.",
+   "options": [],
+   "context": [
+    "Final Exam — with printed solutions، Dynamics and Control of Mechanical/Power Systems DPE 427/DPE 401، Date 11/4/2022، Grade 50."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2021-sol",
+   "number": 1,
+   "text": "Question # 1 [١٠ درجات] — مستوى الماء h(t) بيتحكم فيه نظام open-loop زي في الشكل ١: محرك DC بيتحكم فيه بتيار عضو إنتاج i_a(t) بيلف عمود بيفتح صمام. مفاعلة المحرك مهملة، والاحتكاك الدوراني للمحرك والصمام مهمل، والعلاقة بين ارتفاع الماء h(t) وزاوية العمود θ(t): h(t) + ∫h(t)dt − ∫1.6 θ(t)dt = 0. وثابت عزم المحرك k_t = 10، وثابت الـ back emf k_b = 10، وعزم القصور للمحرك والعمود والصمام J = 0.006 كجم·م². ارسم الـ block diagram للنظام لما الدخل v(t) والخرج h(t).",
+   "options": [],
+   "context": [
+    "Midterm Exam — with printed solutions، Control Theory MEC 202، Date 6/12/2021، Grade 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2021-sol",
+   "number": 2,
+   "text": "Question # 2 [١٠ درجات] — احسب تحويل لابلاس للإشارة y(t) اللي في الشكل ٢.",
+   "options": [],
+   "context": [
+    "Midterm Exam — with printed solutions، Control Theory MEC 202، Date 6/12/2021، Grade 30."
+   ]
+  },
+  {
+   "paper_id": "ctrl-mid-2021-sol",
+   "number": 3,
+   "text": "Question # 3 [١٠ درجات] — للدايرة الكهربية في الشكل ٣، احسب دالة التحويل V_o(s)/V_i(s).",
+   "options": [],
+   "context": [
+    "Midterm Exam — with printed solutions، Control Theory MEC 202، Date 6/12/2021، Grade 30."
+   ]
+  }
+ ]
+}
