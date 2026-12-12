@@ -5,6 +5,20 @@
  "note": "",
  "papers": [
   {
+   "id": "math-mid-2023",
+   "title": "ميد ٢٢/١١/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/math/math-mid-2023.pdf",
+   "images": [
+    "exams/papers/math/math-mid-2023-p-01.jpg",
+    "exams/papers/math/math-mid-2023-p-02.jpg",
+    "exams/papers/math/math-mid-2023-p-03.jpg"
+   ]
+  },
+  {
    "id": "math-final-2022",
    "title": "فاينل ١٥/١/٢٠٢٢",
    "kind": "final",
@@ -22,17 +36,16 @@
    ]
   },
   {
-   "id": "math-mid-2023",
-   "title": "ميد ٢٢/١١/٢٠٢٣",
+   "id": "math-mid-2021",
+   "title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "date": "٢٨/١١/٢٠٢١",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٣",
    "pages": 3,
-   "pdf": "exams/papers/math/math-mid-2023.pdf",
+   "pdf": "exams/papers/math/math-mid-2021.pdf",
    "images": [
-    "exams/papers/math/math-mid-2023-p-01.jpg",
-    "exams/papers/math/math-mid-2023-p-02.jpg",
-    "exams/papers/math/math-mid-2023-p-03.jpg"
+    "exams/papers/math/math-mid-2021-p-01.jpg",
+    "exams/papers/math/math-mid-2021-p-02.jpg",
+    "exams/papers/math/math-mid-2021-p-03.jpg"
    ]
   },
   {
@@ -53,6 +66,18 @@
    ]
   },
   {
+   "id": "math-mid-2020",
+   "title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "date": "١٢/١٢/٢٠٢٠",
+   "kind": "mid",
+   "pages": 2,
+   "pdf": "exams/papers/math/math-mid-2020.pdf",
+   "images": [
+    "exams/papers/math/math-mid-2020-p-01.jpg",
+    "exams/papers/math/math-mid-2020-p-02.jpg"
+   ]
+  },
+  {
    "id": "math-final-2019",
    "title": "فاينل ٢٨/١٢/٢٠١٩",
    "kind": "final",
@@ -69,6 +94,19 @@
     "exams/papers/math/math-final-2019-p-05.jpg",
     "exams/papers/math/math-final-2019-p-06.jpg",
     "exams/papers/math/math-final-2019-p-07.jpg"
+   ]
+  },
+  {
+   "id": "math-mid-2019",
+   "title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "date": "٠٩/١١/٢٠١٩",
+   "kind": "mid",
+   "pages": 3,
+   "pdf": "exams/papers/math/math-mid-2019.pdf",
+   "images": [
+    "exams/papers/math/math-mid-2019-p-01.jpg",
+    "exams/papers/math/math-mid-2019-p-02.jpg",
+    "exams/papers/math/math-mid-2019-p-03.jpg"
    ]
   },
   {
