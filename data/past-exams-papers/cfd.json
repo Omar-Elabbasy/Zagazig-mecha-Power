@@ -27,19 +27,6 @@
    ]
   },
   {
-   "id": "cfd-final-2026",
-   "title": "فاينل ٢٠٢٦",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2026.pdf",
-   "images": [
-    "exams/papers/cfd/cfd-final-2026-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2026-p-02.jpg"
-   ]
-  },
-  {
    "id": "cfd-mid-2025",
    "title": "ميد خريف ٢٠٢٦/٢٠٢٧",
    "kind": "mid",
@@ -131,11 +118,22 @@
    "kind": "final",
    "date": "العام الدراسي ٢٠٢٥-٢٠٢٦",
    "pages": 2,
-   "pdf": "exams/papers/cfd/cfd-final-2025.pdf",
+   "pdf": "exams/papers/cfd/cfd-final-2026.pdf",
    "images": [
-    "exams/papers/cfd/cfd-final-2025-p-01.jpg",
-    "exams/papers/cfd/cfd-final-2025-p-02.jpg"
-   ]
+    "exams/papers/cfd/cfd-final-2026-p-01.jpg",
+    "exams/papers/cfd/cfd-final-2026-p-02.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "نسخة واضحة",
+     "file": "exams/papers/cfd/cfd-final-2026.pdf"
+    },
+    {
+     "label": "نسخة ممسوحة (فيها شخبطة الطالب)",
+     "file": "exams/papers/cfd/cfd-final-2025.pdf"
+    }
+   ],
+   "note": "الامتحان ده كان متنزل مرتين بنفس الأسئلة (نسخة واضحة ونسخة ممسوحة فيها شخبطة الطالب)، فبقى ورقة واحدة والنسختين في سطر التحميل تحت. الهيدر مطبوع فيه Academic year: 2025-2026 من غير تاريخ يوم."
   },
   {
    "id": "cfd-final-2024",
