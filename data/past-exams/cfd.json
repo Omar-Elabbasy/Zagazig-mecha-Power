@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 4,
- "question_count": 171,
+ "paper_count": 5,
+ "question_count": 202,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -51,6 +51,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-final-2020.pdf",
    "note": "الورقة ٨ صفحات + ورقة إجابات (A. Sheet)، والهيدر بيقول No. of Questions: 3 وTotal Score: 100: السؤال الأول ٨٠ بند (٨٠ درجة)، والسؤال التاني والتالت مسألتين (١٠ + ١٠ درجات). أغلب معادلات الورقة وأشكالها مطبوعة صور، فاتقرت من صور الصفحات نفسها واتنقلت زي ما هي. الأشكال نفسها (الشبكات، رسم الحلين Solution (1) و(2)، رسم Lax-Wendroff، حزمة الأنابيب في 47، أشكال 44–46 و49، وشبكة 6×6 في السؤال ٣) مطبوعة في الورقة ومش متنقلة. البنود 65–80 صح/خطأ، والورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False. في البند 40 الاختيار التالت مطبوع (a) Y-momentum بدل (c) — زي ما هو في الأصل. السكان فيه تظليل برتقالي على اختيارات الطالب، وده متنقلش."
+  },
+  {
+   "id": "cfd-mid-2018",
+   "title": "ميد ١٤/١١/٢٠١٨ — MPE 424 Computational Methods",
+   "date": "14/11/2018",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 3,
+   "question_count": 31,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-mid-2018.pdf",
+   "note": "ميدتريم، والهيدر بيقول No. of Pages: 4 لكن السكان اللي عندنا ٣ صفحات بس وفيها الورقة كاملة لآخرها (End of Exam)، والورقة مطبوعة Model (3) وTerm No.: Four. أغلب معادلات الورقة وأشكالها مطبوعة صور، فاتقرت من صور الصفحات التلاتة واتنقلت زي ما هي. في البند 6 الاختيار (a) مطبوع فيه علامة = مكان علامة − بين f_i+4 و4f_i+3 و4f_i+1 — زي ما هو في الأصل. في السؤال (٢) معامل الانتشار مطبوع α = 25 m²/s زي ما هو في الورقة. البنود 25–30 صح/خطأ، والورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False. السكان فيه تظليل فسفوري على اختيارات الطالب (وفي البند 9 شطب على اختيار)، وده متنقلش."
   }
  ],
  "questions": [
@@ -4425,6 +4437,790 @@
     "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 5/1/2020 — Time: 3 Hrs — No. of Pages: 8+ A. Sheet — Total Score: 100 — No. of Questions: 3, Model (1).",
     "السؤال (٣): Solve the following problem in the answer booklet (١٠ درجات).",
     "شكل الشبكة 6 × 6 مرسوم مع السؤال في صفحة ٨، وعليه مواضع u1 (تحت) وu2 (شمال) وu3 (فوق) وu4 (يمين). آخر الورقة: End of Exam."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 1,
+   "text": "The general form of the system of first order PDEs is given by: … + [A] ∂∅/∂x + [B] ∂∅/∂y + ∅ = 0 (أول المعادلة مقطوع في الورقة زي ما هو مطبوع)",
+   "options": [
+    {
+     "key": "a",
+     "text": "x"
+    },
+    {
+     "key": "b",
+     "text": "∂∅/∂z"
+    },
+    {
+     "key": "c",
+     "text": "∂∅/∂t"
+    },
+    {
+     "key": "d",
+     "text": "∂²∅/∂x²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 2,
+   "text": "An initial condition is a requirement for which the dependent variable is specified at ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Some boundary state"
+    },
+    {
+     "key": "b",
+     "text": "Some initial state"
+    },
+    {
+     "key": "c",
+     "text": "any state"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 3,
+   "text": "The first forward difference approximation of ∂f/∂x of order (∆X):",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i+1 − f_i)/∆X + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − f_i−1)/∆X + o(∆X)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−1 + f_i)/∆X"
+    },
+    {
+     "key": "d",
+     "text": "(f_i−1 + f_i+1)/2∆X"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 4,
+   "text": "The central difference approximation of ∂f/∂x is of order………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "∆X"
+    },
+    {
+     "key": "b",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "c",
+     "text": "(∆X)²"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 5,
+   "text": "The backward difference approximation of ∂²f/∂x² is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i − 2f_i−1)/(∆X)² + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − 2f_i−1 + f_i−2)/(∆X)² + o(∆X)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−2 + f_i − f_i−1)/(∆X)²"
+    },
+    {
+     "key": "d",
+     "text": "(f_i − f_i−1)/∆X + o(∆X)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 6,
+   "text": "The forward difference approximation of order (∆X) for ∂⁴f/∂x⁴ is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/(∆X)⁴)[f_i+4 = 4f_i+3 + 6f_i+2 = 4f_i+1 + f_i] (العلامات مطبوعة = في الأصل)"
+    },
+    {
+     "key": "b",
+     "text": "(1/(∆X)³)[f_i+4 − 3f_i+3 + 6f_i+2 + f_i]"
+    },
+    {
+     "key": "c",
+     "text": "(1/(∆X)⁴)[2f_i+4 − 4f_i+3 + 6f_i+2 + 4f_i+1 − f_i]"
+    },
+    {
+     "key": "d",
+     "text": "(1/(∆X)³)[f_i+4 − f_i−2 + 6f_i+2 + f_i]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 7,
+   "text": "The unsteady heat conduction equation is …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "elliptic"
+    },
+    {
+     "key": "c",
+     "text": "hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "modified elliptic"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 8,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two-dimensional"
+    },
+    {
+     "key": "b",
+     "text": "three-dimensional"
+    },
+    {
+     "key": "c",
+     "text": "ODE"
+    },
+    {
+     "key": "d",
+     "text": "one-space dimension"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 9,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Third order"
+    },
+    {
+     "key": "b",
+     "text": "second order"
+    },
+    {
+     "key": "c",
+     "text": "no order"
+    },
+    {
+     "key": "d",
+     "text": "first order"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 10,
+   "text": "u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n) : This equation is ………………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit-implicit"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 11,
+   "text": "شكل الشبكة (صفحة ١) — This graph represents an ………….formulation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "implicit"
+    },
+    {
+     "key": "c",
+     "text": "ODE"
+    },
+    {
+     "key": "d",
+     "text": "orthogonal"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "شكل البند 11 (صفحة ١): نقطة واحدة 'n+1' Unknown فوق، وثلاث نقط 'n' Known تحت (i−1, i, i+1)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 12,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α (u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² : This equation is ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "ODE"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 13,
+   "text": "شكل الشبكة (صفحة ٢) — This graph represents an ………….formulation.",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "implicit"
+    },
+    {
+     "key": "c",
+     "text": "PDE"
+    },
+    {
+     "key": "d",
+     "text": "ordinary"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "شكل البند 13 (صفحة ٢): نقط i−1 وi وi+1 على المستوى n+1 Unknown فوق، والمستوى n Known تحت."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 14,
+   "text": "In a linear PDE, there is ………of the dependent variable or its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Product"
+    },
+    {
+     "key": "b",
+     "text": "No product"
+    },
+    {
+     "key": "c",
+     "text": "Addition"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 15,
+   "text": "In a non Linear PDE, there is product of the………..and/or of its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dependent constant"
+    },
+    {
+     "key": "b",
+     "text": "variable"
+    },
+    {
+     "key": "c",
+     "text": "dependent variable"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 16,
+   "text": "The general form of the 2nd Order PDEs is given by: A ∂²∅/∂x² + B ∂²∅/∂x∂y + … + D ∂∅/∂x + E ∂∅/∂y + F∅ + G = 0",
+   "options": [
+    {
+     "key": "a",
+     "text": "C ∂∅/∂y"
+    },
+    {
+     "key": "b",
+     "text": "H ∂²∅/∂y²"
+    },
+    {
+     "key": "c",
+     "text": "C ∂²∅/∂y²"
+    },
+    {
+     "key": "d",
+     "text": "C∅"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 17,
+   "text": "For Hyperbolic PDE…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²-4DC> 0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC> 0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B>4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 18,
+   "text": "The equation y ∂²u/∂x² + ∂²u/∂y² = 0 for y < 0 is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 19,
+   "text": "The equation (1 − M²) ∂²∅/∂x² + ∂²∅/∂y² = 0 for M = 1 is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "Mixed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 20,
+   "text": "DuFort-Frankel method is ……… stable.",
+   "options": [
+    {
+     "key": "a",
+     "text": "conditionally"
+    },
+    {
+     "key": "b",
+     "text": "never"
+    },
+    {
+     "key": "c",
+     "text": "unconditionally"
+    },
+    {
+     "key": "d",
+     "text": "periodically"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 21,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α[β(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² + (1 − β)(u_i+1^n − 2u_i^n + u_i−1^n)/(∆x)²] : The Beta formulation is conditionally stable when………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "0 ≤ β < 0.5"
+    },
+    {
+     "key": "b",
+     "text": "0.5 ≤ β ≤ 1"
+    },
+    {
+     "key": "c",
+     "text": "0 ≤ β ≤ 1"
+    },
+    {
+     "key": "d",
+     "text": "1.5 ≤ β ≤ 2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 22,
+   "text": "(u_i,j^(n+1) − u_i,j^n)/∆t = α[(u_i+1,j^n − 2u_i,j^n + u_i−1,j^n)/(∆x)² + (u_i,j+1^n − 2u_i,j^n + u_i,j−1^n)/(∆y)²] : For the unsteady heat conduction equation in two-space dimensions, with dx = α ∆t/(∆x)², dy = α ∆t/(∆y)², the stability condition is ……………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "(dx + dy) ≤ 1"
+    },
+    {
+     "key": "b",
+     "text": "(dx + dy) ≤ 0.5"
+    },
+    {
+     "key": "c",
+     "text": "dx ≤ 0.5"
+    },
+    {
+     "key": "d",
+     "text": "(dx + dy) ≤ 2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 23,
+   "text": "شكل الشبكة (صفحة ٢) — This grid is called …………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "structured"
+    },
+    {
+     "key": "b",
+     "text": "uniform"
+    },
+    {
+     "key": "c",
+     "text": "biased"
+    },
+    {
+     "key": "d",
+     "text": "unstructured"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "شكل البند 23 (صفحة ٢): شبكة مشوهة على شكل ربع دايرة."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 24,
+   "text": "شكل الشبكة (صفحة ٣) — This graph represents ………….method.",
+   "options": [
+    {
+     "key": "a",
+     "text": "DuFort-Frankel"
+    },
+    {
+     "key": "b",
+     "text": "Richardson"
+    },
+    {
+     "key": "c",
+     "text": "Goodyear"
+    },
+    {
+     "key": "d",
+     "text": "Crank-Nicolson"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "شكل البند 24 (صفحة ٣): مستويين زمنيين n وn+1/2 وn+1 مع ∆t/2 و∆X."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 25,
+   "text": "This equation is backward in time and central in space: u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n)",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 26,
+   "text": "For parabolic PDE, Richardsom method is implicit.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 27,
+   "text": "For implicit formulation of parabolic PDE, the set of algebraic equations are put in matrix form.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 28,
+   "text": "For parabolic PDE, Crank-Nicolson method is explicit.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 29,
+   "text": "Elements of the unstructured grid are triangular.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 30,
+   "text": "Boundary Layer equations are parabolic.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (١): Choose the correct answer.",
+    "البنود 25–30: الورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2018",
+   "number": 31,
+   "text": "Solve the following problem in the attached sheet: A wall 0.5 meter thick and infinite in other directions (as shown in figure) has an initial uniform temperature (Ti) of 80 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 200 °C. The wall diffusivity coefficient is α = 25 m²/s. It is required to compute the temperature distribution within the wall as a function of time. The governing equation to be solved is the unsteady one-dimensional heat conduction equation, which in Cartesian coordinates is ∂T/∂t = α ∂²T/∂x². Use the Crank-Nicolson technique with the step sizes: Δx = 0.01, Δt = 0.02.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Term No.: Four — Zagazig University, Faculty of Engineering — Mid Term Exam — Date: 14-11-2018 — Time: 90 min — No. of Pages: 4 — No. of Questions: Model (3).",
+    "السؤال (٢): Solve the following problem in the attached sheet.",
+    "شكل الحيطة مطبوع في صفحة ٣: Ts على الجانبين، Ti جوه الحيطة، من x = 0 لـ x = L.",
+    "صيغة Crank-Nicolson مطبوعة مع السؤال: (u_i^(n+1) − u_i^n)/Δt = α(1/2)[(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(Δx)² + (u_i+1^n − 2u_i^n + u_i−1^n)/(Δx)²]."
    ]
   }
  ],
