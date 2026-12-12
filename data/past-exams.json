@@ -387,7 +387,8 @@
      "term": "الترم الثاني",
      "slug": "hydraulics",
      "papers": "data/past-exams-papers/hydraulics.json",
-     "papers_slug": "hydraulics"
+     "papers_slug": "hydraulics-papers",
+     "data": "data/past-exams/hydraulics.json"
     },
     {
      "course": "الأثر البيئي للمشروعات (EIA)",
