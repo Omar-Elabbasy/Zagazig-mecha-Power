@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 10,
- "question_count": 53,
+ "paper_count": 12,
+ "question_count": 59,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -136,6 +136,30 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-final-2022-takh.pdf",
    "note": "امتحان **تخلفات** (دور ثان) — ديسمبر ٢٠٢٢ — مكتوب على الهيدر Final Examination (تخلفات)، ٦ أسئلة على صفحتين، ٣ ساعات، م.٢٠١، قسم Mech. Design & Production. **الملف فيه صفحة واحدة بس من صفحتين**: الأسئلة ١ و ٢ و ٣ (12/12/12) هي اللي موجودة، والأسئلة ٤ و ٥ و ٦ اللي المفروض تكون في الصفحة التانية مش موجودة في السكان — مسيبة بره ومش مخمنة. لو عندك الصفحة التانية ابعتها وأكملها. الورقة مسائل وتعريفات من غير اختيارات، والرسومات في صورة الورقة."
+  },
+  {
+   "id": "vib-mid-2025",
+   "title": "ميد ١٩ نوفمبر ٢٠٢٤ — Mechanical Vibration",
+   "date": "١٩ نوفمبر ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mid-2025.pdf",
+   "note": "ميدترم ١٩ نوفمبر ٢٠٢٤ — ٣ أسئلة (10/8/12) على صفحتين، ساعة واحدة، م.٣٠١-٣٠٢، قسم Mech. Design & Production. اسم الملف في الفولدر vib-mid-2025 ومكتوب في الفهرس إنه ميد ٢٠٢٥، لكن الهيدر المطبوع بيقول **Date: Nov. 19, 2024** — فالتاريخ المطبوع هو اللي نزل. سؤال ٢ فيه تعريفين بس (Logarithmic decrement و Critical damping) زي ما هما مطبوعين. الملف سكان من غير طبقة نص والرسومات في صورة الورقة."
+  },
+  {
+   "id": "vib-mid-2025-b",
+   "title": "ميد نوفمبر ٢٠٢٥ — Mechanical Vibration",
+   "date": "نوفمبر ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mid-2025-b.pdf",
+   "note": "ميدترم نوفمبر ٢٠٢٥ — ٣ أسئلة (12/6/12) على صفحتين، ساعة واحدة، 301-302، قسم Mech. Design & Production. **الملف ٤ صفحات: أول صفحتين الورقة، والصفحتين التاليتين حلول مطبوعة** بنفس ترقيم الأسئلة والدرجات. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. الملف ده فيه طبقة نص مطبوعة فاتقرأ منها، والرسمين في صورة الورقة. ملحوظة: سؤال ٣ هنا هو نفسه سؤال ٣ في ميد ١٩ نوفمبر ٢٠٢٤، والباقي مختلف."
   }
  ],
  "questions": [
@@ -654,6 +678,64 @@
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Examination (تخلفات) — Date: Dec. 2022 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
     "الرسم: كتلة m على نابض K ومخمد C، مع إزاحة x — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025",
+   "number": 1,
+   "text": "Question (1) — (10 Marks) Find the equation of motion for the system shown, and then find its natural frequency by using two methods (Newton method and Energy method).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠١-٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 19, 2024 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: قضيب طوله L معلق من نقطة O، كتلة m في آخره، ونابض K على مسافة a من O، مع الزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025",
+   "number": 2,
+   "text": "Question (2) — (8 Marks) Define: • Logarithmic decrement, • Critical damping.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠١-٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 19, 2024 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025",
+   "number": 3,
+   "text": "Question (3) — (12 Marks) A mass of 4 kg hangs from a spring of stiffness of 4900 N/m, and damper. The amplitude of vibration of the damped system is found to be 35% of the initial value after four complete cycles. Determine the damping coefficient N/(m/s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠١-٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 19, 2024 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: كتلة m معلقة على نابض k ومخمد، مع إزاحة x — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025-b",
+   "number": 1,
+   "text": "Question (1) — (12 Marks) The following figure has a mass m, radius r, and moment of inertia I about the mass center. The disk rolls translation and rotation motion without sliding. Find the equation of motion and the natural frequency of the system.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration — Course Code: 301-302 هتج — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2025 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: قرص كتلة m ونصف قطر r على أرضية، مع إحداثي x والزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025-b",
+   "number": 2,
+   "text": "Question (2) — (6 Marks) Define the following vibration parameters: • Transmissibility, • Logarithmic decrement, • Critical damping.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration — Course Code: 301-302 هتج — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2025 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2025-b",
+   "number": 3,
+   "text": "Question (3) — (12 Marks) A mass of 4 kg hangs from a spring of stiffness of 4900 N/m, and damper. The amplitude of vibration of the damped system is found to be 35% of the initial value after four complete cycles. Determine the damping coefficient N/(m/s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration — Course Code: 301-302 هتج — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2025 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: كتلة m معلقة على نابض k ومخمد، مع إزاحة x — الرسم في صورة الورقة."
    ]
   }
  ]
