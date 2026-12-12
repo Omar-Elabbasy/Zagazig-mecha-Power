@@ -1,0 +1,158 @@
+{
+ "subject": "الوقود والاحتراق (Fuel & Combustion)",
+ "generated_at": "2026-12-12",
+ "paper_count": 3,
+ "question_count": 12,
+ "notes": [
+  "امتحانات الوقود والاحتراق — الفرقة التالتة، الترم الثاني (MPE 323) — زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو حلول أو علامات مكتوبة على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "fuel-final-2026",
+   "title": "فاينل ١٦/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 4,
+   "pdf": "exams/papers/fuel/fuel-final-2026.pdf",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "note": "فاينل ١٦/٦/٢٠٢٦ — ٥ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات. الهيدر المطبوع: Fuel and Combustion، MPE 323، Final Exam، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5 — والأسماء المطبوعة على الورقة: Prof. Saad A. Elsayed، Dr. Tarek Khass، Dr. Mohamed Elsayed. الورقة نضيفة.",
+   "question_count": 5
+  },
+  {
+   "id": "fuel-final-2025",
+   "title": "فاينل ١٤/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/fuel/fuel-final-2025.pdf",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "note": "فاينل ١٤/٦/٢٠٢٥ — ٥ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات، والورقة ٦ صفحات. الهيدر المطبوع: Fuel and Combustion، MPE 323، Final Exam، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 — Prof. Dr. Saad A. El-Sayed Hamad و Assoc. Prof. Dr. Tarek Khass. الجزء الأول ٢٠ سؤال اختيار من متعدد في ورقة bubble sheet منفصلة (٢٤ بند مرقّم)، والجزء الثاني أسئلة مقالية وحسابية. في تذييل إحدى الصفحات تاريخ «May 2025» مختلف عن تاريخ الهيدر 14/6/2025 — سايبينه زي ما هو.",
+   "question_count": 5
+  },
+  {
+   "id": "fuel-mid-2025",
+   "title": "ميد أبريل ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/fuel/fuel-mid-2025.pdf",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "note": "ميد أبريل ٢٠٢٥ — سؤالين (٢٠ + ٢٠ درجة)، الدرجة الكلية ٤٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Dept.، Fuel and Combustion، MPE 323، Mid Term Exam، Date April 2025، Exam Time 60 min، Full Mark 40 Marks — والهيدر بيقول ٦ صفحات والملف فيه ٥. النسخة دي عليها حلول مكتوبة بالقلم الأحمر على الورقة — سايبينها زي ما هي ومش بننقل أي حلول. في نفس الفولدر نسخة تانية بنفس الورقة عليها نموذج الإجابة، ومربوطة كزر تحميل تاني على نفس الكارت.",
+   "question_count": 2
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "fuel-final-2026",
+   "number": 1,
+   "text": "Question 1 (٣٠ درجة) — ٣٠ سؤال اختيار من متعدد (درجة لكل سؤال): ارتفاع اللهب الصفحي وسرعة اللهب، سمك اللهب، الفرق بين اللهب المخلوط مسبقًا واللهب الانتشاري، علاقة Metghalchi وKeck بسرعة اللهب، مسافة الإخماد، أقل طاقة إشعال (MIE)، ارتفاع المخروط، حدود قابلية الاشتعال للبروبان C3H8، تأثير الضغط على سمك اللهب، احتراق القطرة (n-heptane بقطر ١٠٠ ميكرومتر) ومعدل الاحتراق ودرجة حرارة اللهب ونسبة نصف القطر، وأطوال لهب الانتشار النفّاث.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2026",
+   "number": 2,
+   "text": "Question 2 (١٥ درجة) — الكتلة الحيوية (biomass) والـ pelletization، والفرق بين الاحتراق والانحلال الحراري والتغويز (combustion / pyrolysis / gasification)، والكثافة الظاهرية وكثافة الحبيبة حسب ISO، والتحليل التقريبي (proximate) والتحليل النهائي (ultimate).",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2026",
+   "number": 3,
+   "text": "Question 3 (٢٠ درجة) — بيانات TG/DTG لانحلال حراري: تحديد درجة حرارة التطاير (devolatilization temperature)، ومؤشر الانحلال الحراري الشامل، ومؤشر التطاير، ومؤشر ثبات الانحلال الحراري.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2026",
+   "number": 4,
+   "text": "Question 4 (١٤ درجة) — أكمل: RON مقابل MON، التفكك (dissociation)، زمن تأخر الإشعال للسيتان والأوكتان، صيغة CnH2n، حساسية الوقود ورقم مضاد الطقطقة (antiknock index)، رسم Φ مقابل درجة حرارة اللهب الأدياباتية، علاقة HHV وLHV، وقودي السيتان المرجعيين، وجهاز Orsat.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2026",
+   "number": 5,
+   "text": "Question 5 (١٦ درجة) — حساب حرارة تكوين البنتان من HHV = ٤٩٠٠٠ كيلوجول/كجم، ونسبة الهواء الزائد للإيثانول من درجة حرارة لهب أدياباتية ١٨٠٠ كلفن بجدول الإنثالبي، وطاقة جيبس الحرة وKp وتركيب الاتزان عند ٢٠٠٠ كلفن.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2025",
+   "number": 1,
+   "text": "Question 1 (٢٠ درجة) — ٢٤ بند اختيار من متعدد في ورقة bubble sheet (الجزء الأول): تركيب اللهب، عدد Lewis، علاقة سرعة اللهب بسمك اللهب، مسافة الإخماد، أقل طاقة إشعال، علاقة Metghalchi وKeck، قانون D² لاحتراق القطرة، ارتفاع اللهب، وطول لهب النفّاث المضطرب.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 (Part 1: 20 MCQ)."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2025",
+   "number": 2,
+   "text": "Question 2 (٢٠ درجة) — الكتلة الحيوية، التحليل التقريبي (proximate analysis)، خصائص الوقود، وتكرير البترول.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 (Part 1: 20 MCQ)."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2025",
+   "number": 3,
+   "text": "Question 3 (٢٠ درجة) — الزيت الصخري (oil shale)، خصائص الوقود السائل، البنزين المثالي، مقارنة الوقودات الغازية، وأكمل: غاز الفحم وغاز المنتج وغاز الماء والبيوجاز.",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 (Part 1: 20 MCQ)."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2025",
+   "number": 4,
+   "text": "Question 4 (٦+٣+٤ = ١٣ درجة) — (أ) ارسم تركيب الوقودات دي واكتب الصيغة الكيميائية لكل منها: Ethanol، Toluene، Ethyl-acetylene، 2-methyl-3-ethylhexane. (ب) أكمل العبارات: الهيدروكربونات اللي فيها رابطة ثلاثية، رقم الأوكتان الحركي مقابل رقم الأوكتان البحثي، تكوين الفينول، قيمة Kp عند مضاعفة معاملات التفاعل، ورقم السيتان لوقودي السيتان المرجعيين. (ج) ١٠٠ سم³ غاز عادم جاف في جهاز Orsat: القراءات ٨٩ و٨٠ سم³ والغاز الخارج ٧٦ سم³ — احسب التحليل الحجمي (%CO2، %CO، %O2، %N2).",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 (Part 1: 20 MCQ)."
+   ]
+  },
+  {
+   "paper_id": "fuel-final-2025",
+   "number": 5,
+   "text": "Question 5 (٦+٥+٦ = ١٧ درجة) — (أ) تفاعل H2 + 0.5 O2 عند ١ بار مع جدول Kp: احسب Kp ودرجة حرارة التفاعل والتغير في طاقة جيبس الحرة. (ب) احسب HHV وLHV للـ C5H12. (ج) احتراق البنتان C3H8 بهواء زائد عند ٢٥°م ودرجة حرارة لهب أدياباتية ١٨٠٠ كلفن: احسب نسبة الهواء الزائد ونسبة التكافؤ من جدول الإنثالبي (الصيغة مكتوبة C3H8 على الورقة — البنتان C5H12 والـ C3H8 بروبان).",
+   "options": [],
+   "context": [
+    "Final Exam، Fuel and Combustion MPE 323، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 (Part 1: 20 MCQ)."
+   ]
+  },
+  {
+   "paper_id": "fuel-mid-2025",
+   "number": 1,
+   "text": "Question 1 (٢٠ درجة) — (أ) ناقش تركيب/شكل لهب بنزن burner لما يكون خليط الهواء والوقود في الأنبوب غني (rich). (ب) إيه الشروط الأساسية للإشعال والإخماد؟ (ج) عرّف حدود قابلية الاشتعال، وأقل طاقة إشعال للوقود، ومعادلة سمك اللهب. (د) باستخدام علاقة Metghalchi وKeck احسب سرعة اللهب الصفحي للبروبان لأربع مجموعات من الظروف (P، Tu، Φ)، وناقش تأثير Tu وP وΦ على SL.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Fuel and Combustion MPE 323، Date April 2025، Exam Time 60 min، Full Mark 40 Marks، No. of Questions 1 + Question 2."
+   ]
+  },
+  {
+   "paper_id": "fuel-mid-2025",
+   "number": 2,
+   "text": "Question 2 (٣+٤+٢+١١ = ٢٠ درجة) — (أ) ٦ بنود اختيار من متعدد عن الوقودات والهيدروكربونات. (ب) ارسم تركيب واكتب الصيغة الكيميائية لـ Toluene، 2-methyl-3-ethylhexane، Ethyl-acetylene، Heptamethylenonane. (ج) إيه المقصود بحرارة التكوين ورقم أوكتان ٩٢؟ (د) الإيثانول محروق بهواء عند ٢٥°م ودرجة حرارة النواتج ١٨٠٠ كلفن وتحليل العادم الجاف 11.32% CO2 و1.26% CO و3.96% O2 و83.46% N2: احسب نسبة الهواء/الوقود النظرية والفعلية، ونسبة التكافؤ، وHHV وLHV، وكفاءة الاحتراق.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Fuel and Combustion MPE 323، Date April 2025، Exam Time 60 min، Full Mark 40 Marks، No. of Questions 1 + Question 2."
+   ]
+  }
+ ]
+}
