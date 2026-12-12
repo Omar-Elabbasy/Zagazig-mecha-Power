@@ -63,15 +63,27 @@
   },
   {
    "id": "heat2-mid-2026",
-   "title": "ميد ٨/١١/٢٠٢٥",
+   "title": "ميد ٨ نوفمبر ٢٠٢٥",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
+   "kind_ar": "ميدترم",
+   "date": "٨ نوفمبر ٢٠٢٥",
    "pages": 2,
    "pdf": "exams/papers/heat-2/heat2-mid-2026.pdf",
    "images": [
     "exams/papers/heat-2/heat2-mid-2026-p-01.jpg",
     "exams/papers/heat-2/heat2-mid-2026-p-02.jpg"
+   ],
+   "question_count": 3,
+   "note": "ميد ٨ نوفمبر ٢٠٢٥ — ٣ أسئلة، كل سؤال ١٠ درجات، ساعة واحدة، مادة Heat transfer (2) كود EMP، قسم Mechanical Power Engineering. مكتوب على الورقة «Choose one answer only» بس الأسئلة كلها مسائل كاملة مش اختيار من متعدد — سيبتها زي ما هي. الورقة مطبوعة «Semester: Second» وهي متصنّفة في فولدر الترم الأول عندك — التصنيف من الفولدر زي ما اتفقنا. مع الورقة ملف تاني لنفس الورقة عليه شخبطة وحل بخط طالب (مش حلول أصلية) — منزّل كزرار تحميل تاني، والشخبطة مش متسجلة في الأسئلة.",
+   "downloads": [
+    {
+     "label": "الورقة (PDF)",
+     "file": "exams/papers/heat-2/heat2-mid-2026.pdf"
+    },
+    {
+     "label": "نسخة عليها حل بخط طالب (مش حلول أصلية)",
+     "file": "exams/papers/heat-2/heat2-mid-2026-answered.pdf"
+    }
    ]
   },
   {
