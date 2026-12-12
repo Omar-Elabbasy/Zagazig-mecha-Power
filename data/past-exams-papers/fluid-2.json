@@ -193,7 +193,7 @@
    "date": "٢٠١٨",
    "pages": 5,
    "pdf": "exams/papers/fluid-2/fluid2-final-2018-b.pdf",
-   "note": "الملف اسمه 2019 لكن تاريخ الورقة نفسها 9/1/2018 — زي ما هي في الأصل.",
+   "note": "فاينل ٩/١/٢٠١٨ — نموذج ٢، ٦ أسئلة على ٥ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Fluid Mechanics (2)، Exam: Final Term Exam، Course code: MPE321، Date: 9/1/2018، Time: 3 hours، No. of Pages: 5، No. of Questions: 6، Full Mark: 100 Mark». ده نموذج تاني فعلاً، مش نفس أسئلة نموذج ١: الأسئلة كلها مختلفة. النسخة كاملة: ٥ صفحات، والـ٦ أسئلة موجودين كلهم. الصفحتين ٤ و٥ جداول مطبوعة مع الورقة (Isentropic Flow Table لـ γ = 1.4 من M = 1.60 لـ 2.49، وNormal Shock Wave Table من M1 = 2.60 لـ 2.84) — سايبينهم في الصور لأن الأسئلة مش بتتحل من غيرهم. الدرجات المطبوعة: سؤال ١ = ١٩، سؤال ٢ = ١٥، والباقي ١٧ لكل سؤال، يعني المجموع ١٠٢ في حين إن الهيدر بيقول Full Mark 100 Mark — سايبها زي ما هي. الورقة مطبوعة ونضيفة، مفيش حل ولا شخبطة عليها. الرسومات (ماسورة دائرية بقطاعها، التل، منحنى الفوهة) في صور الصفحات. فيه نسخة سكان تانية لنفس الورقة مرفوعة كزر تحميل إضافي.",
    "images": [
     "exams/papers/fluid-2/fluid2-final-2018-b-p-01.jpg",
     "exams/papers/fluid-2/fluid2-final-2018-b-p-02.jpg",
@@ -210,7 +210,8 @@
      "label": "نسخة تانية (سكان)",
      "file": "exams/papers/fluid-2/fluid2-final-2018-c.pdf"
     }
-   ]
+   ],
+   "question_count": 18
   },
   {
    "id": "fluid2-final-2017",
