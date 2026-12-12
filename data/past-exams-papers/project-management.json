@@ -15,7 +15,8 @@
    "images": [
     "exams/papers/project-management/pm-final-2025-p-01.jpg",
     "exams/papers/project-management/pm-final-2025-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٣/٦/٢٠٢٥ — ٥ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2024/2025 (Term No.2)، Specialization: Mechanical Power Eng، Course Name: Engineering Project Management، Course Code: INE 302، Department: Industrial Engineering، Final Term Exam، Date: 3/6/2025، Time: 3 Hours، No. of parts: 1، No. of pages: 2، No. of Questions: 5، Full Mark: 70»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد."
   },
   {
    "id": "pm-mid-2023",
@@ -25,7 +26,7 @@
    "date": "٢٠٢٣",
    "pages": 1,
    "pdf": "exams/papers/project-management/pm-mid-2023.pdf",
-   "note": "التاريخ في رأس الورقة مكتوب 4/4/2013 والسنة الدراسية 2022/2023 — زي ما هي في الأصل.",
+   "note": "ميد ٢٠٢٣ — سؤالين (٣ + ١٣ درجة)، الدرجة الكلية ٢٥، والمدة ٦٠ دقيقة، Model «B». الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2022/2023 (Term No.2)، Specialization: Mechanical Eng. Dep.، Course Name: Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Time: 60 Minutes، No. of pages: 2، No. of Questions: 2، Full Mark: 25». ملاحظة: التاريخ مطبوع على الورقة «4/4/2013» وهو غلط واضح (السنة الدراسية ٢٠٢٢/٢٠٢٣)، وعنوانها بالسنة بس. كمان الملف صفحة واحدة فيها السؤال (1-b) والسؤال (2-b) بس، والورقة نفسها مكتوب إنها صفحتين — يعني جزء من الورقة (الأسئلة اللي قبل دي) مش موجود في السكان، فالصفحات ممكن تكون ناقصة.",
    "images": [
     "exams/papers/project-management/pm-mid-2023-p-01.jpg"
    ]
@@ -42,7 +43,8 @@
     "exams/papers/project-management/pm-mid-2019-p-01.jpg",
     "exams/papers/project-management/pm-mid-2019-p-02.jpg",
     "exams/papers/project-management/pm-mid-2019-p-03.jpg"
-   ]
+   ],
+   "note": "ميد ٢/٤/٢٠١٩ — سؤالين (٧ + ٢٣٫٢٥ درجة)، الدرجة الكلية ٣٠، والمدة ٧٥ دقيقة، Model «A». الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2018/2019 (Term No.2)، Course Name: Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Date: 2/4/2019، Time: 75 Minutes، No. of pages: 3، No. of Questions: 2، Full Mark: 30»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم الأحمر — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد."
   },
   {
    "id": "pm-final-2018",
@@ -56,7 +58,8 @@
     "exams/papers/project-management/pm-final-2018-p-01.jpg",
     "exams/papers/project-management/pm-final-2018-p-02.jpg",
     "exams/papers/project-management/pm-final-2018-p-03.jpg"
-   ]
+   ],
+   "note": "فاينل ٦/٦/٢٠١٨ — ٥ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2017/2018 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 401، Department: Mechanical Power، Final Term Exam، Date: 6/6/2018، Time: 3 Hours، No. of pages: 3، No. of Questions: 5، Full Mark: 70»، وفوق الأسئلة معادلات الفائدة المركبة. الورقة عليها علامات إجابات بالقلم — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد. السكان عليه علامة مائية «Scanned by CamScanner»، سايبينها زي ما هي."
   },
   {
    "id": "pm-final-2017",
@@ -69,21 +72,8 @@
    "images": [
     "exams/papers/project-management/pm-final-2017-p-01.jpg",
     "exams/papers/project-management/pm-final-2017-p-02.jpg"
-   ]
-  },
-  {
-   "id": "pm-mid-2017",
-   "title": "ميد ٤/٤/٢٠١٧",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠١٧",
-   "pages": 3,
-   "pdf": "exams/papers/project-management/pm-mid-2017.pdf",
-   "images": [
-    "exams/papers/project-management/pm-mid-2017-p-01.jpg",
-    "exams/papers/project-management/pm-mid-2017-p-02.jpg",
-    "exams/papers/project-management/pm-mid-2017-p-03.jpg"
-   ]
+   ],
+   "note": "فاينل ٣/٦/٢٠١٧ — ٤ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2016/2017 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 326، Department: Industrial Engineering، Final Term Exam، Date: 3/6/2017، Time: 3 Hours، No. of parts: 1، No. of pages: 2، No. of Questions: 4، Full Mark: 70»، ومكتوب فيه «يسمح للطلاب باستخدام جداول المنشآت الطبيعية». الممتحنين: Dr. Hesham Alawady & Dr. Mansour Abou Gamila. الورقة عليها شخبطة بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد."
   },
   {
    "id": "pm-final-2016",
@@ -97,40 +87,23 @@
     "exams/papers/project-management/pm-final-2016-p-01.jpg",
     "exams/papers/project-management/pm-final-2016-p-02.jpg",
     "exams/papers/project-management/pm-final-2016-p-03.jpg"
-   ]
+   ],
+   "note": "فاينل ١/٦/٢٠١٦ — ٤ أسئلة، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2015/2016 (Term No.2)، Specialization: Industrial Engineering، Course Name: Project Management، Course Code: INE 401، Department: Mechanical Power، Final Term Exam، Date: 1/6/2016، Time: 3 Hours، No. of pages: 3، No. of Questions: 4، Full Mark: 70». الممتحن: Dr. Mansour Abou Gamila. الورقة مطبوعة ونضيفة."
   },
   {
-   "id": "comp-project-management-final",
-   "title": "تجميعة فاينل — إدارة المشروعات",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 6,
-   "pdf": "exams/papers/project-management/comp-project-management-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "id": "pm-mid-2017",
+   "title": "ميد ٤/٤/٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/project-management/pm-mid-2017.pdf",
    "images": [
-    "exams/papers/project-management/comp-project-management-final-p-01.jpg",
-    "exams/papers/project-management/comp-project-management-final-p-02.jpg",
-    "exams/papers/project-management/comp-project-management-final-p-03.jpg",
-    "exams/papers/project-management/comp-project-management-final-p-04.jpg",
-    "exams/papers/project-management/comp-project-management-final-p-05.jpg",
-    "exams/papers/project-management/comp-project-management-final-p-06.jpg"
-   ]
-  },
-  {
-   "id": "comp-project-management-mid",
-   "title": "تجميعة ميد — إدارة المشروعات",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 5,
-   "pdf": "exams/papers/project-management/comp-project-management-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
-   "images": [
-    "exams/papers/project-management/comp-project-management-mid-p-01.jpg",
-    "exams/papers/project-management/comp-project-management-mid-p-02.jpg",
-    "exams/papers/project-management/comp-project-management-mid-p-03.jpg",
-    "exams/papers/project-management/comp-project-management-mid-p-04.jpg",
-    "exams/papers/project-management/comp-project-management-mid-p-05.jpg"
-   ]
+    "exams/papers/project-management/pm-mid-2017-p-01.jpg",
+    "exams/papers/project-management/pm-mid-2017-p-02.jpg",
+    "exams/papers/project-management/pm-mid-2017-p-03.jpg"
+   ],
+   "note": "ميد ٤/٤/٢٠١٧ — ٣ أسئلة (١٣ + ١٧ درجة)، الدرجة الكلية ٣٠، والمدة ٧٥ دقيقة، على ٣ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Academic year: 2016/2017 (Term No.2)، Specialization: Industrial Engineering، Course Name: Engineering Project Management، Course Code: INE 401، Department: Industrial Engineering، Mid Term Exam، Date: 4/4/2017، Time: 75 minutes، No. of pages: 2، No. of Questions: 3، Full Mark: 30». الورقة عليها إجابات أسئلة الصواب والخطأ (T/F) وحل مسألة الشبكة بخط اليد في آخرها — سايبينها زي ما هي، ومش بننقل أي إجابات أو حلول بخط اليد."
   }
  ]
 }
