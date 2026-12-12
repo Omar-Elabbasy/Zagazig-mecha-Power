@@ -125,6 +125,18 @@
     "exams/papers/fluid-2/fluid2-mid-2021-p-01.jpg",
     "exams/papers/fluid-2/fluid2-mid-2021-p-02.jpg",
     "exams/papers/fluid-2/fluid2-mid-2021-p-03.jpg"
+   ],
+   "note": "ميد ٢٨/١١/٢٠٢١ — ٣٠ سؤال اختيار من متعدد على ٣ صفحات، الدرجة الكلية ٣٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Third، Course Name: Fluid-Mechanics (2)، Exam: Mid-Term Exam، Date: 28/11/2021، Time: 60 min.، No. of Pages: 3، No. of Questions: 30، Full Mark: 30». الورقة مطبوعة ونضيفة، مفيش عليها حل ولا شخبطة، والـ٣٠ سؤال موجودين كلهم — النسخة كاملة. في أسفل الصفحات مطبوع «3 of 1Page» و«3 of 2Page» و«3 of 3Page» — كده في الأصل. الأسئلة ١٤–١٧ على جهد سرعة مطبوع، والأسئلة ١٨–٣٠ على مجال سرعة مطبوع، وكل مجموعة في بلوك سياق فوق أسئلتها. في السؤال ٢٧ الاختيارات مطبوعة كسور متداخلة واختيار (b) مكتوب «xz/3t = dy/dx» — منقولة زي ما هي في الأصل. والورقة ليها نسخة تانية في الدرايف فيها الحلول (إجابات الاختيارات مظللة)، وهي مرفوعة هنا كملف تحميل تاني على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. وعليه علامة مائية (watermark) باسم المصدر اللي نشرها.",
+   "question_count": 30,
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/fluid-2/fluid2-mid-2021.pdf"
+    },
+    {
+     "label": "النسخة الأصلية بالحلول",
+     "file": "exams/papers/fluid-2/fluid2-mid-2021-sol.pdf"
+    }
    ]
   },
   {
