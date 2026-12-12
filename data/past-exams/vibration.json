@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 14,
- "question_count": 65,
+ "paper_count": 17,
+ "question_count": 74,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -184,6 +184,42 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-mid-2019.pdf",
    "note": "ميدترم ١٤ نوفمبر ٢٠١٩ — ٣ أسئلة (10/10/10) على صفحتين، ساعة ونص، م.٣٠٢، قسم Mech. Design & Production. الملف ٤ صفحات بس هما نفس الصفحتين مسكانين مرتين (صفحة ٣ = صفحة ٢، وصفحة ٤ = صفحة ١) — مفيش أسئلة زيادة. سؤال ١ هو نفسه سؤال ١ في ميد ١٩ نوفمبر ٢٠٢٤. الملف سكان من غير طبقة نص، ومفيش حلول معاه."
+  },
+  {
+   "id": "vib-mid-2020",
+   "title": "ميد ١٠ ديسمبر ٢٠٢٠ — Mechanical Vibration & Noise (2020-2021)",
+   "date": "١٠ ديسمبر ٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mids-2019-2022.pdf",
+   "note": "ميدترم ١٠ ديسمبر ٢٠٢٠ (مكتوب عليها 2020-2021) — ٣ أسئلة (12/12/6) = ٣٠ درجة، ساعة واحدة، مادة 302 DPE، قسم Mech. Design & Prod. الورقة جوه ملف تجميعة ميدز ٢٠١٩–٢٠٢٢ (صفحات ٣–٤ من ٨)، والملف فيه ٤ امتحانات. في الورقة المطبوعة كلمة starched بدل stretched في سؤال ١ — كتبتها stretched. مفيش حلول معاها."
+  },
+  {
+   "id": "vib-mid-2021",
+   "title": "ميد ٢٧ نوفمبر ٢٠٢١ — Mechanical Vibration & Noise",
+   "date": "٢٧ نوفمبر ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mids-2019-2022.pdf",
+   "note": "ميدترم ٢٧ نوفمبر ٢٠٢١ — ٣ أسئلة (12/6/12)، ساعة ونص، م.٣٠٢، قسم Mech. Design & Production. الورقة جوه ملف تجميعة ميدز ٢٠١٩–٢٠٢٢ (صفحات ٥–٦ من ٨). سؤال ٢ بدون درجات مطبوعة. مفيش حلول معاها."
+  },
+  {
+   "id": "vib-mid-2022",
+   "title": "ميد نوفمبر ٢٠٢٢ — Mechanical Vibration & Noise",
+   "date": "نوفمبر ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mids-2019-2022.pdf",
+   "note": "ميدترم نوفمبر ٢٠٢٢ — ٣ أسئلة، ساعة ونص، م.٣٠٢، قسم Mech. Design & Production. التاريخ مطبوع «Nov. 2022» من غير يوم، والدرجات مش مطبوعة على الأسئلة. الورقة جوه ملف تجميعة ميدز ٢٠١٩–٢٠٢٢ (صفحات ٧–٨ من ٨). سؤال ٣ هو نفسه سؤال ٣ في ميد ٢٠٢١ حرفيًا، وسؤال ١ هو نفس فكرة سؤال ١ في فاينل يناير ٢٠١٨ (قرص بيتدحرج من غير انزلاق). مفيش حلول معاها."
   }
  ],
  "questions": [
@@ -818,6 +854,91 @@
    "options": [],
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2020",
+   "number": 1,
+   "text": "Question (1) — (12 Marks) The homogeneous circular disk shown has a moment of inertia about its center equal to 1.1 kg.m². At the static equilibrium position, the two springs stretched to 25.4 mm. If the spring stiffness is 1715 N/m, find the natural frequency of oscillation of the disk when a small angular displacement is given and released.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Design & Prod. Dept. — Subject: Mechanical Vibration & Noise (302 DPE) — Year: 3rd year Mechanical Power Dept. — Time: 1 Hour — Date: Dec. 10, 2020 — Total Mark: 30 marks — Mid-Term Examination (2020-2021).",
+    "الرسم: قرص نصف قطره r ومعلقة فيه نابضين K على الجانبين، مع زاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2020",
+   "number": 2,
+   "text": "Question (2) — (12 Marks) A mass of 4.5 kg hangs from a spring and makes damped oscillations. The time of 50 complete oscillations is 20 seconds, and the ratio of the first downward displacement to the sixth one is 2.25. Find the stiffness of the spring in N/m and the damping in N/(m.s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Design & Prod. Dept. — Subject: Mechanical Vibration & Noise (302 DPE) — Year: 3rd year Mechanical Power Dept. — Time: 1 Hour — Date: Dec. 10, 2020 — Total Mark: 30 marks — Mid-Term Examination (2020-2021).",
+    "الرسم: كتلة m معلقة على نابض k ومخمد c — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2020",
+   "number": 3,
+   "text": "Question (3) — (6 Marks) Define the following parameters: The Damping Ratio. — The Logarithmic Decrement. — The Critical Damping.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Design & Prod. Dept. — Subject: Mechanical Vibration & Noise (302 DPE) — Year: 3rd year Mechanical Power Dept. — Time: 1 Hour — Date: Dec. 10, 2020 — Total Mark: 30 marks — Mid-Term Examination (2020-2021)."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2021",
+   "number": 1,
+   "text": "1. (12 Marks) The uniform stiff rod restrained to move vertically by both linear and torsional springs as shown in the following figure, where m is the mass of the rod, and J is moment of inertia of the rod with axis of rotation at the end. Calculate the frequency of the vertical oscillation of the rod where J = mL²/3.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 27, 2021 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: قضيب طوله L مثبت من نهاية بنابض لفي (torsional) k، والطرف التاني فيه كتلة m بين نابضين خطيين k، مع زاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2021",
+   "number": 2,
+   "text": "2. (6 Marks) Define the following vibration parameters: Logarithmic decrement: — Critical damping: — The transmissibility:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 27, 2021 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2021",
+   "number": 3,
+   "text": "3. (12 Marks) A mass of 4 kg hangs from a spring of stiffness of 4900 N/m, and damper. The amplitude of vibration of the damped system is 35% of the initial value after four complete cycles. Determine the damping coefficient N/(m.s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 27, 2021 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2022",
+   "number": 1,
+   "text": "1. The following figure has a mass m, radius r, and moment of inertia I about the mass center. The disk rolls translation and rotation motion without slipping. Find the natural frequency of the system using both Newton and Energy Methods.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2022 (من غير يوم) — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: قرص نصف قطره r وكتلة m على أرض مستوية، متصل بنابض K في الحائط، مع إزاحة x وزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2022",
+   "number": 2,
+   "text": "2. Define the following vibration parameters: Transmissibility, — Logarithmic decrement, — Critical damping.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2022 (من غير يوم) — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2022",
+   "number": 3,
+   "text": "3. A mass of 4 kg hangs from a spring of stiffness of 4900 N/m, and damper. The amplitude of vibration of the damped system is found to be 35% of the initial value after four complete cycles. Determine the damping coefficient N/(m.s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2022 (من غير يوم) — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
    ]
   }
  ]
