@@ -53,6 +53,83 @@
     "exams/papers/fluid-1/fl1-mid-2022-p-03.jpg",
     "exams/papers/fluid-1/fl1-mid-2022-p-04.jpg"
    ]
+  },
+  {
+   "id": "fl1-comp-exams",
+   "title": "تجميعة — امتحانات الموائع (1)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "date": "٢٠٢١",
+   "pages": 28,
+   "pdf": "exams/papers/fluid-1/fl1-comp-exams.pdf",
+   "note": "تجميعة — امتحانات سابقة مجمعة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/fluid-1/fl1-comp-exams-p-01.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-02.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-03.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-04.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-05.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-06.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-07.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-08.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-09.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-10.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-11.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-12.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-13.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-14.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-15.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-16.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-17.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-18.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-19.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-20.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-21.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-22.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-23.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-24.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-25.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-26.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-27.jpg",
+    "exams/papers/fluid-1/fl1-comp-exams-p-28.jpg"
+   ]
+  },
+  {
+   "id": "fl1-final-2021",
+   "title": "فاينل ٢٣/٦/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 10,
+   "pdf": "exams/papers/fluid-1/fl1-final-2021.pdf",
+   "note": "الورقة دي مكتوب في هيدرها Academic year: Second — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/fluid-1/fl1-final-2021-p-01.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-02.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-03.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-04.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-05.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-06.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-07.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-08.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-09.jpg",
+    "exams/papers/fluid-1/fl1-final-2021-p-10.jpg"
+   ]
+  },
+  {
+   "id": "fl1-mid-2021",
+   "title": "ميد ٢٣/٦/٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 3,
+   "pdf": "exams/papers/fluid-1/fl1-mid-2021.pdf",
+   "note": "الورقة دي مكتوب في هيدرها Academic year: Second — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/fluid-1/fl1-mid-2021-p-01.jpg",
+    "exams/papers/fluid-1/fl1-mid-2021-p-02.jpg",
+    "exams/papers/fluid-1/fl1-mid-2021-p-03.jpg"
+   ]
   }
  ]
 }
