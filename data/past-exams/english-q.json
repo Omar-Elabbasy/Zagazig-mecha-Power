@@ -21,9 +21,9 @@
    "kind_ar": "فاينل (الترم الأول)",
    "course": "Technical English — 101",
    "pages": 4,
-   "question_count": 35,
+   "question_count": 45,
    "read_from": "image",
-   "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتساب بره لأن مواضع الحروف تحت الكلمات مش مقروءة بثقة. الـ PDF المرفق هو نفس الورقة (٤ صفحات، مكتوب عليها 21/1/2023 — Model A).",
+   "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتقرأ من تكبير لصفحة ٤، والأجزاء اللي تحتها خط هي الخيارات. الـ PDF المرفق هو نفس الورقة (٤ صفحات، مكتوب عليها 21/1/2023 — Model A)، وفي نسخة تانية بالحل على كارت الورقة في صفحة المادة.",
    "pdf": "exams/papers/english/eng-final-2023.pdf"
   },
   {
@@ -1027,6 +1027,306 @@
    ]
   },
   {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-1",
+   "text": "When is a flag hung upside down, it is an internationally recognized symbol of distress.",
+   "options": [
+    {
+     "key": "a",
+     "text": "is (في «When is a flag»)"
+    },
+    {
+     "key": "b",
+     "text": "hung"
+    },
+    {
+     "key": "c",
+     "text": "it is"
+    },
+    {
+     "key": "d",
+     "text": "internationally"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-2",
+   "text": "The grizzly bear, which can grow upto eight feet tall, has been called a more dangerous animal of North America.",
+   "options": [
+    {
+     "key": "a",
+     "text": "which"
+    },
+    {
+     "key": "b",
+     "text": "upto eight feet"
+    },
+    {
+     "key": "c",
+     "text": "has been called"
+    },
+    {
+     "key": "d",
+     "text": "a more dangerous"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-3",
+   "text": "Seldom cactus plants are found outside of North America.",
+   "options": [
+    {
+     "key": "a",
+     "text": "cactus plants"
+    },
+    {
+     "key": "b",
+     "text": "found"
+    },
+    {
+     "key": "c",
+     "text": "outside"
+    },
+    {
+     "key": "d",
+     "text": "of"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-4",
+   "text": "Alice in Wonderland, first published in 1865, has since being translated into thirty languages.",
+   "options": [
+    {
+     "key": "a",
+     "text": "published"
+    },
+    {
+     "key": "b",
+     "text": "has since"
+    },
+    {
+     "key": "c",
+     "text": "being"
+    },
+    {
+     "key": "d",
+     "text": "into"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-5",
+   "text": "To determine an object's force, the mass and speed of the object must be measure.",
+   "options": [
+    {
+     "key": "a",
+     "text": "To determine"
+    },
+    {
+     "key": "b",
+     "text": "mass and"
+    },
+    {
+     "key": "c",
+     "text": "the"
+    },
+    {
+     "key": "d",
+     "text": "measure"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-6",
+   "text": "Automakers Nissan and Ford and several aerospace research facilities in Great Britain are working lately to apply active noise cancellation to entire cars and planes.",
+   "options": [
+    {
+     "key": "a",
+     "text": "several"
+    },
+    {
+     "key": "b",
+     "text": "are working"
+    },
+    {
+     "key": "c",
+     "text": "active noise cancellation"
+    },
+    {
+     "key": "d",
+     "text": "to entire"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-7",
+   "text": "The advertising campaign will be based on the recent completed study.",
+   "options": [
+    {
+     "key": "a",
+     "text": "advertising"
+    },
+    {
+     "key": "b",
+     "text": "will be"
+    },
+    {
+     "key": "c",
+     "text": "recent"
+    },
+    {
+     "key": "d",
+     "text": "completed"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-8",
+   "text": "Her money gave back as soon as she threatened to take the matter to the court.",
+   "options": [
+    {
+     "key": "a",
+     "text": "gave back"
+    },
+    {
+     "key": "b",
+     "text": "as soon as"
+    },
+    {
+     "key": "c",
+     "text": "threatened"
+    },
+    {
+     "key": "d",
+     "text": "to take"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-9",
+   "text": "Edelman stresses the mounting evidence showing that greatly variation on a microscopic scale is likely.",
+   "options": [
+    {
+     "key": "a",
+     "text": "mounting"
+    },
+    {
+     "key": "b",
+     "text": "showing"
+    },
+    {
+     "key": "c",
+     "text": "greatly"
+    },
+    {
+     "key": "d",
+     "text": "likely"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "امتحان الفرقة الأولى — ٢١/١/٢٠٢٣ (Model A)",
+   "paper_date": "21/1/2023",
+   "paper_kind": "final",
+   "number": "Q3B-10",
+   "text": "Alloys of gold and copper have been widely using in various types of coins.",
+   "options": [
+    {
+     "key": "a",
+     "text": "have"
+    },
+    {
+     "key": "b",
+     "text": "widely"
+    },
+    {
+     "key": "c",
+     "text": "using"
+    },
+    {
+     "key": "d",
+     "text": "coins"
+    }
+   ],
+   "context": [
+    "Question No.3 Language Focus — B: Find the mistake from A, B, C, or D",
+    "الجزء اللي تحته خط في كل جملة هو الخيار — نفس ترتيب الحروف A و B و C و D اللي تحت الجملة في الورقة."
+   ]
+  },
+  {
    "paper_id": "final-2021",
    "paper_title": "فاينال ١٥/٦/٢٠٢١ — Model A",
    "paper_date": "15/6/2021",
@@ -1973,10 +2273,10 @@
   }
  ],
  "notes": [
-  "الملف بيغطي الورقتين اللي على صفحة المادة: امتحان ٢١/١/٢٠٢٣ (٣٥ سؤال من ٤٥) وفاينال ١٥/٦/٢٠٢١ (٣٥ سؤال). قسم Find the mistake في الورقتين اتساب بره، وصفحة ٣ من فاينال ٢٠٢١ نصها تالف في السكان.",
+  "الملف بيغطي الورقتين اللي على صفحة المادة: امتحان ٢١/١/٢٠٢٣ (٤٥ سؤال — الورقة كاملة) وفاينال ١٥/٦/٢٠٢١ (٣٥ سؤال من ٤٥).",
   "الأسئلة متفَرّغة بالحرف من صور الورقة الأصلية، من غير تعديل، ومفيش إجابات لأنها مش موجودة في الورقة.",
-  "اللي اتساب بره: قسم Language Focus — B (Find the mistake، ١٠ أسئلة) لأن مواضع الحروف A/B/C/D تحت الكلمات مش واضحة في السكان بما يكفي.",
-  "فاينال ٢٠٢١: صفحة ٣ من السكان نصها تالف (بلوك رمادي)، وأسئلة ١-٥ من قسم القواعد كانت فيها فمش موجودة في الملف."
+  "قسم Language Focus — B (Find the mistake، ١٠ أسئلة) في ورقة ٢١/١/٢٠٢٣: الأجزاء اللي تحتها خط هي الخيارات، والحروف A/B/C/D اللي تحت الجملة هي ترتيبها.",
+  "فاينال ٢٠٢١: صفحة ٣ من السكان نصها تالف (بلوك رمادي)، وأسئلة ١-٥ من قسم القواعد كانت فيها فمش موجودة في الملف، وقسم Find the mistake في الورقة دي مش متفَرّغ."
  ],
  "all_pages": 10
 }
