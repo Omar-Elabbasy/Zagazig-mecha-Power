@@ -6,16 +6,18 @@
  "papers": [
   {
    "id": "vib-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل ٣٠ ديسمبر ٢٠٢٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
+   "date": "٣٠ ديسمبر ٢٠٢٥",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2026.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2026-p-01.jpg",
     "exams/papers/vibration/vib-final-2026-p-02.jpg"
-   ]
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة (13/13/14/13/13/14) على صفحتين. التاريخ المطبوع في الهيدر 30-12-2025 رغم إن اسم الملف vib-final-2026."
   },
   {
    "id": "vib-final-2025",
