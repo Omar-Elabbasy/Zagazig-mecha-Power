@@ -37,6 +37,13 @@
      "slug": "material",
      "papers": "data/past-exams-papers/material.json",
      "papers_slug": "material"
+    },
+    {
+     "course": "برمجة الحاسب (2)",
+     "term": "الترم الثاني",
+     "slug": "programming",
+     "papers": "data/past-exams-papers/programming.json",
+     "papers_slug": "programming"
     }
    ]
   },
