@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 146,
- "paper_count": 10,
+ "question_count": 151,
+ "paper_count": 11,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -122,6 +122,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-mid-2016.pdf",
    "note": "ميد من ٩ صفحات: أول صفحتين ورقة الامتحان المطبوعة، والصفحة التالتة مخطط سايكرومتري (Carrier) مطبوع مع الورقة، والباقي (٦ صفحات) حل بخط اليد. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Mid-Term Exam — Date : 16-4-2016 — Time : 1.5 hr — No. of Questions : 2، وخانة No. of Pages مطبوعة فاضية. مكتوب على الورقة «Assume any missed data»، وفيها سؤالين كل واحد ٢٠ درجة. الحل بخط اليد على الصفحات ٤–٩ متنقلش."
+  },
+  {
+   "id": "ac-final-2014",
+   "title": "فاينل ١١/٦/٢٠١٤ — Refrigeration and A/C (2)",
+   "date": "11/6/2014",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 12,
+   "question_count": 5,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-final-2014.pdf",
+   "note": "فاينل من ١٢ صفحة: أول صفحتين ورقة الامتحان المطبوعة، والباقي (١٠ صفحات) الحلول الأصلية مطبوعة على الكمبيوتر (مش بخط اليد) ومكتوب عليها «Solution — Prof. Sayed Ahmed & Prof. Emad Zedan». الملف فيه الحلول الأصلية للورقة — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE.425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date : 11-6-2014 — Time : 3 hours — No. of Questions : 5 — No. of Pages : 11 (الملف ١٢ صفحة لأن الحلول مع الورقة). ٥ أسئلة: Q1 (٢٥ درجة) حمل تبريد مكتب، Q2 (٢٠) تصميم دكتات، Q3 (٢٠) دورة امتصاص Li-Br بجدول بخار مشبع، Q4 (١٥) خط سحب R134a، Q5 (٢٠) خمس نقاط نظرية في توزيع الهواء. الحلول متنقلتش."
   }
  ],
  "questions": [
@@ -3854,6 +3866,68 @@
     "Outside design conditions: 24 °C DBT, 17 °C WBT.",
     "الرسم المرفق في صفحة ٢: 20% of total air هواء خارجي → FIRST COIL → SECOND COIL → ROOM، و80% of total air رجوع، منه 60% of total air بيدخل قبل الكويل الأول و30% of total air بيتخطى الكويلين (bypass).",
     "مخطط سايكرومتري Carrier مطبوع في صفحة ٣ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2014",
+   "number": 1,
+   "text": "An office for seating 30 occupants is to be maintained at 22 °C DBT and 55 % RH. The outdoor conditions are 36 °C DBT and 27 °C WBT. The various loads in the office are: Solar heat gain 8500 W — Sensible heat gain per occupant 83 W — Latent heat gain per occupant 100 W — Lighting load 2500 W — Sensible heat load from other sources 12000 W — Infiltration rate 15 m³/min. Assuming amount of fresh and re-circulated air supplied = 40 % and 60 % by weight of the total air required for the room, respectively. The mixture is then passed through the cooling coil before entering the space. Air is supplied to the space at 10.7 °C DBT. Determine: Total heat removed from the room. — The cooling coil capacity. — Dew point temperature of the coil.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE.425 — 4th year — Final-Term Exam — Date 11-6-2014 — 3 hours — 5 questions — 11 pages.",
+    "السؤال الأول (٢٥ درجة).",
+    "جدول الأحمال: Solar heat gain 8500 W؛ Sensible heat gain per occupant 83 W؛ Latent heat gain per occupant 100 W؛ Lighting load 2500 W؛ Sensible heat load from other sources 12000 W؛ Infiltration rate 15 m³/min.",
+    "Indoor 22 °C DBT و55 % RH، Outdoor 36 °C DBT و27 °C WBT، هواء الإمداد 10.7 °C DBT، خلط 40 % هواء خارجي + 60 % رجوع بالوزن."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2014",
+   "number": 2,
+   "text": "Design the supply duct system shown in the figure below for circular duct by using the equal friction method. The fan produces a total-pressure of 320 Pa. The lost pressure in the filter, furnace and cooling coil are 65 Pa, 40 Pa and 35 Pa, respectively. The remaining total pressure should be divided between the supply and return duct by 70 % and 30 %, respectively. Diffuser lost pressure is 10 Pa, each. Use equivalent lengths to account for fitting losses guided with sample duct system given.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE.425 — 4th year — Final-Term Exam — Date 11-6-2014 — 3 hours — 5 questions — 11 pages.",
+    "السؤال الثاني (٢٠ درجة).",
+    "الرسم في صفحة ١: Filter → Furnace → Cooling coil → Fan، والدكتات: (1) 15.2 m، (2) 6.1 m، (3) 9.1 m، (4) 9.1 m، (5) 9.1 m، (6) 12.2 m، (7) 18.3 m، وفيها Elbow وTransition، والمخارج 237 L/s، 237 L/s، 283 L/s، 188 L/s."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2014",
+   "number": 3,
+   "text": "In a LiBr-Water absorption cycle with heat exchanger, the solution temperature leaving the heat exchanger and entering the generator is 48 °C. All other temperatures and flow rates are as the following: [Generator, 90 °C], [Condenser, 35 °C], [Evaporator, 5 °C], and [Absorber, 30 °C]. The flow rate of solution delivered by the pump is 0.4 kg/s. What are the rates of heat transfer at each of the components, COP_abs and the temperature of the solution leaving the heat exchanger and returning to the absorber?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE.425 — 4th year — Final-Term Exam — Date 11-6-2014 — 3 hours — 5 questions — 11 pages.",
+    "السؤال الثالث (٢٠ درجة).",
+    "جدول بخار مشبع (Saturated Water-Temperature table) مطبوع مع السؤال في صفحة ٢:",
+    "5 °C: 0.8721 kPa — h_f 20.98 — h_fg 2489.6 — h_g 2510.6",
+    "10 °C: 1.2276 kPa — 42.01 — 2477.7 — 2519.8",
+    "15 °C: 1.7051 kPa — 62.99 — 2465.9 — 2528.9",
+    "30 °C: 4.246 kPa — 125.79 — 2430.5 — 2556.3",
+    "35 °C: 5.628 kPa — 146.68 — 2418.6 — 2565.3",
+    "100 °C: 101.35 kPa — 419.04 — 2257 — 2676.1",
+    "105 °C: 120.82 kPa — 440.15 — 2243.7 — 2683.8",
+    "115 °C: 169.06 kPa — 482.48 — 2216.5 — 2699"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2014",
+   "number": 4,
+   "text": "A 98 kW (R134a) system has an evaporator temperature of [-5 °C] and a condensing temperature of [44 °C]. A suction pipe line of [10 m] length is used. It contains three [90° standard elbows]. Calculate: The size of the copper tubing required. — The overall pressure drop in the suction line in kPa.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE.425 — 4th year — Final-Term Exam — Date 11-6-2014 — 3 hours — 5 questions — 11 pages.",
+    "السؤال الرابع (١٥ درجة)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2014",
+   "number": 5,
+   "text": "(1) Define the following terms used in air distribution: Throw, Drop, Occupancy zone, and aspect ratio. (2) What are the basic components of AHU? (3) With a neat sketch describe the working of fan and coil unit system. (4) With a neat sketch describe \"A constant volume double-duct system\" and \"A constant volume triple-duct system\". (5) Write a note on: single and double riser.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE.425 — 4th year — Final-Term Exam — Date 11-6-2014 — 3 hours — 5 questions — 11 pages.",
+    "السؤال الخامس (٢٠ درجة) — ٥ نقاط."
    ]
   }
  ],
