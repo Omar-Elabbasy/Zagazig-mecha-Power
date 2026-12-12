@@ -1,0 +1,3120 @@
+{
+ "subject": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+ "generated_at": "2026-12-12",
+ "paper_count": 6,
+ "question_count": 137,
+ "notes": [
+  "امتحانات مبادئ علم الفلزات (MTE 201) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي إجابات أو شخبطة أو علامات بخط اليد مش منقولة، وأي غلطة أو جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "ورق اختيار من متعدد بيظهر باختياراته الأربعة زي ما هي مطبوعة في الأصل، وأسئلة صح/خطأ باختيارين True/False.",
+  "الأسئلة اللي بتشاور على شكل أو مخطط (TTT، Pb-Sn، Cu-Ni، Al-Ni، MgO-FeO، Al-Li) الشكل موجود في صورة الورقة نفسها."
+ ],
+ "papers": [
+  {
+   "id": "met-final-2025",
+   "title": "فاينل ١/١/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/metallurgy/met-final-2025.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ١/١/٢٠٢٥ — ٣ أسئلة (٦٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Term Exam — Prin. Metallurgy — MTE 201 — Academic Year 2nd Year — Specialization Mech Engineering — Department Material Engineering — Date 01-01-2025 — Time 3 hrs — No of Parts 1 — No of Pages 2 — No of Questions 3 — Full mark 60. مع الورقة شكلين: TTT diagram (Figure 1) و Pb-Sn phase diagram (Figure 2)، والسؤال الثالث بيحيل عليهم.",
+   "question_count": 10
+  },
+  {
+   "id": "met-mid-2024",
+   "title": "ميد ٢٠/١١/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/metallurgy/met-mid-2024.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد ٢٠/١١/٢٠٢٤ — سؤالان (٢٠ درجة)، ٦٠ دقيقة، صفحتين. الهيدر المطبوع: Final Term Exam (كده في الأصل) — Metallurgy — MTE 201 — 2nd Year — Mech Engineering — Department Material Engineering — Date 20-11-2024 — Time 60 mins — No of Pages 2 — No of Questions 2 — Full mark 20. صفحة ١ فيها MgO-FeO phase diagram، والورقة عليها شخبطة وحلول بخط اليد على الشكل — مش منقولة.",
+   "question_count": 4
+  },
+  {
+   "id": "met-final-2021",
+   "title": "فاينل ٢٠/٦/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 6,
+   "pdf": "exams/papers/metallurgy/met-final-2021.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ٢٠/٦/٢٠٢١ — نموذج D — ٥٠ سؤال (٦٠ درجة)، ٣ ساعات، ٦ صفحات. الهيدر المطبوع: Final Term Exam — Metallurgy — MTE 201 — Academic year 2nd Year — Department Materials Engineering — Examiner Prof.Dr.M.ELmeniawy — Date 20-6-2021 — Time 3 hrs — No. of pages 6 — No. of Questions 50 — Full Mark 60 — Model No. (D). الأسئلة ١-٤٠ اختيار من متعدد و٤١-٥٠ صح/خطأ. مع الورقة أشكال مرجعية: P-T diagram للمياه (Fig.1)، Al-Li (Fig.2)، منحنى تبريد (Fig.3)، ومخططات صلادة (Fig.4). الورقة عليها دواير وعلامات صح بالقلم على الاختيارات — الإجابات مش منقولة. في السؤال (٢) الاختيار (iii) مطبوع ناقص «less than °C» — سايبينه زي ما هو.",
+   "question_count": 50
+  },
+  {
+   "id": "met-mid-2019",
+   "title": "ميد ١/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/metallurgy/met-mid-2019.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد ١/٤/٢٠١٩ — ٩ أسئلة (٢٠ درجة)، ٧٥ دقيقة، ٣ صفحات. الهيدر المطبوع: M.T. Exam — Metallurgy — MTE 201 — 2nd Year — Mech. Eng. — Materials Engineering — Date 1-4-2019 — Time 75 minutes — No. of pages 3 — No. of Questions 9 — Full Mark 20. سؤال Fig.2 (مخطط tensile strength/elongation للنحاس-نيكل) في وسط الورقة، وسؤال Fig.1 (مخطط Pb-Sn) في آخرها. ترتيب الأسئلة في الأصل: الصفحة ١ فيها ١-٧، الصفحة ٢ فيها سؤال Fig.2 من غير رقم ظاهر (أول سطر مقطوع في السكان)، والصفحة ٣ فيها سؤال Fig.1 ومكتوب عليه رقم ٨ — فعندنا الترقيم متسلسل ١-٩ بالترتيب المطبوع.",
+   "question_count": 9
+  },
+  {
+   "id": "met-final-2018",
+   "title": "فاينل ٣٠/٥/٢٠١٨ — نموذج ١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 5,
+   "pdf": "exams/papers/metallurgy/met-final-2018.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ٣٠/٥/٢٠١٨ — نموذج ١ — ٦٠ سؤال اختيار من متعدد، ٣ ساعات، ٥ صفحات. الهيدر المطبوع: Final Term Exam — Metallurgy — Materials Eng. Dept. — 2nd Year — Mechanical Eng. Dept. — Second Term — Zagazig University Faculty of Engineering — Date 30/5/2018 — Time 3 hours — No. of pages 5 — No. of Questions 60 — (Model:1). الورقة متقسّمة على مجموعات: الأسئلة ٣١-٤٠ معطياتها قطعة 0.65% C steel، والأسئلة ٤٧-٥٦ بتحيل على TTT diagram في الورقة، والأسئلة ٥٧-٦٠ على مخطط A-B افتراضي — المعطيات دي مكتوبة في أول سؤال في كل مجموعة. غلطات مطبعية في الأصل (tempreature، austnite، spherodoite...) سايبينها زي ما هي.",
+   "question_count": 60
+  },
+  {
+   "id": "met-mid-2017",
+   "title": "ميد أبريل ٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 3,
+   "pdf": "exams/papers/metallurgy/met-mid-2017.pdf",
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد أبريل ٢٠١٧ — ٣ أسئلة، ٧٥ دقيقة، ٣ صفحات. الهيدر المطبوع: Mid-Term Examination — Metallurgy (MTE201) — 2nd Year Mechanical Eng. — Materials Engineering Dept. — Zagazig University Faculty of Engineering — April 2017 — Time 75 min. مع الورقة Cu-Ni phase diagram (سؤال ٢) و Al-Ni phase diagram (سؤال ٣). الورقة مليانة حلول وإجابات بخط اليد بالقلم — مش منقولة خالص.",
+   "question_count": 4
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "met-final-2025",
+   "number": 1,
+   "text": "Question No.1 (20 Marks) — 1- Briefly discuss the following processes: (12 Marks) a. Ausforming. b. Martempering. c. Spherodizing. d. Normalizing.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 2,
+   "text": "Question No.1 (20 Marks) — 2- Specify whether the following sentences are True or False: (8 Marks) a. Cementite is the proeutectoid phase that forms before the eutectoid reaction in hypereutectoid steel alloys. b. Microstructure of primary phases mainly consists of alternating layers or lamellae. c. Cementite is considered as a stable phase in iron-carbon phase diagram. d. The hardness of martensite mainly depends on carbon percentages present. e. Fine pearlite is more tough than tempered martensite. f. Bainite structure is formed with continuous cooling transformation diagram for an alloy of plain carbon steel. g. High cooling rates eutectoid steel from γ to room temperature leads to the formation of martensite. h. Lever rule maybe employed to determine the phases present in a binary phase diagram.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 3,
+   "text": "Question No.2 (15 Marks) — 1- What is meant by \"invariant reaction\"? Write the invariant reactions that occurs in an iron-carbon phase diagram. (4 marks)",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 4,
+   "text": "Question No.2 (15 Marks) — 2- Briefly cite the differences between pearlite, bainite, and spheroidite relative to microstructure and mechanical properties. (6 marks)",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 5,
+   "text": "Question No.2 (15 Marks) — 3- Give reasons why martensite is so hard and brittle. (2 marks)",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 6,
+   "text": "Question No.2 (15 Marks) — 4- Briefly differentiate between stress-relief annealing and recrystallization annealing. (3 marks)",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 7,
+   "text": "Question No.3 (25 Marks) — 1- Using the isothermal transformation diagram for an iron–carbon alloy of eutectoid composition (Figure 1), sketch the bath of each process on a single plot and draw the final microstructure (in terms of microconstituents present and approximate percentages of each) of a small specimen that has been subjected to the following time–temperature treatments: (10 marks) (a) Cool rapidly to 350 °C, hold for 10³ s, then quench to room temperature. (b) Rapidly cool to 625 °C, hold for 10 s, then quench to room temperature. (c) Rapidly cool to 600 °C, hold for 4 s, rapidly cool to 450 °C, hold for 10 s, then quench to room temperature. (d) Reheat the specimen in part (c) to 700 °C for 20 h. (e) Rapidly cool to 300 °C, hold for 20 s, then quench to room temperature in water. Reheat to 450 °C for 10³ s and slowly cool to room temperature.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 8,
+   "text": "Question No.3 (25 Marks) — 2- What is the carbon concentration of an iron–carbon alloy for which the fraction of total cementite is 0.10? (3 marks)",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 9,
+   "text": "Question No.3 (25 Marks) — 3- Consider 6.0 kg of austenite containing 0.45 wt% C, cooled to below 727 °C. (7 marks) (a) What is the proeutectoid phase? (b) How many kilograms each of total ferrite and cementite form? (c) How many kilograms each of pearlite and the proeutectoid phase form? (d) Schematically sketch and label the resulting microstructure.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2025",
+   "number": 10,
+   "text": "Question No.3 (25 Marks) — 4- Consider the binary Pb-Sn phase diagram shown in figure 2. Determine the followings: (5 marks) (a) Name and write the invariant reaction present. (b) The maximum solubility of Pb in Sn. (c) For an alloy of 50 wt% of Pb. State the primary phase present and determine its amount at 200 °C. (d) Draw the microstructure that will be present at room temperature for an alloy containing 70 wt% Pb.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Prin. Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 01-01-2025، Time 3 hrs، No of Parts 1، No of Pages 2، No of Questions 3، Full mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2024",
+   "number": 1,
+   "text": "Question No.1 (12 Marks) — 1- For the present MgO-FeO phase diagram determine the followings: a. The liquidus and solidus temperatures for 20% MgO. b. Determine the phases present for the previous alloy at 1600 °C. c. Determine the compositions and the amounts of each phase in wt% at this temperature. d. Draw the cooling curve and illustrate the microstructure of the mentioned alloy at 1000 °C.",
+   "options": [],
+   "context": [
+    "Final Term Exam (كما هو مطبوع في الهيدر)، Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 20-11-2024، Time 60 mins، No of Parts 1، No of Pages 2، No of Questions 2، Full mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2024",
+   "number": 2,
+   "text": "Question No.1 (12 Marks) — 2- The microstructure of an iron–carbon alloy of 1 Kg weight consists of proeutectoid ferrite and pearlite; the mass fractions of these two microconstituents are 0.174 and 0.826, respectively. Determine the concentration of carbon in this alloy.",
+   "options": [],
+   "context": [
+    "Final Term Exam (كما هو مطبوع في الهيدر)، Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 20-11-2024، Time 60 mins، No of Parts 1، No of Pages 2، No of Questions 2، Full mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2024",
+   "number": 3,
+   "text": "Question No.1 (12 Marks) — 3- For an Fe–Fe3C alloy of composition 1 wt% Fe3C–, make schematic sketches of the microstructure that would be observed at 1000, 760, 730 and 100 °C.",
+   "options": [],
+   "context": [
+    "Final Term Exam (كما هو مطبوع في الهيدر)، Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 20-11-2024، Time 60 mins، No of Parts 1، No of Pages 2، No of Questions 2، Full mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2024",
+   "number": 4,
+   "text": "Question No.2 (8 Marks) — State whether the following sentences are true or false: (1) A component can be defined as a homogeneous portion of a system that has uniform physical and chemical characteristics. (2) Lamella is a thin plate of a phase that forms during certain three-phase reactions, such as the eutectic or eutectoid. (3) Intermetallic compounds dispersed in metallic alloys are considered strong and ductile. (4) Ferrite is considered a metastable; that is if heated to between 650 and 700 °C for several years, it will gradually transform into iron and carbon. (5) The phase that formed prior to crossing the eutectic invariant line is termed invariant phase. (6) The range of carbon content in steel is between 0 and 6.7 wt%. (7) The peritectic reaction is an invariant reaction involving where upon heating, one solid phase transforms into a liquid phase and another solid phase. (8) The maximum solubility of carbon in ferrite, is approximately 100 times greater than the maximum for austenite.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam (كما هو مطبوع في الهيدر)، Metallurgy (MTE 201)، Academic Year 2nd Year، Specialization Mech Engineering، Department Material Engineering، Zagazig University، Date 20-11-2024، Time 60 mins، No of Parts 1، No of Pages 2، No of Questions 2، Full mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 1,
+   "text": "1- The phase diagram is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "a pressure–temperature diagram"
+    },
+    {
+     "key": "b",
+     "text": "P–T phase diagram"
+    },
+    {
+     "key": "c",
+     "text": "one-component phase diagram"
+    },
+    {
+     "key": "d",
+     "text": "all above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 2,
+   "text": "2- If pressure is more than 1 atm water is boiler at temperature",
+   "options": [
+    {
+     "key": "a",
+     "text": "100 °C"
+    },
+    {
+     "key": "b",
+     "text": "more than 100 °C"
+    },
+    {
+     "key": "c",
+     "text": "less than °C"
+    },
+    {
+     "key": "d",
+     "text": "Non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 3,
+   "text": "3- If pressure is less than 1 atm water is boiler at temperature",
+   "options": [
+    {
+     "key": "a",
+     "text": "less than 100 °C"
+    },
+    {
+     "key": "b",
+     "text": "more than 100 °C"
+    },
+    {
+     "key": "c",
+     "text": "0 °C"
+    },
+    {
+     "key": "d",
+     "text": "Non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 4,
+   "text": "4- Water at temperature 100 °C is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two phases (water and vapor)"
+    },
+    {
+     "key": "b",
+     "text": "Single phase (vapor)"
+    },
+    {
+     "key": "c",
+     "text": "Two phases (ice and vapor)"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 5,
+   "text": "5- Water at temperature less than 100 °C is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two phases (water and vapor)"
+    },
+    {
+     "key": "b",
+     "text": "Single phase (vapor)"
+    },
+    {
+     "key": "c",
+     "text": "Single phase (liquid)"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 6,
+   "text": "6- Water at temperature more than 100 °C is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two phases (water and vapor)"
+    },
+    {
+     "key": "b",
+     "text": "Single phase (vapor)"
+    },
+    {
+     "key": "c",
+     "text": "Two phases (ice and vapor)"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 7,
+   "text": "7- Number of phase(s) on the solubility line (o-b) is or are",
+   "options": [
+    {
+     "key": "a",
+     "text": "two"
+    },
+    {
+     "key": "b",
+     "text": "single"
+    },
+    {
+     "key": "c",
+     "text": "three"
+    },
+    {
+     "key": "d",
+     "text": "non"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 8,
+   "text": "8- Number of phase(s) at point O is or are",
+   "options": [
+    {
+     "key": "a",
+     "text": "two phases"
+    },
+    {
+     "key": "b",
+     "text": "single phase"
+    },
+    {
+     "key": "c",
+     "text": "three phases"
+    },
+    {
+     "key": "d",
+     "text": "non"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 9,
+   "text": "9- Number of phase(s) on the solubility line (o-c) is or are",
+   "options": [
+    {
+     "key": "a",
+     "text": "two"
+    },
+    {
+     "key": "b",
+     "text": "single"
+    },
+    {
+     "key": "c",
+     "text": "three"
+    },
+    {
+     "key": "d",
+     "text": "non"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 10,
+   "text": "10- At point O the found phase(s) in state of",
+   "options": [
+    {
+     "key": "a",
+     "text": "equilibrium"
+    },
+    {
+     "key": "b",
+     "text": "non equilibrium"
+    },
+    {
+     "key": "c",
+     "text": "metastable"
+    },
+    {
+     "key": "d",
+     "text": "non"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 11,
+   "text": "11- Consider the Al-Li phase diagram of Figure 2, γ is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Intermetallic phase"
+    },
+    {
+     "key": "b",
+     "text": "intermetallic compounds"
+    },
+    {
+     "key": "c",
+     "text": "Eutectic phase"
+    },
+    {
+     "key": "d",
+     "text": "Non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 12,
+   "text": "12- Consider the Al-Li phase diagram of Figure 2, β is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Intermetallic phase"
+    },
+    {
+     "key": "b",
+     "text": "intermetallic compounds"
+    },
+    {
+     "key": "c",
+     "text": "Eutectic phase"
+    },
+    {
+     "key": "d",
+     "text": "Non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 13,
+   "text": "13- Using Fig. 3, the final structure of slow cooling curve is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Bainite"
+    },
+    {
+     "key": "b",
+     "text": "martensite"
+    },
+    {
+     "key": "c",
+     "text": "coarse pearlite"
+    },
+    {
+     "key": "d",
+     "text": "cementite"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 14,
+   "text": "14- Using Fig. 3, the final structure of moderately rapid cooling curve is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Bainite"
+    },
+    {
+     "key": "b",
+     "text": "martensite"
+    },
+    {
+     "key": "c",
+     "text": "pearlite"
+    },
+    {
+     "key": "d",
+     "text": "fine pearlite"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 15,
+   "text": "15- Using the following diagrams in Fig. 4, the alloy steel of 8660 with carbon percent of 0.3 have hardness of",
+   "options": [
+    {
+     "key": "a",
+     "text": "50"
+    },
+    {
+     "key": "b",
+     "text": "55"
+    },
+    {
+     "key": "c",
+     "text": "60"
+    },
+    {
+     "key": "d",
+     "text": "non"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 16,
+   "text": "16- Using the following diagrams in Fig. 4, the alloy steel of 8660 with hardness value of 60 HRC have the carbon percent of",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.2"
+    },
+    {
+     "key": "b",
+     "text": "0.3"
+    },
+    {
+     "key": "c",
+     "text": "0.4"
+    },
+    {
+     "key": "d",
+     "text": "0.6"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 17,
+   "text": "17- Proeutectoid cementite is a part of structure of",
+   "options": [
+    {
+     "key": "a",
+     "text": "low carbon steel"
+    },
+    {
+     "key": "b",
+     "text": "medium carbon steel"
+    },
+    {
+     "key": "c",
+     "text": "high carbon steel"
+    },
+    {
+     "key": "d",
+     "text": "eutectoid steel"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 18,
+   "text": "18- Fe is considered an allotropic material because it has ....... with different crystal structure at different temperature",
+   "options": [
+    {
+     "key": "a",
+     "text": "(ferrite, austenite, cementite) phases"
+    },
+    {
+     "key": "b",
+     "text": "(ferrite, austenite, pearlite) phases"
+    },
+    {
+     "key": "c",
+     "text": "(delta iron, austenite, cementite) phases"
+    },
+    {
+     "key": "d",
+     "text": "(delta iron, austenite, ferrite) phases"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 19,
+   "text": "19- Hypoeutectoid steels is more ductile than hypereutectoid steels due to",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hypoeutectoid steels is BCC with carbon percent more than 0.77%"
+    },
+    {
+     "key": "b",
+     "text": "The amount of carbon is much less in Hypoeutectoid steels than in the other"
+    },
+    {
+     "key": "c",
+     "text": "Fe3C is a hard material"
+    },
+    {
+     "key": "d",
+     "text": "(i) and (ii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 20,
+   "text": "20- An eutectoid steel at room temperature consists of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pearlite and ferrite"
+    },
+    {
+     "key": "b",
+     "text": "Wholly pearlite"
+    },
+    {
+     "key": "c",
+     "text": "Wholly austenite"
+    },
+    {
+     "key": "d",
+     "text": "Pearlite and cementite"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 21,
+   "text": "21- Invariant reaction means",
+   "options": [
+    {
+     "key": "a",
+     "text": "Phase transformation at constant temperature"
+    },
+    {
+     "key": "b",
+     "text": "Phase transformation at constant pressure"
+    },
+    {
+     "key": "c",
+     "text": "The alloy is slowly cooled"
+    },
+    {
+     "key": "d",
+     "text": "(i) and (ii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 22,
+   "text": "22- An eutectic reaction means",
+   "options": [
+    {
+     "key": "a",
+     "text": "A solid is melted rapidly"
+    },
+    {
+     "key": "b",
+     "text": "A solid is formed from the melt"
+    },
+    {
+     "key": "c",
+     "text": "A solid is transformed to two solids at constant temperature"
+    },
+    {
+     "key": "d",
+     "text": "A liquid is transformed to two solids at constant temperature"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 23,
+   "text": "23- Austenite is an iron phase with ----------- structure",
+   "options": [
+    {
+     "key": "a",
+     "text": "BCC"
+    },
+    {
+     "key": "b",
+     "text": "FCC"
+    },
+    {
+     "key": "c",
+     "text": "HCP"
+    },
+    {
+     "key": "d",
+     "text": "BCT"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 24,
+   "text": "24- As the carbon content on the steel decreases, its",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hardness decreases"
+    },
+    {
+     "key": "b",
+     "text": "Strength increases"
+    },
+    {
+     "key": "c",
+     "text": "Ductility increases"
+    },
+    {
+     "key": "d",
+     "text": "Both (i) and (iii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 25,
+   "text": "25- The alternating α and Fe3C layers in steel structure at room temperature known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "pearlite"
+    },
+    {
+     "key": "b",
+     "text": "cementite"
+    },
+    {
+     "key": "c",
+     "text": "austenite"
+    },
+    {
+     "key": "d",
+     "text": "eutectic α + eutectic Fe3C"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 26,
+   "text": "26- The formation of a separate bainite nose may be due to",
+   "options": [
+    {
+     "key": "a",
+     "text": "high cooling rate"
+    },
+    {
+     "key": "b",
+     "text": "the presence of alloying elements"
+    },
+    {
+     "key": "c",
+     "text": "increase carbon %"
+    },
+    {
+     "key": "d",
+     "text": "decrease carbon%"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 27,
+   "text": "27- Temper embrittlement means",
+   "options": [
+    {
+     "key": "a",
+     "text": "reduction of brittleness"
+    },
+    {
+     "key": "b",
+     "text": "reduction of toughness"
+    },
+    {
+     "key": "c",
+     "text": "hydrogen embrittlement"
+    },
+    {
+     "key": "d",
+     "text": "carbon embrittlement"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 28,
+   "text": "28- Segregation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "heat treatment process"
+    },
+    {
+     "key": "b",
+     "text": "type of steel"
+    },
+    {
+     "key": "c",
+     "text": "type of cast iron"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 29,
+   "text": "29- The hardness of pearlite depends on",
+   "options": [
+    {
+     "key": "a",
+     "text": "microstructure"
+    },
+    {
+     "key": "b",
+     "text": "carbon %"
+    },
+    {
+     "key": "c",
+     "text": "quenching media"
+    },
+    {
+     "key": "d",
+     "text": "tempering temperature"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 30,
+   "text": "30- For two steel specimens of the same size, the hardenability of 1040 steel is ......... 4140 steel",
+   "options": [
+    {
+     "key": "a",
+     "text": "more than"
+    },
+    {
+     "key": "b",
+     "text": "less than"
+    },
+    {
+     "key": "c",
+     "text": "equal"
+    },
+    {
+     "key": "d",
+     "text": "similar"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 31,
+   "text": "31- AISI 1040 steel belongs to the following category",
+   "options": [
+    {
+     "key": "a",
+     "text": "eutectic steel"
+    },
+    {
+     "key": "b",
+     "text": "hypoeutectic"
+    },
+    {
+     "key": "c",
+     "text": "hypereutectic steel"
+    },
+    {
+     "key": "d",
+     "text": "hypoeutectoid steel"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 32,
+   "text": "32- Hardenability is",
+   "options": [
+    {
+     "key": "a",
+     "text": "the ability of an alloy to be hardened by the formation of martensite"
+    },
+    {
+     "key": "b",
+     "text": "not hardness"
+    },
+    {
+     "key": "c",
+     "text": "a qualitative measure of the rate at which hardness drops off with distance into the interior of a specimen"
+    },
+    {
+     "key": "d",
+     "text": "all the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 33,
+   "text": "33- Maximum percentage of carbon in ferrite is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.02%"
+    },
+    {
+     "key": "b",
+     "text": "0.06%"
+    },
+    {
+     "key": "c",
+     "text": "0.1%"
+    },
+    {
+     "key": "d",
+     "text": "0.2%"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 34,
+   "text": "34- Irregular shapes with edges and corners",
+   "options": [
+    {
+     "key": "a",
+     "text": "have larger surface-to-mass ratios than regular shapes"
+    },
+    {
+     "key": "b",
+     "text": "have smaller surface-to-mass ratios than regular shapes"
+    },
+    {
+     "key": "c",
+     "text": "more amenable to hardening by quenching"
+    },
+    {
+     "key": "d",
+     "text": "both (i and iii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 35,
+   "text": "35- A type of cast iron has carbon forms as flakes graphite",
+   "options": [
+    {
+     "key": "a",
+     "text": "white cast iron"
+    },
+    {
+     "key": "b",
+     "text": "grey cast iron"
+    },
+    {
+     "key": "c",
+     "text": "malleable cast iron"
+    },
+    {
+     "key": "d",
+     "text": "ductile cast iron"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 36,
+   "text": "36- Metals known as refractories metals are",
+   "options": [
+    {
+     "key": "a",
+     "text": "non reactive metals"
+    },
+    {
+     "key": "b",
+     "text": "high melting temperature metals"
+    },
+    {
+     "key": "c",
+     "text": "precious metals"
+    },
+    {
+     "key": "d",
+     "text": "low melting temperature metals"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 37,
+   "text": "37- Temper embrittlement may be avoided by",
+   "options": [
+    {
+     "key": "a",
+     "text": "tempering above 575 °C followed by quenching to room temperature"
+    },
+    {
+     "key": "b",
+     "text": "tempering below 375 °C, followed by quenching to room temperature"
+    },
+    {
+     "key": "c",
+     "text": "tempering above 375 °C, followed by slow cooling to room temperature"
+    },
+    {
+     "key": "d",
+     "text": "Both (i and ii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 38,
+   "text": "38- Precipitation hardening is accomplished by",
+   "options": [
+    {
+     "key": "a",
+     "text": "a solution heat treatment"
+    },
+    {
+     "key": "b",
+     "text": "quenching"
+    },
+    {
+     "key": "c",
+     "text": "aging"
+    },
+    {
+     "key": "d",
+     "text": "all the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 39,
+   "text": "39- In solution heat treatment stage",
+   "options": [
+    {
+     "key": "a",
+     "text": "only solvent atoms are form a single phase solid solution"
+    },
+    {
+     "key": "b",
+     "text": "all solute atoms are dissolved to form a single phase solid solution"
+    },
+    {
+     "key": "c",
+     "text": "all solute atoms are dissolved to form a second phase solid solution"
+    },
+    {
+     "key": "d",
+     "text": "non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 40,
+   "text": "40- Overaging can be",
+   "options": [
+    {
+     "key": "a",
+     "text": "increasing in strength and hardness that occurs after long time periods"
+    },
+    {
+     "key": "b",
+     "text": "reduction in toughness after long time periods"
+    },
+    {
+     "key": "c",
+     "text": "reduction in strength and hardness that occurs after long time periods"
+    },
+    {
+     "key": "d",
+     "text": "non the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 41,
+   "text": "41- At temperatures just below the eutectoid the reaction rate is very slow. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 42,
+   "text": "42- At temperatures just below the eutectoid the obtained microstructure is called coarse pearlite. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 43,
+   "text": "43- Conditions of constant temperature are termed isothermal. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 44,
+   "text": "44- Martensite is formed when austenitized iron–carbon alloys are rapidly cooled (or quenched). ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 45,
+   "text": "45- The transformation rate increases with increasing temperature. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 46,
+   "text": "46- Martensite is an equilibrium single-phase structure that results from a diffusionless transformation of austenite. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 47,
+   "text": "47- Martensite is supersaturated with carbon atoms. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 48,
+   "text": "48- Irregular shapes are more amenable to hardening by quenching than regular shapes. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 49,
+   "text": "49- Tempered martensite composite of unstable ferrite and cementite phases. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2021",
+   "number": 50,
+   "text": "50- Martensite is a diffusion transformation of austenite. ( T / F )",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "Final Term Exam — Model No. (D)، Metallurgy (MTE 201)، Academic year 2nd Year، Department Materials Engineering، Examiner Prof.Dr.M.ELmeniawy، Zagazig University، Date 20-6-2021، Time 3 hrs، No. of pages 6، No. of Questions 50، Full Mark 60."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 1,
+   "text": "1- What is the difference between the states of phase equilibrium and metastable?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 2,
+   "text": "2- What is the solubility limit?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 3,
+   "text": "3- What is the phase diagram?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 4,
+   "text": "4- Briefly explain isomorphous systems?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 5,
+   "text": "5- State Gibb's phase rule. Refer to phase diagram of pb-sn, how many degree of freedom at eutectic point?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 6,
+   "text": "6- Briefly describe the phenomena of coring and why it occur?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 7,
+   "text": "7- Mention one undesirable consequence of coring?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 8,
+   "text": "8- Use Fig. 2: It is desired to produce a copper-nickel alloy that has a minimum tensile strength of 380 MPa and ductility of at least 45% EL. Is such an alloy possible? If so, what must be its composition? If this is not possible, then explain why?",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2019",
+   "number": 9,
+   "text": "9- Use Fig. 1: For a lead tin alloy of composition 80 wt. % Sn - 20 wt. % Pb at 180 °C do the following: a- Determine the mass fraction of the α and β phases. b- Determine the mass fractions of primary β and eutectic microconstituents. c- Determine the mass fraction of eutectic β.",
+   "options": [],
+   "context": [
+    "M.T. Exam، Metallurgy (MTE 201)، Academic year 2nd Year، Specialization Mech. Eng.، Department Materials Engineering، Zagazig University، Date 1-4-2019، Time 75 minutes، No. of pages 3، No. of Questions 9، Full Mark 20."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 1,
+   "text": "High rate of cooling of AISI 1080 eutectoid steel from γ to room tempreature leads to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Formation of equilibrium phases"
+    },
+    {
+     "key": "b",
+     "text": "Formation of martensite"
+    },
+    {
+     "key": "c",
+     "text": "Higher ductility of the material"
+    },
+    {
+     "key": "d",
+     "text": "(i) and (ii)"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 2,
+   "text": "A suitable heat treatment of nonferrous material is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Tempering"
+    },
+    {
+     "key": "b",
+     "text": "Normalizing"
+    },
+    {
+     "key": "c",
+     "text": "Case hardening"
+    },
+    {
+     "key": "d",
+     "text": "precipitation hardening"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 3,
+   "text": "Martensite is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Time dependent transformation"
+    },
+    {
+     "key": "b",
+     "text": "BCT"
+    },
+    {
+     "key": "c",
+     "text": "Obtained by slow cooling"
+    },
+    {
+     "key": "d",
+     "text": "tough material"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 4,
+   "text": "Heat treatment processes are used to alter the properties of steel through :",
+   "options": [
+    {
+     "key": "a",
+     "text": "Heating and cooling the steel following non equilibrium routes"
+    },
+    {
+     "key": "b",
+     "text": "Formation of spherodite"
+    },
+    {
+     "key": "c",
+     "text": "Tempering of a quenched material"
+    },
+    {
+     "key": "d",
+     "text": "All of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 5,
+   "text": "The microstructure of spheroidite is :",
+   "options": [
+    {
+     "key": "a",
+     "text": "harder than bainitic microstructure"
+    },
+    {
+     "key": "b",
+     "text": "Obtained by isothermal cooling under Tnoze"
+    },
+    {
+     "key": "c",
+     "text": "More stable than the pearlite one"
+    },
+    {
+     "key": "d",
+     "text": "both ii and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 6,
+   "text": "In phase transformation, driving force to nucleate increases as",
+   "options": [
+    {
+     "key": "a",
+     "text": "T increase"
+    },
+    {
+     "key": "b",
+     "text": "T decrease"
+    },
+    {
+     "key": "c",
+     "text": "Time of diffusion increase"
+    },
+    {
+     "key": "d",
+     "text": "Time of diffusion decrease"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 7,
+   "text": "Bainite will not form",
+   "options": [
+    {
+     "key": "a",
+     "text": "below Tnose"
+    },
+    {
+     "key": "b",
+     "text": "above Tnose"
+    },
+    {
+     "key": "c",
+     "text": "plain carbon steel is continuously cooled"
+    },
+    {
+     "key": "d",
+     "text": "both ii and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 8,
+   "text": "Tempering is carried out on martensitic steels to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Form fine dispersed particles of Fe3C in austenite matrix"
+    },
+    {
+     "key": "b",
+     "text": "Enhance its corrosion resistance"
+    },
+    {
+     "key": "c",
+     "text": "Increase its toughness"
+    },
+    {
+     "key": "d",
+     "text": "Both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 9,
+   "text": "The temperature required for full annealing in hypereutectoid steel is",
+   "options": [
+    {
+     "key": "a",
+     "text": "30° C to 50° C above upper critical temperature"
+    },
+    {
+     "key": "b",
+     "text": "30° C to 50° C below upper critical temperature"
+    },
+    {
+     "key": "c",
+     "text": "30° C to 50° C above lower critical temperature"
+    },
+    {
+     "key": "d",
+     "text": "30° C to 50° C below lower critical temperature"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 10,
+   "text": "Which of the following metals known as noble metals?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Al"
+    },
+    {
+     "key": "b",
+     "text": "Ti"
+    },
+    {
+     "key": "c",
+     "text": "Pt"
+    },
+    {
+     "key": "d",
+     "text": "Mo"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 11,
+   "text": "The formation of a separate bainite nose may be due to",
+   "options": [
+    {
+     "key": "a",
+     "text": "high cooling rate"
+    },
+    {
+     "key": "b",
+     "text": "the presence of alloying elements"
+    },
+    {
+     "key": "c",
+     "text": "increase carbon %"
+    },
+    {
+     "key": "d",
+     "text": "decrease carbon%"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 12,
+   "text": "Slow rate of cooling of AISI 1080 eutectoid steel from γ leads to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Formation of ferrite and cementite"
+    },
+    {
+     "key": "b",
+     "text": "Formation of spherodite"
+    },
+    {
+     "key": "c",
+     "text": "Formation of pearlite and ferrite"
+    },
+    {
+     "key": "d",
+     "text": "Formation of tempered martensite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 13,
+   "text": "Normalizing of steel is done to",
+   "options": [
+    {
+     "key": "a",
+     "text": "Refine the grain structure"
+    },
+    {
+     "key": "b",
+     "text": "Remove strains caused by cold working"
+    },
+    {
+     "key": "c",
+     "text": "Remove dislocations caused in the internal structure due to hot working"
+    },
+    {
+     "key": "d",
+     "text": "all of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 14,
+   "text": "Carbon solubility in iron is an example of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Substitutional solid solution"
+    },
+    {
+     "key": "b",
+     "text": "Interstitial solid solution"
+    },
+    {
+     "key": "c",
+     "text": "Intermetallic compounds"
+    },
+    {
+     "key": "d",
+     "text": "both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 15,
+   "text": "Maximum percentage of carbon in ferrite is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.02%"
+    },
+    {
+     "key": "b",
+     "text": "0.06%"
+    },
+    {
+     "key": "c",
+     "text": "0.1%"
+    },
+    {
+     "key": "d",
+     "text": "0.2%"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 16,
+   "text": "Compositions of phases are expressed in terms of",
+   "options": [
+    {
+     "key": "a",
+     "text": "weight percent of the phases"
+    },
+    {
+     "key": "b",
+     "text": "weight percents of the components"
+    },
+    {
+     "key": "c",
+     "text": "volume fraction of the components"
+    },
+    {
+     "key": "d",
+     "text": "volume fraction of the phases"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 17,
+   "text": "For any alloy consisting of a single phase, the composition of this phase is",
+   "options": [
+    {
+     "key": "a",
+     "text": "less than alloy composition"
+    },
+    {
+     "key": "b",
+     "text": "more than alloy composition"
+    },
+    {
+     "key": "c",
+     "text": "equal alloy composition"
+    },
+    {
+     "key": "d",
+     "text": "undefined"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 18,
+   "text": "segregation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "heat treatment process"
+    },
+    {
+     "key": "b",
+     "text": "type of steel"
+    },
+    {
+     "key": "c",
+     "text": "type of cast iron"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 19,
+   "text": "The tensile strength of (Cu-Ni) alloy with 80 % Ni is…… the tensile strength of (Cu-Ni) alloy with 60 % Ni",
+   "options": [
+    {
+     "key": "a",
+     "text": "less than"
+    },
+    {
+     "key": "b",
+     "text": "more than"
+    },
+    {
+     "key": "c",
+     "text": "equal"
+    },
+    {
+     "key": "d",
+     "text": "undefined"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 20,
+   "text": "It's not process of surface treatment",
+   "options": [
+    {
+     "key": "a",
+     "text": "carbonizing"
+    },
+    {
+     "key": "b",
+     "text": "normalizing"
+    },
+    {
+     "key": "c",
+     "text": "flame hardening"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 21,
+   "text": "…………. does not harden when cooled rapidly.",
+   "options": [
+    {
+     "key": "a",
+     "text": "ferrite"
+    },
+    {
+     "key": "b",
+     "text": "austenite"
+    },
+    {
+     "key": "c",
+     "text": "pearlite"
+    },
+    {
+     "key": "d",
+     "text": "both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 22,
+   "text": "A homogeneous portion of a system that has uniform physical and chemical characteristics.",
+   "options": [
+    {
+     "key": "a",
+     "text": "component"
+    },
+    {
+     "key": "b",
+     "text": "phase"
+    },
+    {
+     "key": "c",
+     "text": "element"
+    },
+    {
+     "key": "d",
+     "text": "compound"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 23,
+   "text": "Which is false statement about tempering? Tempering is done to",
+   "options": [
+    {
+     "key": "a",
+     "text": "Improve machinability"
+    },
+    {
+     "key": "b",
+     "text": "Improve ductility"
+    },
+    {
+     "key": "c",
+     "text": "Improve toughness"
+    },
+    {
+     "key": "d",
+     "text": "Release stresses"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 24,
+   "text": "The hardness of steel increases if it contains",
+   "options": [
+    {
+     "key": "a",
+     "text": "Austenite"
+    },
+    {
+     "key": "b",
+     "text": "Martensite"
+    },
+    {
+     "key": "c",
+     "text": "Pearlite"
+    },
+    {
+     "key": "d",
+     "text": "Cementite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 25,
+   "text": "In normalizing, the hypoeutectoid steel is heated from 30°C to 50°C above the upper critical temperature and then cooled",
+   "options": [
+    {
+     "key": "a",
+     "text": "In air"
+    },
+    {
+     "key": "b",
+     "text": "Slowly in the furnace"
+    },
+    {
+     "key": "c",
+     "text": "Suddenly in a suitable cooling medium"
+    },
+    {
+     "key": "d",
+     "text": "Any one of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 26,
+   "text": "The type of space lattice found in alpha-iron is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Body centered cubic space lattice"
+    },
+    {
+     "key": "b",
+     "text": "Face centered cubic space lattice"
+    },
+    {
+     "key": "c",
+     "text": "Close packed hexagonal pace lattice"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 27,
+   "text": "It is not important factor in heat treating of steels to produce a martensitic microstructure throughout the cross section",
+   "options": [
+    {
+     "key": "a",
+     "text": "the composition of the alloy"
+    },
+    {
+     "key": "b",
+     "text": "the type of the quenching medium"
+    },
+    {
+     "key": "c",
+     "text": "the diffusion time and temperature"
+    },
+    {
+     "key": "d",
+     "text": "the size and shape of the specimen."
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 28,
+   "text": "The rate of cooling for a particular quenching treatment depends on",
+   "options": [
+    {
+     "key": "a",
+     "text": "the ratio of surface area to the mass of the specimen."
+    },
+    {
+     "key": "b",
+     "text": "the ratio of the mass of the specimen to surface area."
+    },
+    {
+     "key": "c",
+     "text": "the ratio of temperature of quenching medium to the temperature of specimen."
+    },
+    {
+     "key": "d",
+     "text": "the ratio of temperature of specimen to the temperature of quenching medium."
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 29,
+   "text": "The presence of nickel, chromium, and molybdenum in the alloy steels.",
+   "options": [
+    {
+     "key": "a",
+     "text": "permits less martensite to form . ."
+    },
+    {
+     "key": "b",
+     "text": "fast the austenite-to-bainite reactions."
+    },
+    {
+     "key": "c",
+     "text": "delay the austenite-to-pearlite reactions."
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 30,
+   "text": "Which is false statement about pearlite? Pearlite is",
+   "options": [
+    {
+     "key": "a",
+     "text": "eutectoid steel"
+    },
+    {
+     "key": "b",
+     "text": "obtained by rapidly cooling"
+    },
+    {
+     "key": "c",
+     "text": "mixture of ferrite and cementite"
+    },
+    {
+     "key": "d",
+     "text": "ductile phase"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 31,
+   "text": "المعطيات (الأسئلة 31-40): A 0.65% C steel specimen was heated to 950 °C, held for 1 hour and then slowly cooled to room temperature (TE = 723 °C، CE = 0.8% C، ferrite composition 0.02% C، cementite composition 6.7% C). Based on these informations choose the correct answer. — The type of this steel is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hypereutectoid steel"
+    },
+    {
+     "key": "b",
+     "text": "Hypoeutectic steel"
+    },
+    {
+     "key": "c",
+     "text": "Hypoeutectoid steel"
+    },
+    {
+     "key": "d",
+     "text": "None of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 32,
+   "text": "The invariant reaction exists in Fe-Fe3C diagram when this alloy slowly cooled from 950 oC is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "eutectic reaction"
+    },
+    {
+     "key": "b",
+     "text": "peritectic reaction"
+    },
+    {
+     "key": "c",
+     "text": "eutectoid reaction"
+    },
+    {
+     "key": "d",
+     "text": "peritectoid reaction"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 33,
+   "text": "The invariant reaction exists in the diagram when this alloy slowly cooled from 950 oC means:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Liquid phase is transformed to two solids at constant temperature"
+    },
+    {
+     "key": "b",
+     "text": "Solid phase is transformed to two solids at constant temperature"
+    },
+    {
+     "key": "c",
+     "text": "Solid is melted rapidly"
+    },
+    {
+     "key": "d",
+     "text": "Solid phase and liquid phase are transformed at the same time to solid phase"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 34,
+   "text": "The phase(s) in this steel at 950 oC",
+   "options": [
+    {
+     "key": "a",
+     "text": "Austenite and ferrite"
+    },
+    {
+     "key": "b",
+     "text": "Only pearlite"
+    },
+    {
+     "key": "c",
+     "text": "Only ferrite"
+    },
+    {
+     "key": "d",
+     "text": "Only austenite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 35,
+   "text": "The primary phase in this steel is",
+   "options": [
+    {
+     "key": "a",
+     "text": "primary ferrite"
+    },
+    {
+     "key": "b",
+     "text": "primary austenite"
+    },
+    {
+     "key": "c",
+     "text": "primary carbides"
+    },
+    {
+     "key": "d",
+     "text": "there is no primary phase"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 36,
+   "text": "the mass fractions of primary phase in this steel is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.81"
+    },
+    {
+     "key": "b",
+     "text": "0.19"
+    },
+    {
+     "key": "c",
+     "text": "19"
+    },
+    {
+     "key": "d",
+     "text": "81"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 37,
+   "text": "The phase(s) in this steel at 722 oC",
+   "options": [
+    {
+     "key": "a",
+     "text": "pearlite and ferrite"
+    },
+    {
+     "key": "b",
+     "text": "eutectoid Fe3C and ferrite"
+    },
+    {
+     "key": "c",
+     "text": "primary Fe3C and ferrite"
+    },
+    {
+     "key": "d",
+     "text": "both i and ii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 38,
+   "text": "the mass fractions of total phases in this steel at 722 oC are",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.91 and 0.09"
+    },
+    {
+     "key": "b",
+     "text": "0.12 and 0.88"
+    },
+    {
+     "key": "c",
+     "text": "9 and 91"
+    },
+    {
+     "key": "d",
+     "text": "12 and 88"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 39,
+   "text": "the mass fractions of phases in pearlite mixture of this steel at 722 oC are",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.12 and 0.88"
+    },
+    {
+     "key": "b",
+     "text": "0.72 and 0.09"
+    },
+    {
+     "key": "c",
+     "text": "12 and 88"
+    },
+    {
+     "key": "d",
+     "text": "72 and 9"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 40,
+   "text": "If this steel is reheated to 700 oC and hold on this temperature for definite time, the microstructure",
+   "options": [
+    {
+     "key": "a",
+     "text": "will not change"
+    },
+    {
+     "key": "b",
+     "text": "will be benaite"
+    },
+    {
+     "key": "c",
+     "text": "will be tempered pearlite"
+    },
+    {
+     "key": "d",
+     "text": "will be spherodoite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 41,
+   "text": "temper embrittlement means",
+   "options": [
+    {
+     "key": "a",
+     "text": "reduction of brittleness"
+    },
+    {
+     "key": "b",
+     "text": "reduction of toughness"
+    },
+    {
+     "key": "c",
+     "text": "hydrogen embrittlement"
+    },
+    {
+     "key": "d",
+     "text": "carbon embrittlement"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 42,
+   "text": "In Precipitation hardening process The temperature of solution treatment must be",
+   "options": [
+    {
+     "key": "a",
+     "text": "more than eutectic tempreature"
+    },
+    {
+     "key": "b",
+     "text": "more than aging temperature"
+    },
+    {
+     "key": "c",
+     "text": "less than eutectic temperature"
+    },
+    {
+     "key": "d",
+     "text": "both ii and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 43,
+   "text": "Marquenching is quenching austenite to a temperature",
+   "options": [
+    {
+     "key": "a",
+     "text": "just above the MS"
+    },
+    {
+     "key": "b",
+     "text": "just blew the MS"
+    },
+    {
+     "key": "c",
+     "text": "just above the Mf"
+    },
+    {
+     "key": "d",
+     "text": "just blew the Mf"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 44,
+   "text": "The hardness of pearlite depends on",
+   "options": [
+    {
+     "key": "a",
+     "text": "microstructure"
+    },
+    {
+     "key": "b",
+     "text": "carbon %"
+    },
+    {
+     "key": "c",
+     "text": "quenching media"
+    },
+    {
+     "key": "d",
+     "text": "tempering temperature"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 45,
+   "text": "For two steel specimens of the same size , the hardenability of 1040 steel is……… 4140 steel.",
+   "options": [
+    {
+     "key": "a",
+     "text": "more than"
+    },
+    {
+     "key": "b",
+     "text": "less than"
+    },
+    {
+     "key": "c",
+     "text": "equal"
+    },
+    {
+     "key": "d",
+     "text": "similar"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 46,
+   "text": "A type of cast iron has no graphite",
+   "options": [
+    {
+     "key": "a",
+     "text": "white cast iron"
+    },
+    {
+     "key": "b",
+     "text": "grey cast iron"
+    },
+    {
+     "key": "c",
+     "text": "malleable cast iron"
+    },
+    {
+     "key": "d",
+     "text": "ductile cast iron"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 47,
+   "text": "المعطيات (الأسئلة 47-56): Use the TTT diagram in the figure on the paper to describe the microstructure present in a steel containing 0.45% carbon after each step in the following heat treatments. — The phase (s) present after step (1)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Martensite +ferrite"
+    },
+    {
+     "key": "b",
+     "text": "Martensite +retained austnite"
+    },
+    {
+     "key": "c",
+     "text": "Martensite"
+    },
+    {
+     "key": "d",
+     "text": "Tempred Martensite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 48,
+   "text": "The phase (s) present after step (2)",
+   "options": [
+    {
+     "key": "a",
+     "text": "pearlite + bainite +ferrite"
+    },
+    {
+     "key": "b",
+     "text": "pearlite + bainite"
+    },
+    {
+     "key": "c",
+     "text": "Martensite +pearlite + bainite"
+    },
+    {
+     "key": "d",
+     "text": "coarse pearlite + bainite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 49,
+   "text": "The phase (s) present after step (3)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Martensite +pearlite + bainite"
+    },
+    {
+     "key": "b",
+     "text": "pearlite + bainite +retained austnite"
+    },
+    {
+     "key": "c",
+     "text": "pearlite + bainite"
+    },
+    {
+     "key": "d",
+     "text": "Martensite +pearlite + bainite + ferrite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 50,
+   "text": "The phase (s) present after step (4)",
+   "options": [
+    {
+     "key": "a",
+     "text": "coarse pearlite + ferrite + Martensite"
+    },
+    {
+     "key": "b",
+     "text": "coarse pearlite + ferrite"
+    },
+    {
+     "key": "c",
+     "text": "Martensite + fine pearlite + ferrite"
+    },
+    {
+     "key": "d",
+     "text": "fine pearlite + ferrite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 51,
+   "text": "The phase (s) present after step (5)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Martensite +pearlite + Tempred Martensite"
+    },
+    {
+     "key": "b",
+     "text": "- Martensite +bainite + Tempred Martensite"
+    },
+    {
+     "key": "c",
+     "text": "Martensite + Tempred Martensite + pearlite + Bainite"
+    },
+    {
+     "key": "d",
+     "text": "Tempred Martensite + pearlite + Bainite"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 52,
+   "text": "The hardest phase(s) present after step",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 53,
+   "text": "The most ductile phase(s) present after step",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "2"
+    },
+    {
+     "key": "c",
+     "text": "3"
+    },
+    {
+     "key": "d",
+     "text": "4"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 54,
+   "text": "The phase(s) present after step (3) was ……. than the phase(s) present after step (5)",
+   "options": [
+    {
+     "key": "a",
+     "text": "more ductile"
+    },
+    {
+     "key": "b",
+     "text": "more strength"
+    },
+    {
+     "key": "c",
+     "text": "harder"
+    },
+    {
+     "key": "d",
+     "text": "both ii and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 55,
+   "text": "The phase(s) present after step (2) was ……. than the phase(s) present after step (4)",
+   "options": [
+    {
+     "key": "a",
+     "text": "more ductile"
+    },
+    {
+     "key": "b",
+     "text": "more softer"
+    },
+    {
+     "key": "c",
+     "text": "harder"
+    },
+    {
+     "key": "d",
+     "text": "both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 56,
+   "text": "TTT curve refers to",
+   "options": [
+    {
+     "key": "a",
+     "text": "True – Time- Temperature curve"
+    },
+    {
+     "key": "b",
+     "text": "Top – Time- Temperature curve"
+    },
+    {
+     "key": "c",
+     "text": "Treated – Time- Temperature curve"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 57,
+   "text": "المعطيات (الأسئلة 57-60): The phase diagram of two hypothetical metals A and B is a simple binary system. An isomorphous alloy of A-B contains 35 wt% A – 65 wt% B at a temperature where both solid and liquid phases are present. The composition of liquid at this temperature is 30 wt% A – 70 wt% B, and the composition of the solid is 40 wt% A – 60 wt% B. Based on these informations choose the correct answer. — A-B phase diagram is an example of",
+   "options": [
+    {
+     "key": "a",
+     "text": "simple eutectic phase diagram"
+    },
+    {
+     "key": "b",
+     "text": "complete solid solubility phase diagram"
+    },
+    {
+     "key": "c",
+     "text": "partial solubility phase diagram"
+    },
+    {
+     "key": "d",
+     "text": "both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 58,
+   "text": "The solid solubility of A in B is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Interstitial solid solution"
+    },
+    {
+     "key": "b",
+     "text": "Substitutional solid solution"
+    },
+    {
+     "key": "c",
+     "text": "Intermetallic compounds"
+    },
+    {
+     "key": "d",
+     "text": "both i and iii"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 59,
+   "text": "The number of solubility lines in this phase diagram are",
+   "options": [
+    {
+     "key": "a",
+     "text": "Zero"
+    },
+    {
+     "key": "b",
+     "text": "one"
+    },
+    {
+     "key": "c",
+     "text": "two"
+    },
+    {
+     "key": "d",
+     "text": "three"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-final-2018",
+   "number": 60,
+   "text": "The mass fractions of liquid and solid phases are",
+   "options": [
+    {
+     "key": "a",
+     "text": "65% and 35%"
+    },
+    {
+     "key": "b",
+     "text": "35% and 65%"
+    },
+    {
+     "key": "c",
+     "text": "30% and 70%"
+    },
+    {
+     "key": "d",
+     "text": "-50% and 50%"
+    }
+   ],
+   "context": [
+    "Final Term Exam (Model:1)، Metallurgy، Materials Eng. Dept.، 2nd Year Mechanical Eng. Dept.، Second Term، Zagazig University — Faculty of Engineering، Date 30/5/2018، Time 3 hours، No. of pages 5، No. of Questions 60."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2017",
+   "number": 1,
+   "text": "Question #1: [10] — (a) What are the mechanisms of solid solution? If the following pairs of elements can form solid solution alloys. Which mechanism will form this alloys. i- Copper and tin ii- Aluminum and silicon iii- Iron and nitrogen iv- Copper and nickel",
+   "options": [],
+   "context": [
+    "Mid-Term Examination، Metallurgy (MTE201)، 2nd Year Mechanical Eng.، Materials Engineering Dept.، Zagazig University — Faculty of Engineering، April 2017، Time 75 min."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2017",
+   "number": 2,
+   "text": "Question #1: [10] — b) Correct the following statement: 1- The crystal structure is the microscopic arrangement of the components, or phases, within a metal. 2- Solid solutions are materials that have metallic properties and are composed of two or more chemical elements. 3- Microstructure is the graphical representations of what phases are present in a material system at different conditions from melt to room temperature. 4- Eutectic structure is strengthening mechanism for binary isomorphous phase diagram. 5- The maximum number of phases can be observed in ternary system at different conditions of (temperature, composition, and pressure) is three phases. 6- Nickel used as a single crystal in gas turbine blades, while high purity copper used in electronic integrated circuit chips. 7- Cored structure is microstructure of the solid that consists of alternating layers of the α and β phases, that form during non-equilibrium transformation.",
+   "options": [],
+   "context": [
+    "Mid-Term Examination، Metallurgy (MTE201)، 2nd Year Mechanical Eng.، Materials Engineering Dept.، Zagazig University — Faculty of Engineering، April 2017، Time 75 min."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2017",
+   "number": 3,
+   "text": "Question #2: [10] — An alloy is heated to a temperature within the α-liquid phase region. If the composition of the α phase is 58 wt.% Ni, and the composition of the liquid phase is 45% Ni and the mass of α phase is 2.48 Kg. (The weight of alloy is 4 Kg.) Determine: (a) The composition of the alloy (b) The temperature of the alloy (c) The mass of liquid phase (d) The degree of freedom at point A and B. (e) Draw the cooling curve of this alloy and determine the solidification range.",
+   "options": [],
+   "context": [
+    "Mid-Term Examination، Metallurgy (MTE201)، 2nd Year Mechanical Eng.، Materials Engineering Dept.، Zagazig University — Faculty of Engineering، April 2017، Time 75 min."
+   ]
+  },
+  {
+   "paper_id": "met-mid-2017",
+   "number": 4,
+   "text": "Question #3: Using the Al-Ni phase diagram below, (a) Identify the phases present (b) Identify three different invariant reactions (c) What is maximum solubility of Ni in Al (d) Give an example for congruent and non congruent phase transformation (e) Give an example for intermetallic compound and intermetallic phase (f) Draw the cooling curve and microstructure of the alloy with 20% Ni.",
+   "options": [],
+   "context": [
+    "Mid-Term Examination، Metallurgy (MTE201)، 2nd Year Mechanical Eng.، Materials Engineering Dept.، Zagazig University — Faculty of Engineering، April 2017، Time 75 min."
+   ]
+  }
+ ]
+}

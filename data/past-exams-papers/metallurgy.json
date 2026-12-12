@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/metallurgy/met-final-2025-p-01.jpg",
     "exams/papers/metallurgy/met-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ١/١/٢٠٢٥ — ٣ أسئلة (٦٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Term Exam — Prin. Metallurgy — MTE 201 — Academic Year 2nd Year — Specialization Mech Engineering — Department Material Engineering — Date 01-01-2025 — Time 3 hrs — No of Parts 1 — No of Pages 2 — No of Questions 3 — Full mark 60. مع الورقة شكلين: TTT diagram (Figure 1) و Pb-Sn phase diagram (Figure 2)، والسؤال الثالث بيحيل عليهم.",
+   "question_count": 10
   },
   {
    "id": "met-mid-2024",
@@ -28,7 +31,10 @@
    "images": [
     "exams/papers/metallurgy/met-mid-2024-p-01.jpg",
     "exams/papers/metallurgy/met-mid-2024-p-02.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد ٢٠/١١/٢٠٢٤ — سؤالان (٢٠ درجة)، ٦٠ دقيقة، صفحتين. الهيدر المطبوع: Final Term Exam (كده في الأصل) — Metallurgy — MTE 201 — 2nd Year — Mech Engineering — Department Material Engineering — Date 20-11-2024 — Time 60 mins — No of Pages 2 — No of Questions 2 — Full mark 20. صفحة ١ فيها MgO-FeO phase diagram، والورقة عليها شخبطة وحلول بخط اليد على الشكل — مش منقولة.",
+   "question_count": 4
   },
   {
    "id": "met-final-2021",
@@ -45,7 +51,10 @@
     "exams/papers/metallurgy/met-final-2021-p-04.jpg",
     "exams/papers/metallurgy/met-final-2021-p-05.jpg",
     "exams/papers/metallurgy/met-final-2021-p-06.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ٢٠/٦/٢٠٢١ — نموذج D — ٥٠ سؤال (٦٠ درجة)، ٣ ساعات، ٦ صفحات. الهيدر المطبوع: Final Term Exam — Metallurgy — MTE 201 — Academic year 2nd Year — Department Materials Engineering — Examiner Prof.Dr.M.ELmeniawy — Date 20-6-2021 — Time 3 hrs — No. of pages 6 — No. of Questions 50 — Full Mark 60 — Model No. (D). الأسئلة ١-٤٠ اختيار من متعدد و٤١-٥٠ صح/خطأ. مع الورقة أشكال مرجعية: P-T diagram للمياه (Fig.1)، Al-Li (Fig.2)، منحنى تبريد (Fig.3)، ومخططات صلادة (Fig.4). الورقة عليها دواير وعلامات صح بالقلم على الاختيارات — الإجابات مش منقولة. في السؤال (٢) الاختيار (iii) مطبوع ناقص «less than °C» — سايبينه زي ما هو.",
+   "question_count": 50
   },
   {
    "id": "met-mid-2019",
@@ -59,7 +68,10 @@
     "exams/papers/metallurgy/met-mid-2019-p-01.jpg",
     "exams/papers/metallurgy/met-mid-2019-p-02.jpg",
     "exams/papers/metallurgy/met-mid-2019-p-03.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد ١/٤/٢٠١٩ — ٩ أسئلة (٢٠ درجة)، ٧٥ دقيقة، ٣ صفحات. الهيدر المطبوع: M.T. Exam — Metallurgy — MTE 201 — 2nd Year — Mech. Eng. — Materials Engineering — Date 1-4-2019 — Time 75 minutes — No. of pages 3 — No. of Questions 9 — Full Mark 20. سؤال Fig.2 (مخطط tensile strength/elongation للنحاس-نيكل) في وسط الورقة، وسؤال Fig.1 (مخطط Pb-Sn) في آخرها. ترتيب الأسئلة في الأصل: الصفحة ١ فيها ١-٧، الصفحة ٢ فيها سؤال Fig.2 من غير رقم ظاهر (أول سطر مقطوع في السكان)، والصفحة ٣ فيها سؤال Fig.1 ومكتوب عليه رقم ٨ — فعندنا الترقيم متسلسل ١-٩ بالترتيب المطبوع.",
+   "question_count": 9
   },
   {
    "id": "met-final-2018",
@@ -75,7 +87,10 @@
     "exams/papers/metallurgy/met-final-2018-p-03.jpg",
     "exams/papers/metallurgy/met-final-2018-p-04.jpg",
     "exams/papers/metallurgy/met-final-2018-p-05.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "فاينل ٣٠/٥/٢٠١٨ — نموذج ١ — ٦٠ سؤال اختيار من متعدد، ٣ ساعات، ٥ صفحات. الهيدر المطبوع: Final Term Exam — Metallurgy — Materials Eng. Dept. — 2nd Year — Mechanical Eng. Dept. — Second Term — Zagazig University Faculty of Engineering — Date 30/5/2018 — Time 3 hours — No. of pages 5 — No. of Questions 60 — (Model:1). الورقة متقسّمة على مجموعات: الأسئلة ٣١-٤٠ معطياتها قطعة 0.65% C steel، والأسئلة ٤٧-٥٦ بتحيل على TTT diagram في الورقة، والأسئلة ٥٧-٦٠ على مخطط A-B افتراضي — المعطيات دي مكتوبة في أول سؤال في كل مجموعة. غلطات مطبعية في الأصل (tempreature، austnite، spherodoite...) سايبينها زي ما هي.",
+   "question_count": 60
   },
   {
    "id": "met-mid-2017",
@@ -89,7 +104,10 @@
     "exams/papers/metallurgy/met-mid-2017-p-01.jpg",
     "exams/papers/metallurgy/met-mid-2017-p-02.jpg",
     "exams/papers/metallurgy/met-mid-2017-p-03.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)",
+   "note": "ميد أبريل ٢٠١٧ — ٣ أسئلة، ٧٥ دقيقة، ٣ صفحات. الهيدر المطبوع: Mid-Term Examination — Metallurgy (MTE201) — 2nd Year Mechanical Eng. — Materials Engineering Dept. — Zagazig University Faculty of Engineering — April 2017 — Time 75 min. مع الورقة Cu-Ni phase diagram (سؤال ٢) و Al-Ni phase diagram (سؤال ٣). الورقة مليانة حلول وإجابات بخط اليد بالقلم — مش منقولة خالص.",
+   "question_count": 4
   },
   {
    "id": "comp-met-mid",
@@ -98,11 +116,12 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 2,
    "pdf": "exams/papers/metallurgy/comp-met-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة ميد — ميتالورجي — ٢ صفحات. دي مش ورقة امتحان: صفحة غلاف عليها «تجميعة Metallurgy» وبعدها «نظام الامتحان» — فهرس لينكات (is.gd) لمحاضرات ومذكرات وفيديوهات على مواقع خارجية، لعناوين زي مفاهيم أساسية و Binary Phase Diagram. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/metallurgy/comp-met-mid-p-01.jpg",
     "exams/papers/metallurgy/comp-met-mid-p-02.jpg"
-   ]
+   ],
+   "course": "مبادئ علم الفلزات — Metallurgy (MTE 201)"
   }
  ]
 }
