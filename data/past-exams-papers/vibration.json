@@ -36,23 +36,25 @@
   },
   {
    "id": "vib-mid-2025",
-   "title": "ميد ١٠/١١/٢٠٢٥",
+   "title": "ميد ١٩ نوفمبر ٢٠٢٤",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
+   "kind_ar": "ميدترم",
+   "date": "١٩ نوفمبر ٢٠٢٤",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-mid-2025.pdf",
    "images": [
     "exams/papers/vibration/vib-mid-2025-p-01.jpg",
     "exams/papers/vibration/vib-mid-2025-p-02.jpg"
-   ]
+   ],
+   "note": "٣ أسئلة (10/8/12). الهيدر المطبوع بيقول Nov. 19, 2024 مش ٢٠٢٥ — التاريخ المطبوع هو المعتمد.",
+   "question_count": 3
   },
   {
    "id": "vib-mid-2025-b",
-   "title": "ميد نوفمبر ٢٠٢٥ — نموذج تاني",
+   "title": "ميد نوفمبر ٢٠٢٥",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
+   "kind_ar": "ميدترم",
+   "date": "نوفمبر ٢٠٢٥",
    "pages": 4,
    "pdf": "exams/papers/vibration/vib-mid-2025-b.pdf",
    "images": [
@@ -60,7 +62,9 @@
     "exams/papers/vibration/vib-mid-2025-b-p-02.jpg",
     "exams/papers/vibration/vib-mid-2025-b-p-03.jpg",
     "exams/papers/vibration/vib-mid-2025-b-p-04.jpg"
-   ]
+   ],
+   "note": "٣ أسئلة (12/6/12)، والصفحتين التاليتين في نفس الملف حلول مطبوعة. سؤال ٣ هو نفسه سؤال ٣ في ميد ٢٠٢٤.",
+   "question_count": 3
   },
   {
    "id": "vib-final-2024",
