@@ -159,10 +159,10 @@
   },
   {
    "id": "vib-mid-2019",
-   "title": "ميد ١٤/١١/٢٠١٩",
+   "title": "ميد ١٤ نوفمبر ٢٠١٩",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠١٩",
+   "kind_ar": "ميدترم",
+   "date": "١٤ نوفمبر ٢٠١٩",
    "pages": 4,
    "pdf": "exams/papers/vibration/vib-mid-2019.pdf",
    "images": [
@@ -170,7 +170,9 @@
     "exams/papers/vibration/vib-mid-2019-p-02.jpg",
     "exams/papers/vibration/vib-mid-2019-p-03.jpg",
     "exams/papers/vibration/vib-mid-2019-p-04.jpg"
-   ]
+   ],
+   "question_count": 3,
+   "note": "٣ أسئلة (10/10/10). الملف ٤ صفحات بس هما نفس الصفحتين مسكانين مرتين — مفيش أسئلة زيادة. سؤال ١ هو نفسه سؤال ١ في ميد ٢٠٢٤."
   },
   {
    "id": "vib-final-2018",

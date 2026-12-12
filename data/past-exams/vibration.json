@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 13,
- "question_count": 62,
+ "paper_count": 14,
+ "question_count": 65,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -172,6 +172,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-mid-2017.pdf",
    "note": "ميدترم ١٥ نوفمبر ٢٠١٧ — ٣ أسئلة على صفحة واحدة، ساعة واحدة، الدرجة الكاملة 100، كود DPE 302، قسم Mech. Design & Production. الأسئلة كلها اشتقاقات ومسألة تخميد، والرسومات (Figure-1 و Figure-2) في صورة الورقة. الملف سكان من غير طبقة نص، ومفيش حلول معاه."
+  },
+  {
+   "id": "vib-mid-2019",
+   "title": "ميد ١٤ نوفمبر ٢٠١٩ — Mechanical Vibration & Noise",
+   "date": "١٤ نوفمبر ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 2,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mid-2019.pdf",
+   "note": "ميدترم ١٤ نوفمبر ٢٠١٩ — ٣ أسئلة (10/10/10) على صفحتين، ساعة ونص، م.٣٠٢، قسم Mech. Design & Production. الملف ٤ صفحات بس هما نفس الصفحتين مسكانين مرتين (صفحة ٣ = صفحة ٢، وصفحة ٤ = صفحة ١) — مفيش أسئلة زيادة. سؤال ١ هو نفسه سؤال ١ في ميد ١٩ نوفمبر ٢٠٢٤. الملف سكان من غير طبقة نص، ومفيش حلول معاه."
   }
  ],
  "questions": [
@@ -777,6 +789,35 @@
    "options": [],
    "context": [
     "هيدر الورقة: Mech. Design & Production Eng. Dept — Mechanical Vibration — 3rd year Mech Design & Production — Code DPE 302 — Mid: 15-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2019",
+   "number": 1,
+   "text": "Question (1) — (10 Marks) Find the equation of motion for the system shown, and then find its natural frequency by using two methods (Newton method and Energy method).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: قضيب طوله L معلق من نقطة O، كتلة m في آخره، ونابض K على مسافة a من O، مع الزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2019",
+   "number": 2,
+   "text": "Question (2) — (10 Marks) A mass of 12 kg hangs from a spring and the mass makes damped oscillations. The time for 60 oscillations is 45 second, and the ratio of first and seventh displacement is found to be 3.25. Find: a) The stiffness of the spring, b) The damping resistance in N/(m.s), c) If the oscillations were critically damped, what is the damping resistance required in N/(m.s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الرسم: كتلة m معلقة على نابض k ومخمد c، مع إزاحة x — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2019",
+   "number": 3,
+   "text": "Question (3) — (10 Marks) Deduce the equation of motion for a single degree of freedom system consists of mass m and spring with stiffness k.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
    ]
   }
  ]
