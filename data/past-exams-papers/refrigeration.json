@@ -188,13 +188,13 @@
   },
   {
    "id": "refrig-final-2018-2019",
-   "title": "فاينل ٢٠١٨/٢٠١٩",
+   "title": "فاينل ٢٩ ديسمبر ٢٠١٨",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٨",
+   "date": "٢٩ ديسمبر ٢٠١٨",
    "pages": 16,
    "pdf": "exams/papers/refrigeration/refrig-final-2018-2019.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "٤ أسئلة (15/15/20/30). الملف ١٦ صفحة: الورقة المطبوعة صفحتين والباقي حل بخط اليد ورسمات فريون — مش متنقلة.",
    "images": [
     "exams/papers/refrigeration/refrig-final-2018-2019-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2018-2019-p-02.jpg",
@@ -212,7 +212,8 @@
     "exams/papers/refrigeration/refrig-final-2018-2019-p-14.jpg",
     "exams/papers/refrigeration/refrig-final-2018-2019-p-15.jpg",
     "exams/papers/refrigeration/refrig-final-2018-2019-p-16.jpg"
-   ]
+   ],
+   "question_count": 4
   },
   {
    "id": "refrig-final-2017",

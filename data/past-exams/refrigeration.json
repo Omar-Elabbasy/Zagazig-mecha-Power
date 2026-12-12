@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 9,
- "question_count": 116,
+ "paper_count": 10,
+ "question_count": 120,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -119,6 +119,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2019-2020.pdf",
    "note": "فاينل ٢٨/١٢/٢٠١٩ — ٣ أسئلة (25/30/25)، ٣ ساعات، والورقة المطبوعة صفحة واحدة بس (مطبوع في الهيدر «No. of Pages: 1»). الملف ١٤ صفحة: الصفحة الأولى هي الورقة المطبوعة، والباقي حل بخط اليد للطالب ورسمات فريون — مش متنقلة، والمتنقل هو الأسئلة المطبوعة بس."
+  },
+  {
+   "id": "refrig-final-2018-2019",
+   "title": "فاينل ٢٩ ديسمبر ٢٠١٨ — Refrigeration and A/C (1)",
+   "date": "٢٩ ديسمبر ٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 16,
+   "question_count": 4,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2018-2019.pdf",
+   "note": "فاينل ٢٩/١٢/٢٠١٨ — ٤ أسئلة (15/15/20/30)، ٣ ساعات، والورقة المطبوعة صفحتين. الملف ١٦ صفحة: الصفحتين الأولانيين هما الورقة المطبوعة، والباقي حل بخط اليد للطالب ورسمات فريون — مش متنقلة. السؤال ٤ فيه رسمين مطبوعين (Fig. 1 و Fig. 2) بضغوط وΔT=8 K — الرسمين في صورة الورقة والقيم المطبوعة اتنقلت."
   }
  ],
  "questions": [
@@ -2937,6 +2949,43 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE-323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 28-12-2019 — Time: 3 hours — No. of Questions: 3 — No. of Pages: 1 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2018-2019",
+   "number": 1,
+   "text": "Q1: (15 marks) An ice making plant, using [R134] simple vapor compression cycle, produces [6 tons] of ice per day at [−20 °C] from water at [23 °C]. The evaporating and condensing temperatures are [−25 °C] and [35 °C] respectively. The liquid refrigerant is subcooled to [20 °C] before entering the expansion valve. Compressor discharge is dry saturated vapor [assume compression follows isentropic compression]. Determine: i. The refrigerant mass flow rate. ii. The compressor power. iii. The COP. iv. Relative efficiency (ηr). Take: Cice = 2 (kJ/kg·K), Latent heat of water freezing = 334 (kJ/kg)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 29-12-2018 — Time: 3 hours — No. of Questions: 4 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2018-2019",
+   "number": 2,
+   "text": "Q2: (15 marks) Air is brought to final condition of 25 °C DBT and 40 % relative humidity from an initial condition of 2 °C DBT and 70 % relative humidity. In order to achieve the final condition of air, it was sensibly preheated, adiabatically humidified to 80 % RH and then sensibly reheated. If 1200 kg of air per hour are handled. Calculate: 1. The capacity of heating coils in kW. 2. The mass of water added per hour. 3. The effectiveness of adiabatic humidifier.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 29-12-2018 — Time: 3 hours — No. of Questions: 4 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2018-2019",
+   "number": 3,
+   "text": "Q3: (20 marks) [2300] liters of partially frozen ice-cream at [−5 °C] are entering a hardening room of 4 m × 5 m × 3 m height each day. Hardening process is completed and the temperature of ice-cream is lowered to [−28 °C]. The walls, including floor and ceiling, are insulated with 100 mm of polyurethane [insulation k factor = 0.025 W/m.K] and the overall thickness of the walls is 200 mm. The ambient temperature is [35 °C] and the RH is 50 %. Assume: • Average density of ice-cream is 0.6 kg/L. • For ice-cream: the average specific heat below freezing is 2.1 (kJ/kg. K), and the average latent heat of freezing is 233 (kJ/kg), and the freezing point temperature is (−2 °C to −18 °C). • Two persons of 0.39 (kW/person) and one-battery operated lift-truck of [4 kW] work in the space during the loading periods (4 h/day), usage in average. • The lighting load is 450 W and the lights are in use (4 h/day). Compute the cooling load in kW based on [16] h/day operating time for the equipment.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 29-12-2018 — Time: 3 hours — No. of Questions: 4 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2018-2019",
+   "number": 4,
+   "text": "Q4: (30 marks) Illustrate in the p-h diagram the schematic diagram for the two refrigeration installations described in (Figs. 1 and 2) using [R717]. Each installation contains one evaporator of [3 TR]. Calculate for each cycle: 1. The mass flow rate for each evaporator. 2. The compressor power [assume compression follows isentropic compression]. 3. The COP.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 29-12-2018 — Time: 3 hours — No. of Questions: 4 — No. of Pages: 2 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
+    "الرسمين المطبوعين: Condenser P = 10 bar، Flash gas removal، Compressor [1] و Compressor [2]، ΔT = 8 K، Evaporator [1] P = 1 bar — الاتنين في صورة الورقة."
    ]
   }
  ],
