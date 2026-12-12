@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 2,
- "question_count": 2,
+ "paper_count": 3,
+ "question_count": 4,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -27,6 +27,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo-2/turbo-mid-2022-dec.pdf",
    "note": "ميد من صفحة واحدة فيها سؤال واحد بثمانية أجزاء (a–h) على روتور تربينة محورية بسرعة محورية ثابتة. الشكل (مثلثات السرعات) مطبوع في الورقة ومش متنقل. قيمة W2 المطبوعة جوه الشكل مغطاة بكتابة بخط اليد (رقم مكتوب فوقها بالقلم)، فقيمة W2 المطبوعة مش مقروءة واتسابت بره ومكتوب عليها هنا. على الورقة شخبطة وقيم بخط اليد من الطالب (جنب الأجزاء وتحت الشكل) — متنقلش. الهيدر مطبوع DEC. 2022 من غير يوم، والتاريخ اتكتب زي ما هو."
+  },
+  {
+   "id": "turbo-mid-2024",
+   "title": "ميد نوفمبر ٢٠٢٣ — Turbomachinery II",
+   "date": "نوفمبر ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 1,
+   "question_count": 2,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo-2/turbo-mid-2024.pdf",
+   "note": "ميد من صفحة واحدة فيها سؤالين: الأول ضاغط طارد مركزي (٤ أجزاء) والتاني مرحلة ضاغط محوري (٦ أجزاء). الورقة فيها سطرين هيدر متناقضين مطبوعين: فوق خالص Final Exam- Turbo-machinery II- Autumn 2023//2024، وجوه البوكس Mid Term Exam — November, 2023. الاتنين متنقلين زي ما هما، والورقة متسجلة هنا كميد على حسب البوكس اللي مكتوب فيه نوع الامتحان، والتاريخ نوفمبر ٢٠٢٣ من الهيدر. على الورقة علامات صح بالقلم الرصاص من الطالب، ومتنقلش."
   }
  ],
  "questions": [
@@ -51,6 +63,26 @@
     "بيانات الشكل المطبوعة: β2 = +20° — Tt2 = 1800 K — Pt2 = 2.4 MPa — ω̄t = 0.08 — s = 5 cm — C3 = 425 m/s — α3 = 0° — β3 = −40°.",
     "قيمة W2 المطبوعة جوه الشكل مغطاة بخط اليد، فاتسابت بره. مثلثات السرعات نفسها مطبوعة في الورقة.",
     "مع أطيب تمنياتي بالتوفيق"
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2024",
+   "number": 1,
+   "text": "The design mass flow rate of a centrifugal compressor is 7.5 kg/s with inlet stagnation temperature of 300 K and pressure of 100 kPa. The compressor has straight radial blades at the outlet. The blade angle at the inducer inlet tip is 50° and the inlet hub-tip ratio is 0.5. The impeller is designed to have a relative Mach number of 0.9 at the inducer inlet tip. If the tip speed is 450 m/s, determine (a) the air density at inducer inlet, (b) the inducer inlet diameter, (c) the rotor rpm, (d) the impeller outlet diameter.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — Mid Term Exam — November, 2023 — TIME: 1 HOUR — A. professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera — Page 1. وفوق البوكس مطبوع سطر تاني: Final Exam- Turbo-machinery II- Autumn 2023//2024.",
+    "Question 1"
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2024",
+   "number": 2,
+   "text": "An axial compressor stage has the following data: Degree of reaction: 50%, Mean blade diameter: 36cm, rotational speed: 18000 rpm, blade height at entry: 6 cm, air angles at rotor inlet and stator exit: 25°, axial velocity: 180 m/s, work-done factor: 0.88, stage efficiency: 0.85, mechanical efficiency: 96.7%. Determine: (a) air angles at rotor and stator entry, (b) mass flow rate, (c) power required, (d) stage loading coefficient, (e) pressure ratio developed by stage, (f) relative Mach number at rotor entry.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — Mid Term Exam — November, 2023 — TIME: 1 HOUR — A. professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera — Page 1. وفوق البوكس مطبوع سطر تاني: Final Exam- Turbo-machinery II- Autumn 2023//2024.",
+    "Question 2"
    ]
   }
  ],
