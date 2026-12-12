@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 4,
- "paper_count": 1,
+ "question_count": 20,
+ "paper_count": 3,
  "papers": [
   {
    "id": "mid-2024",
@@ -25,6 +25,32 @@
    "read_from": "image",
    "note": "الورقة ٤ أسئلة بصفحتين، والصفحة الأولى رسومات القطع. الدرجة الكلية ٢٠ والزمن ٧٥ دقيقة.",
    "pdf": "exams/papers/engineering-drawing/drw-mid-2024.pdf"
+  },
+  {
+   "id": "mid-2022",
+   "title": "ميد أبريل ٢٠٢٢",
+   "date": "أبريل ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanical Drawing",
+   "pages": 2,
+   "question_count": 14,
+   "read_from": "image",
+   "note": "الورقة مكتوب فيها April 2022 من غير يوم محدد، ومجموع الدرجات ١٠٠، والزمن ساعة. السؤال الأول عن تجميعة ذراع التوصيل (connecting rod) وقطعها السبعة مرسومة في الورقة، والأسئلة ٥ إلى ٩ اختيار من متعدد في SolidWorks، والأسئلة ١٠ إلى ١٤ صح/غلط. الرسومات نفسها مش ممكن تتكتب نص، فالسؤال محتاج تشوف الورقة.",
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2022.pdf"
+  },
+  {
+   "id": "term-2021",
+   "title": "ميد ٣٠/٥/٢٠٢١ — الترم الثاني ٢٠٢٠/٢٠٢١",
+   "date": "30/5/2021",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanical Drawing",
+   "pages": 1,
+   "question_count": 2,
+   "read_from": "image",
+   "note": "هيدر الورقة بيقول Med-Term Exam، الترم الثاني ٢٠٢٠/٢٠٢١، بتاريخ ٣٠/٥/٢٠٢١، مجموع الدرجات ٣٠، الزمن ساعة ونص، سؤالين في صفحة واحدة — وكان عنوانها على الموقع «فاينل ٢٢/٦/٢٠٢١» فاتصحّح من الهيدر. الورقة فيها أرقام وشخبطة قلم من طالب فوق الرسم، متنقلتش.",
+   "pdf": "exams/papers/engineering-drawing/drw-term-2021.pdf"
   }
  ],
  "questions": [
@@ -75,12 +101,285 @@
    "context": [
     "Midterm Exam — DPE 102"
    ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "I. The following are parts of the engine connecting rod assembly (القطع المرسومة في الورقة: 1 Rod، 2 Brosses، 3 Bush، 4 Cap، 5 Split pin، 6 Castle nut، 7 Bolt)\n1. Please explain (in Arabic or English writings) how these parts will be assembled? (25 Marks)\nNote: You may draw a hand sketch of the assembly drawing to explain your ideas, if you prefer this way.",
+   "options": [],
+   "context": [
+    "Mid-term — Mechanical Drawing Mid-term Exam for first-year Mechanical Engineering students — Mechanical design and production department, Zagazig University, Egypt — April 2022 — Total: 100 Marks — Time allowed: 1 hour"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "2. What are the fits in this assembly? Please state the dimension, fit, and parts of this fit. (15 Marks)",
+   "options": [],
+   "context": [
+    "Mid-term — Mechanical Drawing Mid-term Exam for first-year Mechanical Engineering students — Mechanical design and production department, Zagazig University, Egypt — April 2022 — Total: 100 Marks — Time allowed: 1 hour"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "3. For each fit in this assembly, what are the maximum, minimum allowances, and types of fits? (20 Marks)",
+   "options": [],
+   "context": [
+    "Mid-term — Mechanical Drawing Mid-term Exam for first-year Mechanical Engineering students — Mechanical design and production department, Zagazig University, Egypt — April 2022 — Total: 100 Marks — Time allowed: 1 hour"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "4. please complete the bill of materials table (assembly table) of this assembly as shown: (10 Marks)\n(الجدول: No. / Name of part / Material / Notes / Q — والسطر الأول مكتوب فيه Rod، F. Steel، 1)",
+   "options": [],
+   "context": [
+    "Mid-term — Mechanical Drawing Mid-term Exam for first-year Mechanical Engineering students — Mechanical design and production department, Zagazig University, Egypt — April 2022 — Total: 100 Marks — Time allowed: 1 hour"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "5. Which one of the following is not SolidWorks basic module",
+   "options": [
+    {
+     "key": "a",
+     "text": "Part"
+    },
+    {
+     "key": "b",
+     "text": "Simulation"
+    },
+    {
+     "key": "c",
+     "text": "Assembly"
+    },
+    {
+     "key": "d",
+     "text": "Drawing"
+    }
+   ],
+   "context": [
+    "II. Please select all available answers based on your knowledge of SolidWorks software. (3 Marks each)"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "6. Standard SolidWorks part files save with what file extension",
+   "options": [
+    {
+     "key": "a",
+     "text": "dwg"
+    },
+    {
+     "key": "b",
+     "text": "stl"
+    },
+    {
+     "key": "c",
+     "text": "prt"
+    },
+    {
+     "key": "d",
+     "text": "asm"
+    }
+   ],
+   "context": [
+    "II. Please select all available answers based on your knowledge of SolidWorks software. (3 Marks each)"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "7. What do you call the hierarchy window on the left side of your screen?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Manager Panel"
+    },
+    {
+     "key": "b",
+     "text": "Ribbon Panel"
+    },
+    {
+     "key": "c",
+     "text": "Design Tree"
+    },
+    {
+     "key": "d",
+     "text": "Feature Tree"
+    }
+   ],
+   "context": [
+    "II. Please select all available answers based on your knowledge of SolidWorks software. (3 Marks each)"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "8. Which command do you use to cut the feature?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Extruded Boss/Base"
+    },
+    {
+     "key": "b",
+     "text": "Extruded cut"
+    },
+    {
+     "key": "c",
+     "text": "Revolve"
+    },
+    {
+     "key": "d",
+     "text": "Hole Wizard"
+    }
+   ],
+   "context": [
+    "II. Please select all available answers based on your knowledge of SolidWorks software. (3 Marks each)"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "9. To use a standard part (bolt, nut, gear, etc.), you may use",
+   "options": [
+    {
+     "key": "a",
+     "text": "Manager Panel"
+    },
+    {
+     "key": "b",
+     "text": "Hole Wizard"
+    },
+    {
+     "key": "c",
+     "text": "Toolbox"
+    },
+    {
+     "key": "d",
+     "text": "Design panel"
+    }
+   ],
+   "context": [
+    "II. Please select all available answers based on your knowledge of SolidWorks software. (3 Marks each)"
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "10- Files were made using newer SolidWorks versions can be opened using older SolidWorks versions and vice versa.",
+   "options": [],
+   "context": [
+    "Please mark ✔ if the statement is true and ✖ if the statement is false. In case of a false statement, Please write the corrected statement."
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "11- The assembly module in SolidWorks can not be started without having the parts made first",
+   "options": [],
+   "context": [
+    "Please mark ✔ if the statement is true and ✖ if the statement is false. In case of a false statement, Please write the corrected statement."
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "12- Command \"Mate\" used in SolidWorks part module to mate a specific sketch of the part.",
+   "options": [],
+   "context": [
+    "Please mark ✔ if the statement is true and ✖ if the statement is false. In case of a false statement, Please write the corrected statement."
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "13- SolidWorks Command \"Tables -> Bills of Materials\" used to estimate the expected cost of the part or assembly",
+   "options": [],
+   "context": [
+    "Please mark ✔ if the statement is true and ✖ if the statement is false. In case of a false statement, Please write the corrected statement."
+   ]
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد أبريل ٢٠٢٢",
+   "paper_date": "أبريل ٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "14- SolidWorks Commands \"Extrude & Revolve\" can be used to produce the same part (As an example cylinder or tube).",
+   "options": [],
+   "context": [
+    "Please mark ✔ if the statement is true and ✖ if the statement is false. In case of a false statement, Please write the corrected statement."
+   ]
+  },
+  {
+   "paper_id": "term-2021",
+   "paper_title": "ميد ٣٠/٥/٢٠٢١ — الترم الثاني ٢٠٢٠/٢٠٢١",
+   "paper_date": "30/5/2021",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Problem – 1:\n1.1 - Detect the system of fit, the type of fit and the maximum and minimum allowances for the following combinations:\n(a) φ 35 H8/s7\n(b) φ 150H8/r6\n\n1.2 - Explain the part shown in figure (1), and show what is used for, and how to use it?\n(الشكل: مقياس على شكل قضيب مكتوب عليه GO — φ12H7 — NOGO)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "term-2021",
+   "paper_title": "ميد ٣٠/٥/٢٠٢١ — الترم الثاني ٢٠٢٠/٢٠٢١",
+   "paper_date": "30/5/2021",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "Problem – 2:\nUsing welding symbols, draw the three views to a full scale showing all welding symbols for the following:\n1- All welds are field ones.\n2- Part C is welded to part A using all round fillet weld of size 4 mm.\n3- Part A is welded to part B and E through fillet weld other side of size 3 mm and single J of size 8 mm (arrow side)\n4- Part B is welded to part D through fillet weld (arrow side) of size 3 mm and single J of size 8 mm (other side)\n5- Part E is welded to part F through fillet weld (arrow side) of size 3 mm and single J of size 8 mm (other side)\n(الرسم المرفق: مجسّم بعلامات A إلى F وأبعاد 40، 80، 50، 24، 14 Dia، through hole)",
+   "options": [],
+   "context": []
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ٨ أوراق على صفحة المادة: ميد ٣٠/٣/٢٠٢٤ (٤ أسئلة). باقي أوراق الرسم لسه متفَرّغتش.",
+  "الملف بيغطي ٣ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤ (٤ أسئلة)، ميد أبريل ٢٠٢٢ (١٤ سؤال)، وميد ٣٠/٥/٢٠٢١ الترم الثاني (سؤالين). باقي أوراق الرسم لسه متفَرّغتش. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "جداول الانحرافات والتفاوتات في سؤال ٢ مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
  ],
- "all_pages": 2
+ "all_pages": 5
 }
