@@ -1,0 +1,161 @@
+{
+ "subject": "برمجة الحاسب (2) — Computer Programming (CSE 103)",
+ "term": "الترم الثاني",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "prog-final-2023",
+   "title": "فاينل ١٣/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 8,
+   "pdf": "exams/papers/programming/prog-final-2023.pdf",
+   "note": "ورقة قسم هندسة الحاسبات والمعلومات — الفرقة الأولى (اتصالات / ميكانيكا قوى وتصميم) — نفس كود المقرر — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/programming/prog-final-2023-p-01.jpg",
+    "exams/papers/programming/prog-final-2023-p-02.jpg",
+    "exams/papers/programming/prog-final-2023-p-03.jpg",
+    "exams/papers/programming/prog-final-2023-p-04.jpg",
+    "exams/papers/programming/prog-final-2023-p-05.jpg",
+    "exams/papers/programming/prog-final-2023-p-06.jpg",
+    "exams/papers/programming/prog-final-2023-p-07.jpg",
+    "exams/papers/programming/prog-final-2023-p-08.jpg"
+   ]
+  },
+  {
+   "id": "prog-mid-2023",
+   "title": "ميد ٤/٤/٢٠٢٣ — نموذج الإجابة",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٣",
+   "pages": 3,
+   "pdf": "exams/papers/programming/prog-mid-2023.pdf",
+   "note": "الورقة دي معاها نموذج الإجابة — زي ما هو في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/prog-mid-2023-p-01.jpg",
+    "exams/papers/programming/prog-mid-2023-p-02.jpg",
+    "exams/papers/programming/prog-mid-2023-p-03.jpg"
+   ]
+  },
+  {
+   "id": "prog-final-2021",
+   "title": "فاينل ٢٣/٢/٢٠٢١ — بالحل",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 8,
+   "pdf": "exams/papers/programming/prog-final-2021.pdf",
+   "note": "الورقة دي معاها الحل — زي ما هو في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/prog-final-2021-p-01.jpg",
+    "exams/papers/programming/prog-final-2021-p-02.jpg",
+    "exams/papers/programming/prog-final-2021-p-03.jpg",
+    "exams/papers/programming/prog-final-2021-p-04.jpg",
+    "exams/papers/programming/prog-final-2021-p-05.jpg",
+    "exams/papers/programming/prog-final-2021-p-06.jpg",
+    "exams/papers/programming/prog-final-2021-p-07.jpg",
+    "exams/papers/programming/prog-final-2021-p-08.jpg"
+   ]
+  },
+  {
+   "id": "prog-mid-2020",
+   "title": "ميد ١٢/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٠",
+   "pages": 4,
+   "pdf": "exams/papers/programming/prog-mid-2020.pdf",
+   "images": [
+    "exams/papers/programming/prog-mid-2020-p-01.jpg",
+    "exams/papers/programming/prog-mid-2020-p-02.jpg",
+    "exams/papers/programming/prog-mid-2020-p-03.jpg",
+    "exams/papers/programming/prog-mid-2020-p-04.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/programming/prog-mid-2020.pdf"
+    },
+    {
+     "label": "نسخة بالحل",
+     "file": "exams/papers/programming/prog-mid-2020-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نسخة فيها الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "prog-mid-2019",
+   "title": "ميد ٢٠١٩/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/programming/prog-mid-2019.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/prog-mid-2019-p-01.jpg",
+    "exams/papers/programming/prog-mid-2019-p-02.jpg",
+    "exams/papers/programming/prog-mid-2019-p-03.jpg"
+   ]
+  },
+  {
+   "id": "prog-mid-2018",
+   "title": "ميد ١٥/١١/٢٠١٨",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٨",
+   "pages": 4,
+   "pdf": "exams/papers/programming/prog-mid-2018.pdf",
+   "images": [
+    "exams/papers/programming/prog-mid-2018-p-01.jpg",
+    "exams/papers/programming/prog-mid-2018-p-02.jpg",
+    "exams/papers/programming/prog-mid-2018-p-03.jpg",
+    "exams/papers/programming/prog-mid-2018-p-04.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/programming/prog-mid-2018.pdf"
+    },
+    {
+     "label": "نسخة بالحل",
+     "file": "exams/papers/programming/prog-mid-2018-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نسخة فيها الحل — زي ما هو في الأصل، ومش من عندنا."
+  },
+  {
+   "id": "prog-mid-2017",
+   "title": "ميد ٩/١١/٢٠١٧ — بالحل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٧",
+   "pages": 4,
+   "pdf": "exams/papers/programming/prog-mid-2017.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/prog-mid-2017-p-01.jpg",
+    "exams/papers/programming/prog-mid-2017-p-02.jpg",
+    "exams/papers/programming/prog-mid-2017-p-03.jpg",
+    "exams/papers/programming/prog-mid-2017-p-04.jpg"
+   ]
+  },
+  {
+   "id": "prog-mid-2013",
+   "title": "ميد ٢٠١٣ — بالحل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٣",
+   "pages": 3,
+   "pdf": "exams/papers/programming/prog-mid-2013.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/prog-mid-2013-p-01.jpg",
+    "exams/papers/programming/prog-mid-2013-p-02.jpg",
+    "exams/papers/programming/prog-mid-2013-p-03.jpg"
+   ]
+  }
+ ]
+}
