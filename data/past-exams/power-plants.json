@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 882,
- "paper_count": 18,
+ "question_count": 896,
+ "paper_count": 19,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -213,6 +213,18 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-mid-2022.pdf",
    "note": "ميدتيرم سكان من ٥ صفحات. الهيدر: Faculty of Engineering — Academic year 4th Year — Course Name Power Plants — Course Code MPE 411 — Department Mechanical Power — Mid Term Exam (A) — Date 3/11/2021 — Exam Time 60 min — No. of pages 5 — No. of Questions 3 — Full Mark 60 Marks. اسم الملف على الديسك pp-mid-2022 لكن التاريخ المطبوع 3/11/2021 فاتاخد من الهيدر. الورقة ٤٨ سؤال: ١٦ في السؤال ١، ١٣ في السؤال ٢ (من ١٧ لـ ٢٩)، ١١ في السؤال ٣ (من ٣٠ لـ ٤٠)، وبعدها ٨ أسئلة من ٤١ لـ ٤٨ من غير عنوان سؤال. السؤال ٢ فقرات ٢٣–٢٩ معطياتها في مقدمة السؤال (تربينة دفعية 50 bar/500 °C، زاوية 20°، كفاءة فوهة 0.9). السؤال ٣ فقرات ٣٠–٤٠ عن دورة رانكين بإعادة تسخين 80 bar/500 °C ثم 40 bar/500 °C ومكثف 20 kPa. السكان فيه نقط برتقالي محدد بيها اختيارات طالب — دي مش إجابات رسمية ومتنقلتش؛ الأسئلة بس. غلطات طبع في الورقة: السؤال ٣ خيار (A) وخيار (C) بنفس النص، والسؤال ١٦ قبله رقم \"17\" مطبوع بالغلط جوه الخيارات. الأسئلة متنقلة بالحرف ومفيش إجابات."
+  },
+  {
+   "id": "pp-final-2026",
+   "title": "فاينل ١٤/١/٢٠٢٦ — MPE423 (صفحة ٣ ناقصة)",
+   "date": "14/1/2026",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "pages": 2,
+   "question_count": 14,
+   "course": "محطات قوى — MPE 411",
+   "pdf": "exams/papers/power-plants/pp-final-2026-img1-p-01.jpg",
+   "note": "صورتين من ورقة End Term Exam بهيدر: Course Name Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — Zagazig University — Date 14/1/2026 — Time 3 Hrs — No. of pages 3. المتوفر في السكان صفحتين بس من ٣: صفحة ١ فيها السؤال ١ والسؤال ٢، وصفحة ٢ فيها السؤال ٣ بالرسم التخطيطي — الصفحة ٣ مش موجودة في الملف. الورقة مكتوب فيها Code MPE423 بينما الأوراق القديمة في نفس المادة كودها MPE 411 (المحتوى محطات قوى زي ما هو واضح). السكان مكتوب عليه إجابات طالب بخط اليد في الفراغات — دي مش إجابات رسمية ومتنقلتش. الأسئلة متنقلة بالحرف ومفيش إجابات."
   }
  ],
  "questions": [
@@ -22286,6 +22298,160 @@
    "context": [
     "هيدر الورقة: Power Plants — MPE 411 — 4th Year — Mid Term Exam (A) — Date 3/11/2021 — Exam Time 60 min — Full Mark 60.",
     "الأسئلة من ٤١ لـ ٤٨ مطبوعة بعد السؤال ٣ من غير عنوان سؤال."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 1,
+   "text": "Compare between fire tube boiler and water tube boilers. Discuss briefly how essentials good steam boiler. Discuss briefly the heat balance in steam boiler. A steam power plant operates on an ideal regenerative Rankine cycle with two open feed water heaters. Steam enters the turbine at 6 MPa and 600 °C and exhausted to the condenser at 100 kPa. Steam is extracted from the turbine at 1 and 0.6 MPa. Water leaves both feed water heaters as a saturated liquid. The mass flow rate of steam through the boiler is 6 kg/s. Show the cycle on T-s and h-s diagrams and determine (a) the net power output of the power plant and (b) the thermal efficiency of the cycle, compare with the efficiency of simple Rankine operating between the same conditions.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (١) — 23 درجة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 2,
+   "text": "The capacity factor of wind plant is normally (higher than, lower than, the same as) solar power plant.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 3,
+   "text": "Enthalpy of formation is defined as: ..................... while heat of reaction is defined as .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 4,
+   "text": "When enthalpy of reaction is of a negative value, this mean that .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 5,
+   "text": "Explain what is meant by a fuel cell. Mention three types of the fuel cells",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 6,
+   "text": "What is meant by Hydrocracking.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 7,
+   "text": "The Thermal efficiency of steam power plants can go up to ..... while that of the combined cycle power plant can go up to .....",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 8,
+   "text": "The distributed power system has the following advantages: 1 ..................... and 2 ..................... On the other hand, it suffers from: 1 ..................... and 2 .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 9,
+   "text": "The simple cycle gas turbine is used as (base, peak, medium) load units: ......",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 10,
+   "text": "Give examples of saturated and unsaturated structure chain structured hydrocarbon of C2, state the name of each hydrocarbon. Support your answer with drawings for the different molecules.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — 23 درجة — أ: أجب عن الأسئلة القصيرة الآتية واكتب السؤال في ورقة الإجابة مع الإجابة المطلوبة."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 11,
+   "text": "Mention five techniques used to avoid flame blow-off.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — ب: أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 12,
+   "text": "LPG gas consists of 40% propane and 60% butane by weight. Given the enthalpy of formation for CO2, H2O (vapor), Propane and Butane are -8,946.8, -13,430.8, -2,356.3 and -2,171.6 kJ/kg respectively. Find out the lower heating value of LPG per kg and per m³ at standard conditions.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٢) — ب: أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 13,
+   "text": "Figure 1 illustrates a gas turbine power plant that uses solar energy as the source of heat addition (see U.S. Patent 4,262,484). Operating data are given on the figure. Modeling the cycle as a Brayton cycle and assuming no pressure drops in the heat exchanger or interconnecting piping, determine: (a) the thermal efficiency of the cycle. (b) the air mass flow rate, in kg/s, for a net power output of 500 kW.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٣) — 22 درجة — (الرسم التخطيطي Figure 1 في الصفحة ٢ من الورقة)."
+   ]
+  },
+  {
+   "paper_id": "pp-final-2026",
+   "number": 14,
+   "text": "A combined gas turbine-vapor power plant has a net power output of 45 MW. Air enters the compressor of the gas turbine at 100 kPa and 300 K and is compressed to 1200 kPa. The isentropic efficiency of the compressor is 84%. The condition at the inlet to the turbine is 1200 kPa and 1400 K. Air expands through the turbine, which has an isentropic efficiency of 88%, to a pressure of 100 kPa. The air then passes through the interconnecting heat-recovery steam generator and is finally discharged at 400 K. Steam enters the turbine of the vapor power cycle at 8 MPa and 400 °C and expands to the condenser pressure of 8 kPa. Water enters the pump as saturated liquid at 8 kPa. The turbine and pump of the vapor cycle have isentropic efficiencies of 90% and 80%, respectively. Determine: (a) the mass flow rates of the air and the steam, each in kg/s (b) the net power developed by the gas turbine and the vapor power cycle, each in MW. (c) the heat transfer to the working fluid (gas). (d) the thermal efficiency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Power Plants — Code MPE423 — Level 4th Year — Mech. Power Eng. Dept. — End Term Exam — Date 14/1/2026 — Time 3 Hrs — No. of pages 3.",
+    "الصفحة ٣ من ٣ مش موجودة في السكان، فالورقة ناقصة ورقة واحدة.",
+    "السؤال (٣) — 22 درجة — (الرسم التخطيطي Figure 1 في الصفحة ٢ من الورقة)."
    ]
   }
  ],
