@@ -10,9 +10,48 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 16,
- "paper_count": 2,
+ "question_count": 23,
+ "paper_count": 5,
  "papers": [
+  {
+   "id": "m1-01",
+   "title": "ميد ٢٠٢٣ — ديناميكا (بالحل)",
+   "date": "",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanics (1)",
+   "pages": 3,
+   "question_count": 2,
+   "read_from": "صور صفحات الورقة الأصلية",
+   "note": "الشيت ده مش مطبوع عليه هيدر جامعة ولا تاريخ ولا مادة — دي ورقة حلول مطبوعة (اسم الكاتب Muhammad I. Azeez على الصفحات)، والتاريخ اللي في اسم الملف مش مطبوع على الورقة نفسها، فمسيبتوش في خانة التاريخ. الورقة فيها سؤالين ديناميكا (مركز الدوران اللحظي، وحلقة على سير متحرك) وحلولهم — الحلول مش منقولة، الأسئلة بس. الاسم في الملف بيقول Mid-term 2023 Dynamics.",
+   "pdf": "exams/papers/mechanics-1/m1-01.pdf"
+  },
+  {
+   "id": "m1-02",
+   "title": "ميد ٢٠٢٣ — استاتيكا (بالحل)",
+   "date": "",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanics (1)",
+   "pages": 3,
+   "question_count": 2,
+   "read_from": "صور صفحات الورقة الأصلية",
+   "note": "الشيت ده مش مطبوع عليه هيدر جامعة ولا تاريخ ولا مادة — دي ورقة حلول مطبوعة (اسم الكاتب Muhammad I. Azeez على الصفحات)، والتاريخ اللي في اسم الملف مش مطبوع على الورقة نفسها، فمسيبتوش في خانة التاريخ. الورقة فيها سؤالين استاتيكا (قضيب مكافئ، ومساحة على شكل T) وحلولهم — الحلول مش منقولة، الأسئلة بس. الاسم في الملف بيقول Mid-term 2023 Statics.",
+   "pdf": "exams/papers/mechanics-1/m1-02.pdf"
+  },
+  {
+   "id": "m1-03",
+   "title": "ميد ٢٠٢٤ (بالحل)",
+   "date": "",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanics (1)",
+   "pages": 4,
+   "question_count": 3,
+   "read_from": "صور صفحات الورقة الأصلية",
+   "note": "الشيت ده مش مطبوع عليه هيدر جامعة ولا تاريخ ولا مادة — دي ورقة حلول مطبوعة (اسم الكاتب Muhammad I. Azeez على الصفحات)، والتاريخ اللي في اسم الملف مش مطبوع على الورقة نفسها، فمسيبتوش في خانة التاريخ. الورقة فيها تلات أسئلة (ميكانيزم ديناميكا، سلك منحني، بندول) وحلولهم — الحلول مش منقولة، الأسئلة بس. الاسم في الملف بيقول Mid-term 2024.",
+   "pdf": "exams/papers/mechanics-1/m1-03.pdf"
+  },
   {
    "id": "quiz1",
    "title": "Quiz 1 — ديناميكا",
@@ -232,12 +271,89 @@
    "context": [
     "الشكل والبيانات في صورة الورقة على صفحة المادة."
    ]
+  },
+  {
+   "paper_id": "m1-01",
+   "paper_title": "ميد ٢٠٢٣ — ديناميكا (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "For the shown mechanism (AB = 300 mm, BC = 600mm and CD = 400 mm) if link AB is rotating with a clockwise angular velocity of 5 rad/sec. Using the instantaneous center of rotation method, determine the following: 1. The instantaneous center of rotation of rod BC. 2. The magnitude of velocity of point C. 3. The angular velocities of bar CD.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: ميكانيزم A-B-C-D بمفصلات، الزاوية عند B = 30° وعند C = 45°."
+  },
+  {
+   "paper_id": "m1-01",
+   "paper_title": "ميد ٢٠٢٣ — ديناميكا (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The conveyor belt shown is moving to the right with a velocity (V) of 3.6 m/sec, and at the same instant, the cylinder is rolling with a counter-clockwise angular velocity of 6 rad/sec, while its center (C) has a horizontal velocity of 1.2 to the left. Determine the velocity of point B on the cylinder at this instant. Does the cylinder slip on the conveyor belt? Prove your answer.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: أسطوانة نصف قطرها 300 mm على سير متحرك، والنقطة B أعلى الأسطوانة."
+  },
+  {
+   "paper_id": "m1-02",
+   "paper_title": "ميد ٢٠٢٣ — استاتيكا (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "The uniform and homogenous parabolic-shaped rod AB shown has a mass per unit length of 2 kg/m. It is required to determine: a) The location of the rod center of mass. b) The mass of the rod. c) The tension in wire BC. d) The reactions at the support A.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: القضيب منحنى معادلته y² = 4x من النقطة A (مفصل) لحد النقطة B، وسلك BC أفقي طوله 4 m، وارتفاع B عن A = 4 m."
+  },
+  {
+   "paper_id": "m1-02",
+   "paper_title": "ميد ٢٠٢٣ — استاتيكا (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "In the T-shaped area shown in figure, all dimensions are in mm. It is required to determine: a) The dimension ȳ of the centroid of the area. b) The 2nd moment of the area about its centroidal axes (Ix and Iy) and the corresponding radius of gyration (kx and ky).",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: مقطع T بعرض فلانشة 50 mm وسُمكها 10 mm، ارتفاع كلي 110 mm، وعرض الساق 20 mm."
+  },
+  {
+   "paper_id": "m1-03",
+   "paper_title": "ميد ٢٠٢٤ (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "For the mechanism shown. If link CD is rotating with a constant angular velocity of ω_CD = 5 rad/sec Determine the angular velocity and angular acceleration of link AB at the instant shown.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: ميكانيزم A-B-C-D، AB = 6 m أفقي، BC = 8 m بزاوية 30°، CD = 4 m بزاوية 45°."
+  },
+  {
+   "paper_id": "m1-03",
+   "paper_title": "ميد ٢٠٢٤ (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The shape shown in figure is formed of a slender uniform and homogenous wire. The wire has a mass per unit length of 2 kg /m. It is required to determine: a) The location of the wire center of mass. b) The mass of the wire.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: تلات أجزاء — قوس نصف دائرية R = 40 mm، وجزء مستقيم 100 mm، وجزء مستقيم 30 mm، في مستوى x-y-z."
+  },
+  {
+   "paper_id": "m1-03",
+   "paper_title": "ميد ٢٠٢٤ (بالحل)",
+   "paper_date": "",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "The pendulum shown figure, consists of the 3 kg slender rod and the 5 kg thin plate. The rod and the plate are homogenous and uniform parts. Determine: a) The location ȳ of the center of mass G of the pendulum. b) The pendulum's mass moment of inertia about an axis perpendicular to the page and passing through point G and the corresponding radius of gyration.",
+   "options": [],
+   "context": [],
+   "note": "الرسم في الورقة: قضيب طوله 2 m معلّق من النقطة O، وفي آخره بلاطة عرضها 1 m وارتفاعها 0.5 m."
   }
  ],
  "notes": [
-  "الملف بيغطي ورقتين من ١٣ على صفحة المادة: Quiz 1 (٦ أسئلة) و Quiz 3 (١٠ أسئلة). باقي أوراق الميكانيكا (ميدات وفاينلات وحلولها) لسه متفَرّغتش.",
+  "الملف بيغطي الأوراق اللي عليها أسئلة على صفحة المادة: كويز ١، كويز ٣، وميد ٢٠٢٣ (ديناميكا واستاتيكا) وميد ٢٠٢٤ — وكلها أوراق حلول، فالحلول نفسها مش منقولة والأسئلة بس. أوراق الفاينل (٢٠٢١، ٢٠٢٢، ٢٠٢٣) لسه. المذكرات والمراجعات على الصفحة دي مش امتحانات فمش داخلة الملف.",
   "الأسئلة متفَرّغة بالحرف من صور الورقتين، والأرقام اللي مكتوبة جنب كل سؤال في الورقة هي إجابات طالب على النموذج، فمسيبتها بره الملف.",
   "كل سؤال محتاج شكل الورقة (الرسم والبيانات) — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 6
+ "all_pages": 16
 }
