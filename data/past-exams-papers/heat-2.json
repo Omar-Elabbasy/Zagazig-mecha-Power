@@ -174,17 +174,19 @@
   },
   {
    "id": "heat2-mid-2022",
-   "title": "ميد ٢٠٢٢",
+   "title": "ميد ١٠ أبريل ٢٠٢٢",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٢",
+   "kind_ar": "ميدترم",
+   "date": "١٠ أبريل ٢٠٢٢",
    "pages": 3,
    "pdf": "exams/papers/heat-2/heat2-mid-2022.pdf",
    "images": [
     "exams/papers/heat-2/heat2-mid-2022-p-01.jpg",
     "exams/papers/heat-2/heat2-mid-2022-p-02.jpg",
     "exams/papers/heat-2/heat2-mid-2022-p-03.jpg"
-   ]
+   ],
+   "question_count": 30,
+   "note": "ميد ١٠ أبريل ٢٠٢٢ — ٣٠ سؤال اختيار من متعدد (a–d) في ٣ بلوكات: لوح مستوي (1–10)، tube bank (11–20)، أنبوب بفيض حراري ثابت (21–30)، ساعة واحدة، EMP، Mechanical Power Engineering. الورقة من غير شخبطة ومن غير علامات على الإجابات، والدرجات مش مطبوعة على البلوكات. في سؤال ٣ مكتوب «pipe made of commercial steel» وفي نفس السؤال «friction factor for the flow in smooth tube» — تناقض في المطبوع، سايبه زي ما هو. الورقة مطبوعة «Semester: Second» ومصنّفة في فولدر الترم الأول عندك. مفيش حلول معاها."
   },
   {
    "id": "heat2-final-2021",
