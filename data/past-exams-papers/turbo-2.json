@@ -212,16 +212,17 @@
   },
   {
    "id": "turbo-final-2020",
-   "title": "فاينل ٢٠٢٠",
+   "title": "فاينل يناير ٢٠٢٠",
    "kind": "final",
-   "date": "٢٠٢٠",
+   "date": "يناير ٢٠٢٠",
    "pages": 3,
    "pdf": "exams/papers/turbo/turbo-final-2020.pdf",
    "images": [
     "exams/papers/turbo/turbo-final-2020-p-01.jpg",
     "exams/papers/turbo/turbo-final-2020-p-02.jpg",
     "exams/papers/turbo/turbo-final-2020-p-03.jpg"
-   ]
+   ],
+   "note": "الكود MPE 401، تاريخ مطبوع 1/1/2020، ٤ أسئلة على ٣ صفحات، كله سكان صور. الأسئلة متنقلة في صفحة الأسئلة، وأرقام بخط إيد الطالب في آخر صفحة مش متنقلة. الملف تحت exams/papers/turbo/."
   },
   {
    "id": "turbo-final-2019",
