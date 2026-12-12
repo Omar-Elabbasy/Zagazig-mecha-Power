@@ -64,10 +64,10 @@
   },
   {
    "id": "refrig-final-2023",
-   "title": "فاينل ٢٠٢٣",
+   "title": "فاينل ٣ يناير ٢٠٢٣ (Model No. 2)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٣",
+   "date": "٣ يناير ٢٠٢٣",
    "pages": 8,
    "pdf": "exams/papers/refrigeration/refrig-final-2023.pdf",
    "images": [
@@ -79,7 +79,9 @@
     "exams/papers/refrigeration/refrig-final-2023-p-06.jpg",
     "exams/papers/refrigeration/refrig-final-2023-p-07.jpg",
     "exams/papers/refrigeration/refrig-final-2023-p-08.jpg"
-   ]
+   ],
+   "question_count": 86,
+   "note": "٨٦ سؤال MCQ على ٦ مسائل، Model No. 2، ٨ صفحات. الورقة سكان من غير طبقة نص — اتقرت من الصور."
   },
   {
    "id": "refrig-mid-2021",
