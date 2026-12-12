@@ -1,8 +1,8 @@
 {
  "subject": "الأثر البيئي للمشروعات (EIA)",
  "generated_at": "2026-12-12",
- "paper_count": 1,
- "question_count": 5,
+ "paper_count": 2,
+ "question_count": 10,
  "papers": [
   {
    "id": "eia-final-2017",
@@ -15,6 +15,28 @@
    "course": "الأثر البيئي للمشروعات (EIA)",
    "pdf": "exams/papers/eia/eia-final-2017.pdf",
    "note": "فاينل ٢٠١٧ — ٥ أسئلة، كل سؤال ٨ درجات، وكل سؤال فيه أجزاء (A) و(B) و(C) و(د). الهيدر مكتوب فيه Department: Mechanical Design and production — يعني القسم مش ميكانيكا باور، وده مسجل هنا. المعادلات المطبوعة في السؤال ٤ (σy وσz) اتنقلت زي ما هي."
+  },
+  {
+   "id": "eia-final-2024",
+   "title": "فاينل ٢٠٢٣/٢٠٢٤ — EIA",
+   "date": "مايو ٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 5,
+   "course": "الأثر البيئي للمشروعات (EIA)",
+   "pdf": "exams/papers/eia/eia-final-2024.pdf",
+   "note": "فاينل ٢٠٢٣/٢٠٢٤ — ٥ أسئلة بدرجات (10 / 10 / 5 / 9 / 6). الملف موجود في الفولدر تلات مرات: eia-final-2024 وeia-final-2024-civil وeia-final-2024-answer — قارنّاهم: الأول والتاني نفس الامتحان بالحرف (الفرق بس في تنسيق الرموز)، والتالت نفس الأسئلة ومعاها الحلول المطبوعة. فعملناهم مدخل واحد بزرارين تحميل زيادة بدل تلات مدخلات لنفس الورقة. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. الحلول مش متنقلة، الأسئلة بس.",
+   "downloads": [
+    {
+     "label": "الورقة — نسخة تانية (الاسم في الفولدر: civil)",
+     "file": "exams/papers/eia/eia-final-2024-civil.pdf"
+    },
+    {
+     "label": "نموذج الإجابة المطبوع",
+     "file": "exams/papers/eia/eia-final-2024-answer.pdf"
+    }
+   ]
   }
  ],
  "questions": [
@@ -66,6 +88,56 @@
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
     "Question (5) (8 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2024",
+   "number": 1,
+   "text": "A. Define the following: Stable atmosphere - Secondary Pollutants - Catalytic Converter. B. The flue gas from an industrial power plant contains 800 ppm by mass of NO and is emitted at a rate of 800 m³/s at temperature of 223 °C and pressure of 1 atm. A selective catalytic reduction system is designed to remove 90% of NO. Calculate the quantity of produced NO and determine the mass of ammonia needed in kg/hr. M air = 28.84 g. atomic mass N=14, O=16, H=1. C. A landfill serves a population of 550,000 people generating MSW at a rate of 1.70 kg·capita⁻¹·day. The volume of the landfill is 11,000,000 m³. At the present time, 50% of the landfill is used. The ratio of cover to compacted fill is 1.9. Determine projected life remaining for the landfill. Assume the density of the compacted waste to be 500 kg·m⁻³. D. For a settling chamber measuring 5 meters in length, 3 meters in width, and 3 meters in height, treating a gas volume of 2.7 m³/s, calculate the chamber efficiency for 80 μm diameter particles. Assume a gas density of 1.2 kg/m³, a particle density of 1,500 kg/m³, and a gas viscosity of 1.85 × 10⁻⁵ kg/(m·s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2023-2024 — Final Exam — Date: 29/5/2024 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40 — «Answer all the following questions, assume any missing data».",
+    "Question 1 (10 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2024",
+   "number": 2,
+   "text": "A. Compare between Incineration and Composting of solid waste. B. Consider a fuel having formula C5H5N is burned completely to CO2, H2O, and NO. Assume that there is no formation of thermal NO. Calculate the stoichiometric amount of air required in kg of air per kg of fuel. Atomic mass C=12, N=14, O=16, H=1, and M air = 28.84 g, determine the mass of ammonia needed to remove 95% of NO produced from the combustion of 7 mole of that fuel. C. A landfill with a gas collection system is in operation and serves a population of 300,000. MSW is generated at a rate of 1.85 kg·(capita)⁻¹·day⁻¹. Gas is produced at an annual rate of 8 L·kg⁻¹ of MSW delivered to the landfill. The gas contains 65% methane. Gas recovery is 45% of that generated. The heat content of the landfill gas is approximately 17,000 kJ·m⁻³. Estimate the amount of heat energy recovered each year. D. A cyclone is used to remove dust from a grain processing facility. The height of the cyclone inlet (H) is 0.5 m, the width of the cyclone inlet (W) is 0.3 m, the length of the upper chamber (Lb) is 1.5 m, and the length of the lower chamber (Lc) is 3.0 m. The inlet gas velocity is 13 m/s, and the particle density is 1500 kg/m³. Assume gas viscosity of 1.85 × 10⁻⁵ kg/(m·s). Calculate the cyclone removal efficiency for particle size of 70 μm.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2023-2024 — Final Exam — Date: 29/5/2024 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40 — «Answer all the following questions, assume any missing data».",
+    "Question 2 (10 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2024",
+   "number": 3,
+   "text": "Anaerobic Digestion is the proposed solid treatment process at WWTP project; Three other alternatives are available, Aerobic Digestion, Lime Stabilization, Composting. The evaluation criteria for comparing theses four options are: Reliability, Flexibility, Space requirement, Constructability, Ease of operation, Noise, Odor, Construction cost and Operation cost. The weighting of these criteria are 5, 4, 5, 3, 3, 4, 4, 2, 5 respectively. The ratings of the different options for the above criteria are as follows: Ratings of Anaerobic digestion are; 5, 1, 5, 1, 3, 4, 1, 5, 4 respectively. Ratings of Aerobic digestion are; 5, 2, 4, 1, 3, 5, 2, 4, 3 respectively. Ratings of Lime Stabilization are; 1, 4, 3, 5, 5, 1, 3, 2, 3 respectively. Ratings of Composting are; 1, 3, 2, 4, 2, 3, 3, 2, 3 respectively. Determine the optimum alternative. (2 marks) — In which step in EIA above Study is included? (1 mark) — What are the objectives of above study? (1 mark) — Who are the decision makers for above project? (1 mark)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2023-2024 — Final Exam — Date: 29/5/2024 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40 — «Answer all the following questions, assume any missing data».",
+    "Question 3 (5 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2024",
+   "number": 4,
+   "text": "A) Make True or False and correct the False statement:- (5 marks) 1- One of the main components to be monitored at WWTP is the ambient air emission. 2- Fecal Coliform count should be monitored on water streams but not at the WWTP site. 3- The monitoring frequency of air pollutants during WWTP construction is Daily. 4- Compensation (Monetary, Re-settlement) considered an alternative in monitoring step. 5- Reviewer is responsible for the preparation of the EIA report. B) Mention sources of activity for air pollution and soil pollution for WWTP, then suppose mitigation to prevent the adverse impact on environment. (4 marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2023-2024 — Final Exam — Date: 29/5/2024 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40 — «Answer all the following questions, assume any missing data».",
+    "Question 4 (9 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2024",
+   "number": 5,
+   "text": "Answer the following for cement industry EIA: Make a network of EIA for cement industry. (3 marks) Mention three adverse impacts on environment during the operation, then suggest one alternative for each impact. (3 marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Environmental Engineering — Course Name: EIA — Course Code: 402 — Academic year: 2023-2024 — Final Exam — Date: 29/5/2024 — Exam Time: 2 hrs — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40 — «Answer all the following questions, assume any missing data».",
+    "Question 5 (6 marks)."
    ]
   }
  ],
