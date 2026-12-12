@@ -5,6 +5,23 @@
  "note": "",
  "papers": [
   {
+   "id": "math-final-2022",
+   "title": "فاينل ١٥/١/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 5,
+   "pdf": "exams/papers/math/math-final-2022.pdf",
+   "note": "ورقة قسم الهندسة المدنية — نفس المقرر — زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/math/math-final-2022-p-01.jpg",
+    "exams/papers/math/math-final-2022-p-02.jpg",
+    "exams/papers/math/math-final-2022-p-03.jpg",
+    "exams/papers/math/math-final-2022-p-04.jpg",
+    "exams/papers/math/math-final-2022-p-05.jpg"
+   ]
+  },
+  {
    "id": "math-mid-2023",
    "title": "ميد ٢٢/١١/٢٠٢٣",
    "kind": "mid",
