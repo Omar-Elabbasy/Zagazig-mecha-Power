@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 7,
- "question_count": 13,
+ "paper_count": 8,
+ "question_count": 32,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -89,6 +89,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo-2/turbo-final-2026.pdf",
    "note": "فاينل يناير ٢٠٢٦. الملف ٣ صفحات بس، وفيه تلات حاجات لازم تتقال: ١) السؤال الأول مش موجود في السكان خالص — أول صفحة بتبدأ من «Question 2»، فمفيش تفريغ لسؤال أول. ٢) ترتيب الصفحات في الملف مش زي ترقيمها: الصفحة اللي مكتوب عليها «Page 1»، بعدها صفحة مكتوب عليها «Page 2»، وبعدها صفحة «3/3» وفيها برواز غلاف مختلف (Code: MPE423 — End Term Exam — Date: 14/1/2026) وفي آخرها جدول خصائص الهوا (Table A-22). ٣) الورقة نفسها بترقم سؤالين مختلفين بنفس الرقم «Question 3»: واحد تربينة غاز محورية والتاني ضاغط طرد مركزي — اتنقلوا كسؤالين منفصلين زي ما الورقة رقمتهم، من غير تصحيح من عندنا. الأسئلة اللي موجودة متنقلة من الصور لأن مفيش طبقة نص في الـPDF."
+  },
+  {
+   "id": "turbo-final-2019",
+   "title": "فاينل يناير ٢٠١٩ — Turbo-machinery II",
+   "date": "يناير ٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 4,
+   "question_count": 19,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo/turbo-final-2019.pdf",
+   "note": "فاينل يناير ٢٠١٩ (مكتوب في الهيدر Autumn 2018/019). خمس أسئلة: الأول اختيار من متعدد ١٥ بند، والباقي مسائل. كل بند اختيار من متعدد متنقل كسؤال لوحده باختياراته، وأرقام البنود زي ما هي في الورقة. في البند ٤ الاختيار الرابع مطبوع «(b) none of the above» — حرف b مكرر في الورقة، واتنقل زي ما هو. السؤال ٣ فيه جدول مطلوب تكميله ورسمين للماب ومثلث السرعات، والسؤال ٥ فيه حالتين برسمتين — الوصف المطبوع متنقل، والرسم نفسه في صور الورقة. البند ٢ و٤ فيهم رموز ومحطوطة كـ O بجانب الدرجات المئوية (زي 15 OC) — اتنقلت زي ما هي."
   }
  ],
  "questions": [
@@ -223,6 +235,448 @@
    "context": [
     "هيدر الورقة: Turbomachinery II — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPT. — Fourth year — Turbomachinery II — TIME: Three hours — Turbomachinery Final Exam(January, 2026) — Professor: Mohamed Hassan Gobran.",
     "Question 4 (22 degrees) — تربينة بخار: A نبضة مفردة، B مرحلة تفاعل. الصفحة دي مكتوب عليها 3/3 وفيها جدول خصائص الهوا (Table A-22) في آخرها."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 1,
+   "text": "Which case of inlet flow pre-whirl to the centrifugal-compressor has the higher relative velocity at inlet?",
+   "options": [
+    {
+     "key": "a",
+     "text": "no pre-whirl"
+    },
+    {
+     "key": "b",
+     "text": "negative pre-whirl"
+    },
+    {
+     "key": "c",
+     "text": "positive pre-whirl"
+    },
+    {
+     "key": "d",
+     "text": "none of the above."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 1 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 2,
+   "text": "Air compressor has the following data: N = 15,000 rpm, ηC = 0.84, TO1 = 15 °C, TO3 = 220.737 °C, γ = 1.4, the compressor overall total-pressure ratio is equal to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.00"
+    },
+    {
+     "key": "b",
+     "text": "5.18"
+    },
+    {
+     "key": "c",
+     "text": "6.94"
+    },
+    {
+     "key": "d",
+     "text": "7.0"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 2 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 3,
+   "text": "Which of the following fluid equations cannot be applied through the compressor impeller,",
+   "options": [
+    {
+     "key": "a",
+     "text": "Continuity"
+    },
+    {
+     "key": "b",
+     "text": "Bernoulli"
+    },
+    {
+     "key": "c",
+     "text": "Energy"
+    },
+    {
+     "key": "d",
+     "text": "angular momentum"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 3 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 4,
+   "text": "Air centrifugal compressor has the following data: ηC = 0.85, TO3 = 220.737 °C, γ = 1.4, and impeller to compressor losses f = 0.6, the impeller efficiency is equal to;",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.91"
+    },
+    {
+     "key": "b",
+     "text": "0.51"
+    },
+    {
+     "key": "c",
+     "text": "0.85"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 4 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 5,
+   "text": "For the data: ṁ = 10 kg/s, ρ1 = 1.2 kg/m³, De,r = 15 cm, De,t = 30 cm, TO1 = 30 °C, T1 = 15 °C, and Cp = 1005 J/kg K, the air absolute velocity at the inlet to impeller and in the axial direction (m/s) is equal to;",
+   "options": [
+    {
+     "key": "a",
+     "text": "157.19"
+    },
+    {
+     "key": "b",
+     "text": "173.64"
+    },
+    {
+     "key": "c",
+     "text": "120"
+    },
+    {
+     "key": "d",
+     "text": "200"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 5 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 6,
+   "text": "The static pressure of the air through the diffuser vanes is;",
+   "options": [
+    {
+     "key": "a",
+     "text": "constant."
+    },
+    {
+     "key": "b",
+     "text": "increased."
+    },
+    {
+     "key": "c",
+     "text": "decreased."
+    },
+    {
+     "key": "d",
+     "text": "not determined"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 6 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 7,
+   "text": "Which type of impellers has the higher consumption power?",
+   "options": [
+    {
+     "key": "a",
+     "text": "radial-blade"
+    },
+    {
+     "key": "b",
+     "text": "Forward-blade"
+    },
+    {
+     "key": "c",
+     "text": "backward-blade"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 7 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 8,
+   "text": "A radial bladed centrifugal compressor has the following data: D2 = 47 cm, TO2 = 420 K, TO1 = 300 K, Cp = 1005 J/kg K, and N = 15,000 rpm, the value of slip factor is considered to be;",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.0"
+    },
+    {
+     "key": "b",
+     "text": "0.885"
+    },
+    {
+     "key": "c",
+     "text": "0.92"
+    },
+    {
+     "key": "d",
+     "text": "0.79"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 8 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 9,
+   "text": "Through the diffuser, the ratio of total pressure at diffuser exit to that at inlet is;",
+   "options": [
+    {
+     "key": "a",
+     "text": "equal one"
+    },
+    {
+     "key": "b",
+     "text": "larger than one"
+    },
+    {
+     "key": "c",
+     "text": "smaller than one"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 9 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 10,
+   "text": "The efficiency of multistage compressor is _____ than a single stage.",
+   "options": [
+    {
+     "key": "a",
+     "text": "lower"
+    },
+    {
+     "key": "b",
+     "text": "higher"
+    },
+    {
+     "key": "c",
+     "text": "equal to"
+    },
+    {
+     "key": "d",
+     "text": "Any of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 10 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 11,
+   "text": "In centrifugal compressor, the diffuser converts",
+   "options": [
+    {
+     "key": "a",
+     "text": "Kinetic energy into pressure energy"
+    },
+    {
+     "key": "b",
+     "text": "Pressure energy into Kinetic energy"
+    },
+    {
+     "key": "c",
+     "text": "Kinetic energy into Mechanical energy"
+    },
+    {
+     "key": "d",
+     "text": "Mechanical energy into Kinetic energy"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 11 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 12,
+   "text": "Euler's equation is applicable for;",
+   "options": [
+    {
+     "key": "a",
+     "text": "Centrifugal compressor"
+    },
+    {
+     "key": "b",
+     "text": "pump"
+    },
+    {
+     "key": "c",
+     "text": "axial compressor"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 12 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 13,
+   "text": "Aero planes employs following type of compressor;",
+   "options": [
+    {
+     "key": "a",
+     "text": "Radial flow"
+    },
+    {
+     "key": "b",
+     "text": "Axial flow"
+    },
+    {
+     "key": "c",
+     "text": "Centrifugal"
+    },
+    {
+     "key": "d",
+     "text": "Combination of above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 13 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 14,
+   "text": "A compressor at high altitude will draw.......",
+   "options": [
+    {
+     "key": "a",
+     "text": "More power"
+    },
+    {
+     "key": "b",
+     "text": "less power"
+    },
+    {
+     "key": "c",
+     "text": "Same power"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 14 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 15,
+   "text": "In an axial flow compressor the ratio of static enthalpy rise in the rotor blades to that rise in the stage is called,",
+   "options": [
+    {
+     "key": "a",
+     "text": "Stage efficiency"
+    },
+    {
+     "key": "b",
+     "text": "Slip factor"
+    },
+    {
+     "key": "c",
+     "text": "Degree of reaction"
+    },
+    {
+     "key": "d",
+     "text": "loading coefficient"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 1 — Choose the correct answer — بند 15 من ١٥."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 16,
+   "text": "a) The degree of reaction of an axial compressor stage is expressed as, Λ = 1 − 0.5/(r/rm)² . i. The reaction at mean radius. ii. The hub to tip ratio ξ, Assuming hub zero reaction. iii. The degree of reaction at tip radius. b) An axial flow compressor has an overall pressure ratio of 4.5, and a mean blade speed of 245 m/s. Each stage is of 50% reaction and the rotor outlet relative air angles are the same (30°) for each stage. The axial velocity is 158 m/s and is constant through the stage. If the polytropic efficiency is 87%, calculate: i- The number of stages required. ii- The pressure ratio for each stage. (Assuming equal work per stage and TO1 = 290 K.)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 2 — جزئين a و b."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 17,
+   "text": "Fig. (a) illustrates the map for a stage of an axial flow compressor. Point (A) is the design point, point (B) is near the stall point and point (C) is the chocking point. For certain rotational speed N (rps). Fig. (b) shows the velocity diagram at point (A). The stage has the following data: To1 = 288 K, Po1 = 1.03 bar, ηS = 0.88 — The axial velocity is proportional to mass flow rate — In all the points α1 and β2 are constant — rotor blade incidence is zero at point (A) — The axial velocity at point (A) is 150 m/s. It is required to complete the following table.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 3 — خريطة مرحلة ضاغط محوري + مثلث سرعات، وجدول مطلوب تكميله.",
+    "الجدول المطبوع: الصفوف α1 و β1 و α2 و β2 و Ca و ΔTo و degree of Reaction, Λ و Pressure ratio, πs و Incidence، والأعمدة Point (A) و Point (B) و Point (C).",
+    "القيم المطبوعة في الجدول: α1 = 30° في التلاتة، β2 = 45° في التلاتة، Ca = 150 m/s عند (A)، Incidence = 0° عند (A).",
+    "الرسم (b): U = 300 m/s، C1 بزاوية 30°، والمحور الأفقي عليه نسبة السرعة 90% و 100% و 110% من نقطة التصميم على المحور الرأسي للخريطة (a)."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 18,
+   "text": "An un-cooled radial-turbine stage has the following major dimensions: Stator-exit radius, r1 = 12.2 cm — Rotor-exit mean radius r3m = 6.6 cm — Sidewall spacing (b) = 0.64 cm — Rotor-inlet radius (r2) = 11.5 cm. The stage operating conditions are as follows: Shaft speed (N) = 38,000 rpm — Stator-exit swirl angle, α1 = 75° — Rotor-exit flow angle (α3m) = zero — Stage total-to-total efficiency (ηT) = 91% — Stage-inlet total temperature (TtO) = 1390 K — Stage-inlet total pressure (Pt0) = 15 bars — Rotor-exit absolute velocity (C3m) = 91.4 m/s — Stator-exit radial-velocity component (Cr1) = 137 m/s — Free-vortex flow across the vaneless nozzle — Isentropic flow across the vaned and vaneless nozzles. Calculate the following variables: i. The rotor-blade incidence angle (iR). ii. The turbine specific work. iii. The total to static efficiency. iv. The stage reaction (R). v. The rotor-wise change in total relative Temperature. vi. The rotor-wise change in total relative pressure. vii. The mass flow rate.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 4 — مرحلة تربينة شعاعية غير مبردة، ٧ مطلوبات."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2019",
+   "number": 19,
+   "text": "For the above two cases (Case 1: Φ = 0.6 , Λ = 0.5 — Case 2: Φ = 0.6 , Λ = 0.0) of an axial flow turbine stage, determine: a) i. The stage loading coefficient (2ΔCu/U). ii. The total-to-total efficiency. iii. The total-to-static efficiency. b) Assuming the blade velocity U = 300 m/s, the mass flow rate ṁ = 50 kg/s and the expansion on the stator (1 to 2) is isentropic. For the above two cases, calculate: iv- The stage total pressure ratio. v- The area at the rotor inlet (Assuming: γ = 1.33, TO1 = 1400 K and PO1 = 15 bar).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Exam- Turbo-machinery II- Autumn 2018/019 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — January 2019 — TIME: 3 HOURS — Professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera.",
+    "Question 5 — حالتين لمثلثات سرعات مرحلة تربينة محورية، والقوانين مطبوعة في الورقة:",
+    "ξ = loss coefficient = 0.04[1 + 1.5*(ε/100)²]",
+    "ηtt = [1 + ((ξs C2² + ξr W3²)/(2 U ΔCu))]⁻¹  and  ηts = [(1/ηtt) + (C3²/(2 U ΔCu))]⁻¹"
    ]
   }
  ],

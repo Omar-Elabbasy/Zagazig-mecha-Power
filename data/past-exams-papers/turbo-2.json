@@ -224,7 +224,7 @@
   },
   {
    "id": "turbo-final-2019",
-   "title": "فاينل ٢٠١٩",
+   "title": "فاينل يناير ٢٠١٩",
    "kind": "final",
    "date": "يناير ٢٠١٩",
    "pages": 4,
@@ -234,7 +234,8 @@
     "exams/papers/turbo/turbo-final-2019-p-02.jpg",
     "exams/papers/turbo/turbo-final-2019-p-03.jpg",
     "exams/papers/turbo/turbo-final-2019-p-04.jpg"
-   ]
+   ],
+   "note": "٥ أسئلة (الأول اختيار من متعدد ١٥ بند) على ٤ صفحات، وفيها جدول ورسمات. الأسئلة كلها متنقلة في صفحة الأسئلة. الملف تحت exams/papers/turbo/."
   },
   {
    "id": "turbo-final-2018",
