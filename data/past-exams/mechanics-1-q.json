@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 41,
- "paper_count": 9,
+ "question_count": 47,
+ "paper_count": 10,
  "papers": [
   {
    "id": "m1-01",
@@ -129,6 +129,19 @@
    "read_from": "ملزمة حلول مطبوعة (١٣ صفحة)",
    "note": "دي ملزمة حلول مطبوعة، مش ورقة امتحان من القسم: مفيش عليها هيدر ولا تاريخ ولا كود مادة، واسم صاحبها متكتب كعلامة مائية على كل صفحة. الأسئلة منقولة زي ما هي، والحلول اللي في الملزمة مش منقولة. اسم الملف بيقول «فاينال ٢٠٢١» بس مفيش حاجة مطبوعة على الورق تأكد السنة أو التاريخ، فالتاريخ سايب فاضي. المسألة ٢ مقسومة ٢-أ و٢-ب زي ما هي في الملزمة.",
    "pdf": "exams/papers/mechanics-1/m1-08.pdf"
+  },
+  {
+   "id": "m1-09",
+   "title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "date": "",
+   "kind": "solutions",
+   "kind_ar": "ملزمة حلول",
+   "course": "Mechanics (1)",
+   "pages": 14,
+   "question_count": 6,
+   "read_from": "ملزمة حلول مطبوعة (١٤ صفحة)",
+   "note": "دي ملزمة حلول مطبوعة، مش ورقة امتحان من القسم: مفيش عليها هيدر ولا تاريخ ولا كود مادة، واسم صاحبها متكتب كعلامة مائية على كل صفحة. الأسئلة منقولة زي ما هي، والحلول اللي في الملزمة مش منقولة. اسم الملف بيقول «فاينل ٢٠٢٢» بس مفيش حاجة مطبوعة على الورق تأكد السنة أو التاريخ، فالتاريخ سايب فاضي. المسائل هنا غير المسائل اللي في الملزمة التانية (١٣ صفحة) — دي مسائل استاتيكا وحركة وديناميكا مختلفة.",
+   "pdf": "exams/papers/mechanics-1/m1-09.pdf"
   }
  ],
  "questions": [
@@ -628,6 +641,78 @@
    "context": [
     "الرسم: كمرة مركبة ABC متوصلة pin عند B، عليها حمل 30 kN على الجزء AB وحمل 40 kN على الجزء BC، والأبعاد 1 و1.5 و1 و1 m، ومقطعها المستطيل 60 mm × 130 mm."
    ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "1",
+   "text": "Rod AB for the linkage shown has a constant counterclockwise angular velocity of 3 rad/sec. At the instant shown (AB is vertical), determine the following: a) Angular velocity of rod BC. b) Velocity of the slider block at C. c) Angular acceleration of rod BC. d) Acceleration of the slider block at C.",
+   "options": [],
+   "context": [
+    "الرسم: بار AB رأسي بطول 175 mm بيدور حول A، وبار BC بطول 300 mm (150 أفقي و125 رأسي) واصل بكولار C بيتحرك على دليل أفقي."
+   ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "2",
+   "text": "A cord of negligible mass is wrapped around the inner drum of a wheel and pulled horizontally by a constant force P (P = 400 N). The wheel has a mass of 60 kg, and a radius of gyration about its center of mass equals to 80 mm. If the coefficients of static and kinetic friction between the wheel and the ground are 0.2 and 0.12 respectively, determine the followings: a) Will the cylinder roll with or without slipping? (Prove your answer). b) Normal reaction of the ground on the cylinder. c) Angular acceleration of the cylinder. d) Acceleration of the mass center of the cylinder.",
+   "options": [],
+   "context": [
+    "الرسم: عجلة نصف قطرها الخارجي 0.25 m والداخلي (الدرم) 0.15 m، والحبل متلف حول الدرم الداخلي ومسحوب أفقياً بقوة P."
+   ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "3",
+   "text": "The assembly shown consists of a 10 kg disk A rolls without slipping on the 15 kg fixed disk B. The 4 kg connecting rod AB is pin connected to centers of disk A and B. If the assembly is released from rest at the position shown (D, A, and B on the same vertical line), and the spring was unstretched, determine the stiffness of the spring needed so that the angular velocity of disk A will be 7 rad/sec in the clockwise direction when rod AB has rotated in clockwise direction 180° (AB becomes vertical again).",
+   "options": [],
+   "context": [
+    "الرسم: قرص A نصف قطره 15 cm فوق قرص B الثابت نصف قطره 20 cm، وبار AB طوله 35 cm بين المركزين، وسوستة ثابتتها K معلقة من D فوق A، والمسافة الرأسية 50 cm."
+   ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "4",
+   "text": "The composite shape shown in figure P4 is homogeneous. It is required to: a) Locate the centroid of the composite line ABCDE. b) Locate the centroid of the composite area ABCDE. c) Use the Pappus-Guldinus theorem to determine: I. The surface area formed due to a complete revolution of the line ABCDE about the x-axis. II. The volume of the body produced from a complete revolution of the area ABCDE about the x-axis. d) Locate the centroid of the volume of the produced body.",
+   "options": [],
+   "context": [
+    "الشكل P4: ربع دايرة نصف قطرها R = 1 m فوق مستطيل عرضه 1.5 m وارتفاعه 0.5 m، والشكل كله على المحور x من A لـ E."
+   ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "5",
+   "text": "The pipe shown in figure P5 has outer and inner diameters of 30 mm and 20 mm, respectively. It is required to: a) Determine the components of reaction at support A. b) Draw the internal shear force, bending moment and torque diagrams in the pipe. c) Determine the second moment of the pipe's cross-section area about its centroidal axes (z and y axes), Iz and Iy, respectively.",
+   "options": [],
+   "context": [
+    "الشكل P5: ماسورة متثبتة في A على المحور x، وعليها قوتين 900 N رأسيتين عند مسافات 150 و100 و200 و200 mm."
+   ]
+  },
+  {
+   "paper_id": "m1-09",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل، ١٤ صفحة)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "6",
+   "text": "In figure P6, the uniform rod AB has a weight of 44.5 N and the spring DC always remains in the horizontal position. If L1 = 0.3 m, L2 = 0.6 m, the spring constant k = 730 N/m and it is unstretched when θ = 0°. It is required to: a) Determine the angle θ for equilibrium using principle of virtual work. b) Investigate the mechanism stability at the obtained angle θ in point (a).",
+   "options": [],
+   "context": [
+    "الشكل P6: بار AB متوصل بمفصل عند A، وسوستة أفقية من D لـ C على البار على مسافة L1 من A، وطول البار L2."
+   ]
   }
  ],
  "notes": [
@@ -635,5 +720,5 @@
   "الأسئلة متفَرّغة بالحرف من صور الورقتين، والأرقام اللي مكتوبة جنب كل سؤال في الورقة هي إجابات طالب على النموذج، فمسيبتها بره الملف.",
   "كل سؤال محتاج شكل الورقة (الرسم والبيانات) — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 40
+ "all_pages": 54
 }
