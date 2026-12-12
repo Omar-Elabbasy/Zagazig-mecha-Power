@@ -1,5 +1,5 @@
 {
- "subject": "ديناميكا حرارية (2) — Thermodynamics 2",
+ "subject": "ديناميكا حرارية (2) — Applied Thermodynamics",
  "term": "الترم الأول",
  "year": "second",
  "note": "",
@@ -18,7 +18,10 @@
     "exams/papers/thermo-2/thermo2-final-2025-p-03.jpg",
     "exams/papers/thermo-2/thermo2-final-2025-p-04.jpg",
     "exams/papers/thermo-2/thermo2-final-2025-p-05.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "فاينل ١٢/١/٢٠٢٥ — ٤ أسئلة اختيار من متعدد (٣٣ بند) + ورقة بابل شيت، ٣ ساعات، ٩٠ درجة، ٤ صفحات. الهيدر المطبوع: Thermodynamics (2) — MPE 222 — Level 2nd year — Mechanical Power Engineering — Term No. First — Date 12/1/2025 — Time 3 hours — No. of Pages 4 + Bubble Sheet — No. of Questions 4 — Full mark 90 — PART (1) Choose the correct answer and mark in the attached bubble sheet. في آخر الورقة صفحة جداول بخار وهواء مساعدة.",
+   "question_count": 33
   },
   {
    "id": "thermo2-final-2024b",
@@ -40,7 +43,10 @@
     "exams/papers/thermo-2/thermo2-final-2024b-p-09.jpg",
     "exams/papers/thermo-2/thermo2-final-2024b-p-10.jpg",
     "exams/papers/thermo-2/thermo2-final-2024b-p-11.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "فاينل ١٤/١/٢٠٢٤ — نموذج B — ١٠٠ سؤال اختيار من متعدد، ٣ ساعات، ٩٠ درجة. الهيدر المطبوع: Final Exam — MODEL (B) — Thermodynamics (2) — MPE 221 — Course level 2nd year — Department of Mechanical Power — Academic year 2023-2024 — Date 14-01-2024 — Exam Time 3 hours — Full Mark 90. أول صفحة في الملف ورقة إجابات (بابل شيت) مش أسئلة، والأسئلة بعدها على ١٠ صفحات.",
+   "question_count": 100
   },
   {
    "id": "thermo2-mid-2024",
@@ -57,7 +63,10 @@
     "exams/papers/thermo-2/thermo2-mid-2024-p-04.jpg",
     "exams/papers/thermo-2/thermo2-mid-2024-p-05.jpg",
     "exams/papers/thermo-2/thermo2-mid-2024-p-06.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "ميد ٢١/١١/٢٠٢٤ — سؤالان مقاليان/حسابيان (الأول ٥ أجزاء A-E والتاني ٧ أجزاء A-G)، ساعة ونص، ٦ صفحات. الهيدر المطبوع: Midterm Exam — 1st semester 2024/2025 — MPE 221 — 2nd year — Mechanical Power Engineering — 21/11/2024 — 1.5 hours.",
+   "question_count": 12
   },
   {
    "id": "thermo2-final-2023a",
@@ -76,7 +85,10 @@
     "exams/papers/thermo-2/thermo2-final-2023a-p-06.jpg",
     "exams/papers/thermo-2/thermo2-final-2023a-p-07.jpg",
     "exams/papers/thermo-2/thermo2-final-2023a-p-08.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "فاينل ٤/٦/٢٠٢٣ — نموذج A — ١٠٠ سؤال اختيار من متعدد + ورقة بابل شيت، ٣ ساعات. الهيدر المطبوع: Applied Thermodynamics — MPE 222 — Level 2nd year — Term 2nd — Date 4/06/2023 — Time 3 hours — No. of Pages 8 + Bubble Sheet — No. of Questions 100. السؤال (١) ١٠ درجات (نص درجة لكل نقطة) والسؤال (٢) ٨٠ درجة (درجة لكل نقطة). غلطة مطبعية في الأصل: في السؤالين ٣٨ و ٣٩ الاختيارات الأربعة مطبوعة بنفس الرقم (6.713 kJ و 61.76%) — سايبينها زي ما هي.",
+   "question_count": 100
   },
   {
    "id": "thermo2-mid-2023-sol",
@@ -86,7 +98,7 @@
    "date": "٢٠٢٣",
    "pages": 7,
    "pdf": "exams/papers/thermo-2/thermo2-mid-2023-sol.pdf",
-   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد أبريل ٢٠٢٣ — الورقة نفسها عليها الحلول بخط اليد — سؤالان، ٦٠ دقيقة، ٧ صفحات، ٣٥ درجة. الهيدر المطبوع: Mid Term Exam — Applied Thermodynamics — MPE 222 — 2nd Year — Zagazig University — Date April 1, 2023 — Exam Time 60 min — No. of pages 7 — No. of Questions 2 — Full Mark 35 Marks. المنقول هو الأسئلة المطبوعة بس؛ الحلول بخط اليد سايبينها في الـPDF زي ما هي، ومش منقولة ولا متصححة.",
    "images": [
     "exams/papers/thermo-2/thermo2-mid-2023-sol-p-01.jpg",
     "exams/papers/thermo-2/thermo2-mid-2023-sol-p-02.jpg",
@@ -95,7 +107,9 @@
     "exams/papers/thermo-2/thermo2-mid-2023-sol-p-05.jpg",
     "exams/papers/thermo-2/thermo2-mid-2023-sol-p-06.jpg",
     "exams/papers/thermo-2/thermo2-mid-2023-sol-p-07.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "question_count": 8
   },
   {
    "id": "thermo2-final-2022c",
@@ -115,7 +129,10 @@
     "exams/papers/thermo-2/thermo2-final-2022c-p-07.jpg",
     "exams/papers/thermo-2/thermo2-final-2022c-p-08.jpg",
     "exams/papers/thermo-2/thermo2-final-2022c-p-09.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "فاينل ١٩/٦/٢٠٢٢ — نموذج C — ١٢٠ سؤال اختيار من متعدد، ١٨٠ دقيقة، ٩٠ درجة. الهيدر المطبوع: Final Exam (C) — Applied Thermodynamics — MPE 222 — 2nd Year — Mechanical Power — Date 19/6/2022 — Exam Time 180 min — No. of pages 10 — No. of Questions 120 — Full Mark 90 Marks — Model (C)، ومعاه ملحوظة: (Q 1-60 = 0.5 point، و Q 61-120 = 1 point). الورقة عليها دواير وعلامات بالقلم على الاختيارات — الإجابات مش منقولة.",
+   "question_count": 120
   },
   {
    "id": "thermo2-mid-2021",
@@ -129,7 +146,10 @@
     "exams/papers/thermo-2/thermo2-mid-2021-p-01.jpg",
     "exams/papers/thermo-2/thermo2-mid-2021-p-02.jpg",
     "exams/papers/thermo-2/thermo2-mid-2021-p-03.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics",
+   "note": "ميد ٢١/٥/٢٠٢١ — ٣٠ سؤال اختيار من متعدد بخمسة اختيارات، ٣٠ درجة، ٣ صفحات. الهيدر المطبوع: Mid Term — Applied Thermodynamics — MPE — 2nd Year — Mechanical Power Department — Zagazig University — Date 21/5/2021 — Full Mark 30 Marks (خانات الزمن وعدد الصفحات فاضية في الأصل). صفحة ٢ فيها جداول بخار مساعدة.",
+   "question_count": 30
   },
   {
    "id": "comp-thermo2-mid",
@@ -145,7 +165,8 @@
     "exams/papers/thermo-2/comp-thermo2-mid-p-03.jpg",
     "exams/papers/thermo-2/comp-thermo2-mid-p-04.jpg",
     "exams/papers/thermo-2/comp-thermo2-mid-p-05.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics"
   },
   {
    "id": "comp-thermo2-mid-25",
@@ -162,7 +183,8 @@
     "exams/papers/thermo-2/comp-thermo2-mid-25-p-04.jpg",
     "exams/papers/thermo-2/comp-thermo2-mid-25-p-05.jpg",
     "exams/papers/thermo-2/comp-thermo2-mid-25-p-06.jpg"
-   ]
+   ],
+   "course": "ديناميكا حرارية (2) — Applied Thermodynamics"
   }
  ]
 }
