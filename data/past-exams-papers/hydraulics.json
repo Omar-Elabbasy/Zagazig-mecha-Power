@@ -23,29 +23,33 @@
   },
   {
    "id": "hyd-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل يونيو ٢٠٢٦",
    "kind": "final",
-   "date": "٢٠٢٦",
+   "date": "يونيو ٢٠٢٦",
    "pages": 3,
    "pdf": "exams/papers/hydraulics/hyd-final-2026.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-final-2026-p-01.jpg",
     "exams/papers/hydraulics/hyd-final-2026-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2026-p-03.jpg"
-   ]
+   ],
+   "note": "٥ أسئلة، سكان صور، الفرقة الرابعة. الأسئلة كلها متنقلة.",
+   "question_count": 5
   },
   {
    "id": "hyd-final-2023",
-   "title": "فاينل ٢٠٢٣",
+   "title": "فاينل مايو ٢٠٢٣",
    "kind": "final",
-   "date": "٢٠٢٣",
+   "date": "مايو ٢٠٢٣",
    "pages": 3,
    "pdf": "exams/papers/hydraulics/hyd-final-2023.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-final-2023-p-01.jpg",
     "exams/papers/hydraulics/hyd-final-2023-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2023-p-03.jpg"
-   ]
+   ],
+   "note": "٥ أسئلة، سكان صور. السؤال ٤ فيه بند «c)» والبندان a و b مش مطبوعين في الورقة. الأسئلة كلها متنقلة.",
+   "question_count": 5
   },
   {
    "id": "hyd-final-2023-mech",
@@ -63,40 +67,45 @@
   },
   {
    "id": "hyd-mid-2023",
-   "title": "ميد ٢٠٢٣",
+   "title": "ميد أبريل ٢٠٢٣",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٣",
+   "date": "أبريل ٢٠٢٣",
    "pages": 1,
    "pdf": "exams/papers/hydraulics/hyd-mid-2023.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-mid-2023-p-01.jpg"
-   ]
+   ],
+   "note": "سؤالين، سكان صور، والشخبطة مش متنقلة. الأسئلة كلها متنقلة في صفحة الأسئلة.",
+   "question_count": 2
   },
   {
    "id": "hyd-mid-2023-improve",
-   "title": "ميد ٢٠٢٣ — تحسين",
+   "title": "ميد — ورقة تحسين (من غير هيدر)",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٣",
+   "date": "",
    "pages": 1,
    "pdf": "exams/papers/hydraulics/hyd-mid-2023-improve.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-mid-2023-improve-p-01.jpg"
-   ]
+   ],
+   "note": "الصفحة دي ملهاش أي هيدر مطبوع: مفيش جامعة ولا قسم ولا سنة ولا تاريخ ولا اسم مدرس — سؤالين بس جوه إطار منقّط. الورقة متسابة صور بس على صفحة الورق ومش متنقلة في صفحة الأسئلة، لأن تاريخها مش مطبوع في الورقة نفسها (تاريخ ٢٠٢٣ اللي كان مكتوب هنا كان جاي من اسم الملف في الدرايف، مش من الورقة)."
   },
   {
    "id": "hyd-final-2022",
-   "title": "فاينل ٢٠٢٢",
+   "title": "فاينل يونيو ٢٠٢٢",
    "kind": "final",
-   "date": "٢٠٢٢",
+   "date": "يونيو ٢٠٢٢",
    "pages": 3,
    "pdf": "exams/papers/hydraulics/hyd-final-2022.pdf",
    "images": [
     "exams/papers/hydraulics/hyd-final-2022-p-01.jpg",
     "exams/papers/hydraulics/hyd-final-2022-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2022-p-03.jpg"
-   ]
+   ],
+   "note": "٥ أسئلة، سكان صور. الورقة فيها ٣ تواريخ مطبوعة مختلفة (June 2021 / June,22,2022 / May 2022) — التفاصيل في نوت صفحة الأسئلة. الأسئلة كلها متنقلة.",
+   "question_count": 5
   },
   {
    "id": "hyd-final-2022-mech",
