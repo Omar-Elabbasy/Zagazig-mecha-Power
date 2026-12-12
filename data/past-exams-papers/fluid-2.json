@@ -147,7 +147,7 @@
    "date": "٢٠٢٠",
    "pages": 2,
    "pdf": "exams/papers/fluid-2/fluid2-mid-2020.pdf",
-   "note": "الورقة دي نسخة مصححة عليها درجات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد ٥/١٢/٢٠٢٠ — ٤ أسئلة على صفحتين، الدرجة الكلية ٣٠، والمدة ٩٠ دقيقة. الهيدر المطبوع: «University: Zagazig University، Faculty: Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Fluid Mechanics (2)، Exam: Mid Term Exam، Course code: MPE321، Date: 5/12/2020، Time: 90 minutes، No. of Pages: 2، No. of Questions: 4، Full Mark: 30 Mark». النسخة كاملة: صفحتين، والـ٤ أسئلة موجودين كلهم. على الورقة أرقام مكتوبة بالقلم (درجات لكل جزء: ١ لكل جزء في السؤال الأول، وأرقام زي ٥ و٣ عند السؤال التاني، و٢ لكل جزء في السؤال الرابع) — دي مش مطبوعة، فمنقول منها نص الأسئلة بس. كل سؤال مطبوع عليه [8 Marks]، يعني المجموع ٣٢ في حين إن الهيدر بيقول Full Mark 30 Mark — سايبها زي ما هي في الأصل. في الدرايف ملف حلول للورقة دي (٧ صفحات حلول بخط اليد للأسئلة الأربعة)، ومرفوع هنا كزر تحميل تالت على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. وعليه علامة مائية (watermark) باسم المصدر اللي نشره.",
    "images": [
     "exams/papers/fluid-2/fluid2-mid-2020-p-01.jpg",
     "exams/papers/fluid-2/fluid2-mid-2020-p-02.jpg"
@@ -160,8 +160,13 @@
     {
      "label": "نسخة تانية (سكان)",
      "file": "exams/papers/fluid-2/fluid2-mid-2020-b.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/fluid-2/fluid2-mid-2020-sol.pdf"
     }
-   ]
+   ],
+   "question_count": 4
   },
   {
    "id": "fluid2-final-2018",
