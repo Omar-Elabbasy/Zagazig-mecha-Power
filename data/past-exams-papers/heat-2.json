@@ -140,10 +140,10 @@
   },
   {
    "id": "heat2-final-2022",
-   "title": "فاينل ٢٠٢٢",
+   "title": "فاينل ١٨ يونيو ٢٠٢٢ (نموذج ١)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٢",
+   "date": "١٨ يونيو ٢٠٢٢",
    "pages": 7,
    "pdf": "exams/papers/heat-2/heat2-final-2022.pdf",
    "images": [
@@ -154,7 +154,9 @@
     "exams/papers/heat-2/heat2-final-2022-p-05.jpg",
     "exams/papers/heat-2/heat2-final-2022-p-06.jpg",
     "exams/papers/heat-2/heat2-final-2022-p-07.jpg"
-   ]
+   ],
+   "question_count": 70,
+   "note": "٧٠ سؤال اختيار من متعدد على ٧ صفحات، ٣ ساعات، EMP، Mechanical Power Engineering، ١٨/٦/٢٠٢٢، نموذج ١. الورقة الأصلية عليها شخبطة وإجابات مكتوبة بالقلم — الإجابات والحلول مش متنقلة، الأسئلة بس. في Q3-A وحدة μ مطبوعة m²/s زي الأصل. الرسومات في صور الورقة، والكسور والأسس اتكتبت على سطر واحد."
   },
   {
    "id": "heat2-mid-2022",
