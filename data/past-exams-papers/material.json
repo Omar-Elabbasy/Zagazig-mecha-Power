@@ -53,6 +53,27 @@
    ]
   },
   {
+   "id": "comp-mat-1",
+   "title": "تجميعة — ماتريال",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 10,
+   "pdf": "exams/papers/material/comp-mat-1.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/material/comp-mat-1-p-01.jpg",
+    "exams/papers/material/comp-mat-1-p-02.jpg",
+    "exams/papers/material/comp-mat-1-p-03.jpg",
+    "exams/papers/material/comp-mat-1-p-04.jpg",
+    "exams/papers/material/comp-mat-1-p-05.jpg",
+    "exams/papers/material/comp-mat-1-p-06.jpg",
+    "exams/papers/material/comp-mat-1-p-07.jpg",
+    "exams/papers/material/comp-mat-1-p-08.jpg",
+    "exams/papers/material/comp-mat-1-p-09.jpg",
+    "exams/papers/material/comp-mat-1-p-10.jpg"
+   ]
+  },
+  {
    "id": "mat-comp-final-past",
    "title": "تجميعة — امتحانات فاينل سابقة",
    "kind": "compilation",

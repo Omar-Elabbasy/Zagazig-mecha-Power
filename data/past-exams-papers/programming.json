@@ -647,6 +647,25 @@
    ]
   },
   {
+   "id": "comp-prog-mid",
+   "title": "تجميعة ميد — برمجة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 8,
+   "pdf": "exams/papers/programming/comp-prog-mid.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/programming/comp-prog-mid-p-01.jpg",
+    "exams/papers/programming/comp-prog-mid-p-02.jpg",
+    "exams/papers/programming/comp-prog-mid-p-03.jpg",
+    "exams/papers/programming/comp-prog-mid-p-04.jpg",
+    "exams/papers/programming/comp-prog-mid-p-05.jpg",
+    "exams/papers/programming/comp-prog-mid-p-06.jpg",
+    "exams/papers/programming/comp-prog-mid-p-07.jpg",
+    "exams/papers/programming/comp-prog-mid-p-08.jpg"
+   ]
+  },
+  {
    "id": "comp-prog-rev1-vb",
    "title": "تجميعة مراجعة ١ — Visual Basic",
    "kind": "compilation",

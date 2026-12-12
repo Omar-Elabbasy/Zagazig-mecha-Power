@@ -86,6 +86,13 @@
      "slug": "control",
      "papers": "data/past-exams-papers/control-1.json",
      "papers_slug": "control-1"
+    },
+    {
+     "course": "الآلات الكهربية والتحكم",
+     "term": "الترم الثاني",
+     "slug": "control-1",
+     "papers": "data/past-exams-papers/control-1.json",
+     "papers_slug": "control-1"
     }
    ]
   },
