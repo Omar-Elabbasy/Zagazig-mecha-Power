@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 7,
- "question_count": 228,
+ "paper_count": 8,
+ "question_count": 235,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -87,6 +87,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-mid-2019.pdf",
    "note": "ميدتريم من صفحتين، الهيدر بيقول No. of Questions: 2 وTotal Score: 30: السؤال (١) عشرين بند اختيار من متعدد (٢٠ درجة) والسؤال (٢) جزئين (١٠ درجات). الورقة سكان صور بالكامل، فاتقرت من صور الصفحتين واتنقلت زي ما هي. في البند 15 آخر معادلة النظام مطبوعة Ψ = 0 (مش ∅) زي ما هي في الورقة. صفحة ٢ فيها فوق سطر مطبوع NB: DO NOT WRITE ABOVE THE BUBBLES، وعليه كتابة بخط اليد من الطالب في فقاعة (عن صفحات المذكرة وشابتر PDF) — دي ملاحظات طالب ومتنقلش. الاختيارات محدَّدة بدواير قلم من الطالب، ومتنقلش."
+  },
+  {
+   "id": "cfd-final-2024",
+   "title": "فاينل ٢٩/١٢/٢٠٢٤ — MPE 424 Computational Methods",
+   "date": "29/12/2024",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 8,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-final-2024.pdf",
+   "note": "فاينل من صفحتين، Total Score: 100 مقسومة: السؤال (١) ٢٠ + السؤال (٢) ٢٠ + السؤال (٣) ١٢ + السؤال (٤) ٢٨ + السؤال (٥) ٢٠. الورقة سكان صور بالكامل، فاتقرت من صور الصفحتين واتنقلت زي ما هي، والمخططات التلاتة في السؤال (٤) مطبوعة في الورقة واتنقلت بالحرف. المخطط (٢) مطبوع في الورقة بشكل غير معتاد (u_i^(n+1) وu_i^(n−1) جوه البسط مع u_i+1^n وu_i−1^n ومعامل −μ) واتنقل زي ما هو مطبوع بالظبط. شكل حزمة الأنابيب في السؤال (٥) مطبوع في صفحة ٢ ومش متنقل (عليه CV وW وL وH وS_T وS_L وD وT_w وT_s وṁ_out وh_out وP_out وs_out وFluid I/Fluid II). على الورقة شخبطة ومعادلات بخط اليد من الطالب (جنب السؤال ٤ وعلى نص السؤال ٥) — دي مش من الورقة ومتنقلش."
   }
  ],
  "questions": [
@@ -5847,6 +5859,81 @@
     "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Mid-Term Exam — Date: 13-11-2019 — Time: 1.5 Hrs — No. of Pages: 2 — Total Score: 30 — No. of Questions: 2, Model (3).",
     "السؤال (٢): Solve the following problem (١٠ درجات).",
     "السؤال (٢) — الجزء (b). آخر الورقة: End of Exam."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 1,
+   "text": "Start by the general form of the system of 2nd order partial differential equations, classify in detail the various types of this system of equations.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (١) — الجزء (a) (٢٠ درجة للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 2,
+   "text": "Classify the following equations: (I) y ∂²u/∂x² + ∂u/∂y = 0 — (II) (1 − M²) ∂²u/∂x² + ∂²u/∂y² = 0, where M is the Mach number.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (١) — الجزء (b)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 3,
+   "text": "(a) Find a forward difference approximation for (∂⁴f/∂x⁴). (b) Start by the Taylor series expansion, find an expression of ∂²f/∂x² for forward and backward difference approximations.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (٢) (٢٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 4,
+   "text": "Check the consistency of a central 2nd order finite difference scheme used for the solution of the following ordinary differential equation (Both c and f are known functions of x): c u − d²u/dx² = f",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (٣) (١٢ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 5,
+   "text": "The following are three FD schemes for the solution of the same PDE. Write the PDE then answer the following for each scheme: (a) Is the scheme implicit or explicit? and why? (b) Is the scheme self-starting or not? and why? (c) If the scheme is implicit, what is the number of non-zero elements in each row of the resulting matrix. (d) The type (e.g. forward, backward, central) and order of accuracy (i.e. 1st, 2nd, 3rd, …) of the FD approximation of the time derivative. (e) The type (e.g. forward, backward, central) and order of accuracy (i.e. 1st, 2nd, 3rd, …) of the FD approximation of the space derivative.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (٤) (٢٨ درجة).",
+    "Scheme (1): (u_i^(n+1) − u_i^(n−1))/(2∆t) = μ (u_i+1^n − 2u_i^n + u_i−1^n)/(∆x)²",
+    "Scheme (2): (u_i^(n+1) − u_i^(n−1))/(2∆t) = −μ (u_i^(n+1) − u_i+1^n − u_i−1^n + u_i^(n−1))/(∆x)² (زي ما هو مطبوع في الورقة)",
+    "Scheme (3): (3u_i^(n+1) − 4u_i^n + u_i^(n−1))/(2∆t) = μ (u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)²"
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 6,
+   "text": "[10 degrees] Write a brief discussion about the significance of each of the following in regard to an iterative CFD solution: Pre-processing, convergence, mesh-independent solution, validation, structured grid, hybrid grid, grid refinement, residual, turbulence model, and postprocessing.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (٥) — الجزء I (١٠ درجات)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2024",
+   "number": 7,
+   "text": "[10 degrees] The opposite figure shows a cooling fluid (Fluid I) passing through a tube bank carrying a hot fluid (Fluid II). It is required to simulate the flow with a CFD code, assuming steady, turbulent, incompressible flow (with a turbulence model). We are interested in the steady, time-averaged pressure drop and heat transfer coefficient on the outer tube walls. (a) Generate a computational domain to study the flow over the tubes. Try to efficiently use your limited computer resources. (b) Draw a schematic of a suitable grid and define the parameters used to judge its quality. (c) Mention the equations you are solving and list the solution parameters. (d) Define your set of boundary conditions and assign any arbitrary values. (e) How can you judge the convergence of your solution and the validity of the results?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B. Sc. — Department: Mechanical Power Engineering — Zagazig University, Faculty of Engineering — Final Exam — Date: 29-12-2024 — Time: 3 Hrs — No. of Pages: 2 Pages — Total Score: 100.",
+    "السؤال (٥) — الجزء II (١٠ درجات).",
+    "شكل حزمة الأنابيب مطبوع في صفحة ٢: CV وW وL وH وS_T وS_L وD وT_w وT_s وṁ_out وh_out وP_out وs_out وFluid I وFluid II.",
+    "آخر الورقة: End of Exam — Best Wishes!"
    ]
   }
  ],
