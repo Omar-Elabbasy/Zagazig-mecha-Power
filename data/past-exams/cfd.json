@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 5,
- "question_count": 202,
+ "paper_count": 6,
+ "question_count": 206,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -63,6 +63,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-mid-2018.pdf",
    "note": "ميدتريم، والهيدر بيقول No. of Pages: 4 لكن السكان اللي عندنا ٣ صفحات بس وفيها الورقة كاملة لآخرها (End of Exam)، والورقة مطبوعة Model (3) وTerm No.: Four. أغلب معادلات الورقة وأشكالها مطبوعة صور، فاتقرت من صور الصفحات التلاتة واتنقلت زي ما هي. في البند 6 الاختيار (a) مطبوع فيه علامة = مكان علامة − بين f_i+4 و4f_i+3 و4f_i+1 — زي ما هو في الأصل. في السؤال (٢) معامل الانتشار مطبوع α = 25 m²/s زي ما هو في الورقة. البنود 25–30 صح/خطأ، والورقة مطبوعة فيها (i) True و(ii) False، وهنا (a) True و(b) False. السكان فيه تظليل فسفوري على اختيارات الطالب (وفي البند 9 شطب على اختيار)، وده متنقلش."
+  },
+  {
+   "id": "cfd-mid-2017",
+   "title": "ميد خريف ٢٠١٧/٢٠١٨ — Computational Methods for Mechanical Power Engineering",
+   "date": "خريف ٢٠١٧/٢٠١٨",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 1,
+   "question_count": 4,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-mid-2017.pdf",
+   "note": "الورقة صفحة واحدة مكتوبة على الكمبيوتر ومن غير تاريخ يوم، الهيدر بيقول First semester: 2017-2018 بس، فالتاريخ اتكتب زي ما هو مطبوع. الورقة مش مطبوع عليها كود المادة (MPE 424 مش موجود في الهيدر). ترقيم الأسئلة في الورقة بينط من Q1 لـ Q3 — مفيش Q2 مطبوع في الصفحة، والصفحة بتنتهي بـ With our best wishes زي ما هي. في الورقة خطوط وتسطير بالقلم الأزرق (تحديد كلمات) من الطالب، ومتنقلش."
   }
  ],
  "questions": [
@@ -5221,6 +5233,46 @@
     "السؤال (٢): Solve the following problem in the attached sheet.",
     "شكل الحيطة مطبوع في صفحة ٣: Ts على الجانبين، Ti جوه الحيطة، من x = 0 لـ x = L.",
     "صيغة Crank-Nicolson مطبوعة مع السؤال: (u_i^(n+1) − u_i^n)/Δt = α(1/2)[(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(Δx)² + (u_i+1^n − 2u_i^n + u_i−1^n)/(Δx)²]."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2017",
+   "number": 1,
+   "text": "Find a forward difference approximation of (∆x) for (∂⁴f/∂x⁴).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Computational Methods for Mechanical Power Engineering — 4th year Mechanical Power Engineering Students — Midterm exam — First semester: 2017-2018 — Time allowed: 90 mins — Closed book exam.",
+    "السؤال Q1 (a)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2017",
+   "number": 2,
+   "text": "Find the mixed forward and backward approximation of the operators (∆x∇x)⁵ f_i",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Computational Methods for Mechanical Power Engineering — 4th year Mechanical Power Engineering Students — Midterm exam — First semester: 2017-2018 — Time allowed: 90 mins — Closed book exam.",
+    "السؤال Q1 (b)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2017",
+   "number": 3,
+   "text": "Check the consistency of the finite difference scheme resulting from using first order forward time differencing and second order central space differencing for the 1D heat equation: ∂T/∂t = α ∂²T/∂x²",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Computational Methods for Mechanical Power Engineering — 4th year Mechanical Power Engineering Students — Midterm exam — First semester: 2017-2018 — Time allowed: 90 mins — Closed book exam.",
+    "السؤال Q3 (a)."
+   ]
+  },
+  {
+   "paper_id": "cfd-mid-2017",
+   "number": 4,
+   "text": "Check the stability of the finite difference scheme resulting from using first order forward time differencing and second order central space differencing for the 1D heat equation: ∂T/∂t = α ∂²T/∂x²",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Computational Methods for Mechanical Power Engineering — 4th year Mechanical Power Engineering Students — Midterm exam — First semester: 2017-2018 — Time allowed: 90 mins — Closed book exam.",
+    "السؤال Q3 (b)."
    ]
   }
  ],
