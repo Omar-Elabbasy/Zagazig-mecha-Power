@@ -248,18 +248,20 @@
   },
   {
    "id": "heat2-mid-2019-1",
-   "title": "ميد ٢٠١٩ — نموذج ١",
+   "title": "ميد ٣١ مارس ٢٠١٩",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠١٩",
-   "pages": 4,
+   "kind_ar": "ميدترم",
+   "date": "٣١ مارس ٢٠١٩",
+   "pages": 3,
    "pdf": "exams/papers/heat-2/heat2-mid-2019-1.pdf",
    "images": [
     "exams/papers/heat-2/heat2-mid-2019-1-p-01.jpg",
     "exams/papers/heat-2/heat2-mid-2019-1-p-02.jpg",
     "exams/papers/heat-2/heat2-mid-2019-1-p-03.jpg",
     "exams/papers/heat-2/heat2-mid-2019-1-p-04.jpg"
-   ]
+   ],
+   "question_count": 30,
+   "note": "ميد ٣١ مارس ٢٠١٩ (Academic 2018-2019) — ٣٠ سؤال اختيار من متعدد (a–d) في ٣ بلوكات: لوح مستوي (1–10)، tube bank (11–20)، دكت مستطيل بفيض إشعاعي ثابت (21–30). ساعة واحدة، ٣٠ درجة، EMP، Mechanical Power Engineering. صفحة ١ في الملف = ورقة إجابات (bubble sheet) فاضية للامتحان نفسه، وصفحات ٢–٤ هي الورقة — الورقة نضيفة من غير شخبطة. في سؤال [10] الاختيار (d) صيغته مقطوعة/مش واضحة في السكان فكتبت مكانه «غير واضح في السكان». مفيش حلول معاها."
   },
   {
    "id": "heat2-mid-2019-2",
