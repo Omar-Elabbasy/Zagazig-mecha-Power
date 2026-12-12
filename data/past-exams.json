@@ -344,14 +344,6 @@
      "slug": "elective-3",
      "papers": "data/past-exams-papers/elective-3.json",
      "papers_slug": "elective-3"
-    },
-    {
-     "course": "هيدروليك (Hydraulic circuits)",
-     "term": "الترم الثاني",
-     "slug": "hydraulic-circuits",
-     "papers": "data/past-exams-papers/hydraulics.json",
-     "data": "data/past-exams/hydraulics.json",
-     "papers_slug": "hydraulic-circuits-papers"
     }
    ]
   },
@@ -426,6 +418,14 @@
      "slug": "ice",
      "papers": "data/past-exams-papers/ice.json",
      "papers_slug": "ice"
+    },
+    {
+     "course": "هيدروليك (Hydraulic circuits)",
+     "term": "الترم الثاني",
+     "slug": "hydraulic-circuits",
+     "papers": "data/past-exams-papers/hydraulics.json",
+     "data": "data/past-exams/hydraulics.json",
+     "papers_slug": "hydraulic-circuits-papers"
     }
    ]
   }
