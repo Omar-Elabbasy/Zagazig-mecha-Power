@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من نص ورقة الـPDF الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 30,
- "paper_count": 1,
+ "question_count": 56,
+ "paper_count": 3,
  "papers": [
   {
    "id": "final-takh-2022",
@@ -22,8 +22,35 @@
    "course": "الهندسة الكهربية والإلكترونية — ECE 121",
    "pages": 3,
    "question_count": 30,
+   "read_from": "text",
    "note": "٣٠ سؤال اختيار من متعدد، منهم ١٣ في صيغة صح/خطأ",
    "pdf": "exams/papers/electronics-circuits/elc-final-takh-2022.pdf"
+  },
+  {
+   "id": "final-2023",
+   "title": "فاينل ١١/١/٢٠٢٣",
+   "date": "11/1/2023",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "الهندسة الكهربية والإلكترونية — ECE 101",
+   "pages": 2,
+   "question_count": 20,
+   "read_from": "image",
+   "note": "٢٠ بند — ١٤ اختيار من متعدد و٦ مسائل. اتقروا من صور الصفحات، وفي سؤال اختيار واحد (رقم ١) اتساب بره لأن أُسس الأعداد فيه مش مقروءة بثقة.",
+   "pdf": "exams/papers/electronics-circuits/elc-final-2023.pdf"
+  },
+  {
+   "id": "mid-2022",
+   "title": "ميد ٢٢/١١/٢٠٢٢",
+   "date": "22/11/2022",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "الهندسة الكهربية والإلكترونية — EPE 122",
+   "pages": 1,
+   "question_count": 6,
+   "read_from": "image",
+   "note": "٦ مسائل، اتقروا من صورة الصفحة.",
+   "pdf": "exams/papers/electronics-circuits/elc-mid-2022.pdf"
   }
  ],
  "questions": [
@@ -728,11 +755,510 @@
     }
    ],
    "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 2,
+   "text": "In silicon material has doped N_A=10⁷ cm⁻³ and N_D=10⁷ cm⁻³ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "n-type"
+    },
+    {
+     "key": "b",
+     "text": "P-type"
+    },
+    {
+     "key": "c",
+     "text": "intrinsic"
+    },
+    {
+     "key": "d",
+     "text": "not of the above"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 3,
+   "text": "The LED has input/output",
+   "options": [
+    {
+     "key": "a",
+     "text": "voltage/light"
+    },
+    {
+     "key": "b",
+     "text": "current/light"
+    },
+    {
+     "key": "c",
+     "text": "power/light"
+    },
+    {
+     "key": "d",
+     "text": "light/electric power"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 4,
+   "text": "The photodiode work as sensor to",
+   "options": [
+    {
+     "key": "a",
+     "text": "electric power"
+    },
+    {
+     "key": "b",
+     "text": "photo power"
+    },
+    {
+     "key": "c",
+     "text": "motion"
+    },
+    {
+     "key": "d",
+     "text": "mechanical power"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 5,
+   "text": "In diode, the diode current forward is due to",
+   "options": [
+    {
+     "key": "a",
+     "text": "free hole"
+    },
+    {
+     "key": "b",
+     "text": "free electron"
+    },
+    {
+     "key": "c",
+     "text": "majority carrier"
+    },
+    {
+     "key": "d",
+     "text": "all carrier"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 6,
+   "text": "The free electron is in",
+   "options": [
+    {
+     "key": "a",
+     "text": "semiconductor"
+    },
+    {
+     "key": "b",
+     "text": "conductor"
+    },
+    {
+     "key": "c",
+     "text": "very high resistor material"
+    },
+    {
+     "key": "d",
+     "text": "all material"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 7,
+   "text": "To converter AC to DC, by",
+   "options": [
+    {
+     "key": "a",
+     "text": "Diode"
+    },
+    {
+     "key": "b",
+     "text": "LED"
+    },
+    {
+     "key": "c",
+     "text": "Zener"
+    },
+    {
+     "key": "d",
+     "text": "photodiode"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 8,
+   "text": "The solar cell is used to convert the light to",
+   "options": [
+    {
+     "key": "a",
+     "text": "current"
+    },
+    {
+     "key": "b",
+     "text": "voltage"
+    },
+    {
+     "key": "c",
+     "text": "electric power"
+    },
+    {
+     "key": "d",
+     "text": "heat power"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 9,
+   "text": "The diffusion current is due to different",
+   "options": [
+    {
+     "key": "a",
+     "text": "electric field"
+    },
+    {
+     "key": "b",
+     "text": "concentration"
+    },
+    {
+     "key": "c",
+     "text": "current"
+    },
+    {
+     "key": "d",
+     "text": "voltage"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 10,
+   "text": "The drift current is due to different",
+   "options": [
+    {
+     "key": "a",
+     "text": "electric field"
+    },
+    {
+     "key": "b",
+     "text": "concentration"
+    },
+    {
+     "key": "c",
+     "text": "current"
+    },
+    {
+     "key": "d",
+     "text": "magnetic field"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 11,
+   "text": "The semiconductor material can be use as sensor to",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pressure"
+    },
+    {
+     "key": "b",
+     "text": "temperature"
+    },
+    {
+     "key": "c",
+     "text": "voltage"
+    },
+    {
+     "key": "d",
+     "text": "current"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 12,
+   "text": "In BJT I_C<βI_B that means the transistor Q-point in",
+   "options": [
+    {
+     "key": "a",
+     "text": "Active"
+    },
+    {
+     "key": "b",
+     "text": "cut off"
+    },
+    {
+     "key": "c",
+     "text": "saturation"
+    },
+    {
+     "key": "d",
+     "text": "Not of the All"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 13,
+   "text": "The BJT work as amplifier in",
+   "options": [
+    {
+     "key": "a",
+     "text": "Active"
+    },
+    {
+     "key": "b",
+     "text": "cut off"
+    },
+    {
+     "key": "c",
+     "text": "saturation"
+    },
+    {
+     "key": "d",
+     "text": "Not of the All"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 14,
+   "text": "For ideal BJT the emitter coefficient (α) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "zero"
+    },
+    {
+     "key": "b",
+     "text": ">1"
+    },
+    {
+     "key": "c",
+     "text": "<1"
+    },
+    {
+     "key": "d",
+     "text": "=1"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 15,
+   "text": "The phototransistor has input",
+   "options": [
+    {
+     "key": "a",
+     "text": "current"
+    },
+    {
+     "key": "b",
+     "text": "photons"
+    },
+    {
+     "key": "c",
+     "text": "voltage"
+    },
+    {
+     "key": "d",
+     "text": "light"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 16,
+   "text": "Q1-b) Determine the concentration of free electrons and holes in a sample of germanium at 300°K which has a concentration of donor atoms equal to 2x10¹⁴ atoms/cm³ and a concentration of acceptor atoms equal to 3x10¹⁴ atoms/cm³. Is this p- or n-type germanium? (n_i for Ge at 300°K = 2.5x10¹³ atoms/cm³)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 17,
+   "text": "Q-2 (a) Explain the difference diode models",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 18,
+   "text": "Q-2 (b) In the circuit shown in Fig. 2(b), the following represents the diode characteristics (Iss= 100pA), find the power dissipated into diode",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 19,
+   "text": "Q-2 (c) In the circuit shown in Fig. 2(b) can be work as OR-gate, explain how?",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 20,
+   "text": "Q-3 (a) What is the BJT? explain the BJT characteristic",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ١١/١/٢٠٢٣",
+   "paper_date": "11/1/2023",
+   "paper_kind": "final",
+   "number": 21,
+   "text": "Q-3 (b) Determine I_B, I_C, I_E, V_BE, V_CE, and V_CB in the circuit shown Fig. 3(b). Assume β_DC = 150",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 1,
+   "text": "Q-1 (1-1) Explain the difference between drift and diffusion currents",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 2,
+   "text": "Q-1 (1-2) Silicon is doped with a phosphorus concentration of 2 × 10¹⁶/cm³. What are N_A and N_D? What are the electron and hole mobilities? What are the mobilities if boron in a concentration of 3 × 10¹⁶/cm³ is added to the silicon? What are the resistivity?",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 3,
+   "text": "Q-1 (1-3) Calculate the resistivity of silicon doped with a donor density N_D = 2 × 10¹⁵/cm³. What is the material type? Classify the sample as an insulator, semiconductor, or conductor.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 4,
+   "text": "Q-2 (2-1) Find the Q-point for the diode in Fig. 2.1 using (a) the ideal diode model and (b) the constant voltage drop model with V_on = 0.6 V. (c) Discuss the results. Which answer do you feel is most correct? (d) Use iterative analysis to find the actual Q-point if I_s = 100 fA.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 5,
+   "text": "Q-2 (2-2) What is maximum load current I_L that can be drawn from the Zener regulator in Fig. 2.2. R_L=20K",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ٢٢/١١/٢٠٢٢",
+   "paper_date": "22/11/2022",
+   "paper_kind": "mid",
+   "number": 6,
+   "text": "Q-2 (2-3) Sketch the output Vo and determine the dc level of the output for Fig. (2-3). (b) Repeat part (a) if the ideal diode is replaced by a silicon diode.",
+   "options": [],
+   "context": []
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ٣ أوراق على صفحة المادة: فاينل تخلفات ٢/٦/٢٠٢٢. الورقتين التانيتين (فاينل ١١/١/٢٠٢٣ وميد ٢٢/١١/٢٠٢٢) سكان من غير طبقة نص، والـOCR بيقرا الأرقام والأُسس غلط، فمش منزّلين هنا بدل ما ننزل حاجة مش مظبوطة.",
-  "الأسئلة متفَرّغة بالحرف من نص الورقة الأصلية، من غير أي تعديل أو إضافة، ومفيش إجابات لأن الورقة الأصلية عليها علامات طالب مش مفتاح إجابة رسمي."
+  "الملف بيغطي الـ٣ أوراق اللي على صفحة المادة: فاينل تخلفات ٢/٦/٢٠٢٢ (٣٠ سؤال، من طبقة نص)، فاينل ١١/١/٢٠٢٣ (٢٠ بند، مقروء من صور الصفحات)، وميد ٢٢/١١/٢٠٢٢ (٦ مسائل، مقروء من صورة).",
+  "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير أي تعديل أو إضافة، ومفيش إجابات لأن الأوراق الأصلية عليها علامات طالب مش مفتاح إجابة رسمي.",
+  "سؤال اختيار واحد في فاينل ١١/١/٢٠٢٣ (رقم ١، أُسس تركيز الحاملات) مش منزّل لأن أرقامه مش مقروءة بثقة من السكان، ومسيبه بره بدل ما أخمّن."
  ],
  "all_pages": 3
 }
