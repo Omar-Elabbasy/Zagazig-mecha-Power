@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 476,
- "paper_count": 6,
+ "question_count": 482,
+ "paper_count": 7,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -70,6 +70,18 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-mid-2024.pdf",
    "note": "الورقة مطبوعة بهيدر القسم: Power Plants — كود MPE 411 — تاريخ 20-11-2023 — Term Four — Model (1) — عدد الأسئلة 2. الورقة بتقول إن أسئلة الاختيار في السؤال الأول من ١ لـ ٢٠، بس المطبوع في الـ PDF ١٨ سؤال بس — ١٩ و٢٠ مش موجودين في الملف. الأسئلة منقولة بالحرف، ومفيش إجابات."
+  },
+  {
+   "id": "pp-mid-2027",
+   "title": "امتحان الميد — 9/11/2026 (Fall 2026-2027)",
+   "date": "9/11/2026",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "pages": 1,
+   "question_count": 6,
+   "course": "محطات قوى — MPE 411",
+   "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
+   "note": "الورقة صفحة واحدة بهيدر القسم: Power Plant — كود MPE 423 — Term Fall 2026-2027 — تاريخ 9/11/2026 — إجمالي 80 درجة — عدد الأسئلة 2 — Level 4th Year. الأسئلة منقولة بالحرف مع درجات كل جزء، ومفيش إجابات."
   }
  ],
  "questions": [
@@ -11570,6 +11582,60 @@
    ],
    "context": [
     "الورقة فيها سؤال (٢) من جزئين: جزء اختيار من متعدد عن محطات القدرة والوقود، وجزء حسابات احتراق للميثان."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 1,
+   "text": "Question 1 (15 Marks). A natural gas has the following volumetric composition: 72% CH4, 9% H2, 14% N2, 2% O2, and 3% CO2. The gas is burned completely with the stoichiometric amount of moist air supplied at 20 C, 1 atm, and 80% relative humidity. The combustion products are at a total pressure of 1 atm. (10 Marks) Taking a basis of 1 kmol of fuel, determine: (a) The balanced combustion equation using dry air. (3 Marks) (b) The theoretical amount of dry air required for complete combustion, in kmol. (1 Mark) (c) The amount of water vapor accompanying the supplied air, in kmol. (2 Marks) (d) The complete balanced combustion equation including moisture in the air. (2 Marks) (e) The partial pressure of water vapor in the combustion products and the corresponding dew-point temperature. (2 Marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 2,
+   "text": "Question 1. Define the following terms (2 marks each): (a) Enthalpy of Formation. (b) Enthalpy of Combustion. (c) Adiabatic Flame Temperature.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 3,
+   "text": "Question 2 (15 Marks). (a) Compare fire-tube boilers and water-tube boilers. (2 Marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 4,
+   "text": "(b) Briefly discuss the essential requirements of a good steam boiler. (2 Marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 5,
+   "text": "(c) Briefly explain the heat balance of a steam boiler. (2 Marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2027",
+   "number": 6,
+   "text": "(d) A steam power plant operates on an ideal regenerative Rankine cycle with two open feedwater heaters. Steam enters the turbine at 6 MPa and 600 C and exhausts to the condenser at 100 kPa. Steam is extracted from the turbine at 1 MPa and 0.6 MPa. Water leaves both feedwater heaters as saturated liquid. The mass flow rate of steam through the boiler is 6 kg/s. Determine the following: 1. Sketch the cycle on T-s and h-s diagrams. (2 Marks) 2. Calculate the net power output of the power plant. (3 Marks) 3. Calculate the thermal efficiency of the regenerative Rankine cycle. (2 Marks) 4. Compare the thermal efficiency with that of a simple Rankine cycle operating under the same conditions. (2 Marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
    ]
   }
  ],
