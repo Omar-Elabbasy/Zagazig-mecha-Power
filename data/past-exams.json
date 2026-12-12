@@ -51,6 +51,13 @@
      "slug": "electronics-circuits",
      "papers": "data/past-exams-papers/electronics-circuits.json",
      "papers_slug": "electronics-circuits"
+    },
+    {
+     "course": "ميكانيكا الموائع (1)",
+     "term": "الترم الثاني",
+     "slug": "fluid-1",
+     "papers": "data/past-exams-papers/fluid-1.json",
+     "papers_slug": "fluid-1"
     }
    ]
   },
