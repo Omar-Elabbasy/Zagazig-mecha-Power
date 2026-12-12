@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 22,
- "paper_count": 2,
+ "question_count": 25,
+ "paper_count": 3,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -27,6 +27,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-final-2026.pdf",
    "note": "فاينل مطبوع من صفحتين بهيدر: Course Name Air Conditioning (2) — Course Code MPE — Level 4th year — Academic year 2025/2026 – First — Mechanical Power — Zagazig University — Final Exam — Date 11/1/2026 — Exam Time 3 Hours — No. of pages 2 — No. of Questions 6 — Total Marks 90. ٦ أسئلة: سؤال ١ تكملة عبارات وأسئلة نظرية، وسؤال ٢ و٣ و٥ مسائل تبريد وتكييف، وسؤال ٤ شرح نظري، وسؤال ٦ شبكة دكتات ومروحة. الرسم التخطيطي (كويل/سايكرومتريك) وشبكة الدكتات مرسومين في صفحة ٢ من الورقة. مفيش إجابات."
+  },
+  {
+   "id": "ac-final-2019",
+   "title": "فاينل ٢٩/٥/٢٠١٩ — Refrigeration and A/C (2)",
+   "date": "29/5/2019",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 3,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-final-2019.pdf",
+   "note": "فاينل سكان من صفحتين بهيدر: Faculty of Engineering — Academic Year 4th — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date 29-5-2019 — Time 3 hours — No. of Questions 3 — No. of Pages 2 — Assume any missed data. الورقة ٣ أسئلة كبار: سؤال ١ حمل تبريد غرفة بمخطط (Fig.1)، سؤال ٢ سعة كويل التبريد ومياه التعويض بنظام تبريد تبخيري، سؤال ٣ تصميم شبكة دكتات إمداد ورجوع. الفوتر في صفحة ٢ مكتوب عليه Page 2 of 3 بينما الهيدر بيقول No. of Pages 2 والملف فيه صفحتين بس — مش واضح هل فيه صفحة تالتة ناقصة، والملاحظة دي مسجلة هنا. مخطط الأدوار (Fig.1) والكويل والـ air washer مرسومين في صفحة ٢ من الورقة. مفيش إجابات."
   }
  ],
  "questions": [
@@ -285,6 +297,49 @@
     "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
     "السؤال (٦) — 15 درجة — حل المسألة الآتية.",
     "شبكة الدكتات: مروحة عند A، أطوال A–B 9 m، B–C 5 m، C–D 5 m، D–E 7 m، E–F 1 m، مع مخارج G و H و F تصرف 1000 L/s لكل واحد وخرج J عند C بتصرف 1000 L/s، وسرعة الهواء في الدكت 10 m/s — الرسم في صفحة ٢ من الورقة."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2019",
+   "number": 1,
+   "text": "Calculate the cooling load for [Room 1], as shown in Fig.1, with the following data:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 29-5-2019 — 3 hours — 3 questions — No. of Pages 2 — Assume any missed data.",
+    "السؤال (١) — 35 درجة:",
+    "Indoor conditions are at 24 °C DBT & 16 °C WBT.",
+    "Outdoor conditions are at 35 °C DBT & 17 °C WBT.",
+    "Occupancy 15 persons each emits 132 W sensible and 80 W latent heat.",
+    "The rate of ventilation is 5 (L/s)/person.",
+    "Lighting is 3000 W.",
+    "The spaces above ceiling and below floor are at 29 °C.",
+    "The U value for walls, floor, ceiling, glass, and doors are 1.4, 1.84, 1.84, 6 and 3.2 W/m²K respectively.",
+    "The shading coefficient SC = 0.53 and solar intensity for glass q_glass = 500 W/m².",
+    "Take 8 °C temperature difference due to the sun rays for walls.",
+    "Supply temperature = 15 °C.",
+    "The ceiling height is 4 m.",
+    "Take the temperature difference for the adjoining building = 5 °C.",
+    "مخطط الغرف الأربع (Fig.1) في صفحة ٢ من الورقة: غرف بأبعاد 5 m × 10 m تقريبًا، 4 شبابيك زجاج 2m×2m و4 أبواب 1m×2m، والكوريدور في النص."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2019",
+   "number": 2,
+   "text": "Using results from (Q1); Determine the cooling coil capacity and the make-up water in kg/hr required for the four rooms if, The summer A/C system is designed based on evaporative cooling, as shown in Fig.1, such that the outside air is mixed with return air before passing over the sensible cooling coil and the temperature of air leaving the cooler is [21 °C]. The cooled air is then then humidified by passing through a spray water system before being supplied to the space. The air conditioning load is estimated to be [4 kW, gain] sensible and [2 kW, gain] latent for each room (2, 3, and 4) which are maintained at [24 °C DBT & 16 °C WBT] whereas their supply temperature = 15 °C. Note: Each room (2, 3, and 4) contains 22 persons and the rate of ventilation is 8 (L/s)/person.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 29-5-2019 — 3 hours — 3 questions — No. of Pages 2 — Assume any missed data.",
+    "السؤال (٢) — 25 درجة:"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2019",
+   "number": 3,
+   "text": "Using results from (Q1 & Q2); Design the supply and return duct systems, shown in Fig.1, for circular duct by using the equal friction method. The loss of pressure in the AHU is [135 Pa]. Take the pressure loss of each diffuser as [10 Pa]. Assume that, the velocity in the main supply and main return duct is equal to 10 and 7 m/s, respectively. Use the equivalent length approach to account the fitting loss guided with sample duct system given and calculate the total pressure loss of the supply duct system.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 29-5-2019 — 3 hours — 3 questions — No. of Pages 2 — Assume any missed data.",
+    "السؤال (٣) — 35 درجة:"
    ]
   }
  ],
