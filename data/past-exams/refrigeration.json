@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 6,
- "question_count": 103,
+ "paper_count": 8,
+ "question_count": 113,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -83,6 +83,30 @@
      "file": "exams/papers/refrigeration/refrig-final-2020-2021-b.pdf"
     }
    ]
+  },
+  {
+   "id": "refrig-mid-2019",
+   "title": "ميد ١٣ نوفمبر ٢٠١٩ — Refrigeration and A/C (1)",
+   "date": "١٣ نوفمبر ٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 5,
+   "question_count": 2,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-mid-2019.pdf",
+   "note": "ميد ١٣/١١/٢٠١٩ — سؤالين مسائل (17 و18 درجة)، ساعة ونص. الملف ٥ صفحات بس الورقة المطبوعة نفسها صفحتين: الصفحة ١ فيها السؤال ١، والصفحة ٢ (اللي فيها السؤال ٢) موجودة في الصفحة ٤ من الملف — والباقي حل بخط اليد للطالب ورسمتين لفريون R717 و R134a. الحل بخط اليد والرسومات مش متنقلة، والمتنقل هو الأسئلة المطبوعة بس."
+  },
+  {
+   "id": "refrig-mid-2020",
+   "title": "ميد ٩ ديسمبر ٢٠٢٠ — Refrigeration and A/C (1)",
+   "date": "٩ ديسمبر ٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 5,
+   "question_count": 8,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-mid-2020.pdf",
+   "note": "ميد ٩/١٢/٢٠٢٠ — ساعة واحدة، سؤال مسألة (21 درجة) + سؤال اختيار من متعدد (14 درجة، ٧ بنود). الملف ٥ صفحات وترتيبها مش زي الورقة: الصفحة ٥ فيها الورقة المطبوعة صفحة ١ (السؤال ١)، والصفحة ٣ فيها الورقة المطبوعة صفحة ٢ (السؤال ٢)، والصفحتين ١ و٢ حل الطالب بخط اليد، والصفحة ٤ رسم فريون R22. الحل بخط اليد مش متنقل، وصفحة السؤال ٢ عليها علامات صح بالقلم على الإجابات — مش متنقلة، والمتنقل هو نص الأسئلة والخيارات بس."
   }
  ],
  "questions": [
@@ -2666,6 +2690,214 @@
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Model No. 1 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 2-3-2021 — Time: 3 hours — No. of Questions: 50 — No. of Pages: 6 — ومطبوع فوق: Use the given values. — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia.",
     "Q4: A holding cooler of 6.5 m × 6.5 m × 4 m height is to be used for fresh beef storage. 2900 kg of the product enters the cooler at 13 ℃ and are cooled to the storage temperature of −9 ℃ each day. All the walls are partitions adjacent to unconditioned spaces of 34 ℃ with 50 % R.H. Wall construction is 70 mm cinderblock insulated with 70 mm of corkboard. The floor, located over an unconditioned space, is a 90 mm concrete slab insulated with 70 mm corkboard and finished with 55 mm of concrete. The ceiling situated under an unconditioned space, is a 75 mm concrete slab, 75 mm wood sleeper and insulated 70 mm corkboard. Two persons of 0.45 (kW/person) and one battery operated lift-truck of 4 kW work in the space during the loading periods (3.5 h/day), usage in average. The lighting load is 500 W and the lights are in use 3.5 h/day. For fresh beef: the average specific heat below freezing is 1.77 (kJ/kg·K), the average latent heat of freezing is 3.4 (kJ/kg), the freezing point temperature is (−0.6 ℃) and the average specific heat above freezing is 3.1 (kJ/kg·K). The overall coefficient of the heat transmission, U factor, for walls, floor, and ceiling is 0.5 W/m2K. The rate of air infiltration into a refrigerated space is 9.77 L/s and the enthalpy change factor is 0.094 kJ/L. The chilling rate factor for beef chilling is 0.72, and the chilling time is 24 hour. Compute the cooling load in kW based on 18 h/day operating time for the equipment.",
     "السؤال Q4 — بند رقم (من ١ لـ 16)"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2019",
+   "number": 1,
+   "text": "Q1: (17 marks) An ice making plant, using [R717] simple vapor compression cycle, produces [5 tons] of ice per day at [−20 °C] from water at [22 °C]. The evaporating and condensing temperatures are [−25 °C] and [35 °C] respectively. Liquid-Vapor heat exchanger is used to achieve [15 °C] sub-cooling before entering the expansion valve. The compressor efficiency is 0.8. Determine: i. The refrigerant mass flow rate. ii. The compressor power. iii. The COP. iv. % increasing of relative efficiency. v. Draw the [p-h & T-S & schematic] diagram for the system. Take: Cice = 2 (kJ/kg·K), Latent heat of water freezing = 334 (kJ/kg)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 13-11-2019 — Time: 1.5 hours — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data]."
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2019",
+   "number": 2,
+   "text": "Q2: (18 marks) The evaporating and condensing temperature of R-134a simple vapor compression system are −10 °C and 40 °C respectively. The liquid is sub-cooled to 30 °C and suction vapor is superheated to 10 °C inside the evaporator. The compressor efficiency is 0.8. Draw the [p-h & T-S schematic diagrams] for the system and determine: i. Percentage gain in refrigerating effect due to sub-cooling. ii. Percentage increase in compression work due to superheating suction vapor. iii. Percentage increase in [ηr] due to sub-cooling. iv. Percentage increase in [ηr] due to superheating suction vapor.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 13-11-2019 — Time: 1.5 hours — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data]."
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 1,
+   "text": "Q1: (21 marks) An ice making plant, using [R22] simple vapor compression cycle, produces [5 tons] of ice per day at [−20 °C] from water at [22 °C]. The evaporating and condensing temperatures are [−30 °C] and [30 °C] respectively. Liquid-Vapor heat exchanger is used to achieve [20 °C] sub-cooling before entering the expansion valve. Determine: i. The refrigerant mass flow rate. ii. The compressor power. iii. The COP. iv. The relative efficiency. v. Draw the [p-h] schematic diagram for the system. Take: Cice = 2 (kJ/kg·K), Cwater = 4.18 (kJ/kg·K), Latent heat of water freezing = 334 (kJ/kg)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data]."
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 2,
+   "text": "Q2 (بند 1): One tonne refrigerating machine means that....................",
+   "options": [
+    {
+     "key": "A",
+     "text": "one tonne is the total mass of the machine"
+    },
+    {
+     "key": "B",
+     "text": "one tonne of refrigerant is used"
+    },
+    {
+     "key": "C",
+     "text": "one tonne of water can be converted into ice"
+    },
+    {
+     "key": "D",
+     "text": "one tonne of ice when melts from 0 °C in 24 hours, the refrigeration effect produced is equivalent to 210 kJ/min"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 1 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 3,
+   "text": "Q2 (بند 2): The relative coefficient of performance is equal to...........",
+   "options": [
+    {
+     "key": "A",
+     "text": "Theoretical C.O.P. / Actual C.O.P. (مطبوعين ككسر)"
+    },
+    {
+     "key": "B",
+     "text": "Actual C.O.P. / Theoretical C.O.P. (مطبوعين ككسر)"
+    },
+    {
+     "key": "C",
+     "text": "Actual C.O.P. × Theoretical C.O.P."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 2 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 4,
+   "text": "Q2 (بند 3): In a refrigerating machine (cooling-refrigerator), if the lower temperature is fixed, then the C.O.P. of the machine can be increased by.......",
+   "options": [
+    {
+     "key": "A",
+     "text": "increasing the higher temperature"
+    },
+    {
+     "key": "B",
+     "text": "decreasing the higher temperature"
+    },
+    {
+     "key": "C",
+     "text": "operating the machine at a lower speed"
+    },
+    {
+     "key": "D",
+     "text": "operating the machine at a higher speed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 3 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 5,
+   "text": "Q2 (بند 4): The C.O.P. for a reversed Carnot refrigerator is [4]. The ratio of its highest temperature to the lowest temperature will be...........",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "1.25"
+    },
+    {
+     "key": "C",
+     "text": "1.75"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 4 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 6,
+   "text": "Q2 (بند 5): In a refrigerating machine, heat rejected is ................ heat absorbed.",
+   "options": [
+    {
+     "key": "A",
+     "text": "equal to"
+    },
+    {
+     "key": "B",
+     "text": "less than"
+    },
+    {
+     "key": "C",
+     "text": "greater than"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 5 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 7,
+   "text": "Q2 (بند 6): The highest temperature during the cycle, in a vapor compression refrigeration system, occurs after...................",
+   "options": [
+    {
+     "key": "A",
+     "text": "compression"
+    },
+    {
+     "key": "B",
+     "text": "condensation"
+    },
+    {
+     "key": "C",
+     "text": "expansion"
+    },
+    {
+     "key": "D",
+     "text": "evaporation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 6 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-mid-2020",
+   "number": 8,
+   "text": "Q2 (بند 7): The sub-cooling is a process of cooling the refrigerant in vapor compression refrigeration system...................................",
+   "options": [
+    {
+     "key": "A",
+     "text": "before compression"
+    },
+    {
+     "key": "B",
+     "text": "after compression"
+    },
+    {
+     "key": "C",
+     "text": "before throttling"
+    },
+    {
+     "key": "D",
+     "text": "after throttling"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
+    "السؤال ٢ — Choose the correct answer (14 marks) — بند 7 من ٧"
    ]
   }
  ],

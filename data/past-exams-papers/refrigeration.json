@@ -125,10 +125,10 @@
   },
   {
    "id": "refrig-mid-2020",
-   "title": "ميد ٢٠٢٠",
+   "title": "ميد ٩ ديسمبر ٢٠٢٠",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٠",
+   "date": "٩ ديسمبر ٢٠٢٠",
    "pages": 5,
    "pdf": "exams/papers/refrigeration/refrig-mid-2020.pdf",
    "images": [
@@ -137,7 +137,9 @@
     "exams/papers/refrigeration/refrig-mid-2020-p-03.jpg",
     "exams/papers/refrigeration/refrig-mid-2020-p-04.jpg",
     "exams/papers/refrigeration/refrig-mid-2020-p-05.jpg"
-   ]
+   ],
+   "question_count": 8,
+   "note": "مسألة (21 درجة) + ٧ بنود اختيار من متعدد (14 درجة). الملف ٥ صفحات بترتيب مختلف عن الورقة، وفيها حل الطالب بخط اليد وعلامات صح على الإجابات — كل ده مش متنقل."
   },
   {
    "id": "refrig-final-2019-2020",
@@ -167,10 +169,10 @@
   },
   {
    "id": "refrig-mid-2019",
-   "title": "ميد ٢٠١٩",
+   "title": "ميد ١٣ نوفمبر ٢٠١٩",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠١٩",
+   "date": "١٣ نوفمبر ٢٠١٩",
    "pages": 5,
    "pdf": "exams/papers/refrigeration/refrig-mid-2019.pdf",
    "images": [
@@ -179,7 +181,9 @@
     "exams/papers/refrigeration/refrig-mid-2019-p-03.jpg",
     "exams/papers/refrigeration/refrig-mid-2019-p-04.jpg",
     "exams/papers/refrigeration/refrig-mid-2019-p-05.jpg"
-   ]
+   ],
+   "question_count": 2,
+   "note": "سؤالين مسائل (17 و18 درجة). الملف ٥ صفحات: الورقة المطبوعة صفحتين والباقي حل بخط اليد ورسمتين فريون. الأسئلة المطبوعة بس هي المتنقلة."
   },
   {
    "id": "refrig-final-2018-2019",
