@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 9,
- "question_count": 50,
+ "paper_count": 10,
+ "question_count": 53,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -124,6 +124,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-final-2015.pdf",
    "note": "آخر امتحان الترم الأول يناير ٢٠١٥ — ٦ أسئلة والطالب يحل ٥ منهم بس (مكتوب على الورقة)، وصفحتين، ٣ ساعات، «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department»، وتوقيع Dr. Nadim Ahmed Emira. الورقة دي قريبة جداً من فاينل ١٨ ديسمبر ٢٠١٧ (نفس الست أسئلة تقريباً): الفرق إن سؤال ٣ هنا m = 5 kg وهناك 4.5 kg، وسؤال ١ هنا المسافات a و b، ومكتوب هنا «Solve only 5». في سؤال ٣ الرسم المطبوع جانب السؤال هو رسم البكرة نفسه (شكل ٢) — خطأ مطبعي في الأصل، مسيبه زي ما هو. الورقة فيها علامات صح وشخبطة بالقلم — متنقلتش."
+  },
+  {
+   "id": "vib-final-2022-takh",
+   "title": "فاينل ديسمبر ٢٠٢٢ — تخلفات (دور ثان)",
+   "date": "ديسمبر ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل تخلفات",
+   "pages": 1,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-final-2022-takh.pdf",
+   "note": "امتحان **تخلفات** (دور ثان) — ديسمبر ٢٠٢٢ — مكتوب على الهيدر Final Examination (تخلفات)، ٦ أسئلة على صفحتين، ٣ ساعات، م.٢٠١، قسم Mech. Design & Production. **الملف فيه صفحة واحدة بس من صفحتين**: الأسئلة ١ و ٢ و ٣ (12/12/12) هي اللي موجودة، والأسئلة ٤ و ٥ و ٦ اللي المفروض تكون في الصفحة التانية مش موجودة في السكان — مسيبة بره ومش مخمنة. لو عندك الصفحة التانية ابعتها وأكملها. الورقة مسائل وتعريفات من غير اختيارات، والرسومات في صورة الورقة."
   }
  ],
  "questions": [
@@ -613,6 +625,35 @@
    "context": [
     "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
     "الرسم: كتلتين m₁ و m₂ بين تلات نوابض k₁ و k₂ و k₃، مع الإزاحتين x₁ و x₂ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2022-takh",
+   "number": 1,
+   "text": "Question (1) — (12 Marks) Find the equation of motion for the following system, then find the natural frequency of the system by using a) Newton method, b) Energy method.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Examination (تخلفات) — Date: Dec. 2022 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: قضيب طوله L في وضع رأسي عند مفصلة O، كتلة m في أعلاه، ونابض k على مسافة a من المفصلة، مع الزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2022-takh",
+   "number": 2,
+   "text": "Question (2) — (12 Marks) Define the following vibration parameters: • Transmissibility, • Vibrations meter, • Logarithmic decrement, and • Critical damping.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Examination (تخلفات) — Date: Dec. 2022 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2022-takh",
+   "number": 3,
+   "text": "Question (3) — (12 Marks) A vibrating system consisting of mass with 2.27 kg and a spring of stiffness 1754 N/m is viscously damped such that the ratio of any two consecutive amplitudes is 1: 0.98. Determine: a. The natural frequency of the damped vibration, b. The logarithmic decrement, c. The damping factor and d. The damping coefficient.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Examination (تخلفات) — Date: Dec. 2022 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: كتلة m على نابض K ومخمد C، مع إزاحة x — الرسم في صورة الورقة."
    ]
   }
  ]

@@ -94,15 +94,17 @@
   },
   {
    "id": "vib-final-2022-takh",
-   "title": "فاينل ٢٠٢٢ — تخلفات",
+   "title": "فاينل ديسمبر ٢٠٢٢ — تخلفات",
    "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٢",
+   "kind_ar": "فاينل تخلفات",
+   "date": "ديسمبر ٢٠٢٢",
    "pages": 1,
    "pdf": "exams/papers/vibration/vib-final-2022-takh.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2022-takh-p-01.jpg"
-   ]
+   ],
+   "question_count": 3,
+   "note": "امتحان تخلفات (دور ثان) ديسمبر ٢٠٢٢ — ٦ أسئلة على صفحتين، بس الملف فيه صفحة واحدة: الأسئلة ١–٣ بس موجودة، و٤–٦ مش في السكان ومسيبة بره."
   },
   {
    "id": "vib-final-2020",
