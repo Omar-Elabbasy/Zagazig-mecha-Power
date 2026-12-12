@@ -1,0 +1,3221 @@
+{
+ "subject": {
+  "name_ar": "نظرية الانشاءات — Theory of Structures (STE 108)",
+  "name_en": "Theory of Structures",
+  "code": "STE 108",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/structure.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 86,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "str-mid-2022",
+   "title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "date": "١٣/٤/٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Theory of Structures (STE 108)",
+   "pages": 1,
+   "question_count": 86,
+   "read_from": "image",
+   "note": "٨٦ سؤال اختيار من متعدد على ٤ أسئلة (١٢+١٣+١٢+١٣ درجة)، كل مجموعة أسئلة ليها نفس الاختيارات (a-f). الورقة فيها شخبطة طالب وقلم على الاختيارات، فمسيبتها بره الملف.",
+   "pdf": "exams/papers/structure/str-mid-2022.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Horizontal reaction at support (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "154.54"
+    },
+    {
+     "key": "b",
+     "text": "93.17"
+    },
+    {
+     "key": "c",
+     "text": "22.263"
+    },
+    {
+     "key": "d",
+     "text": "32.035"
+    },
+    {
+     "key": "e",
+     "text": "90"
+    },
+    {
+     "key": "f",
+     "text": "17"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "Moment reaction at support (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "154.54"
+    },
+    {
+     "key": "b",
+     "text": "93.17"
+    },
+    {
+     "key": "c",
+     "text": "22.263"
+    },
+    {
+     "key": "d",
+     "text": "32.035"
+    },
+    {
+     "key": "e",
+     "text": "90"
+    },
+    {
+     "key": "f",
+     "text": "17"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "Vertical reaction at support (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "154.54"
+    },
+    {
+     "key": "b",
+     "text": "93.17"
+    },
+    {
+     "key": "c",
+     "text": "22.263"
+    },
+    {
+     "key": "d",
+     "text": "32.035"
+    },
+    {
+     "key": "e",
+     "text": "90"
+    },
+    {
+     "key": "f",
+     "text": "17"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "Vertical reaction at support (B)",
+   "options": [
+    {
+     "key": "a",
+     "text": "154.54"
+    },
+    {
+     "key": "b",
+     "text": "93.17"
+    },
+    {
+     "key": "c",
+     "text": "22.263"
+    },
+    {
+     "key": "d",
+     "text": "32.035"
+    },
+    {
+     "key": "e",
+     "text": "90"
+    },
+    {
+     "key": "f",
+     "text": "17"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "Vertical reaction at support (C)",
+   "options": [
+    {
+     "key": "a",
+     "text": "154.54"
+    },
+    {
+     "key": "b",
+     "text": "93.17"
+    },
+    {
+     "key": "c",
+     "text": "22.263"
+    },
+    {
+     "key": "d",
+     "text": "32.035"
+    },
+    {
+     "key": "e",
+     "text": "90"
+    },
+    {
+     "key": "f",
+     "text": "17"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "Normal forces at joints: (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-33.687"
+    },
+    {
+     "key": "b",
+     "text": "-17"
+    },
+    {
+     "key": "c",
+     "text": "-42.846"
+    },
+    {
+     "key": "d",
+     "text": "-33.016"
+    },
+    {
+     "key": "e",
+     "text": "-27.608"
+    },
+    {
+     "key": "f",
+     "text": "-49.037"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "Normal forces at joints: (D)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-33.687"
+    },
+    {
+     "key": "b",
+     "text": "-17"
+    },
+    {
+     "key": "c",
+     "text": "-42.846"
+    },
+    {
+     "key": "d",
+     "text": "-33.016"
+    },
+    {
+     "key": "e",
+     "text": "-27.608"
+    },
+    {
+     "key": "f",
+     "text": "-49.037"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "Normal forces at joints: (E)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-33.687"
+    },
+    {
+     "key": "b",
+     "text": "-17"
+    },
+    {
+     "key": "c",
+     "text": "-42.846"
+    },
+    {
+     "key": "d",
+     "text": "-33.016"
+    },
+    {
+     "key": "e",
+     "text": "-27.608"
+    },
+    {
+     "key": "f",
+     "text": "-49.037"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "Normal forces at joints: (B)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-33.687"
+    },
+    {
+     "key": "b",
+     "text": "-17"
+    },
+    {
+     "key": "c",
+     "text": "-42.846"
+    },
+    {
+     "key": "d",
+     "text": "-33.016"
+    },
+    {
+     "key": "e",
+     "text": "-27.608"
+    },
+    {
+     "key": "f",
+     "text": "-49.037"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "Shear forces at joints: (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "Shear forces at joints: D_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "Shear forces at joints: D_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "Shear forces at joints: G_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "Shear forces at joints: G_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "Shear forces at joints: E_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "Shear forces at joints: E_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "Shear forces at joints: B_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "Shear forces at joints: B_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "Shear forces at joints: C_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-114.38"
+    },
+    {
+     "key": "b",
+     "text": "22.5"
+    },
+    {
+     "key": "c",
+     "text": "125.63"
+    },
+    {
+     "key": "d",
+     "text": "40.48"
+    },
+    {
+     "key": "e",
+     "text": "-22.5"
+    },
+    {
+     "key": "f",
+     "text": "-36.851"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "Bending moments at joints: (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "Bending moments at joints: (D)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "Bending moments at joints: (G)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "23",
+   "text": "Bending moments at joints: (E)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "24",
+   "text": "Bending moments at joints: (B)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "25",
+   "text": "Bending moments at joints: (H)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "26",
+   "text": "Bending moments at joints: (C)",
+   "options": [
+    {
+     "key": "a",
+     "text": "-90"
+    },
+    {
+     "key": "b",
+     "text": "90"
+    },
+    {
+     "key": "c",
+     "text": "97.441"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "180"
+    },
+    {
+     "key": "f",
+     "text": "435"
+    }
+   ],
+   "context": [
+    "For the shown beam, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "27",
+   "text": "Supports reactions: X_C",
+   "options": [
+    {
+     "key": "a",
+     "text": "155.54"
+    },
+    {
+     "key": "b",
+     "text": "21.1"
+    },
+    {
+     "key": "c",
+     "text": "85.958"
+    },
+    {
+     "key": "d",
+     "text": "20"
+    },
+    {
+     "key": "e",
+     "text": "37.5"
+    },
+    {
+     "key": "f",
+     "text": "263.76"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "28",
+   "text": "Supports reactions: Y_A",
+   "options": [
+    {
+     "key": "a",
+     "text": "155.54"
+    },
+    {
+     "key": "b",
+     "text": "21.1"
+    },
+    {
+     "key": "c",
+     "text": "85.958"
+    },
+    {
+     "key": "d",
+     "text": "20"
+    },
+    {
+     "key": "e",
+     "text": "37.5"
+    },
+    {
+     "key": "f",
+     "text": "263.76"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "29",
+   "text": "Supports reactions: Y_B",
+   "options": [
+    {
+     "key": "a",
+     "text": "155.54"
+    },
+    {
+     "key": "b",
+     "text": "21.1"
+    },
+    {
+     "key": "c",
+     "text": "85.958"
+    },
+    {
+     "key": "d",
+     "text": "20"
+    },
+    {
+     "key": "e",
+     "text": "37.5"
+    },
+    {
+     "key": "f",
+     "text": "263.76"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "30",
+   "text": "Supports reactions: Y_C",
+   "options": [
+    {
+     "key": "a",
+     "text": "155.54"
+    },
+    {
+     "key": "b",
+     "text": "21.1"
+    },
+    {
+     "key": "c",
+     "text": "85.958"
+    },
+    {
+     "key": "d",
+     "text": "20"
+    },
+    {
+     "key": "e",
+     "text": "37.5"
+    },
+    {
+     "key": "f",
+     "text": "263.76"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "31",
+   "text": "After drawing the N.F.D, the values of normal force at points: F_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "-155.54"
+    },
+    {
+     "key": "c",
+     "text": "-99.471"
+    },
+    {
+     "key": "d",
+     "text": "-190.3"
+    },
+    {
+     "key": "e",
+     "text": "0"
+    },
+    {
+     "key": "f",
+     "text": "-87.189"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "32",
+   "text": "After drawing the N.F.D, the values of normal force at points: F_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "-155.54"
+    },
+    {
+     "key": "c",
+     "text": "-99.471"
+    },
+    {
+     "key": "d",
+     "text": "-190.3"
+    },
+    {
+     "key": "e",
+     "text": "0"
+    },
+    {
+     "key": "f",
+     "text": "-87.189"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "33",
+   "text": "After drawing the N.F.D, the values of normal force at points: F_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "-155.54"
+    },
+    {
+     "key": "c",
+     "text": "-99.471"
+    },
+    {
+     "key": "d",
+     "text": "-190.3"
+    },
+    {
+     "key": "e",
+     "text": "0"
+    },
+    {
+     "key": "f",
+     "text": "-87.189"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "34",
+   "text": "After drawing the N.F.D, the values of normal force at points: E",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "-155.54"
+    },
+    {
+     "key": "c",
+     "text": "-99.471"
+    },
+    {
+     "key": "d",
+     "text": "-190.3"
+    },
+    {
+     "key": "e",
+     "text": "0"
+    },
+    {
+     "key": "f",
+     "text": "-87.189"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "35",
+   "text": "After drawing the N.F.D, the values of normal force at points: G_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "-155.54"
+    },
+    {
+     "key": "c",
+     "text": "-99.471"
+    },
+    {
+     "key": "d",
+     "text": "-190.3"
+    },
+    {
+     "key": "e",
+     "text": "0"
+    },
+    {
+     "key": "f",
+     "text": "-87.189"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "36",
+   "text": "After drawing the S.F.D, the value of shear force at points: D_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-37.5"
+    },
+    {
+     "key": "b",
+     "text": "-66.431"
+    },
+    {
+     "key": "c",
+     "text": "-164.74"
+    },
+    {
+     "key": "d",
+     "text": "-70.372"
+    },
+    {
+     "key": "e",
+     "text": "-38.354"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "37",
+   "text": "After drawing the S.F.D, the value of shear force at points: F_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-37.5"
+    },
+    {
+     "key": "b",
+     "text": "-66.431"
+    },
+    {
+     "key": "c",
+     "text": "-164.74"
+    },
+    {
+     "key": "d",
+     "text": "-70.372"
+    },
+    {
+     "key": "e",
+     "text": "-38.354"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "38",
+   "text": "After drawing the S.F.D, the value of shear force at points: F_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "-37.5"
+    },
+    {
+     "key": "b",
+     "text": "-66.431"
+    },
+    {
+     "key": "c",
+     "text": "-164.74"
+    },
+    {
+     "key": "d",
+     "text": "-70.372"
+    },
+    {
+     "key": "e",
+     "text": "-38.354"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "39",
+   "text": "The value of shear force at points: F_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "118.04"
+    },
+    {
+     "key": "c",
+     "text": "-20"
+    },
+    {
+     "key": "d",
+     "text": "205.35"
+    },
+    {
+     "key": "e",
+     "text": "-96.313"
+    },
+    {
+     "key": "f",
+     "text": "-32.715"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "40",
+   "text": "The value of shear force at points: G_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "118.04"
+    },
+    {
+     "key": "c",
+     "text": "-20"
+    },
+    {
+     "key": "d",
+     "text": "205.35"
+    },
+    {
+     "key": "e",
+     "text": "-96.313"
+    },
+    {
+     "key": "f",
+     "text": "-32.715"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "41",
+   "text": "The value of shear force at points: G_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "-85.958"
+    },
+    {
+     "key": "b",
+     "text": "118.04"
+    },
+    {
+     "key": "c",
+     "text": "-20"
+    },
+    {
+     "key": "d",
+     "text": "205.35"
+    },
+    {
+     "key": "e",
+     "text": "-96.313"
+    },
+    {
+     "key": "f",
+     "text": "-32.715"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "42",
+   "text": "After drawing the B.M.D, the value of bending moment at points: H",
+   "options": [
+    {
+     "key": "a",
+     "text": "112.5"
+    },
+    {
+     "key": "b",
+     "text": "-112.5"
+    },
+    {
+     "key": "c",
+     "text": "-219.47"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "150.62"
+    },
+    {
+     "key": "f",
+     "text": "296.46"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "43",
+   "text": "After drawing the B.M.D, the value of bending moment at points: D",
+   "options": [
+    {
+     "key": "a",
+     "text": "112.5"
+    },
+    {
+     "key": "b",
+     "text": "-112.5"
+    },
+    {
+     "key": "c",
+     "text": "-219.47"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "150.62"
+    },
+    {
+     "key": "f",
+     "text": "296.46"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "44",
+   "text": "After drawing the B.M.D, the value of bending moment at points: F_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "112.5"
+    },
+    {
+     "key": "b",
+     "text": "-112.5"
+    },
+    {
+     "key": "c",
+     "text": "-219.47"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "150.62"
+    },
+    {
+     "key": "f",
+     "text": "296.46"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "45",
+   "text": "After drawing the B.M.D, the value of bending moment at points: F_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "112.5"
+    },
+    {
+     "key": "b",
+     "text": "-112.5"
+    },
+    {
+     "key": "c",
+     "text": "-219.47"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    },
+    {
+     "key": "e",
+     "text": "150.62"
+    },
+    {
+     "key": "f",
+     "text": "296.46"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "46",
+   "text": "The value of bending moment at points: F_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "289.75"
+    },
+    {
+     "key": "b",
+     "text": "457.47"
+    },
+    {
+     "key": "c",
+     "text": "-112.5"
+    },
+    {
+     "key": "d",
+     "text": "80"
+    },
+    {
+     "key": "e",
+     "text": "-205.03"
+    },
+    {
+     "key": "f",
+     "text": "134.48"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "47",
+   "text": "The value of bending moment at points: E",
+   "options": [
+    {
+     "key": "a",
+     "text": "289.75"
+    },
+    {
+     "key": "b",
+     "text": "457.47"
+    },
+    {
+     "key": "c",
+     "text": "-112.5"
+    },
+    {
+     "key": "d",
+     "text": "80"
+    },
+    {
+     "key": "e",
+     "text": "-205.03"
+    },
+    {
+     "key": "f",
+     "text": "134.48"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "48",
+   "text": "The value of bending moment at points: G_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "289.75"
+    },
+    {
+     "key": "b",
+     "text": "457.47"
+    },
+    {
+     "key": "c",
+     "text": "-112.5"
+    },
+    {
+     "key": "d",
+     "text": "80"
+    },
+    {
+     "key": "e",
+     "text": "-205.03"
+    },
+    {
+     "key": "f",
+     "text": "134.48"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "49",
+   "text": "The value of bending moment at points: G_down",
+   "options": [
+    {
+     "key": "a",
+     "text": "289.75"
+    },
+    {
+     "key": "b",
+     "text": "457.47"
+    },
+    {
+     "key": "c",
+     "text": "-112.5"
+    },
+    {
+     "key": "d",
+     "text": "80"
+    },
+    {
+     "key": "e",
+     "text": "-205.03"
+    },
+    {
+     "key": "f",
+     "text": "134.48"
+    }
+   ],
+   "context": [
+    "For the shown frame, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "50",
+   "text": "Supports reactions: X_A",
+   "options": [
+    {
+     "key": "a",
+     "text": "40"
+    },
+    {
+     "key": "b",
+     "text": "280.62"
+    },
+    {
+     "key": "c",
+     "text": "9.75"
+    },
+    {
+     "key": "d",
+     "text": "185.25"
+    },
+    {
+     "key": "e",
+     "text": "69.296"
+    },
+    {
+     "key": "f",
+     "text": "18.623"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "51",
+   "text": "Supports reactions: Y_A",
+   "options": [
+    {
+     "key": "a",
+     "text": "40"
+    },
+    {
+     "key": "b",
+     "text": "280.62"
+    },
+    {
+     "key": "c",
+     "text": "9.75"
+    },
+    {
+     "key": "d",
+     "text": "185.25"
+    },
+    {
+     "key": "e",
+     "text": "69.296"
+    },
+    {
+     "key": "f",
+     "text": "18.623"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "52",
+   "text": "Supports reactions: Y_B",
+   "options": [
+    {
+     "key": "a",
+     "text": "40"
+    },
+    {
+     "key": "b",
+     "text": "280.62"
+    },
+    {
+     "key": "c",
+     "text": "9.75"
+    },
+    {
+     "key": "d",
+     "text": "185.25"
+    },
+    {
+     "key": "e",
+     "text": "69.296"
+    },
+    {
+     "key": "f",
+     "text": "18.623"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "53",
+   "text": "After drawing the N.F.D, the value of normal force at points: A_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "54",
+   "text": "After drawing the N.F.D, the value of normal force at points: A_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "55",
+   "text": "After drawing the N.F.D, the value of normal force at points: C_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "56",
+   "text": "After drawing the N.F.D, the value of normal force at points: C_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "57",
+   "text": "After drawing the N.F.D, the value of normal force at points: B_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "58",
+   "text": "After drawing the N.F.D, the value of normal force at points: B_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-40"
+    },
+    {
+     "key": "b",
+     "text": "-261.01"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "-105.25"
+    },
+    {
+     "key": "e",
+     "text": "-9.75"
+    },
+    {
+     "key": "f",
+     "text": "-107.04"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "59",
+   "text": "After drawing the S.F.D, the value of shear force at points: A_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "30.25"
+    },
+    {
+     "key": "b",
+     "text": "-130.22"
+    },
+    {
+     "key": "c",
+     "text": "-80"
+    },
+    {
+     "key": "d",
+     "text": "48.188"
+    },
+    {
+     "key": "e",
+     "text": "-73.603"
+    },
+    {
+     "key": "f",
+     "text": "-40"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "60",
+   "text": "After drawing the S.F.D, the value of shear force at points: A_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "30.25"
+    },
+    {
+     "key": "b",
+     "text": "-130.22"
+    },
+    {
+     "key": "c",
+     "text": "-80"
+    },
+    {
+     "key": "d",
+     "text": "48.188"
+    },
+    {
+     "key": "e",
+     "text": "-73.603"
+    },
+    {
+     "key": "f",
+     "text": "-40"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "61",
+   "text": "After drawing the S.F.D, the value of shear force at points: C_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "30.25"
+    },
+    {
+     "key": "b",
+     "text": "-130.22"
+    },
+    {
+     "key": "c",
+     "text": "-80"
+    },
+    {
+     "key": "d",
+     "text": "48.188"
+    },
+    {
+     "key": "e",
+     "text": "-73.603"
+    },
+    {
+     "key": "f",
+     "text": "-40"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "62",
+   "text": "The value of shear force at points: C_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-9.75"
+    },
+    {
+     "key": "b",
+     "text": "-31.409"
+    },
+    {
+     "key": "c",
+     "text": "-156.42"
+    },
+    {
+     "key": "d",
+     "text": "-28.324"
+    },
+    {
+     "key": "e",
+     "text": "-16.651"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "63",
+   "text": "The value of shear force at points: B_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "-9.75"
+    },
+    {
+     "key": "b",
+     "text": "-31.409"
+    },
+    {
+     "key": "c",
+     "text": "-156.42"
+    },
+    {
+     "key": "d",
+     "text": "-28.324"
+    },
+    {
+     "key": "e",
+     "text": "-16.651"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "64",
+   "text": "The value of shear force at points: B_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-9.75"
+    },
+    {
+     "key": "b",
+     "text": "-31.409"
+    },
+    {
+     "key": "c",
+     "text": "-156.42"
+    },
+    {
+     "key": "d",
+     "text": "-28.324"
+    },
+    {
+     "key": "e",
+     "text": "-16.651"
+    },
+    {
+     "key": "f",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "65",
+   "text": "After drawing the B.M.D, the value of bending moment at points: A_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-279.35"
+    },
+    {
+     "key": "b",
+     "text": "-38.482"
+    },
+    {
+     "key": "c",
+     "text": "-21.25"
+    },
+    {
+     "key": "d",
+     "text": "-47.912"
+    },
+    {
+     "key": "e",
+     "text": "-382.94"
+    },
+    {
+     "key": "f",
+     "text": "-160"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "66",
+   "text": "After drawing the B.M.D, the value of bending moment at points: A_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "-279.35"
+    },
+    {
+     "key": "b",
+     "text": "-38.482"
+    },
+    {
+     "key": "c",
+     "text": "-21.25"
+    },
+    {
+     "key": "d",
+     "text": "-47.912"
+    },
+    {
+     "key": "e",
+     "text": "-382.94"
+    },
+    {
+     "key": "f",
+     "text": "-160"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "67",
+   "text": "After drawing the B.M.D, the value of bending moment at points: C_left",
+   "options": [
+    {
+     "key": "a",
+     "text": "-279.35"
+    },
+    {
+     "key": "b",
+     "text": "-38.482"
+    },
+    {
+     "key": "c",
+     "text": "-21.25"
+    },
+    {
+     "key": "d",
+     "text": "-47.912"
+    },
+    {
+     "key": "e",
+     "text": "-382.94"
+    },
+    {
+     "key": "f",
+     "text": "-160"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "68",
+   "text": "The value of bending moment at points: C_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-128.57"
+    },
+    {
+     "key": "b",
+     "text": "-25.867"
+    },
+    {
+     "key": "c",
+     "text": "-108.9"
+    },
+    {
+     "key": "d",
+     "text": "-21.25"
+    },
+    {
+     "key": "e",
+     "text": "-70"
+    },
+    {
+     "key": "f",
+     "text": "-48.377"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "69",
+   "text": "The value of bending moment at points: B_up",
+   "options": [
+    {
+     "key": "a",
+     "text": "-128.57"
+    },
+    {
+     "key": "b",
+     "text": "-25.867"
+    },
+    {
+     "key": "c",
+     "text": "-108.9"
+    },
+    {
+     "key": "d",
+     "text": "-21.25"
+    },
+    {
+     "key": "e",
+     "text": "-70"
+    },
+    {
+     "key": "f",
+     "text": "-48.377"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "70",
+   "text": "The value of bending moment at points: B_right",
+   "options": [
+    {
+     "key": "a",
+     "text": "-128.57"
+    },
+    {
+     "key": "b",
+     "text": "-25.867"
+    },
+    {
+     "key": "c",
+     "text": "-108.9"
+    },
+    {
+     "key": "d",
+     "text": "-21.25"
+    },
+    {
+     "key": "e",
+     "text": "-70"
+    },
+    {
+     "key": "f",
+     "text": "-48.377"
+    }
+   ],
+   "context": [
+    "For the shown arch, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "71",
+   "text": "Horizontal reaction at support (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "54"
+    },
+    {
+     "key": "b",
+     "text": "15"
+    },
+    {
+     "key": "c",
+     "text": "55.782"
+    },
+    {
+     "key": "d",
+     "text": "24.952"
+    },
+    {
+     "key": "e",
+     "text": "42"
+    },
+    {
+     "key": "f",
+     "text": "62.137"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "72",
+   "text": "Vertical reaction at support (A)",
+   "options": [
+    {
+     "key": "a",
+     "text": "54"
+    },
+    {
+     "key": "b",
+     "text": "15"
+    },
+    {
+     "key": "c",
+     "text": "55.782"
+    },
+    {
+     "key": "d",
+     "text": "24.952"
+    },
+    {
+     "key": "e",
+     "text": "42"
+    },
+    {
+     "key": "f",
+     "text": "62.137"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "73",
+   "text": "Vertical reaction at support (B)",
+   "options": [
+    {
+     "key": "a",
+     "text": "54"
+    },
+    {
+     "key": "b",
+     "text": "15"
+    },
+    {
+     "key": "c",
+     "text": "55.782"
+    },
+    {
+     "key": "d",
+     "text": "24.952"
+    },
+    {
+     "key": "e",
+     "text": "42"
+    },
+    {
+     "key": "f",
+     "text": "62.137"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "74",
+   "text": "Forces in members: AD",
+   "options": [
+    {
+     "key": "a",
+     "text": "42"
+    },
+    {
+     "key": "b",
+     "text": "115.76"
+    },
+    {
+     "key": "c",
+     "text": "248.87"
+    },
+    {
+     "key": "d",
+     "text": "39"
+    },
+    {
+     "key": "e",
+     "text": "68.124"
+    },
+    {
+     "key": "f",
+     "text": "53.516"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "75",
+   "text": "Forces in members: DE",
+   "options": [
+    {
+     "key": "a",
+     "text": "42"
+    },
+    {
+     "key": "b",
+     "text": "115.76"
+    },
+    {
+     "key": "c",
+     "text": "248.87"
+    },
+    {
+     "key": "d",
+     "text": "39"
+    },
+    {
+     "key": "e",
+     "text": "68.124"
+    },
+    {
+     "key": "f",
+     "text": "53.516"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "76",
+   "text": "Forces in members: EG",
+   "options": [
+    {
+     "key": "a",
+     "text": "42"
+    },
+    {
+     "key": "b",
+     "text": "115.76"
+    },
+    {
+     "key": "c",
+     "text": "248.87"
+    },
+    {
+     "key": "d",
+     "text": "39"
+    },
+    {
+     "key": "e",
+     "text": "68.124"
+    },
+    {
+     "key": "f",
+     "text": "53.516"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "77",
+   "text": "Forces in members: GB",
+   "options": [
+    {
+     "key": "a",
+     "text": "42"
+    },
+    {
+     "key": "b",
+     "text": "115.76"
+    },
+    {
+     "key": "c",
+     "text": "248.87"
+    },
+    {
+     "key": "d",
+     "text": "39"
+    },
+    {
+     "key": "e",
+     "text": "68.124"
+    },
+    {
+     "key": "f",
+     "text": "53.516"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "78",
+   "text": "Forces in members: AH",
+   "options": [
+    {
+     "key": "a",
+     "text": "-45.435"
+    },
+    {
+     "key": "b",
+     "text": "-59.397"
+    },
+    {
+     "key": "c",
+     "text": "-44.548"
+    },
+    {
+     "key": "d",
+     "text": "-76.368"
+    },
+    {
+     "key": "e",
+     "text": "-23.335"
+    },
+    {
+     "key": "f",
+     "text": "-103.33"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "79",
+   "text": "Forces in members: HC",
+   "options": [
+    {
+     "key": "a",
+     "text": "-45.435"
+    },
+    {
+     "key": "b",
+     "text": "-59.397"
+    },
+    {
+     "key": "c",
+     "text": "-44.548"
+    },
+    {
+     "key": "d",
+     "text": "-76.368"
+    },
+    {
+     "key": "e",
+     "text": "-23.335"
+    },
+    {
+     "key": "f",
+     "text": "-103.33"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "80",
+   "text": "Forces in members: CJ",
+   "options": [
+    {
+     "key": "a",
+     "text": "-45.435"
+    },
+    {
+     "key": "b",
+     "text": "-59.397"
+    },
+    {
+     "key": "c",
+     "text": "-44.548"
+    },
+    {
+     "key": "d",
+     "text": "-76.368"
+    },
+    {
+     "key": "e",
+     "text": "-23.335"
+    },
+    {
+     "key": "f",
+     "text": "-103.33"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "81",
+   "text": "Forces in members: JB",
+   "options": [
+    {
+     "key": "a",
+     "text": "-45.435"
+    },
+    {
+     "key": "b",
+     "text": "-59.397"
+    },
+    {
+     "key": "c",
+     "text": "-44.548"
+    },
+    {
+     "key": "d",
+     "text": "-76.368"
+    },
+    {
+     "key": "e",
+     "text": "-23.335"
+    },
+    {
+     "key": "f",
+     "text": "-103.33"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "82",
+   "text": "Forces in members: DH",
+   "options": [
+    {
+     "key": "a",
+     "text": "-31.82"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "48"
+    },
+    {
+     "key": "d",
+     "text": "-36.062"
+    },
+    {
+     "key": "e",
+     "text": "51"
+    },
+    {
+     "key": "f",
+     "text": "70.735"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "83",
+   "text": "Forces in members: EH",
+   "options": [
+    {
+     "key": "a",
+     "text": "-31.82"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "48"
+    },
+    {
+     "key": "d",
+     "text": "-36.062"
+    },
+    {
+     "key": "e",
+     "text": "51"
+    },
+    {
+     "key": "f",
+     "text": "70.735"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "84",
+   "text": "Forces in members: EC",
+   "options": [
+    {
+     "key": "a",
+     "text": "-31.82"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "48"
+    },
+    {
+     "key": "d",
+     "text": "-36.062"
+    },
+    {
+     "key": "e",
+     "text": "51"
+    },
+    {
+     "key": "f",
+     "text": "70.735"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "85",
+   "text": "Forces in members: EJ",
+   "options": [
+    {
+     "key": "a",
+     "text": "-31.82"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "48"
+    },
+    {
+     "key": "d",
+     "text": "-36.062"
+    },
+    {
+     "key": "e",
+     "text": "51"
+    },
+    {
+     "key": "f",
+     "text": "70.735"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  },
+  {
+   "paper_id": "str-mid-2022",
+   "paper_title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "paper_date": "١٣/٤/٢٠٢٢",
+   "paper_kind": "mid",
+   "number": "86",
+   "text": "Forces in members: JG",
+   "options": [
+    {
+     "key": "a",
+     "text": "-31.82"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "48"
+    },
+    {
+     "key": "d",
+     "text": "-36.062"
+    },
+    {
+     "key": "e",
+     "text": "51"
+    },
+    {
+     "key": "f",
+     "text": "70.735"
+    }
+   ],
+   "context": [
+    "For the shown truss, answer the following questions — الشكل والبيانات في صورة الورقة على صفحة المادة (الأبعاد والأحمال في الرسم)."
+   ]
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ٣ على صفحة المادة: ميد ١٣/٤/٢٠٢٢ (٨٦ سؤال اختيار من متعدد على ٤ أسئلة). التجميعتين التانيتين (تجميعة ميد ١ و٢) مش امتحانات بس، فمسيبتهم بره.",
+  "كل سؤال هنا هو بند من بنود الورقة، والاختيارات (a-f) مشتركة بين بنود المجموعة الواحدة زي ما هي مطبوعة في الورقة.",
+  "الورقة متصوّرة بخط اليد فوقها (تحديد إجابات طالب)، ودي مش مفتاح إجابة رسمي، فمفيش إجابات في الملف.",
+  "الأسئلة كلها محتاجة شكل الورقة (الرسم والأبعاد والأحمال) — الرسم مش ممكن يتكتب نص."
+ ],
+ "all_pages": 1
+}
