@@ -363,7 +363,8 @@
      "term": "الترم الأول",
      "slug": "ac",
      "papers": "data/past-exams-papers/ac.json",
-     "papers_slug": "ac"
+     "papers_slug": "ac-papers",
+     "data": "data/past-exams/ac.json"
     },
     {
      "course": "ديناميكا الموائع الحسابية (CFD)",

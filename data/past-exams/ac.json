@@ -1,0 +1,65 @@
+{
+ "subject": "التكييف والتبريد (AC) — MPE 425",
+ "generated_at": "2026-12-12",
+ "question_count": 2,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "ac-mid-2025-nov",
+   "title": "ميد ٨/١١/٢٠٢٦ — نموذج ١ (Refrigeration and A/C 2)",
+   "date": "8/11/2026",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 2,
+   "question_count": 2,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-mid-2025-nov.pdf",
+   "note": "ميدتيرم مطبوع من صفحتين بهيدر: Faculty of Engineering — Academic Year 4th year — Course Name Refrigeration and A/C (2) — Course Code MPE425 — Mech. Power Eng. Dept. — Zagazig University — MID-Term Exam — Date 8-11-2026 — Time 1.5 hrs — No. of Questions 2 — No. of Pages 2 — Model No. 1 — Prof. E. Zeden. الورقة سؤالين كبار بس: السؤال ١ حساب حمل تبريد مكتب بمخطط مساحة في الورقة، والسؤال ٢ تصميم شبكة دكتات بطريقة الاحتكاك المتساوي مع جدول أطوال. بعد كلمة Determine في السؤال ١ الرسم بيبدأ على طول، وبنود المطلوب بالتفصيل مش مطبوعة في الصفحة — الملاحظة دي مسجلة هنا. المخططات (مخطط المكتب وشبكة الدكتات) موجودة في الـ PDF المرفق بنفس الورقة. مفيش إجابات في السكان."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "ac-mid-2025-nov",
+   "number": 1,
+   "text": "The following information are to be considered (cooling load of the office shown in the figure). Determine:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — MID-Term Exam — Date 8-11-2026 — Time 1.5 hrs — No. of Questions 2 — Model No. 1 — Prof. E. Zeden.",
+    "السؤال (١):",
+    "Indoor condition 25 °C DBT, 50% RH.",
+    "Outdoor condition 40 °C DBT, 26 °C WBT.",
+    "Adjacent temperature is 5 °C below outside ambient temperature.",
+    "Occupancy 150 persons each emits 80 W sensible and 60 W latent.",
+    "Equipment: 150 business machines each 155 W.",
+    "The rate of ventilation is 7 (L/s)/person.",
+    "Lighting is 15 W/m².",
+    "The ceiling height is 4.5 m.",
+    "The office has 10 glass windows and 4 wooden doors.",
+    "Spaces above ceiling and below floor are at 30 °C.",
+    "The U value for exposed walls, adjacent walls, floor, ceiling, glass, and doors are 1.25, 2.5, 1.5, 1.5, 3.5, and 2 W/m².K, respectively.",
+    "The shading coefficient is SC = 0.45 and solar intensity for glass q_glass = 550 W/m².",
+    "Take 10 °C temperature difference due to the sun rays for walls.",
+    "If the outside air is mixed with space or return air with proportion of 1:4, respectively and then mixed air pass through cooling coil to achieve supply temperature of 13 °C.",
+    "مخطط المكتب بأبعاده (50 m × 35 m مع جزء مشطوف بزاوية 45° وارتفاع 10 m) مرسوم في صفحة ١ من الورقة.",
+    "بعد كلمة Determine الرسم بيبدأ على طول، وبنود المطلوب بالتفصيل مش مطبوعة في الصفحة."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2025-nov",
+   "number": 2,
+   "text": "Design the supply duct system, shown in the figure below, for circular duct by using the equal friction method with Velocity = 12 m/s in the main duct. Take the pressure loss in the AHU = 150 Pa, and in each Diffuser = 15 Pa. Assume no reduction fitting equivalent length in all paths. Calculate:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE425 — 4th year — MID-Term Exam — Date 8-11-2026 — Time 1.5 hrs — No. of Questions 2 — Model No. 1 — Prof. E. Zeden.",
+    "السؤال (٢):",
+    "Duct lengths (m): A–B 10، B–C 7، C–D 20، C–E 5، E–F 20، E–G 10، G–H 4، G–I 5، B–J 7، J–K 20، J–L 7، L–M 10، L–N 25.",
+    "Diffuser flow rates: N = 1000 L/s، K = 500 L/s، D = 500 L/s، H = 700 L/s، M = 800 L/s، F = 500 L/s، I = 1000 L/s.",
+    "شبكة الدكتات مرسومة في صفحة ٢ من الورقة (AHU عند A–B، والفروع عند B و C و E و G و J و L)."
+   ]
+  }
+ ],
+ "notes": [
+  "الأسئلة منقولة بالحرف من الورقة الأصلية. المسائل اللي فيها مخططات (مخطط المكتب، شبكة الدكتات) المخطط نفسه في ملف الـ PDF المرفق بنفس الورقة.",
+  "الصفحة دي بتعرض الأسئلة بس من غير أي إجابة."
+ ]
+}
