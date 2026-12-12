@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 60,
- "paper_count": 4,
+ "question_count": 61,
+ "paper_count": 5,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -51,6 +51,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-mid-2022.pdf",
    "note": "ميدتيرم سكان. الهيدر: Zagazig University — Faculty of Engineering — Mech. Power Eng. Dept. — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — Time 1 hr — No. of Questions: mixed — No. of Pages: 6 — Model No. 2. الملف فيه ٤ صفحات بس من ٦، وترتيب الصفحات مش زي ترقيم الورقة: صفحة ٣ فيها مسألة نظام تكييف شمسي بامتصاص LiBr مكتوب قبلها رقم 13، وصفحة ٤ فيها Question (2) اختيار من متعدد على ١٢ فقرة. يعني الورقة ناقصة صفحتين (٥ و٦) ومش مؤكد إن الصفحات المتوفرة بالترتيب الأصلي — متنقل اللي متوفر بالنص زي ما هو مع الملاحظة دي. السكان عليه دواير وتحديدات بخط اليد لاختيارات — دي مش إجابات رسمية ومتنقلتش. السؤال ١ فقرة ٨ مطبوع فيها درجة حرارة بوحدة kJ/kg (غلطة طبع في الورقة) ومتنقلة زي ما هي."
+  },
+  {
+   "id": "ac-quiz2",
+   "title": "كويز ٢ — ٢٤/٤/٢٠١٩",
+   "date": "24/4/2019",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "pages": 1,
+   "question_count": 1,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-quiz2.pdf",
+   "note": "كويز سكان من صفحة واحدة بهيدر: QUIZ 2 — Instructor Ahmed Mustafa Barakat — Period 30 min — Date 24/4/2019. الورقة مش مطبوع فيها اسم المادة ولا كودها، لكن محتواها حساب حمل تبريد غرفة (تكييف) وهي في فولدر المادة. الورقة سؤال واحد كبير: حمل تبريد غرفة 3m×3m×6m بحساب الحمل الحساس والكامن والكلي وRSHF وسعة التبريد المطلوبة. البيانات كلها متنقلة في الورقة. مفيش إجابات."
   }
  ],
  "questions": [
@@ -1053,6 +1065,28 @@
    "context": [
     "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
     "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-quiz2",
+   "number": 1,
+   "text": "An air conditioned room that stands on a well ventilated basement measures 3 m wide, 3 m high and 6 m deep. One of the two 3 m walls faces west and contains a double glazed glass window of size 1.5 m by 1.5 m, mounted flush with the wall with no external shading. There are no heat gains through the walls other than the one facing west. Calculate the sensible, latent and total heat gains on the room, room sensible heat factor from the following information. What is the required cooling capacity?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: QUIZ 2 — Instructor Ahmed Mustafa Barakat — Period 30 min — Date 24/4/2019 (مفيش اسم مادة أو كود مطبوع).",
+    "Inside conditions: 25 °C dry bulb, 50 percent RH.",
+    "Outside conditions: 43 °C dry bulb, 24 °C wet bulb.",
+    "U-value for wall: 1.78 W/m².K",
+    "U-value for roof: 1.316 W/m².K",
+    "U-value for floor: 1.2 W/m².K",
+    "Solar Temp. Difference (STD) for wall: 10 °C",
+    "U-value for glass: 3.12 W/m².K",
+    "Solar Heat Gain (I.G) of glass: 300 W/m²",
+    "Internal Shading Coefficient (SC) of glass: 0.86",
+    "Occupancy: 4 (90 W sensible heat/person) (40 W latent heat/person)",
+    "Lighting load: 33 W/m² of floor area",
+    "Appliance load: 600 W (Sensible) + 300 W (Latent)",
+    "Infiltration: 0.5 Air Changes per Hour"
    ]
   }
  ],
