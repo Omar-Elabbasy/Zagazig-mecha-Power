@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 13,
- "question_count": 136,
+ "paper_count": 14,
+ "question_count": 142,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -173,6 +173,18 @@
      "file": "exams/papers/refrigeration/refrig-final-2015-2016.pdf"
     }
    ]
+  },
+  {
+   "id": "refrig-final-2014",
+   "title": "فاينل ٢٣ يناير ٢٠١٤ — Refrigeration and A/C (1)",
+   "date": "٢٣ يناير ٢٠١٤",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 19,
+   "question_count": 6,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2014.pdf",
+   "note": "فاينل ٢٣/١/٢٠١٤ — ٦ أسئلة (10/15/5/15/20/15)، ٣ ساعات، MPE323. الهيدر مطبوع «No. of Pages : 4» بس اللي موجود في الملف من الورقة المطبوعة صفحتين بس (صفحة ١ و٢)، والباقي (من صفحة ٣ لـ ١٩) حل بخط اليد — يعني صفحتين مطبوعين من الورقة ناقصين من السكان، وده غالبًا اللي كان فيهم رسمات السؤال ٦ (Figs 1 to 6) — الرسمات مش موجودة في الملف ونص السؤال بس اللي اتنقل. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا؛ الحلول مش متنقلة."
   }
  ],
  "questions": [
@@ -3175,6 +3187,62 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 10-1-2015 — Time: 3 hours — No. of Questions: 5 — No. of Pages: 2 — [Assume any missing data]."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 1,
+   "text": "Q1: (10 marks) Determine the length of a capillary tube in an air conditioner having the following conditions: • The cycle is a simple vapor compression one. • The refrigerant used is R22. • Refrigeration capacity is one-ton. • Saturated liquid enters the capillary tube at [48 °C] and leaves at [5 °C]. • The capillary-tube bore is [2.3] mm. • The mass flow rate is [0.02417 kg/s]. The following data are given for the capillary-tube intermediate sections at [40 °C, 30 °C, 20 °C, and 10 °C].",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4.",
+    "جدول الخواص المطبوع: Point No. 1–6 — T [°C] = 48 / 40 / 30 / 20 / 10 / 5 — P [kPa] = 1854.8 / 1533.5 / 1191.9 / 909.9 / 680.7 / 584 — v [m³/kg] = 0.000914 / 0.00178 / 0.00332 / 0.00561 / 0.00904 / 0.01135 — μ [Pa.s] = 126.3×10⁻⁶ / 131.5×10⁻⁶ / 137.9×10⁻⁶ / 144.4×10⁻⁶ / 151.1×10⁻⁶ / 154.6×10⁻⁶."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 2,
+   "text": "Q2: (15 marks) A [R134a] refrigeration installation consists of one compressor, one condenser, and three evaporators of 35 kW, 52 kW, and 70 kW capacity with individual expansion valves and without liquid sub-cooling. The condenser pressure is 10 bar. The temperatures to be maintained in the evaporators are corresponding to the pressures of 4 bar (≈ + 10 °C), 2 bar (≈ − 10 °C), and 1 bar (≈ − 30 °C), respectively. Calculate: • The mass refrigerant flow rate in each evaporator. • The compressor power. • The COP. of the installation.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 3,
+   "text": "Q3: (5 marks) A [R22] air conditioning system having a refrigeration capacity of [51.5 kW] is operating with an open type compressor at an evaporator temperature of [5 °C] and a condenser temperature of [49 °C]. Air enters the condenser at a rate of [7.1 m³/s] with [32 °C] DBT, calculate: • The temperature of air leaving the condenser. • METD. • Face velocity if the condenser face area = 1.52 m². Assume, HRF = 1.2 (at 5 °C Te and 49 °C Tc)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 4,
+   "text": "Q4: (15 marks) It is required to design an air-conditioning system for an industrial process for the following summer conditions: • Outdoor air is at 32 °C DBT and 65 % RH. • Required inlet air conditions are 25 °C DBT and 60 % RH. • Amount of free air circulated [250 m³/min]. • Coil dew point temperature [13 °C]. The required condition is achieved by first cooling and dehumidifying and then by sensible heating to (25 °C DBT and 60 % RH). Calculate the following: 1. The capacity of the cooling coil and its by-pass factor. 2. The capacity of the heating-coil in (kW) and its surface temperature, if the by-pass factor is [0.3]. 3. The mass of water-vapor removed per hour.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4.",
+    "مخطط العملية المطبوع: 32 °C DBT / 65 % RH ← cooling and dehumidifying coil ← sensible heating coil ← 25 °C DBT / 60 % RH."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 5,
+   "text": "Q5: (20 marks) A storage cooler of 6 m × 4 m × 3.4 m height is insulated with 100 mm of glass fiberboard [insulation k factor = 0.035 W/m.K]. Overall wall thickness is approximately 200 mm. The outside temperature is 30 °C with 50 % R.H. Two tons [2000 kg] of wet mixed vegetables are cooled [25 °C] to the storage temperature of [5 °C] each day. Compute the cooling load in kW based on [16] h/day operating time for the equipment. Assume, the average respiration heat for vegetables is [0.097 W/kg].",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2014",
+   "number": 6,
+   "text": "Q6: (15 marks) Draw the refrigeration cycles for shown, in Figs (from 1 to 6), schematics drawings.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 23-1-2014 — Time: 3 hours — No. of Questions: 6 — No. of Pages: 4."
    ]
   }
  ],
