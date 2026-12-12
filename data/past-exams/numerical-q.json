@@ -1,0 +1,213 @@
+{
+ "subject": "الطرق العددية — Numerical Methods (MPE 225)",
+ "generated_at": "2026-12-12",
+ "paper_count": 3,
+ "question_count": 18,
+ "notes": [
+  "امتحانات الطرق العددية (MPE 225) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي إجابات أو شخبطة أو علامات بخط اليد مش منقولة، وأي جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "الصيغ الرياضية (المصفوفات، التكاملات، تقريبات الفروق المحدودة) منقولة على سطر واحد زي باقي مواد القسم."
+ ],
+ "papers": [
+  {
+   "id": "num-final-2026",
+   "title": "فاينل ٢١/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2026.pdf",
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢١/٦/٢٠٢٦ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Numerical Methods — MPE 225 — Academic Year 2025-2026 — Program Mechanical Power Eng. — Date of Exam 21/06/2026 — Time Allowed 3 hours — No. of questions 6 — No. of pages 2 — Total Marks 80 — Examiners Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. الورقة عليها علامات صح بالقلم على أرقام الأسئلة، وشخبطة صغيرة — مش منقولة. الصيغ المطبوعة (المصفوفات والتكاملات والمشتقات) منقولة على سطر واحد.",
+   "question_count": 6
+  },
+  {
+   "id": "num-final-2025",
+   "title": "فاينل ٢٢/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2025.pdf",
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢٢/٦/٢٠٢٥ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — Numerical Methods — MPE 225 — Second year Mechanical power — Total Marks 80 — Time 3 hr — No. of Questions 6 — No. of Pages 2 — Date 22nd June 2025. السؤال الثالث بيستخدم تقريب المشتقة الثانية بالفروق المحدودة (مكتوب في أعلى صفحة ٢).",
+   "question_count": 6
+  },
+  {
+   "id": "num-final-2024",
+   "title": "فاينل ٢٩/٥/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/numerical/num-final-2024.pdf",
+   "course": "الطرق العددية — Numerical Methods (MPE 225)",
+   "note": "فاينل ٢٩/٥/٢٠٢٤ — ٦ أسئلة (٨٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Exam — Numerical Methods — MPE 225 — Second Year — Mec. Power Engineering Dept. — Time 3 hours — Date May 29th 2024 — Total marks 80 Marks — No. of Questions 6 — No. of Pages 2. الصيغ والمصفوفات وجدول البيانات منقولة على سطر واحد.",
+   "question_count": 6
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "num-final-2026",
+   "number": 1,
+   "text": "Question 1: [14 Marks] — Use the Newton-Raphson method to find the root of the following function: f(x) = e^(−0.5x)[4 − x] − 2. Use an initial guess of 2. Calculate the first six iterations only. Round all your calculations to six decimal places. Group your iterations' results in a table.",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2026",
+   "number": 2,
+   "text": "Question 2: [13 Marks] — Calculate the inverse of the following matrix: [A] = [100 0 0; 0 13 0; 0 0 0.5]. Then calculate its condition number using the Frobenius norm. The Frobenius can be defined as follows: ||A||f = √(Σᵢ Σⱼ aᵢⱼ²).",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2026",
+   "number": 3,
+   "text": "Question 3: [13 Marks] — For the following PDE with the given set of initial and boundary conditions: ∂²u/∂x² = ∂u/∂t، 0 < x < 1 & 0 < t < 0.2 — u(0, t) = u(1, t) = 0، 0 ≤ t ≤ 0.2 — u(x, 0) = 4x − 4x²، 0 ≤ x ≤ 1. Find numerically, using the finite difference method, the value of u at all points after one time step (i.e. u(x, Δt)), knowing that the finite difference approximation of the second derivative of a function f(x) is given by: d²f(x)/dx² ≈ (f(x + Δx) − 2f(x) + f(x − Δx))/(Δx)². While the approximation of the first derivative is given by: df(x)/dx ≈ (f(x + Δx) − f(x))/Δx. Group your final answers in a table. Use Δx = 0.25، Δt = 0.025.",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2026",
+   "number": 4,
+   "text": "Question 4: [14 Marks] — Use the discrete Fourier transform to convert the following sequence [1 0 1 −1] in time domain to its equivalent in frequency domain.",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2026",
+   "number": 5,
+   "text": "Question 5: [13 Marks] — Evaluate the following integral: ∫₀^(π/2) (x + 4 cos x) dx — (a) analytically، (b) single application of the trapezoidal rule، (c) composite trapezoidal rule with n = 2 and 4، (d) single application of Simpson's 1/3 rule، (e) composite Simpson's 1/3 rule with n = 4، (f) Simpson's 3/8 rule، and (g) composite Simpson's rule, with n = 5. For each of the numerical estimates (b) through (g), determine the true percent relative error based on (a).",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2026",
+   "number": 6,
+   "text": "Question 6: [13 Marks] — For the following function: f(x) = 0.2 + 25x − 200x² + 675x³ − 900x⁴ + 400x⁵ — (a) Use low-accuracy formulas for forward, backward and high-accuracy formula for central to get the first derivative of the function at x = 0.25 with h = 0.1 and 0.05 (b) Use low-accuracy formula for forward, backward and high-accuracy formula for central to get the second derivative of the function at x = 0.25 with h = 0.1 and 0.05",
+   "options": [],
+   "context": [
+    "Course Title: Numerical Methods، Course Code: MPE 225، Academic Year: 2025-2026، Program: Mechanical Power Eng.، Department offering the course: Mech. Power Eng. Dept.، Time Allowed: 3 hours، Date of Exam: 21/06/2026، No. of questions: 6، No. of pages: 2، Total Marks: 80، Examiners: Prof. Dr. Ahmed Farouk، Prof. Dr. Mohamed A. Borae y، Dr. Islam Seif. تعليمات: Closed book exam. Solve ALL questions. The use of programmable calculators is NOT allowed. Show ALL solution steps. Write all the numbers in the decimal format."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 1,
+   "text": "Question (1): (14 marks) — Use the bisection method to find the root of the function f(x) = x² − 3 in the interval [1, 2]. Calculate the first six iterations only. Round all your calculations to five decimal places. Calculate the true percent relative error of your last root approximation. Group your iterations' results in a table.",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 2,
+   "text": "Question (2): (13 marks) — Use the Gauss elimination method to solve the following system of equations: 2x₁ − 2x₂ = −6؛ x₁ − x₂ + x₃ = 1؛ 3x₂ − 2x₃ = −5.",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 3,
+   "text": "Question (3): (13 marks) — A steel bar, which is 4 meters long, has one of its ends at a temperature of 10 C while the other end is at 50 C. If the temperature distribution can be considered as one-dimensional and the 1D steady-state heat conduction equation is given by: d²T/dx² = 0. Find numerically the steady-state temperature of all internal points if the used grid spacing is 1 m. knowing that the finite difference approximation of the second space derivative of a function f(x) at point x is given by: d²f(x)/dx² ≈ (f(x + Δx) − 2f(x) + f(x − Δx))/(Δx)².",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 4,
+   "text": "Question (4): (13 marks) — Use Fourier to transform the following time domain sequence into frequency domain: The time domain sequence is [1 1 0 −1].",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 5,
+   "text": "Question (5): (13 marks) — Evaluate the following integral: ∫₀^π (2 + 4cos x − x²) dx — a) Analytically b) Single application of the trapezoidal rule. c) Composite trapezoidal rule with n = 2 and n = 4 d) Single application of Simpson's 1/3 rule e) Composite Simpson's 1/3 rule with n = 4 f) Simpson's 3/8 rule g) Composite Simpson's rule with n = 5.",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2025",
+   "number": 6,
+   "text": "Question (6): (14 marks) — Compute forward and backward difference approximation of O(Δx) and O(Δx²) and central difference approximation of O(Δx²) for the first derivative of y = cos(x) at x = π/4 using a value of Δx = π/4. Find the error in each approximation.",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second year Mechanical power، Total Marks: 80، Time: 3 hr، No. of Questions: 6، No. of Pages: 2، Date: 22nd June 2025. تعليمات: Closed book exam. Solve all questions. The use of programmable calculators is NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 1,
+   "text": "Question (1): (14 marks) — Decompose the following matrix using Cholesky decomposition. (Write both the [L] and [U] matrices), show all solution steps: [A] = [25 15 −5; 15 18 0; −5 0 11].",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 2,
+   "text": "Question (2): (13 marks) — Use a direct method to find the inverse of this matrix (use six decimal places in all of your calculations, show all solution steps). [A] = [1 0 0; 2 96 0; 4 9 69].",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 3,
+   "text": "Question (3): (13 marks) — Find the least-squares exponential best fit of the form: y = α e^(βx) — For the following data: x = 1، 3، 4، 6، 9، 15 — y = 4.0، 3.5، 2.9، 2.5، 2.75، 2.0. (Use six decimal places in all of your calculations, show all solution steps).",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 4,
+   "text": "Question (4): (14 marks) — Use the discrete Fourier transform to convert the following sequence [1 1 0 −1] in time domain to its equivalent in frequency domain.",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 5,
+   "text": "Question (5): (13 marks) — Evaluate the following integral: ∫₀^(π/2) (8 + 4 cos x) dx — (a) analytically، (b) single application of the trapezoidal rule، (c) composite trapezoidal rule with n = 2 and 4، (d) single application of Simpson's 1/3 rule، (e) composite Simpson's 1/3 rule with n = 4، (f) Simpson's 3/8 rule، and (g) composite Simpson's rule, with n = 5. For each of the numerical estimates (b) through (g), determine the true percent relative error based on (a).",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  },
+  {
+   "paper_id": "num-final-2024",
+   "number": 6,
+   "text": "Question (6): (13 marks) — For the following function: f(x) = 0.2 + 25x − 200x² + 675x³ − 900x⁴ + 400x⁵ — (a) Use low and high-accuracy formulas for forward, backward and central to get the first derivative of the function at x = 0.25 with h = 0.1 and 0.05. (b) Use Richardson extrapolation to get the first derivative at x = 0.25 and previous h values in (a).",
+   "options": [],
+   "context": [
+    "Final Exam، Numerical Methods (MPE 225)، Zagazig University — Faculty of Engineering، Second Year، Mec. Power Engineering Dept.، Time: 3 hours، Date: May 29th 2024، Total marks: 80 Marks، No. of Questions: 6، No. of Pages: 2. تعليمات: Programmable calculators are NOT allowed. Show all solution steps."
+   ]
+  }
+ ]
+}
