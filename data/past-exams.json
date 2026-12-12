@@ -30,6 +30,13 @@
      "slug": "production",
      "papers": "data/past-exams-papers/production.json",
      "papers_slug": "production"
+    },
+    {
+     "course": "علوم المواد",
+     "term": "الترم الأول",
+     "slug": "material",
+     "papers": "data/past-exams-papers/material.json",
+     "papers_slug": "material"
     }
    ]
   },
