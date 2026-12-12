@@ -1,8 +1,8 @@
 {
  "subject": "انتقال الحرارة (2) — Heat 2",
  "generated_at": "2026-12-12",
- "paper_count": 2,
- "question_count": 15,
+ "paper_count": 3,
+ "question_count": 45,
  "notes": "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول.",
  "papers": [
   {
@@ -48,6 +48,18 @@
      "file": "exams/papers/heat-2/heat2-mid-2025-sol.pdf"
     }
    ]
+  },
+  {
+   "id": "heat2-mid-2022",
+   "title": "ميد ١٠ أبريل ٢٠٢٢ — Heat transfer (2)",
+   "date": "١٠ أبريل ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 3,
+   "question_count": 30,
+   "course": "انتقال الحرارة (2) — Heat 2",
+   "pdf": "exams/papers/heat-2/heat2-mid-2022.pdf",
+   "note": "ميد ١٠ أبريل ٢٠٢٢ — ٣٠ سؤال اختيار من متعدد (a–d) في ٣ بلوكات: لوح مستوي (1–10)، tube bank (11–20)، أنبوب بفيض حراري ثابت (21–30)، ساعة واحدة، EMP، Mechanical Power Engineering. الورقة من غير شخبطة ومن غير علامات على الإجابات، والدرجات مش مطبوعة على البلوكات. في سؤال ٣ مكتوب «pipe made of commercial steel» وفي نفس السؤال «friction factor for the flow in smooth tube» — تناقض في المطبوع، سايبه زي ما هو. الورقة مطبوعة «Semester: Second» ومصنّفة في فولدر الترم الأول عندك. مفيش حلول معاها."
   }
  ],
  "questions": [
@@ -393,6 +405,896 @@
     "Air: V = 13 m/s، T_i = 20°C، D = 50 mm، L = 3 m، q''_s = const، T_o = ؟؟°C، T_s,e (الرسم في صورة الورقة).",
     "خواص الهواء: ρ = 1.164 kg/m³، k = 0.02588 W/m.K، Pr = 0.7282، c_p = 1007 J/kg.K، μ = 1.872×10⁻⁵ m²/s.",
     "المطلوب: [1] Reynolds: Re_D — [2] طول المدخل: L_fd (m) — [3] Nusselt: Nu_D و h (W/m².K) — [4] معدل انتقال الحرارة: Q — [5] درجة حرارة الهواء عند الخروج: T_o (°C) — [6] درجة حرارة سطح الأنبوب عند الخروج: T_s,e (°C) — [7] درجة حرارة الهواء عند منتصف الطول (x = L/2): T_(m,x=L/2) (°C) — [8] الهبوط في الضغط على طول الأنبوب: f و ΔP (Pa). كما يُطلب حساب A_c و A_s (m²)."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 1,
+   "text": "[1] The distance from the leading edge of the plate where the flow becomes turbulent: x_cr =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.642 m"
+    },
+    {
+     "key": "b",
+     "text": "2.99 m"
+    },
+    {
+     "key": "c",
+     "text": "1.798 m"
+    },
+    {
+     "key": "d",
+     "text": "3.5 m"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 2,
+   "text": "[2] The thickness of the boundary layer at x = 2 m: δ_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "11.61 mm"
+    },
+    {
+     "key": "b",
+     "text": "7.32 mm"
+    },
+    {
+     "key": "c",
+     "text": "4.56 mm"
+    },
+    {
+     "key": "d",
+     "text": "17.31 mm"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 3,
+   "text": "[3] The thickness of the thermal boundary layer at x = 2 m: δ_t =",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.72 mm"
+    },
+    {
+     "key": "b",
+     "text": "8.14 mm"
+    },
+    {
+     "key": "c",
+     "text": "19.28 mm"
+    },
+    {
+     "key": "d",
+     "text": "12.94 mm"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 4,
+   "text": "[4] at x = 2 m from the leading edge of the plate the local Nusselt number: Nu_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "172.14"
+    },
+    {
+     "key": "b",
+     "text": "192.45"
+    },
+    {
+     "key": "c",
+     "text": "212.136"
+    },
+    {
+     "key": "d",
+     "text": "1526.89"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 5,
+   "text": "[5] at x = 2 m from the leading edge of the plate the local heat transfer: h_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.19 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "2.35 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "3.51 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "4.82 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 6,
+   "text": "[6] at x = L = 6 m the local Nusselt number: Nu_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1677.76"
+    },
+    {
+     "key": "b",
+     "text": "112.136"
+    },
+    {
+     "key": "c",
+     "text": "1926.89"
+    },
+    {
+     "key": "d",
+     "text": "1825.31"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 7,
+   "text": "[7] at trailing edge Re_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "11.12347×10⁵"
+    },
+    {
+     "key": "b",
+     "text": "13.34816×10⁵"
+    },
+    {
+     "key": "c",
+     "text": "1001112"
+    },
+    {
+     "key": "d",
+     "text": "5×10⁵"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 8,
+   "text": "[8] The average Nusselt number over all the plate: Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1858.17"
+    },
+    {
+     "key": "b",
+     "text": "1315.45"
+    },
+    {
+     "key": "c",
+     "text": "1499.88"
+    },
+    {
+     "key": "d",
+     "text": "1526.89"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 9,
+   "text": "[9] The rate of heat transfer from the laminar region: Q_laminar =",
+   "options": [
+    {
+     "key": "a",
+     "text": "5082.1 W"
+    },
+    {
+     "key": "b",
+     "text": "691.54 W"
+    },
+    {
+     "key": "c",
+     "text": "806.79 W"
+    },
+    {
+     "key": "d",
+     "text": "252.56 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 10,
+   "text": "[10] The rate of heat transfer from the turbulent region only: Q_turbulent =",
+   "options": [
+    {
+     "key": "a",
+     "text": "6082.1 W"
+    },
+    {
+     "key": "b",
+     "text": "1711.64 W"
+    },
+    {
+     "key": "c",
+     "text": "3929.54 W"
+    },
+    {
+     "key": "d",
+     "text": "1769.77 W"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q1 — Air at T∞ = 15°C flows over a 6-m long and 1-m wide surface of a plate whose temperature is T_s = 85°C with a velocity of V = 3 m/s. Determine:",
+    "Air: T∞ = 15°C، V = 3 m/s، T_s = 85°C، L = 6 m (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، c_p = 1007 J/kg.K، Pr = 0.7228، k = 0.02735 W/m.K، μ = 1.963×10⁻⁵ Pa.s.",
+    "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nu_x = 0.0296 Re_x^0.8 Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 11,
+   "text": "[11] The maximum velocity: V_max = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "20 m/s"
+    },
+    {
+     "key": "b",
+     "text": "8 m/s"
+    },
+    {
+     "key": "c",
+     "text": "16 m/s"
+    },
+    {
+     "key": "d",
+     "text": "4.1 m/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 12,
+   "text": "[12] The Reynolds number: Re_D,max =",
+   "options": [
+    {
+     "key": "a",
+     "text": "7269.2"
+    },
+    {
+     "key": "b",
+     "text": "13729"
+    },
+    {
+     "key": "c",
+     "text": "9018.2"
+    },
+    {
+     "key": "d",
+     "text": "21095.62"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 13,
+   "text": "[13] The average Nusselt number: Nu_D = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "127.71"
+    },
+    {
+     "key": "b",
+     "text": "74.7"
+    },
+    {
+     "key": "c",
+     "text": "65.02"
+    },
+    {
+     "key": "d",
+     "text": "102.014"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 14,
+   "text": "[14] The average heat transfer coefficient over the tube: h = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "107.6 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "143.45 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "98.3 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "207.4 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 15,
+   "text": "[15] The total number of tubes: N = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "20"
+    },
+    {
+     "key": "b",
+     "text": "120"
+    },
+    {
+     "key": "c",
+     "text": "300"
+    },
+    {
+     "key": "d",
+     "text": "240"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 16,
+   "text": "[16] The total heat transfer surface area: A_s = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "17.59 m²"
+    },
+    {
+     "key": "b",
+     "text": "15.08 m²"
+    },
+    {
+     "key": "c",
+     "text": "0.5025 m²"
+    },
+    {
+     "key": "d",
+     "text": "23.562 m²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 17,
+   "text": "[17] The mass flow rate of air: ṁ_i = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.3116 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "1.25 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "4.33 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "3.719 kg/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 18,
+   "text": "[18] The fluid exit temperature: T_o = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "102.5 °C"
+    },
+    {
+     "key": "b",
+     "text": "73.9 °C"
+    },
+    {
+     "key": "c",
+     "text": "85.9 °C"
+    },
+    {
+     "key": "d",
+     "text": "45.6 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 19,
+   "text": "[19] The log mean temperature difference: ΔT_m = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "69.6 °C"
+    },
+    {
+     "key": "b",
+     "text": "35.8 °C"
+    },
+    {
+     "key": "c",
+     "text": "125.64 °C"
+    },
+    {
+     "key": "d",
+     "text": "103.57 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 20,
+   "text": "[20] The rate of heat transfer: Q = ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "65.225 kW"
+    },
+    {
+     "key": "b",
+     "text": "153.560 kW"
+    },
+    {
+     "key": "c",
+     "text": "235.266 kW"
+    },
+    {
+     "key": "d",
+     "text": "195.575 kW"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q2 — A tube bank of 1-m-long and outer tube diameter of d = 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 4 m/s. There are N_L = 20 rows in the flow direction with N_T = 12 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "Air: T∞ = 20°C، V = 4 m/s، S_L = 4 cm، D = 2 cm، T_s = 160°C، S_T = 4 cm، Row 1 / Row 2 / Row 20 (الرسم في صورة الورقة).",
+    "خواص الهواء عند T_f: ρ = 0.9718 kg/m³، k = 0.03024 W/m.K، c_p = 1008 J/kg.K، Pr = 0.7132، μ = 2.139×10⁻⁵ Pa.s — وعند T_s = 160°C: Pr_s = 0.7014 — وعند T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "المعادلة: Nu_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25"
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 21,
+   "text": "[21] Air mass flow rate: ṁ =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.0322 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "2.2 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "0.0347 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "4.02 kg/s"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 22,
+   "text": "[22] Reynolds number: Re_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "50066.23"
+    },
+    {
+     "key": "b",
+     "text": "18064"
+    },
+    {
+     "key": "c",
+     "text": "59387"
+    },
+    {
+     "key": "d",
+     "text": "41721.8"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 23,
+   "text": "[23] The entry length: L_fd =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2 m"
+    },
+    {
+     "key": "b",
+     "text": "0.45 m"
+    },
+    {
+     "key": "c",
+     "text": "0.5 m"
+    },
+    {
+     "key": "d",
+     "text": "0.2 m"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 24,
+   "text": "[24] The Nusselt number: Nu_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "115.3"
+    },
+    {
+     "key": "b",
+     "text": "100.38"
+    },
+    {
+     "key": "c",
+     "text": "116.14"
+    },
+    {
+     "key": "d",
+     "text": "248"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 25,
+   "text": "[25] Heat transfer coefficient: h_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "41.5 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "70.6 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "54.91 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "17.16 W/m².K"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 26,
+   "text": "[26] The heat flux: q''_s =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2061.83 W/m²"
+    },
+    {
+     "key": "b",
+     "text": "4560 W/m²"
+    },
+    {
+     "key": "c",
+     "text": "1202.6 W/m²"
+    },
+    {
+     "key": "d",
+     "text": "2164.9 W/m²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 27,
+   "text": "[27] The surface temperature at the exit is: T_s,e =",
+   "options": [
+    {
+     "key": "a",
+     "text": "196.51 °C"
+    },
+    {
+     "key": "b",
+     "text": "41.31 °C"
+    },
+    {
+     "key": "c",
+     "text": "115.67 °C"
+    },
+    {
+     "key": "d",
+     "text": "117.55 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 28,
+   "text": "[28] at x = L/2 = 4 m → The air temperature: T_m,x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "75 °C"
+    },
+    {
+     "key": "b",
+     "text": "50 °C"
+    },
+    {
+     "key": "c",
+     "text": "35.4 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 29,
+   "text": "[29] at x = L/2 = 4 m → The surface temperature is: T_s,x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "80.67 °C"
+    },
+    {
+     "key": "b",
+     "text": "87.55 °C"
+    },
+    {
+     "key": "c",
+     "text": "50 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
+   ]
+  },
+  {
+   "paper_id": "heat2-mid-2022",
+   "number": 30,
+   "text": "[30] the pressure drop for the flow in smooth tube: ΔP =",
+   "options": [
+    {
+     "key": "a",
+     "text": "192.2 Pa"
+    },
+    {
+     "key": "b",
+     "text": "82.8 Pa"
+    },
+    {
+     "key": "c",
+     "text": "820.42 Pa"
+    },
+    {
+     "key": "d",
+     "text": "323.07 Pa"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University, Faculty of Engineering — Mechanical Power Engineering Dept. — Semester: Second — Course Title: Heat transfer (2) — Course Code: EMP — Academic Year: 3rd year — Mid Exam — Date: 10/4/2022 — Time: 1 hr — «Answer all questions» — Exam Model No. 2.",
+    "Q3 — An 8 m-long and D = 45 mm-inner-diameter pipe made of commercial steel is used to heat air in an industrial process. The air enters the pipe with T_i = 15°C, V = 20 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 85°C. The friction factor for the flow in smooth tube is f = 0.184 Re^−0.2. Determine:",
+    "Air: V = 20 m/s، T_i = 15°C، D = 45 mm، T_o = 85°C، L = 8 m، q''_s = const، T_s,e (الرسم في صورة الورقة).",
+    "خواص الهواء: ρ = 1.092 kg/m³، k = 0.02735 W/m.K، Pr = 0.7228، c_p = 1007 J/kg.K، μ = 1.963×10⁻⁵ m²/s."
    ]
   }
  ]
