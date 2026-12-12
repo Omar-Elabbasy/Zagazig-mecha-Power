@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 20,
- "paper_count": 3,
+ "question_count": 36,
+ "paper_count": 5,
  "papers": [
   {
    "id": "mid-2024",
@@ -27,6 +27,19 @@
    "pdf": "exams/papers/engineering-drawing/drw-mid-2024.pdf"
   },
   {
+   "id": "mid-2023",
+   "title": "ميد ٣/٤/٢٠٢٣",
+   "date": "3/4/2023",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Mechanical Drawing",
+   "pages": 2,
+   "question_count": 4,
+   "read_from": "image",
+   "note": "هيدر الورقة: Midterm Exam، ٣/٤/٢٠٢٣، الزمن ٧٥ دقيقة، ٤ أسئلة في صفحتين، قطعة واحدة. جداول التفاوتات (Mountings / Close running و Standard tolerance grades) مطبوعة في الورقة ومتنقلتش لأنها جداول قياسية.",
+   "pdf": "exams/papers/engineering-drawing/drw-mid-2023.pdf"
+  },
+  {
    "id": "mid-2022",
    "title": "ميد أبريل ٢٠٢٢",
    "date": "أبريل ٢٠٢٢",
@@ -38,6 +51,19 @@
    "read_from": "image",
    "note": "الورقة مكتوب فيها April 2022 من غير يوم محدد، ومجموع الدرجات ١٠٠، والزمن ساعة. السؤال الأول عن تجميعة ذراع التوصيل (connecting rod) وقطعها السبعة مرسومة في الورقة، والأسئلة ٥ إلى ٩ اختيار من متعدد في SolidWorks، والأسئلة ١٠ إلى ١٤ صح/غلط. الرسومات نفسها مش ممكن تتكتب نص، فالسؤال محتاج تشوف الورقة.",
    "pdf": "exams/papers/engineering-drawing/drw-mid-2022.pdf"
+  },
+  {
+   "id": "final-2023",
+   "title": "فاينل ٦/٦/٢٠٢٣",
+   "date": "6/6/2023",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "Mechanical Drawing",
+   "pages": 3,
+   "question_count": 12,
+   "read_from": "image",
+   "note": "هيدر الورقة: Final Term Exam، ٦/٦/٢٠٢٣، الزمن ٣ ساعات، ٥ أسئلة في ٣ صفحات. السؤال الخامس ٨ اختيار من متعدد في التروس، والجدول المرفق فيه تفاوتات الثقوب والأعمدة للأسئلة ٢ (مطبوع في الورقة ومتنقلش). الرسومات نفسها محتاجة تشوف الورقة.",
+   "pdf": "exams/papers/engineering-drawing/drw-final-2023.pdf"
   },
   {
    "id": "term-2021",
@@ -100,6 +126,54 @@
    "options": [],
    "context": [
     "Midterm Exam — DPE 102"
+   ]
+  },
+  {
+   "paper_id": "mid-2023",
+   "paper_title": "ميد ٣/٤/٢٠٢٣",
+   "paper_date": "3/4/2023",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Q#1: A governor, or speed limiter, is a device used to measure and regulate the speed of a machine, such as an engine. The Governor arm is a part of this mechanism. Detailed of Parts of the governor arm are given below; Draw to a full size the following:\n1. Complete sectional front assembly view\n(قطع التجميعة في الصفحة ٢: Governor Arm، Bush، Hexagonal Bolt M10، Pin، Rod، Roller)",
+   "options": [],
+   "context": [
+    "Midterm Exam — 3/4/2023 — Mechanical Drawing — 2022/2023 (1st year) — Mechanical Engineering — 75 min — 4 questions"
+   ]
+  },
+  {
+   "paper_id": "mid-2023",
+   "paper_title": "ميد ٣/٤/٢٠٢٣",
+   "paper_date": "3/4/2023",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "Q#2: In this assembly, the Bush of size Ø32 n7 mm must be assembled with the hole in the governor arm with the same size Ø32 H8. Using Below tables: Determine the system of fit, the types of fit, the characteristics values (tolerance, max and min clearance or interferences)",
+   "options": [],
+   "context": [
+    "Midterm Exam — 3/4/2023 — Mechanical Drawing — 2022/2023 (1st year) — Mechanical Engineering — 75 min — 4 questions"
+   ]
+  },
+  {
+   "paper_id": "mid-2023",
+   "paper_title": "ميد ٣/٤/٢٠٢٣",
+   "paper_date": "3/4/2023",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "Q#3: For the governor arm, part A is welded to part B all around with double fillet weld with size 5 mm, this welding is field one.\nSketch the weld symbol on the detailed part drawing.",
+   "options": [],
+   "context": [
+    "Midterm Exam — 3/4/2023 — Mechanical Drawing — 2022/2023 (1st year) — Mechanical Engineering — 75 min — 4 questions"
+   ]
+  },
+  {
+   "paper_id": "mid-2023",
+   "paper_title": "ميد ٣/٤/٢٠٢٣",
+   "paper_date": "3/4/2023",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "Q#4: Write numbered steps to draw the bush in solidworks.",
+   "options": [],
+   "context": [
+    "Midterm Exam — 3/4/2023 — Mechanical Drawing — 2022/2023 (1st year) — Mechanical Engineering — 75 min — 4 questions"
    ]
   },
   {
@@ -356,6 +430,298 @@
    ]
   },
   {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Question #1: The shown Figure shows a component that is to be fabricated by welding different components marked as 1, 2, 3, 4, 5, 6 and 7. Draw its views with welding symbols showing:\n1. Part 1 and 2 are to be welded all around with single v with depth 5 mm and angle 90° and root opening of 2 mm.\n2. Parts 3, 4 and 5 are welded to part 1 with double fillet weld of size 6 mm.\n3. Parts 6 is to be welded to part 1 using electric resistance spot welding with strength of 200 N and number of spots of 6.\n4. Part 7 is to be welded to part 1 using a fillet weld of size 5 mm (other side) and single J of size 4 mm (arrow side).",
+   "options": [],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "Question #2: Sketch and determine the system of fit, the types of fit, the characteristics values (tolerance, max and min clearance or interferences) for the two cases shown below:\n1. 10 R7/h8\n2. 20 H9/s7 if the tolerance for the 9th grade of accuracy at diameter 20mm is 52µm.",
+   "options": [],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "Question #3: The details of cross head are shown in Figure. The bill of material and the three-dimensional view of the assembly is shown below. Draw\n• the sectional front\n• right-hand side view of the assembly.",
+   "options": [],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "Question #4: Draw two engaged spur gears having a 3 mm module and 40 mm face width, with specifications as follows.\n(الجدول: Pinion — No. of teeth Z = 18، Bore diam. 20 mm، Hub diam. 36 mm، Fixation: Feather key؛ Gear — Z = 40، Bore diam. 30 mm، Hub diam. 42 mm، Fixation: Splined shaft 6 grooves)",
+   "options": [],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.1",
+   "text": "The size of gear is usually specified by",
+   "options": [
+    {
+     "key": "a",
+     "text": "pressure angle, θ"
+    },
+    {
+     "key": "b",
+     "text": "pitch circle diameter, Dp"
+    },
+    {
+     "key": "c",
+     "text": "circular pitch, Pc"
+    },
+    {
+     "key": "d",
+     "text": "diametral pitch, Pd"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.2",
+   "text": "A spur gear with pitch circle diameter Dp has number of teeth Z. The module m is defined as",
+   "options": [
+    {
+     "key": "a",
+     "text": "m = Dp / Z"
+    },
+    {
+     "key": "b",
+     "text": "m = Z / Dp"
+    },
+    {
+     "key": "c",
+     "text": "m = π Dp / z"
+    },
+    {
+     "key": "d",
+     "text": "m = Dp . Z"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.3",
+   "text": "The product of the diametral pitch and circular pitch is equal to",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "1/π"
+    },
+    {
+     "key": "c",
+     "text": "π"
+    },
+    {
+     "key": "d",
+     "text": "π × No. of teeth"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.4",
+   "text": "Consider a spur gear having 4 mm of circular pitch and a pitch circle diameter of 28 mm. What would be the total number of teeth the gear has?",
+   "options": [
+    {
+     "key": "a",
+     "text": "28"
+    },
+    {
+     "key": "b",
+     "text": "20"
+    },
+    {
+     "key": "c",
+     "text": "6"
+    },
+    {
+     "key": "d",
+     "text": "22"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.5",
+   "text": "In spur gears",
+   "options": [
+    {
+     "key": "a",
+     "text": "Both shafts are parallel."
+    },
+    {
+     "key": "b",
+     "text": "Teeth are straight"
+    },
+    {
+     "key": "c",
+     "text": "Teeth are parallel to axis."
+    },
+    {
+     "key": "d",
+     "text": "All of a, b and c."
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.6",
+   "text": "A pair of Spur gears consists of a 20 teeth pinion meshing with a 120 teeth gear. The module is 4 mm, what will be the center distance?",
+   "options": [
+    {
+     "key": "a",
+     "text": "560 mm"
+    },
+    {
+     "key": "b",
+     "text": "140 mm"
+    },
+    {
+     "key": "c",
+     "text": "700 mm"
+    },
+    {
+     "key": "d",
+     "text": "280 mm"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.7",
+   "text": "In two spur gears in mesh having involute profiles, the line of action is tangential to",
+   "options": [
+    {
+     "key": "a",
+     "text": "Pitch circle"
+    },
+    {
+     "key": "b",
+     "text": "Base circle"
+    },
+    {
+     "key": "c",
+     "text": "Addendum circle"
+    },
+    {
+     "key": "d",
+     "text": "Dedendum circle"
+    },
+    {
+     "key": "e",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٦/٦/٢٠٢٣",
+   "paper_date": "6/6/2023",
+   "paper_kind": "final",
+   "number": "5.8",
+   "text": "A spur gear has the following specification: No of teeth = 22 Pitch circle diameter = 14 mm Find out the value of circular pitch.",
+   "options": [
+    {
+     "key": "a",
+     "text": "2 mm"
+    },
+    {
+     "key": "b",
+     "text": "16 mm"
+    },
+    {
+     "key": "c",
+     "text": "4 mm"
+    },
+    {
+     "key": "d",
+     "text": "8 mm"
+    }
+   ],
+   "context": [
+    "Final Term Exam — 6/6/2023 — Mechanical Drawing — 2022/2023 (1st year) — 3 hrs — 5 questions",
+    "Question #5 — Choose the correct answer"
+   ]
+  },
+  {
    "paper_id": "term-2021",
    "paper_title": "ميد ٣٠/٥/٢٠٢١ — الترم الثاني ٢٠٢٠/٢٠٢١",
    "paper_date": "30/5/2021",
@@ -377,9 +743,9 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٣ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤ (٤ أسئلة)، ميد أبريل ٢٠٢٢ (١٤ سؤال)، وميد ٣٠/٥/٢٠٢١ الترم الثاني (سؤالين). باقي أوراق الرسم لسه متفَرّغتش. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
+  "الملف بيغطي ٥ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤، ميد ٣/٤/٢٠٢٣، ميد أبريل ٢٠٢٢، فاينل ٦/٦/٢٠٢٣، وميد ٣٠/٥/٢٠٢١ الترم الثاني. الباقي: فاينل ٢٣/٥/٢٠٢٤، فاينل ميكاترونكس ٢١/٥/٢٠٢٤، وفاينل ٢/٧/٢٠٢٢. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "جداول الانحرافات والتفاوتات في سؤال ٢ مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
  ],
- "all_pages": 5
+ "all_pages": 10
 }
