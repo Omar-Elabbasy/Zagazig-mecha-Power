@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 8,
- "question_count": 32,
+ "paper_count": 9,
+ "question_count": 36,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -101,6 +101,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo/turbo-final-2021.pdf",
    "note": "فاينل يناير ٢٠٢١: ٤ أسئلة على ٣ صفحات (ضاغط طرد مركزي، ضاغط محوري، تربينة محورية، تربينة شعاعية داخلة). الأسئلة ٢ و٣ معطياتهم الأساسية مطبوعة جوه الرسومات (p_t1 = 100 kPa وT_t1 = 278 K في السؤال ٢؛ β2 = +15° وT_t2 = 1900 K وp_t2 = 2.6 MPa وs = 5 cm وC3 = 425 m/s وα3 = 0° وβ3 = −45° في السؤال ٣) — اتنقلوا من الصور لأن طبقة النص في الـPDF بتضيّع الرموز، وكل الرموز اتقريت من الصور. رمز فقدان الضغط الكلي مطبوع ϖ في السؤال ١ وϖr في السؤالين ٢ و٣، ومكتوب زي ما هو."
+  },
+  {
+   "id": "turbo-final-2022",
+   "title": "فاينل فبراير ٢٠٢٢ — Turbomachinery II",
+   "date": "فبراير ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 10,
+   "question_count": 4,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo/turbo-final-2022.pdf",
+   "note": "فاينل فبراير ٢٠٢٢: ٤ أسئلة (ضاغط طرد مركزي، تربينة غاز محورية، ضاغط محوري متعدد المراحل، تربينة شعاعية داخلة). الملف ١٠ صفحات: الورقة نفسها ٣ صفحات والباقي حلول مطبوعة — الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. الحلول وأرقامها مش متنقلة، الأسئلة بس. تاريخ الورقة مطبوع «Feb. /2/2022» والهيدر فوقه مكتوب January 2022 — اتنقلوا زي ما هما، والتاريخ في الاسم فبراير زي المطبوع في سطر الامتحان."
   }
  ],
  "questions": [
@@ -679,6 +691,46 @@
    "context": [
     "هيدر الورقة: Final Term Exam- Turbo machinery II, January 2021 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — 4th Year Mechanical Power — Turbo-machinery II — Final Exam, January 2021 — No. of Questions: 4 — No. of pages: 3 — Time: 3 Hours — Professor Dr: M. H. Gobran & Dr. M.S. Emera.",
     "Question 4 [Radial Inflow Turbine] — ٤ مطلوبات a–d."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2022",
+   "number": 1,
+   "text": "A centrifugal compressor has an impeller with 21 vanes, which are radial at exit, a vaned diffuser and no inlet guide vanes. The compressor has the following data: Inlet stagnation temperature = 300 K — inlet stagnation pressure = 100 kPa — Air mass flow rate, ṁ = 2.3 kg/s — the impeller tip speed = 500 m/s — the mechanical efficiency = 96% — diffuser exit velocity = 100 m/s — Total to total efficiency = 82% — The diffuser efficiency = 84% — Degree of reaction = 50% — The air inlet velocity = 150 m/s — The blade exit width = 6 mm. (i) Determine the driving power on the shaft. (ii) Determine the total and static pressures at diffuser exit. (iii) Determine the rotor exit total and static pressures, absolute Mach number and radial velocity. (iv) Determine the total-to-total efficiency for the impeller. (v) Find a suitable rotational speed for the impeller.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Turbomachinery II -January 2022/Mechanical Power — Zagazig University — Faculty of Engineering — 4th Mechanical Power Dept. — Final Term Exam, Feb. /2/2022 — Time: 3 Hours — No. of pages: 3 — No. of Questions: 4 — Examiners: Prof. M.H. Gobran & Dr. M.S. Emera.",
+    "Question 1 [Centrifugal Compressor] — ٥ مطلوبات (i)–(v)."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2022",
+   "number": 2,
+   "text": "A single stage axial flow gas turbine operates with an inlet temperature of 1100 K and total pressure of 3.4 bar. The total temperature drop across the stage is ΔTos = 145.4 K and the isentropic efficiency of the turbine is ηis = 0.9. The mean blade speed is U = 298 m/s. The gasses leaves the stator with angle of α2 = 70° and the turbine operates with a rotational speed of 12000 rpm. If the convergent nozzle is operating under choked condition, determine: (a) blade-loading coefficient. (b) The blade flow coefficient. (c) The angles β2, β3, and α3. (d) The degree of reaction. (e) pressure ratio of the stage. (f) The stage mean radius. (g) The total and static pressure at the turbine stage exit. (h) The total-to-static efficiency of the turbine stage.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Turbomachinery II -January 2022/Mechanical Power — Zagazig University — Faculty of Engineering — 4th Mechanical Power Dept. — Final Term Exam, Feb. /2/2022 — Time: 3 Hours — No. of pages: 3 — No. of Questions: 4 — Examiners: Prof. M.H. Gobran & Dr. M.S. Emera.",
+    "Question 2 [Axial Turbine] — ٨ مطلوبات (a)–(h)."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2022",
+   "number": 3,
+   "text": "Air enters a multi-stages axial-flow compressor that has the following data: Inlet stagnation temperature, To1 = 300 K — Inlet stagnation pressure, Po1 = 100 kPa — leaving at a stagnation pressure of 600 kPa — Constant mean radius, rm = 0.4 m — Hub-to tip ratio at first stage inlet, ζ1 = 0.6 — Mean flow coefficient, φm = 0.6 — Rotor inlet absolute flow angle, α1 = 30° — Polytropic efficiency of 0.88 — rotor inlet absolute Mach number, M1 = 0.7 — Degree of reaction at mean radius 50%. Assuming: Constant axial flow compressor throughout — Free vortex design. Determine: i. The air velocity at exit from the inlet guide vanes at the mean radius. ii. The compressor rotational speed. iii. The air mass flow rate. iv. The compressor overall efficiency. v. The number of compressor stages required. vi. The pressure ratio of each stage. vii. The power needed to drive the compressor. viii. The degree of reaction at hub and tip of the first stage. ix. The hub-to-tip ratio at the compressor exit.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Turbomachinery II -January 2022/Mechanical Power — Zagazig University — Faculty of Engineering — 4th Mechanical Power Dept. — Final Term Exam, Feb. /2/2022 — Time: 3 Hours — No. of pages: 3 — No. of Questions: 4 — Examiners: Prof. M.H. Gobran & Dr. M.S. Emera.",
+    "Question 3 [Axial Compressor] — ٩ مطلوبات i–ix، وجزء منها (viii وix) على الصفحة اللي بعدها."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2022",
+   "number": 4,
+   "text": "A radial inward-flow turbine with an outer nozzle ring operates with following parameters: Mass flow = 2 kg/s, PO1 = 400 kPa, TO1 = 1100 K, PO2 = 0.99 PO1; Nozzle exit angle, α2 = 70°, ηp = 0.85, Rotor maximum diameter = 0.4 m, C2r = Ca3, hub/tip radius ratio at rotor exit = 0.4, TO3 = 935 K; [use γ = 1.33; R = 287 kJ/kg.K; Cp = 1.158 kJ/kg-K.]. Compute the following: i) Rotor tip speed, rotational speed and rpm of the rotor. ii) Mach number, velocities, rotor width at tip, and T02r. iii) Stagnation pressure, Mach number and hub and tip radii at rotor exit. iv) At the rotor exit plane W3, T03r, β3, M3r at mean radius. v) Values of β3, M3r at different radii at rotor exit.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Turbomachinery II -January 2022/Mechanical Power — Zagazig University — Faculty of Engineering — 4th Mechanical Power Dept. — Final Term Exam, Feb. /2/2022 — Time: 3 Hours — No. of pages: 3 — No. of Questions: 4 — Examiners: Prof. M.H. Gobran & Dr. M.S. Emera.",
+    "Question 4 [Radial Inflow Turbine] — ٥ مطلوبات i–v، ومعطياتها مطبوعة جوه نص السؤال مش في رسم."
    ]
   }
  ],
