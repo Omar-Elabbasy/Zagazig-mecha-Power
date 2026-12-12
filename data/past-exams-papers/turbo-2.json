@@ -6,15 +6,16 @@
  "papers": [
   {
    "id": "turbo-mid-2027",
-   "title": "ميد ٢٠٢٧",
+   "title": "ميد نوفمبر ٢٠٢٦",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢٧",
+   "date": "نوفمبر ٢٠٢٦",
    "pages": 1,
    "pdf": "exams/papers/turbo-2/turbo-mid-2027.pdf",
    "images": [
     "exams/papers/turbo-2/turbo-mid-2027-p-01.jpg"
-   ]
+   ],
+   "note": "الورقة مطبوع في هيدرها (Mid Term Exam- Nov, 2026)، والاسم القديم كان «ميد ٢٠٢٧» على حسب اسم الملف — الاسم والتاريخ اتصححوا من الهيدر. صفحة الأسئلة فيها السؤالين متنقلين."
   },
   {
    "id": "turbo-comp-final",

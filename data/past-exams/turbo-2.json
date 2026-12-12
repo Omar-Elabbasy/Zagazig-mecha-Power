@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 4,
+ "paper_count": 4,
+ "question_count": 6,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -39,6 +39,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo-2/turbo-mid-2024.pdf",
    "note": "ميد من صفحة واحدة فيها سؤالين: الأول ضاغط طارد مركزي (٤ أجزاء) والتاني مرحلة ضاغط محوري (٦ أجزاء). الورقة فيها سطرين هيدر متناقضين مطبوعين: فوق خالص Final Exam- Turbo-machinery II- Autumn 2023//2024، وجوه البوكس Mid Term Exam — November, 2023. الاتنين متنقلين زي ما هما، والورقة متسجلة هنا كميد على حسب البوكس اللي مكتوب فيه نوع الامتحان، والتاريخ نوفمبر ٢٠٢٣ من الهيدر. على الورقة علامات صح بالقلم الرصاص من الطالب، ومتنقلش."
+  },
+  {
+   "id": "turbo-mid-2027",
+   "title": "ميد نوفمبر ٢٠٢٦ — Turbo-machinery II",
+   "date": "نوفمبر ٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 1,
+   "question_count": 2,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo-2/turbo-mid-2027.pdf",
+   "note": "ميد من صفحة واحدة فيها سؤالين: الأول مرحلة ضاغط محوري بثلاث أجزاء (A عند نصف القطر، B توازن شعاعي free vortex، C تفاعل صفر عند hub)، والتاني أول مرحلة تربينة غاز (٤ أجزاء). اسم الملف والورقة في صفحة الورق كانوا ٢٠٢٧، لكن الورقة نفسها مطبوع فيها (Mid Term Exam- Nov, 2026) — فالتاريخ والاسم هنا من الهيدر زي القاعدة. المعادلة مطبوعة في الورقة كده: R = 1 − K/(r U_m²) where K is constant، واتنقلت زي ما هي. الورقة سكان واضح من غير شخبطة."
   }
  ],
  "questions": [
@@ -83,6 +95,26 @@
    "context": [
     "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPARTMENT — TURBOMACHINERY II — Mid Term Exam — November, 2023 — TIME: 1 HOUR — A. professor: Mohamed Hassan Gobran & Dr. Mohamed S. Emera — Page 1. وفوق البوكس مطبوع سطر تاني: Final Exam- Turbo-machinery II- Autumn 2023//2024.",
     "Question 2"
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2027",
+   "number": 1,
+   "text": "Atmospheric Air (1 bar and 300 K) enters an axial compressor stage (without IGV). The stage has the following data, at mean radius: Blade speed, Um = 300 m/s — The flow coefficient, φm = 0.6 — The absolute air outlet angle α2 = 45°. A. At mean radius: i. Draw the velocity triangles and calculate, ii. The stage loading coefficient, iii. The degree of reaction, iv. The pressure ratio, assuming the stage efficiency is 0.92. B. If free vortex radial equilibrium is considered, the degree of reaction is radially varied as: R = 1 − K/(r U_m²) where K is constant. Using the data at mean radius, determine the value of K. C. Assuming zero reaction at hub, determine: i. The hub-to-tip ratio (ξ), ii. The degree of reaction at tip radius, iii. The stage loading at hub and tip radii",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — Mechanical Power Dept. — Fourth year — Turbo-machinery II — TIME: 90 minutes — (Mid Term Exam- Nov, 2026) — Prof. Mohamed Hassan Gobran — Page 1.",
+    "Question 1 — أجزاء A وB وC."
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2027",
+   "number": 2,
+   "text": "Combustion gases enter the first stage of a gas turbine at a stagnation temperature and pressure of 1200 K and 4.0 bar. The rotor blade tip diameter is 0.75m, the blade height is 0.12 m and the shaft speed is 10,500 rpm. At the mean radius, the stage operates with a reaction of 50%, a flow coefficient of 0.7 and a stage loading coefficient of 2.5. Sketch the velocity triangles and determine: i. The relative and absolute flow angles for the stage; ii. The velocity at nozzle exit; iii. The static temperature and pressure at nozzle exit assuming a nozzle efficiency of 0.96; iv. The mass flow rate",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — Mechanical Power Dept. — Fourth year — Turbo-machinery II — TIME: 90 minutes — (Mid Term Exam- Nov, 2026) — Prof. Mohamed Hassan Gobran — Page 1.",
+    "Question 2."
    ]
   }
  ],
