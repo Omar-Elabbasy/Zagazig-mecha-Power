@@ -1,0 +1,738 @@
+{
+ "subject": {
+  "name_ar": "الهندسة الكهربية والإلكترونية",
+  "name_en": "Electrical & Electronic Engineering",
+  "code": "ECE 121",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/alhndsh-alkhrbyh-walelktrwnyh.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من نص ورقة الـPDF الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 30,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "final-takh-2022",
+   "title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "date": "2/6/2022",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "الهندسة الكهربية والإلكترونية — ECE 121",
+   "pages": 3,
+   "question_count": 30,
+   "note": "٣٠ سؤال اختيار من متعدد، منهم ١٣ في صيغة صح/خطأ",
+   "pdf": "exams/papers/electronics-circuits/elc-final-takh-2022.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 1,
+   "text": "Fermi-Dirac distribution function is a general function that can be used for any device.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 2,
+   "text": "In extrinsic n-type semiconductors the Fermi level is considered to be the energy level of the acceptor energy level.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 3,
+   "text": "The extrinsic semiconductor goes to be intrinsic material due to the effect of carrier concentration.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 4,
+   "text": "Thermal equilibrium condition is defined as the steady-state condition at a given temperature with external excitations such as light.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 5,
+   "text": "In thermal equilibrium, mass action law is valid for intrinsic and extrinsic semi-conductor",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 6,
+   "text": "GaAs is used mainly for optical applications due to indirect band gap",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 7,
+   "text": "The electron density in the conduction band can be estimated if the density of states function and the distribution function are known.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 8,
+   "text": "The extrinsic semiconductor goes to be intrinsic material due to the effect of decreasing the temperature.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 9,
+   "text": "The carrier mobility in semiconductors always decreases with temperature due to the effect of impurity scattering.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 10,
+   "text": "Maxwell-Boltzmann distribution function is a general function that can be used for degenerate semiconductor.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 11,
+   "text": "pn junctions are fabricated by planar-technology, in which an n-type wafer is doped with donor impurities. Alternatively, a p-type wafer is doped with acceptor impurities.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 12,
+   "text": "When the p-type and n-type semiconductors come in contact, the hole from the p-type diffuse into the n-type, leaving behind the negative acceptor ions.",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 13,
+   "text": "For any semiconductor device at thermal equilibrium, the Fermi level splitting (dependent of x).",
+   "options": [
+    {
+     "key": "A",
+     "text": "True"
+    },
+    {
+     "key": "B",
+     "text": "False"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 14,
+   "text": "If the Fermi energy of a silicon sample is uniformly 0.2 eV below the conduction band. the semiconductor (SC) type will be ..........",
+   "options": [
+    {
+     "key": "A",
+     "text": "n-type SC"
+    },
+    {
+     "key": "B",
+     "text": "p-type SC"
+    },
+    {
+     "key": "C",
+     "text": "intrinsic SC"
+    },
+    {
+     "key": "D",
+     "text": "None of Them"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 15,
+   "text": "If the Fermi energy of a silicon sample is uniformly 0.2 eV below the conduction band. the energy band will be ..........",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.12eV"
+    },
+    {
+     "key": "B",
+     "text": "1.17eV"
+    },
+    {
+     "key": "C",
+     "text": "0.2eV"
+    },
+    {
+     "key": "D",
+     "text": "0.56eV"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 16,
+   "text": "If the Fermi energy of a silicon sample is uniformly 0.2 eV below the conduction band. the fermi level corresponding to intrinsic-fermi level will be............",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.385eV"
+    },
+    {
+     "key": "B",
+     "text": "0.36eV"
+    },
+    {
+     "key": "C",
+     "text": "0.2eV"
+    },
+    {
+     "key": "D",
+     "text": "0.56eV"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 17,
+   "text": "If the Fermi energy of a silicon sample is uniformly 0.2 eV below the conduction band. the electron concentration will be............",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.29x1013cm-3"
+    },
+    {
+     "key": "B",
+     "text": "1.55x1016cm-3"
+    },
+    {
+     "key": "C",
+     "text": "4.05x1016cm-3"
+    },
+    {
+     "key": "D",
+     "text": "3.39x1019cm-3"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 18,
+   "text": "If the Fermi energy of a silicon sample is uniformly 0.2 eV below the conduction band. the hole concentration will be............",
+   "options": [
+    {
+     "key": "A",
+     "text": "6.84x106cm-3"
+    },
+    {
+     "key": "B",
+     "text": "14.52x103cm-3"
+    },
+    {
+     "key": "C",
+     "text": "5.56x103cm-3"
+    },
+    {
+     "key": "D",
+     "text": "6.64 x103cm-3"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 19,
+   "text": "The resistivity of intrinsic GaAs at 300 K.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.86x108 Ω.cm"
+    },
+    {
+     "key": "B",
+     "text": "4.04x108 Ω.cm"
+    },
+    {
+     "key": "C",
+     "text": "8.68x109 Ω.cm"
+    },
+    {
+     "key": "D",
+     "text": "8.68X1010 Ω.cm"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 20,
+   "text": "Consider a silicon pn junction with NA = 1017 cm-3 and ND =1015 cm-3 at room temperature. What is the built-in potential of the pn junction?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.68V"
+    },
+    {
+     "key": "B",
+     "text": "0.73V"
+    },
+    {
+     "key": "C",
+     "text": "0.82V"
+    },
+    {
+     "key": "D",
+     "text": "0.65V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 21,
+   "text": "For a diode with a fixed forward bias voltage, the forward current will …………… as temperature increases",
+   "options": [
+    {
+     "key": "A",
+     "text": "increase"
+    },
+    {
+     "key": "B",
+     "text": "decrease"
+    },
+    {
+     "key": "C",
+     "text": "remain constant"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 22,
+   "text": "The static (DC) and dynamic (AC) resistances of a forward biased diode (V_D = 0.7 V and I_D = 10 mA) equal …………… and ……………, respectively.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.07 Ω and 2.6 Ω"
+    },
+    {
+     "key": "B",
+     "text": "70 Ω and 2.6 Ω"
+    },
+    {
+     "key": "C",
+     "text": "70 Ω and 26 Ω"
+    },
+    {
+     "key": "D",
+     "text": "0.7 Ω and 26 Ω"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 23,
+   "text": "A Si diode is modeled using piecewise-linear model [𝑽𝑩 = 𝟎. 𝟕 𝑽 and 𝒓𝒂𝒗 = 𝟏𝟎 Ω]. Find the diode voltage when it conducts a forward current of 10 mA.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.8 V"
+    },
+    {
+     "key": "B",
+     "text": "0.7 V"
+    },
+    {
+     "key": "C",
+     "text": "0.9 V"
+    },
+    {
+     "key": "D",
+     "text": "0.6 V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 24,
+   "text": "For a half-wave rectifier circuit, the ratio between the average output voltage and the peak output voltage (𝑽𝒐(𝒂𝒗𝒈) ⁄𝑽𝒐(𝒑𝒆𝒂𝒌) ) equals …………..",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.5"
+    },
+    {
+     "key": "B",
+     "text": "0.9"
+    },
+    {
+     "key": "C",
+     "text": "1⁄𝜋"
+    },
+    {
+     "key": "D",
+     "text": "2⁄𝜋"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 25,
+   "text": "For the shown circuit, find the condition at which only 𝑫𝟏 will be ON. Use diode simplified model (𝑽𝑩(𝑺𝒊) = 𝟎. 𝟕 𝑽 and 𝑽𝑩(𝑮𝒂𝑨𝒔) = 𝟏. 𝟐 𝑽)",
+   "options": [
+    {
+     "key": "A",
+     "text": "𝐸 > 0.7 𝑉"
+    },
+    {
+     "key": "B",
+     "text": "0.7𝑉 < 𝐸 < 2.6𝑉"
+    },
+    {
+     "key": "C",
+     "text": "0.7 𝑉 < 𝐸 < 1.9 𝑉"
+    },
+    {
+     "key": "D",
+     "text": "0.7 𝑉 < 𝐸 < 1.4 𝑉"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 26,
+   "text": "For the shown diode OR gate, find 𝑽𝑶 when 𝑬𝟏 = 𝟒 𝑽 and 𝑬𝟐 = 𝟎 𝑽. [Assume simplified Si diode model 𝑽𝑩 = 𝟎. 𝟕 𝑽]",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.7 V"
+    },
+    {
+     "key": "B",
+     "text": "0 V"
+    },
+    {
+     "key": "C",
+     "text": "4.3 V"
+    },
+    {
+     "key": "D",
+     "text": "3.3 V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 27,
+   "text": "For the shown clipper circuit, the diode will be ON when …………… and the output voltage (V_out) in such case will be …………..",
+   "options": [
+    {
+     "key": "A",
+     "text": "V_in > 3 V, V_out = V_in - 3 V"
+    },
+    {
+     "key": "B",
+     "text": "V_in < 3 V, V_out = V_in - 3 V"
+    },
+    {
+     "key": "C",
+     "text": "V_in > 3 V, V_out = V_in + 3 V"
+    },
+    {
+     "key": "D",
+     "text": "V_in < 3 V, V_out = V_in + 3 V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 28,
+   "text": "For the shown clamper circuit, the output signal (𝒗𝒐 ) will be level ………… shifted by ……………",
+   "options": [
+    {
+     "key": "A",
+     "text": "up, 20 V"
+    },
+    {
+     "key": "B",
+     "text": "down, 5 V"
+    },
+    {
+     "key": "C",
+     "text": "up, 15 V"
+    },
+    {
+     "key": "D",
+     "text": "down, 10 V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 29,
+   "text": "When a BJT transistor is operated in cutoff and saturation regions, it acts as a ………………",
+   "options": [
+    {
+     "key": "A",
+     "text": "linear amplifier"
+    },
+    {
+     "key": "B",
+     "text": "linear resistor"
+    },
+    {
+     "key": "C",
+     "text": "variable capacitor"
+    },
+    {
+     "key": "D",
+     "text": "digital switch"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-takh-2022",
+   "paper_title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "paper_date": "2/6/2022",
+   "paper_kind": "final",
+   "number": 30,
+   "text": "The field effect transistor (FET) is a …………… device and its current is due to the motion of …………….",
+   "options": [
+    {
+     "key": "A",
+     "text": "unipolar, either"
+    },
+    {
+     "key": "B",
+     "text": "unipolar, both"
+    },
+    {
+     "key": "C",
+     "text": "bipolar, either"
+    },
+    {
+     "key": "D",
+     "text": "bipolar, both"
+    }
+   ],
+   "context": []
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ٣ أوراق على صفحة المادة: فاينل تخلفات ٢/٦/٢٠٢٢. الورقتين التانيتين (فاينل ١١/١/٢٠٢٣ وميد ٢٢/١١/٢٠٢٢) سكان من غير طبقة نص، والـOCR بيقرا الأرقام والأُسس غلط، فمش منزّلين هنا بدل ما ننزل حاجة مش مظبوطة.",
+  "الأسئلة متفَرّغة بالحرف من نص الورقة الأصلية، من غير أي تعديل أو إضافة، ومفيش إجابات لأن الورقة الأصلية عليها علامات طالب مش مفتاح إجابة رسمي."
+ ],
+ "all_pages": 3
+}
