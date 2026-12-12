@@ -1,0 +1,1334 @@
+{
+ "subject": {
+  "name_ar": "الآلات الكهربية والتحكم",
+  "name_en": "Electrical Machines & Control",
+  "code": "هقك 104",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/alaalat-alkhrbyh-walthkm.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 48,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "final-2023",
+   "title": "فاينل ٢٠/٦/٢٠٢٣",
+   "date": "20/6/2023",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "الآلات الكهربية والتحكم — هقك 104",
+   "pages": 4,
+   "question_count": 48,
+   "read_from": "image",
+   "note": "الورقة ٥٠ سؤال اختيار من متعدد (٥٠×١.٦ = ٨٠ درجة). اتقرت من صور الصفحات، وسؤالين (١٢ و٢٥) اتسابوا بره لأن خياراتهم مش مقروءة بثقة.",
+   "pdf": "exams/papers/control-1/ctrl-final-2023.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 1,
+   "text": "For a constant emf, if field current is reduced then the speed of the DC motor will _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Remains same"
+    },
+    {
+     "key": "b",
+     "text": "Increases"
+    },
+    {
+     "key": "c",
+     "text": "Decreases"
+    },
+    {
+     "key": "d",
+     "text": "Can't say"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 2,
+   "text": "Which of the following are effects of armature reaction?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Increase in iron losses"
+    },
+    {
+     "key": "b",
+     "text": "Commutation problems"
+    },
+    {
+     "key": "c",
+     "text": "Possibility of commutator sparking"
+    },
+    {
+     "key": "d",
+     "text": "Increase in iron losses, commutation problems and commutator sparking"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 3,
+   "text": "Which winding contains wire with higher thickness?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Shunt field"
+    },
+    {
+     "key": "b",
+     "text": "Series field"
+    },
+    {
+     "key": "c",
+     "text": "Both have same"
+    },
+    {
+     "key": "d",
+     "text": "Depends on requirement"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 4,
+   "text": "In dc machine compound excitation, which winding/s is/are excited?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Shunt"
+    },
+    {
+     "key": "b",
+     "text": "Series"
+    },
+    {
+     "key": "c",
+     "text": "Both"
+    },
+    {
+     "key": "d",
+     "text": "Cannot be determined"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 5,
+   "text": "Which of the following is not the operating characteristics of Dc generator?",
+   "options": [
+    {
+     "key": "a",
+     "text": "No-load characteristics"
+    },
+    {
+     "key": "b",
+     "text": "Load characteristics"
+    },
+    {
+     "key": "c",
+     "text": "External characteristics"
+    },
+    {
+     "key": "d",
+     "text": "Internal characteristics"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 6,
+   "text": "Open circuit characteristics for dc machine is generally drawn across _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Eo vs If, IL=constant (not equal to rated)"
+    },
+    {
+     "key": "b",
+     "text": "Eo vs IL, If=constant"
+    },
+    {
+     "key": "c",
+     "text": "Eo vs IL, IL=constant"
+    },
+    {
+     "key": "d",
+     "text": "Eo vs IL, If=0"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 7,
+   "text": "Eo can be determined using _",
+   "options": [
+    {
+     "key": "a",
+     "text": "No-load characteristics"
+    },
+    {
+     "key": "b",
+     "text": "Load characteristics"
+    },
+    {
+     "key": "c",
+     "text": "Cannot be determined"
+    },
+    {
+     "key": "d",
+     "text": "Internal characteristics"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 8,
+   "text": "Why No-load or load characteristics are also called as magnetization characteristics?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Eo ∝ If"
+    },
+    {
+     "key": "b",
+     "text": "Eo ∝ φ"
+    },
+    {
+     "key": "c",
+     "text": "Ia ∝ φ"
+    },
+    {
+     "key": "d",
+     "text": "Cannot be determined"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 9,
+   "text": "Intersection of Rf line and magnetization curve will give _",
+   "options": [
+    {
+     "key": "a",
+     "text": "No load terminal voltage"
+    },
+    {
+     "key": "b",
+     "text": "Field current at no load"
+    },
+    {
+     "key": "c",
+     "text": "Both a and b"
+    },
+    {
+     "key": "d",
+     "text": "Not specific"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 10,
+   "text": "Which of the following loss in a transformer is zero even at full load?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Core loss"
+    },
+    {
+     "key": "b",
+     "text": "Friction loss"
+    },
+    {
+     "key": "c",
+     "text": "Eddy current loss"
+    },
+    {
+     "key": "d",
+     "text": "Hysteresis loss"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 11,
+   "text": "For the parallel operation of two single phase transformers it is necessary that they should have",
+   "options": [
+    {
+     "key": "a",
+     "text": "same efficiency"
+    },
+    {
+     "key": "b",
+     "text": "same polarity"
+    },
+    {
+     "key": "c",
+     "text": "same kVA rating"
+    },
+    {
+     "key": "d",
+     "text": "same number of turns on the secondary side"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 13,
+   "text": "In Lap Winding, What is the relation between number of parallel paths(A) and number of poles(P)?",
+   "options": [
+    {
+     "key": "a",
+     "text": "A=P"
+    },
+    {
+     "key": "b",
+     "text": "A<P"
+    },
+    {
+     "key": "c",
+     "text": "A>P"
+    },
+    {
+     "key": "d",
+     "text": "No relation exists"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 14,
+   "text": "The purpose of the transformer core is to provide",
+   "options": [
+    {
+     "key": "a",
+     "text": "High reluctance path"
+    },
+    {
+     "key": "b",
+     "text": "Low reluctance path"
+    },
+    {
+     "key": "c",
+     "text": "High inductive path"
+    },
+    {
+     "key": "d",
+     "text": "High capacitive path"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 15,
+   "text": "In transformer, Which of the following is the wrong expression?",
+   "options": [
+    {
+     "key": "a",
+     "text": "I1N1=I2N2"
+    },
+    {
+     "key": "b",
+     "text": "I1V1= I2V2"
+    },
+    {
+     "key": "c",
+     "text": "I1N2=I2N1"
+    },
+    {
+     "key": "d",
+     "text": "V2N1=V1N2"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 16,
+   "text": "Purpose of no-load test on a transformer is _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Copper loss"
+    },
+    {
+     "key": "b",
+     "text": "Magnetizing current"
+    },
+    {
+     "key": "c",
+     "text": "Magnetizing current and loss"
+    },
+    {
+     "key": "d",
+     "text": "Efficiency of the transformer"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 17,
+   "text": "In a transformer the tappings are generally provided on _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Primary side"
+    },
+    {
+     "key": "b",
+     "text": "Secondary side"
+    },
+    {
+     "key": "c",
+     "text": "Low voltage side"
+    },
+    {
+     "key": "d",
+     "text": "Can be connected to any side"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 18,
+   "text": "Differentially compound DC motors are used in applications requiring _",
+   "options": [
+    {
+     "key": "a",
+     "text": "High starting torque"
+    },
+    {
+     "key": "b",
+     "text": "Low starting torque"
+    },
+    {
+     "key": "c",
+     "text": "Variable speed"
+    },
+    {
+     "key": "d",
+     "text": "Frequent on-off cycles"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 19,
+   "text": "A long D.C shunt compound generator has armature, series field and shunt field resistance of 0.8 ohm, 125 ohm and 0.6 ohm; respectively. The generator supplies a load of 10 KW at 250 Volt. If the rotational losses amount to 500 Watt, the armature current is",
+   "options": [
+    {
+     "key": "a",
+     "text": "38 A"
+    },
+    {
+     "key": "b",
+     "text": "47 A"
+    },
+    {
+     "key": "c",
+     "text": "42 A"
+    },
+    {
+     "key": "d",
+     "text": "58 A"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 20,
+   "text": "Speed control by Ward Leonard method, can give uniform speed variation _",
+   "options": [
+    {
+     "key": "a",
+     "text": "In both directions"
+    },
+    {
+     "key": "b",
+     "text": "In one direction"
+    },
+    {
+     "key": "c",
+     "text": "Below normal speed only"
+    },
+    {
+     "key": "d",
+     "text": "Above normal speed only"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 21,
+   "text": "Speed of DC shunt motor is directly proportional to _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Flux"
+    },
+    {
+     "key": "b",
+     "text": "Back emf"
+    },
+    {
+     "key": "c",
+     "text": "Terminal voltage"
+    },
+    {
+     "key": "d",
+     "text": "Armature resistance drop"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 22,
+   "text": "A 4-pole wave wound DC motor drawing an armature current of 20 A has provided with 360 armature conductors. If the flux per pole is 0.015 Wb then the torque developed by the armature of the motor is",
+   "options": [
+    {
+     "key": "a",
+     "text": "10.23 N-m"
+    },
+    {
+     "key": "b",
+     "text": "34.37 N-m"
+    },
+    {
+     "key": "c",
+     "text": "17.17 N-m"
+    },
+    {
+     "key": "d",
+     "text": "19.08 N-m"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 23,
+   "text": "In real transformer, primary winding has",
+   "options": [
+    {
+     "key": "a",
+     "text": "Infinite resistance"
+    },
+    {
+     "key": "b",
+     "text": "Zero resistance"
+    },
+    {
+     "key": "c",
+     "text": "Some finite resistance"
+    },
+    {
+     "key": "d",
+     "text": "Cannot say"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 24,
+   "text": "The value of flux involved in the emf equation of a transformer is",
+   "options": [
+    {
+     "key": "a",
+     "text": "average value"
+    },
+    {
+     "key": "b",
+     "text": "rms value"
+    },
+    {
+     "key": "c",
+     "text": "maximum value"
+    },
+    {
+     "key": "d",
+     "text": "instantaneous value"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 26,
+   "text": "Current flowing through the armature conductors Ic is related to total current Ia by _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ic = A Ia"
+    },
+    {
+     "key": "b",
+     "text": "Ic = Ia/A"
+    },
+    {
+     "key": "c",
+     "text": "Ic = A² Ia"
+    },
+    {
+     "key": "d",
+     "text": "Ic = A/Ia"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 27,
+   "text": "For a conductor current equal to 4mA, Current carried by a particular brush in a 2-pole machine will be ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "16mA"
+    },
+    {
+     "key": "b",
+     "text": "8mA"
+    },
+    {
+     "key": "c",
+     "text": "2mA"
+    },
+    {
+     "key": "d",
+     "text": "10mA"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 28,
+   "text": "In which mode machine is operating, given that conductor current is in the same direction of conductor emf?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Motoring"
+    },
+    {
+     "key": "b",
+     "text": "Generating"
+    },
+    {
+     "key": "c",
+     "text": "Can't be determined using directions"
+    },
+    {
+     "key": "d",
+     "text": "In both modes for different cycles"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 29,
+   "text": "What is the average coil emf generated in a 4-pole DC machine having flux/pole equal to 0.1 wb rotating at 1500 rpm (No. of coil sides = 100)",
+   "options": [
+    {
+     "key": "a",
+     "text": "19 kV"
+    },
+    {
+     "key": "b",
+     "text": "1.9 kV"
+    },
+    {
+     "key": "c",
+     "text": "190 V"
+    },
+    {
+     "key": "d",
+     "text": "19 V"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 30,
+   "text": "Simple equation of DC machine operating in motoring mode, with non-zero Ra value is _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Vt = Ea – IaRa"
+    },
+    {
+     "key": "b",
+     "text": "Vt = Ea + Ia²Ra"
+    },
+    {
+     "key": "c",
+     "text": "Vt = – Ea + Ia²Ra"
+    },
+    {
+     "key": "d",
+     "text": "Vt = Ea – Ia²Ra"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 31,
+   "text": "The amature current for a DC motor if terminal voltage is 255V and open circuit voltage is equal to 250V, where armature resistance is 0.05Ω?",
+   "options": [
+    {
+     "key": "a",
+     "text": "10A"
+    },
+    {
+     "key": "b",
+     "text": "100A"
+    },
+    {
+     "key": "c",
+     "text": "1kA"
+    },
+    {
+     "key": "d",
+     "text": "1A"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 32,
+   "text": "At distribution level transformer with which connection is used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Star/star"
+    },
+    {
+     "key": "b",
+     "text": "Delta/delta"
+    },
+    {
+     "key": "c",
+     "text": "Delta/star"
+    },
+    {
+     "key": "d",
+     "text": "Star/delta"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 33,
+   "text": "Where is field winding mounted in a DC machine?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Stator"
+    },
+    {
+     "key": "b",
+     "text": "Rotor"
+    },
+    {
+     "key": "c",
+     "text": "Absent"
+    },
+    {
+     "key": "d",
+     "text": "Anywhere on stator or rotor"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 34,
+   "text": "A transformer transforms ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "voltage"
+    },
+    {
+     "key": "b",
+     "text": "current"
+    },
+    {
+     "key": "c",
+     "text": "power"
+    },
+    {
+     "key": "d",
+     "text": "frequency"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 35,
+   "text": "The armature of DC motor is laminated to ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "To reduce mass"
+    },
+    {
+     "key": "b",
+     "text": "To reduce hysteresis loss"
+    },
+    {
+     "key": "c",
+     "text": "To reduce eddy current loss"
+    },
+    {
+     "key": "d",
+     "text": "To reduce inductance"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 36,
+   "text": "In DC generators, current is fed up to the external circuit from armature through ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "Commutator"
+    },
+    {
+     "key": "b",
+     "text": "Direct wire"
+    },
+    {
+     "key": "c",
+     "text": "Slip rings"
+    },
+    {
+     "key": "d",
+     "text": "Cannot be determined"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 37,
+   "text": "In case of DC machine winding, number of commutator segments is equal to _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Number of armature coils"
+    },
+    {
+     "key": "b",
+     "text": "Number of armature coil sides"
+    },
+    {
+     "key": "c",
+     "text": "Number of armature conductors"
+    },
+    {
+     "key": "d",
+     "text": "Number of armature turns"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 38,
+   "text": "Armature winding is mounted on a ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "Stator"
+    },
+    {
+     "key": "b",
+     "text": "Rotor"
+    },
+    {
+     "key": "c",
+     "text": "anywhere on stator or rotor"
+    },
+    {
+     "key": "d",
+     "text": "Not required"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 39,
+   "text": "For a shunt DC generator feeding 100KW power into 230V mains, having armature resistance and field resistance equal to 0.08Ω and 115Ω resp. The value of armature current is ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "436.8 A"
+    },
+    {
+     "key": "b",
+     "text": "434.8 A"
+    },
+    {
+     "key": "c",
+     "text": "432.8 A"
+    },
+    {
+     "key": "d",
+     "text": "Data insufficient"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 40,
+   "text": "For a DC motor taking 10kW power from 230V mains, having armature resistance and field resistance equal to 0.08Ω and 115Ω resp. The value of armature current is ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "45.68 A"
+    },
+    {
+     "key": "b",
+     "text": "43.48 A"
+    },
+    {
+     "key": "c",
+     "text": "41.48 A"
+    },
+    {
+     "key": "d",
+     "text": "Data insufficient"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 41,
+   "text": "Characteristics of separately excited DC generator are drawn by keeping _",
+   "options": [
+    {
+     "key": "a",
+     "text": "Field current and speed both constant"
+    },
+    {
+     "key": "b",
+     "text": "Field current and speed both variable"
+    },
+    {
+     "key": "c",
+     "text": "Field constant and speed variable"
+    },
+    {
+     "key": "d",
+     "text": "Field current variable and speed constant"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 42,
+   "text": "What is the reason behind dropping down of Ea with load?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Field resistance"
+    },
+    {
+     "key": "b",
+     "text": "Load resistance"
+    },
+    {
+     "key": "c",
+     "text": "Internal factors"
+    },
+    {
+     "key": "d",
+     "text": "Armature reaction"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 43,
+   "text": "For connecting two generators in parallel, they should have ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "Same current rating"
+    },
+    {
+     "key": "b",
+     "text": "Same ohmic rating"
+    },
+    {
+     "key": "c",
+     "text": "Same voltage rating"
+    },
+    {
+     "key": "d",
+     "text": "All ratings must be same"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 44,
+   "text": "No-load speed of which of the following DC motor will be highest?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Shunt motor"
+    },
+    {
+     "key": "b",
+     "text": "Series motor"
+    },
+    {
+     "key": "c",
+     "text": "Cumulative compound motor"
+    },
+    {
+     "key": "d",
+     "text": "Differential compound motor"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 45,
+   "text": "As the load is increased the speed of DC shunt motor will ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "Reduce slightly"
+    },
+    {
+     "key": "b",
+     "text": "Increase slightly"
+    },
+    {
+     "key": "c",
+     "text": "Increase proportionately"
+    },
+    {
+     "key": "d",
+     "text": "Reduce rapidly"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 46,
+   "text": "Which type of flux does transformer action need?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Alternating electric flux"
+    },
+    {
+     "key": "b",
+     "text": "Alternating magnetic flux"
+    },
+    {
+     "key": "c",
+     "text": "Increasing magnetic flux"
+    },
+    {
+     "key": "d",
+     "text": "Constant magnetic flux"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 47,
+   "text": "For a transformer with primary turns 100, secondary turns 400, if 200 V is applied at primary we will get ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "3200 V at secondary"
+    },
+    {
+     "key": "b",
+     "text": "1600 V at secondary"
+    },
+    {
+     "key": "c",
+     "text": "800 V at secondary"
+    },
+    {
+     "key": "d",
+     "text": "80 V at secondary"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 48,
+   "text": "Which of the following is the main advantage of an auto-transformer over a two-winding transformer?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hysteresis losses are reduced"
+    },
+    {
+     "key": "b",
+     "text": "Saving in winding material"
+    },
+    {
+     "key": "c",
+     "text": "Copper losses are negligible"
+    },
+    {
+     "key": "d",
+     "text": "Eddy losses are totally eliminated"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 49,
+   "text": "DC series motors are used ____",
+   "options": [
+    {
+     "key": "a",
+     "text": "Where load is constant"
+    },
+    {
+     "key": "b",
+     "text": "Where load changes frequently"
+    },
+    {
+     "key": "c",
+     "text": "Where constant operating speed is needed"
+    },
+    {
+     "key": "d",
+     "text": "High starting torque"
+    }
+   ],
+   "context": []
+  },
+  {
+   "paper_id": "final-2023",
+   "paper_title": "فاينل ٢٠/٦/٢٠٢٣",
+   "paper_date": "20/6/2023",
+   "paper_kind": "final",
+   "number": 50,
+   "text": "What will be the effect of opening of field of a DC shunt motor while motor is running?",
+   "options": [
+    {
+     "key": "a",
+     "text": "The speed of motor will be reduced"
+    },
+    {
+     "key": "b",
+     "text": "The armature current will reduce"
+    },
+    {
+     "key": "c",
+     "text": "The motor will attain dangerously high speed"
+    },
+    {
+     "key": "d",
+     "text": "The motor will continue to constant speed"
+    }
+   ],
+   "context": []
+  }
+ ],
+ "notes": [
+  "الملف بيغطي الورقة الوحيدة على صفحة المادة: فاينل ٢٠/٦/٢٠٢٣ (٤٨ سؤال من ٥٠، كلهم مقروءين من صور الصفحات).",
+  "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير أي تعديل أو إضافة، ومفيش إجابات لأن الورقة الأصلية عليها علامات طالب مش مفتاح إجابة رسمي.",
+  "سؤالين اتسابوا بره: ١٢ و٢٥، لأن خياراتهم في السكان مش واضحة بما يكفي، ومسيبتهم بره بدل ما أخمّن."
+ ],
+ "all_pages": 4
+}
