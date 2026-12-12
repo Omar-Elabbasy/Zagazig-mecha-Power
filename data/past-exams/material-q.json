@@ -1,0 +1,198 @@
+{
+ "subject": {
+  "name_ar": "علوم المواد",
+  "name_en": "Material Science",
+  "code": "MTE 101",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/material.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 16,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "mid-2022",
+   "title": "ميد ١٩/١١/٢٠٢٢",
+   "date": "19/11/2022",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "علوم المواد — MTE 101",
+   "pages": 2,
+   "question_count": 16,
+   "read_from": "image",
+   "note": "الورقة سؤالين (٢٠ + ٣٠ درجة)، متفرّغة من صور الصفحتين. سؤال 2.d محتاج الرسمتين اللي في الورقة.",
+   "pdf": "exams/papers/material/mat-mid-2022.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.1",
+   "text": "Write the scientific term for the following statement: Type of materials that are used for electrical conductor wires.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.2",
+   "text": "Write the scientific term for the following statement: The bond, which is formed by sharing of electrons between nonmetallic elements.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.3",
+   "text": "Write the scientific term for the following statement: The volume fraction of atoms in unit cell.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.4",
+   "text": "Write the scientific term for the following statement: The number of atoms per unit area that are centered on a particular crystallographic plane.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.5",
+   "text": "Write the scientific term for the following statement: Materials exist in more than one crystalline form with change the temperature (Reversible phenomenon).",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.a.6",
+   "text": "Write the scientific term for the following statement: Extra half-plane of atoms inserted in a crystal structure.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.b",
+   "text": "What type (s) of bonding would be expected for each of the following materials: Aluminium – NaCl – Diamond – Water.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.c.1",
+   "text": "Show for the Face-centered cubic crystal structure (FCC): The relation between its lattice constant (a) and the atom radius (R).",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.c.2",
+   "text": "Show for the Face-centered cubic crystal structure (FCC): The calculation of its atomic packing factor (APF).",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "1.d",
+   "text": "For a hypothetical alloy: the atomic weight = 107.6 g/mol, the density = 13.42 gm/cm³, and the atomic radius = 0.133nm. Determine whether its crystal structure is BCC or FCC. [Avogadro's Number = 6.02×10²³ atoms/mol].",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.a",
+   "text": "Derive linear density expressions for BCC [100] and [111] directions in terms of the atomic radius R. Then Calculate and compare linear density values for these same two directions for Iron (Fe) with atom radius of 0.125 nm.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.b",
+   "text": "Derive planner density expressions for FCC (100) and (111) planes in terms of the atomic radius R. Then Calculate and compare planner density values for these same two planes for Aluminum (Al) with atom radius of 0.405 nm.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.c",
+   "text": "Within a cubic unit cell, sketch the following directions and planes: [01̄1̄], (22̄1̄), [1̄10], (3̄01̄).",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.d",
+   "text": "Determine the indices for the directions and planes shown in the following cubic unit cells. (الرسمتين في الورقة — صفحة ٢)",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.e",
+   "text": "Illustrate the types of point defects in solids.",
+   "options": [],
+   "context": []
+  },
+  {
+   "paper_id": "mid-2022",
+   "paper_title": "ميد ١٩/١١/٢٠٢٢",
+   "paper_date": "19/11/2022",
+   "paper_kind": "mid",
+   "number": "2.f",
+   "text": "Compare between the fine grain materials and the coarse grain materials.",
+   "options": [],
+   "context": []
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ورقتين على صفحة المادة: ميد ١٩/١١/٢٠٢٢ (١٦ سؤال). ورقة فاينل ٤/١/٢٠٢٠ لسه متفَرّغتش.",
+  "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها حل.",
+  "سؤال 2.c و2.d محتاجين تشوف الرسم في الورقة نفسها — الرسم مش ممكن يتكتب نص."
+ ],
+ "all_pages": 2
+}
