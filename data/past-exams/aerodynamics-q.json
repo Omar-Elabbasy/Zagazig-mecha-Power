@@ -1,0 +1,389 @@
+{
+ "subject": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+ "generated_at": "2026-12-12",
+ "paper_count": 8,
+ "question_count": 31,
+ "notes": [
+  "امتحانات مقرر الديناميكا الهوائية (اختياري ٤) — الفرقة التالتة، الترم الثاني.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو علامات أو كتابة بخط اليد على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "aero-final-2026",
+   "title": "فاينل ٢/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-final-2026.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "فاينل ٢/٦/٢٠٢٦ — ٦ أسئلة على صفحتين، الدرجة الكلية ٧٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University - Faculty of Engineering، Course Name: Aerodynamics-Elective، Course Code: MPE.336، Third Year (Mech. Power Engineering Dept.)، Total Mark: [70]، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 2/6/2026، Final Term Exam»، ومكتوب فيه «يسمح للطالب بدخول بآلة حاسبة فقط في الامتحان». الممتحنين: أ.د/فرج ميلاد، أ.د/سالم عطوس، أ.د/محمد عادل. الورقة مطبوعة ونضيفة من غير أي كتابة بخط اليد.",
+   "question_count": 10
+  },
+  {
+   "id": "aero-mid-2026",
+   "title": "ميد ٩/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-mid-2026.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "ميد ٩/٤/٢٠٢٦ — ٣ أسئلة، الدرجة الكلية ٣٠، والمدة ساعة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Third، Course Name: Aerodynamics، Exam: Mid-Term Exam، Date: 09-04-2026، Time: 1 hr.، No. of Pages: 1، No. of Questions: 3، Full Mark: 30». الصفحة التانية في الملف هي جدول التدفق الانضغاطي (M وP/P0 وT/T0 وA/A*) اللي بيستخدم في حل الأسئلة — سيبناه زي ما هو. الورقة مطبوعة ونضيفة.",
+   "question_count": 4
+  },
+  {
+   "id": "aero-final-2025",
+   "title": "فاينل ٢٧/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 1,
+   "pdf": "exams/papers/aerodynamics/aero-final-2025.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "فاينل ٢٧/٥/٢٠٢٥ — سؤالين، الدرجة الكلية ٧٠، والمدة ٣ ساعات، على صفحة واحدة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: 3rd year MP، Course Name: Aerodynamics-Elective، Course Code: MPE.336، Exam: Final Exam، Date: 27 May, 2025، Time: 3hrs، No. of Pages: 1، No. of Questions: 2، Full Mark: 70»، ومكتوب في السؤال الأول «Assume any missing data». الورقة عليها شخبطة وقوانين بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 5
+  },
+  {
+   "id": "aero-final-2023",
+   "title": "فاينل ١٨/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 9,
+   "pdf": "exams/papers/aerodynamics/aero-final-2023.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "فاينل ١٨/٦/٢٠٢٣ — سؤال واحد اختيار من متعدد (١٠٠ درجة) على ١٠ صفحات + ورقة إجابة، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Aerodynamics، Course Code: MPE 433، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Four، Final Exam، Date: 18/06/2023، Time: 3 hrs، No. of Pages: (10) + Ans. Sheet، No. of Questions: 1، Model (2)». الورقة عليها علامات الإجابة الصحيحة بالقلم الأحمر وعلّمها طالب — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد.",
+   "question_count": 1
+  },
+  {
+   "id": "aero-final-2022",
+   "title": "فاينل ١٩/٦/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 7,
+   "pdf": "exams/papers/aerodynamics/aero-final-2022.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "فاينل ١٩/٦/٢٠٢٢ — سؤال اختيار من متعدد (٦٠ درجة، ٦٠ بند) على ٥ صفحات، وسؤال تاني (٤٠ درجة) بثلاث مسائل، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Aerodynamics، Course Code: MPE 433، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Four، Final Exam، Date: 19/06/2022، Time: 3 hrs، No. of Pages: (6) + Answer Sheet، No. of Questions: 2، Model (3)». الورقة عليها علامات الإجابة الصحيحة بالقلم الأحمر — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد.",
+   "question_count": 4
+  },
+  {
+   "id": "aero-mid-2021",
+   "title": "ميد ٢٣/٦/٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/aerodynamics/aero-mid-2021.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "ميد ٢٣/٦/٢٠٢١ — ٢٠ سؤال اختيار من متعدد على صفحتين، والمدة ٣٠ دقيقة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Fourth، Course Name: Aerodynamics، Exam: Mid-Term Exam، Date: June 23, 2021، Time: 30 min.، No. of Pages: 2، No. of Questions: 20»، والممتحنين: Prof. Mofreh Melad and Dr. Mohamed Emeera. الورقة مطبوعة ونضيفة.",
+   "question_count": 1
+  },
+  {
+   "id": "aero-final-2019",
+   "title": "فاينل ٢٦/٥/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 10,
+   "pdf": "exams/papers/aerodynamics/aero-final-2019.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "فاينل ٢٦/٥/٢٠١٩ — ٥ أسئلة اختيار من متعدد (٨٠ بند) على ١٠ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Fourth، Course Name: Aerodynamics، Exam: Final-Term Exam، Date: 26/5/2019، Time: 3 hrs.، No. of Pages: 10، No. of Questions: 5، Full Mark: 100، M1». الورقة عليها علامات الإجابة الصحيحة بالقلم الأحمر والأصفر — سايبينها زي ما هي، ومش بننقل أي إجابات أو كتابة بخط اليد.",
+   "question_count": 5
+  },
+  {
+   "id": "aero-mid-2019",
+   "title": "ميد ٢٤/٤/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠١٩",
+   "pages": 3,
+   "pdf": "exams/papers/aerodynamics/aero-mid-2019.pdf",
+   "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
+   "note": "ميد ٢٤/٤/٢٠١٩ — ٢٠ سؤال اختيار من متعدد على ٣ صفحات، والمدة ٣٠ دقيقة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Department: Mechanical Power Eng.، Academic year: Fourth، Course Name: Aerodynamics، Exam: Mid-Term Exam، Date: 24/4/2019، Time: 30 min.، No. of Pages: 3، No. of Questions: 1». الورقة مطبوعة ونضيفة.",
+   "question_count": 1
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "aero-final-2026",
+   "number": 1,
+   "text": "Q1-A (٧ درجات) — استنتج بالتفصيل (مع رسومات للمقطع الجوي) القوانين المستخدمة لإيجاد القوى والعزم.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 2,
+   "text": "Q1-B (٦ درجات) — مقطع جوي عند زاوية هجوم ١٢°، ومعاملي القوة العمودية والمحورية ١٫٢ و٠٫٠٣ → احسب معامل الرفع ومعامل المقاومة.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 3,
+   "text": "Q1-C (٥ درجات) — عرّف: وتر المقطع (c)، ومصطلح aerodynamic، وزاوية الهجوم، ومركز الضغط.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 4,
+   "text": "Q2 (١٠ درجات) — هواء بيمر أيزنتروبيًا في فوهة متقاربة ويفرغ عند ضغط ٤٠ كيلوباسكال. عند مقطع الضغط فيه ١٧٩ كيلوباسكال والحرارة ٣٩°م والسرعة ١٧٧ م/ث، ومعدل التدفق ٤ كجم/ث → الضغط ودرجة الحرارة ومساحة المقطع عند خروج الفوهة.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 5,
+   "text": "Q3 (١٢ درجات) — نفق رياح فوق صوتي بيتغذى من خزان كبير ويفرغ للجو، ورقم ماخ في مقطع الاختبار ٢٫٦٥ وموجة صدمة عمودية عند خروج النفق، والضغط عند المقطع (3) بعد الصدمة ١٠٠ كيلوباسكال → (a) احسب P0 وP1 وP2 وM3، و(b) لو حطينا أنبوبة Pitot في نفاثة الخروج احسب الضغط اللي هتقيسه.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 6,
+   "text": "Q4-A (٥ درجات) — مرايا سيارة مستوية قطرها ١٤ سم اتغيرت لمرايا نصف كروية بنفس القطر، ومعامل المقاومة ١٫١ للمستوية و٠٫٤ للنصف كروية. العربية بتمشي ٢٥٠٠٠ كم في السنة بمتوسط سرعة ٩٠ كم/س، وكثافة الهواء ١٫٢ كجم/م³ وكثافة البنزين ٨٠٠ كجم/م³، وسعر البنزين ١٫٢ دولار/لتر، والقيمة الحرارية ٤٢٠٠٠ كيلوجول/كجم، وكفاءة المحرك ٢٩٪ → (a) تقليل المقاومة الكلي، (b) كمية البنزين الموفرة في السنة، (c) الفلوس الموفرة في السنة.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 7,
+   "text": "Q4-B (٥ درجات) — هواء بيعدي على أسطوانة نصف قطرها ٠٫٢٥ م، سرعة التيار الحر ٢٣ م/ث، وأقصى سرعة على سطح الأسطوانة ٨٧ م/ث، وظروف التيار الحر عند ارتفاع ٣ كم (ρ = ٠٫٩١ كجم/م³) → (a) الدوران Γ وسرعة دوران الأسطوانة باللفة/دقيقة، (b) الرفع لوحدة الطول، (c) مكان نقط التوقف (بالدرجات)، (d) أقل معامل ضغط على سطح الأسطوانة.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 8,
+   "text": "Q5 (١٠ درجات) — طيارة كتلتها ٦٥٠٠٠ كجم ومساحة الجنح ١٥٥ م²، بتحلق بسرعة ٥٥٠ كم/س على ارتفاع ١٢٠٠٠ م (ρ = ٠٫٣١٢ كجم/م³)، والجنح فيها flaps مزدوجة الشقوق للطيران العادي. خصائص الرفع والمقاومة تقدر تتقرب بـ NACA 23012، ونسبة الباع AR = ٩ → (a) أقل سرعة أمان للإقلاع بـ flaps ومن غيرها (ρair = ١٫٢٢٥ كجم/م³)، (b) حمل الجنح، (c) زاوية الهجوم الهندسية ثنائية الأبعاد للطيران على ارتفاع الرحلة، (d) قدرة المحرك المطلوبة للتغلب على المقاومة الكلية (الطفيليه والمستحثة).",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 9,
+   "text": "Q6-A (٣ درجات) — ارسم بالتفصيل نفق رياح منخفض السرعة مفتوح الدورة من نوع blowdown (M < ٠٫٣) بمكوناته: وحدة الدفع (المروحة)، والمنشر، وغرفة التهدئة (honeycomb وscreens)، والفوهة، ومقطع الاختبار.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2026",
+   "number": 10,
+   "text": "Q6-B (٧ درجات) — مقطع جوي بشكل إسفين ماسي بوتر c وسمك منتصف t وطول l لكل وش وزاوية نصف ٥°، بيطير في الهواء عند Mach 3.5 بزاوية هجوم ١٠° → (a) ارسم تركيب الموجات حوالين المقطع وحدد موجات الصدمة المائلة و/أو موجات التمدد، (b) احسب معاملي الرفع والمقاومة الموجية، (c) احسب النسبة Cl/Cd وعلّق على النتايج.",
+   "options": [],
+   "context": [
+    "Zagazig University - Faculty of Engineering، Aerodynamics-Elective، MPE.336، Third Year Mech. Power، Final Term Exam، Date 2/6/2026، Time 3 hours، No. of Questions 6، No. of Pages 2، Total Mark [70]."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2026",
+   "number": 1,
+   "text": "Q1-a — ارسم بالتفصيل كل القوى الهوائية على شكل مقطع جوي، وعرّف كل مصطلح في هندسة الشكل وكل قوة مؤثرة عليه.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date 09-04-2026، Time 1 hr، No. of Questions 3، Full Mark 30. الصفحة التانية في الملف جدول التدفق الانضغاطي (M، P/P0، T/T0، A/A*)."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2026",
+   "number": 2,
+   "text": "Q1-b — استخدم الشكل اللي في (a) لإثبات قوانين القوة العمودية والمحورية على الوتر، وقوتي المقاومة والرفع.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date 09-04-2026، Time 1 hr، No. of Questions 3، Full Mark 30. الصفحة التانية في الملف جدول التدفق الانضغاطي (M، P/P0، T/T0، A/A*)."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2026",
+   "number": 3,
+   "text": "Q2 — هواء بيمر في أنبوبة متقاربة من مساحة ٠٫٠٠١٥ م²، حيث الضغط ٢٠٠ كيلوباسكال ودرجة الحرارة ٤٠٠ كلفن والسرعة ١٠٠ م/ث، لمساحة ٠٫٠٠١ م² → (a) خواص السكون، (b) رقم ماخ عند المقطع الأصغر، (c) درجة الحرارة والضغط عند المقطع الأصغر، (d) معدل التدفق الكتلي.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date 09-04-2026، Time 1 hr، No. of Questions 3، Full Mark 30. الصفحة التانية في الملف جدول التدفق الانضغاطي (M، P/P0، T/T0، A/A*)."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2026",
+   "number": 4,
+   "text": "Q3 — عند نقطة قبل الحلق في فوهة متقاربة-متباعدة: السرعة ١٦٢ م/ث ودرجة الحرارة ٢٧°م والضغط ٢٣٠ كيلوباسكال. لو الفوهة شغالة عند حالة التصميم، ومساحة الخروج ٠٫٠١ م² وتفرغ للجو عند ضغط ١٠٠ كيلوباسكال → (a) ضغط ودرجة حرارة السكون، (b) رقم ماخ عند الخروج، (c) معدل التدفق الكتلي، (d) مساحة حلق الفوهة.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date 09-04-2026، Time 1 hr، No. of Questions 3، Full Mark 30. الصفحة التانية في الملف جدول التدفق الانضغاطي (M، P/P0، T/T0، A/A*)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2025",
+   "number": 1,
+   "text": "Q1-A (من ٣٥ درجة للسؤال الأول) — قارب بلاستيك قاعه سطح مستوي عرضه ١٫٥ م وطوله ٢ م بيتحرك في ماء عند ١٥°م بسرعة تصل لـ ٤٥ كم/س → مقاومة الاحتكاك والقدرة اللازمة للتغلب عليها، حيث Cf,x = 0.50/√Re_x.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 27 May 2025، Time 3hrs، No. of Questions 2، Full Mark 70. مكتوب في السؤال الأول «Assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2025",
+   "number": 2,
+   "text": "Q1-B — لوحة إعلانات على تاكسي: بلوك ارتفاعه ٠٫٣٠ م وعرضه ٠٫٩ م وطوله ٠٫٩ م راكب على سقف التاكسي ومساحة مواجهته ٠٫٣ × ٠٫٩ م من الأربع جهات. التاكسي بيمشي ٦٠٠٠٠ كم في السنة بمتوسط سرعة ٥٠ كم/س وكفاءة محرك ٢٨٪، وكثافة البنزين ٠٫٧٢ كجم/لتر وسعره ١٫١٠ دولار/لتر والقيمة الحرارية ٤٢٠٠٠ كيلوجول/كجم وكثافة الهواء ١٫٢٥ كجم/م³ → الزيادة في تكلفة البنزين السنوية بسبب اللوحة.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 27 May 2025، Time 3hrs، No. of Questions 2، Full Mark 70. مكتوب في السؤال الأول «Assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2025",
+   "number": 3,
+   "text": "Q1-C — طيارة صغيرة مساحة جنحها ٣٥ م² ومعامل الرفع ٠٫٤٥ عند إعدادات الإقلاع وكتلتها ٤٠٠٠ كجم → (a) سرعة الإقلاع عند سطح البحر في الظروف القياسية، (b) حمل الجنح، (c) القدرة المطلوبة للطيران بسرعة ٣٠٠ كم/س بمعامل مقاومة ٠٫٠٣٥.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 27 May 2025، Time 3hrs، No. of Questions 2، Full Mark 70. مكتوب في السؤال الأول «Assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2025",
+   "number": 4,
+   "text": "Q2-A (من ٣٥ درجة للسؤال التاني) — هواء بيمر أيزنتروبيًا في أنبوبة متقاربة بتتغذى من خزان كبير درجة حرارته ٣٥٠ كلفن وضغطه ٢٥٠ كيلوباسكال. عند نقطة على الأنبوبة مساحة مقطعها ٠٫٠٠٥ م² والضغط ١٥٠ كيلوباسكال → رقم ماخ ودرجة الحرارة والسرعة عند النقطة دي، ومعدل التدفق الكتلي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 27 May 2025، Time 3hrs، No. of Questions 2، Full Mark 70. مكتوب في السؤال الأول «Assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2025",
+   "number": 5,
+   "text": "Q2-B — خزان كبير فيه هواء بضغط سكون ٦٠٠ كيلوباسكال ودرجة حرارة سكون ٣٠٠ كلفن، بيفرغ لخزان تاني عبر فوهة متقاربة-متباعدة، والتدفق بيفترض بدون احتكاك وأدياباتي. فيه موجة صدمة عمودية عند مقطع مساحته ٠٫٠٠١٥ م، وعند مقطع الخروج مساحته ٠٫٠٠٢٠ م رقم ماخ ٠٫٤٠ → ١) فقد ضغط السكون عبر الفوهة، ٢) معدل التدفق الكتلي، ٣) مساحة مقطع الحلق، ٤) ضغط الخروج، ٥) الضغط الخلفي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 27 May 2025، Time 3hrs، No. of Questions 2، Full Mark 70. مكتوب في السؤال الأول «Assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2023",
+   "number": 1,
+   "text": "Q1 (١٠٠ درجة) — اختيار من متعدد على ١٠ صفحات: القوى والعزوم الهوائية، القوة العمودية والمحورية، الرفع والمقاومة، الوتر ومركز الضغط، الانفصال والـ stall، الحدبة (camber) والمقطع المتماثل NACA 0012، أجهزة الرفع العالي (flaps)، مقاومة السيارة، المقاومة المستحثة، ومعامل العزم.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 18/06/2023، Time 3 hrs، No. of Questions 1 (اختيار من متعدد ١٠٠ درجة على ١٠ صفحات + ورقة إجابة)، Model (2)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2022",
+   "number": 1,
+   "text": "Q1 (٦٠ درجة) — اختيار من متعدد (٦٠ بند على ٥ صفحات): مقاومة المظلة والسرعة النهائية، مقاومة الألواح المستوية في الماء والهواء، تقليل معامل مقاومة السيارة واستهلاك البنزين، سرعة الإقلاع الآمنة، قدرة الطيران، قوى الرفع والمقاومة للألواح، مقاومة الهواء للسيارات، الـ wake، دورات الغولف، الطيران على ارتفاعات عالية، الـ flaps، تصميم الرفع/المقاومة، مبدأ برنولي، والدوامة الطرفية، وأسئلة على نفق الرياح.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 19/06/2022، Time 3 hrs، No. of Questions 2، Model (3). السؤال الأول اختيار من متعدد ٦٠ درجة (٦٠ بند على ٥ صفحات)، والسؤال التاني ٤٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2022",
+   "number": 2,
+   "text": "Q2-A (من ٤٠ درجة للسؤال التاني) — هواء بضغط سكون ٦٥٠ كيلوباسكال ودرجة حرارة سكون ٣٥٠ كلفن بيمر أيزنتروبيًا في فوهة متقاربة. عند مقطع مساحته ٠٫٠٠٢٦ م² رقم ماخ ٠٫٥، والفوهة بتفرغ لضغط خلفي ٢٧٠ كيلوباسكال → رقم ماخ والضغط ودرجة الحرارة ومساحة المقطع عند الخروج، ومعدل التدفق الكتلي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 19/06/2022، Time 3 hrs، No. of Questions 2، Model (3). السؤال الأول اختيار من متعدد ٦٠ درجة (٦٠ بند على ٥ صفحات)، والسؤال التاني ٤٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2022",
+   "number": 3,
+   "text": "Q2-B — فوهة متقاربة-متباعدة أيزنتروبية بتستقبل هواء من خزان كبير ضغطه ١١٠ كيلوباسكال ودرجة حرارته ٣٥٠ كلفن. مساحة الخروج ٠٫٠٠١٥ م² ومساحة الحلق ٠٫٠٠١ م²، والفوهة بتفرغ للجو عند ١٠٠ كيلوباسكال → الضغط ورقم ماخ ودرجة الحرارة عند الخروج، ومعدل التدفق الكتلي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 19/06/2022، Time 3 hrs، No. of Questions 2، Model (3). السؤال الأول اختيار من متعدد ٦٠ درجة (٦٠ بند على ٥ صفحات)، والسؤال التاني ٤٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2022",
+   "number": 4,
+   "text": "Q2-C — نفق رياح معملي صغير بيسحب هواء من الجو عند ١٠٠ كيلوباسكال و٢٠°م، وفيه موجة صدمة في الفوهة زي ما هو مرسوم → احسب درجة حرارة وضغط الهواء عند الحلق وعند المقاطع (1) و(2) و(3)، بافتراض تدفق أيزنتروبي ما عدا الصدمة، وAth = 1×10⁻³ وA1 = 2×10⁻³ وA3 = 3×10⁻³ م².",
+   "options": [],
+   "context": [
+    "Final Exam، Date 19/06/2022، Time 3 hrs، No. of Questions 2، Model (3). السؤال الأول اختيار من متعدد ٦٠ درجة (٦٠ بند على ٥ صفحات)، والسؤال التاني ٤٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2021",
+   "number": 1,
+   "text": "Q1 — ٢٠ سؤال اختيار من متعدد (٣٠ دقيقة): تعريف الديناميكا الهوائية عند Ludwig Prandtl وعند القاموس الأمريكي، تأثيرات الأطراف في الجنح، الأجسام الانسيابية والـ bluff، أنواع الطائرات، تقليل المقاومة بالتصميم، خشونة السطح ومعامل المقاومة، تكامل توزيع الضغط وإجهاد القص، زاوية الهجوم، مقاطع NACA، إشارة العزم، معاملي الرفع والمقاومة، رقم رينولدز الحرج للأسطوانة والكرة، الضغط الديناميكي، ومعامل الرفع.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date June 23, 2021، Time 30 min، No. of Questions 20، Fourth year."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2019",
+   "number": 1,
+   "text": "Q1 — اختيار من متعدد، البنود ١–٣٠ (٤ صفحات): القوى والعزوم الهوائية، القوة العمودية والمحورية، الرفع والمقاومة، الوتر ومركز الضغط، المسار الحر المتوسط والمائع المتصل، التدفق الجزيئي ومنخفض الكثافة، التدفق اللزج وغير اللزج، الانضغاطية، أرقام ماخ، أنواع التشابه، رقم ويبر، وتحليل رايلي.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Date 26/5/2019، Time 3 hrs، No. of Questions 5، No. of Pages 10، Full Mark 100، M1. كل الأسئلة اختيار من متعدد (٨٠ بند)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2019",
+   "number": 2,
+   "text": "Q2 — اختيار من متعدد، البنود ٣١–٤٥: مقاومة الضغط للوح المستوي، انتقال الطبقة الحدية، سمك الطبقة الحدية الصفحية، معامل الاحتكاك المضطرب، رقم رينولدز للأسطوانة والكرة، رقم رينولدز الحرج، تأثير ماغنوس، معامل الاحتكاك للسطح الخشن، ومسألتين على عربة قطار وذراع في الهواء.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Date 26/5/2019، Time 3 hrs، No. of Questions 5، No. of Pages 10، Full Mark 100، M1. كل الأسئلة اختيار من متعدد (٨٠ بند)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2019",
+   "number": 3,
+   "text": "Q3 — اختيار من متعدد، البنود ٤٦–٦٣: التدفق الأيزنتروبي، التدفق غير الانضغاطي عند Mach 0.1، معادلات التدفق الانضغاطي، ضغط السكون، الإنتروبيا، نسبة الضغط الحرجة، معادلة dA/A، الاختناق، والضغط الخلفي.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Date 26/5/2019، Time 3 hrs، No. of Questions 5، No. of Pages 10، Full Mark 100، M1. كل الأسئلة اختيار من متعدد (٨٠ بند)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2019",
+   "number": 4,
+   "text": "Q4 — اختيار من متعدد، البنود ٦٤–٧٢، على مسألة فوهة متقاربة: خزان كبير ضغطه ١٧٠ كيلوباسكال ودرجة حرارته ٤٠٠ كلفن، ومساحة خروج الفوهة ٠٫٠٠١ م² وتفرغ للجو عند ١٠٠ كيلوباسكال والتدفق أيزنتروبي → رقم ماخ عند الخروج، ومتى يكون التدفق أقصى، ومتى بتختنق الفوهة، والضغط ودرجة الحرارة والسرعة ومعدل التدفق عند الخروج.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Date 26/5/2019، Time 3 hrs، No. of Questions 5، No. of Pages 10، Full Mark 100، M1. كل الأسئلة اختيار من متعدد (٨٠ بند)."
+   ]
+  },
+  {
+   "paper_id": "aero-final-2019",
+   "number": 5,
+   "text": "Q5 — اختيار من متعدد، البنود ٧٣–٨٠، على مسألة فوهة متقاربة-متباعدة: خزان كبير ضغطه ٢٠٠ كيلوباسكال ودرجة حرارته ٣٠٠ كلفن، ومساحة الخروج ٠٫٠٠٢ م² والحلق ٠٫٠٠١ م² → أرقام ماخ عند الدخول والحلق والخروج في حالة التصميم، والمساحة الحرجة، والضغط ودرجة الحرارة والسرعة ومعدل التدفق عند الخروج.",
+   "options": [],
+   "context": [
+    "Final-Term Exam، Date 26/5/2019، Time 3 hrs، No. of Questions 5، No. of Pages 10، Full Mark 100، M1. كل الأسئلة اختيار من متعدد (٨٠ بند)."
+   ]
+  },
+  {
+   "paper_id": "aero-mid-2019",
+   "number": 1,
+   "text": "Q1 — ٢٠ سؤال اختيار من متعدد (٣٠ دقيقة): القوى والعزوم الهوائية، القوة العمودية والمحورية، الرفع والمقاومة، الوتر ومركز الضغط، المسار الحر المتوسط والمائع المتصل، مقاومة الضغط للوح المستوي، انتقال الطبقة الحدية، سمك الطبقة الحدية، معاملات الاحتكاك، رقم رينولدز للأسطوانة والكرة، تأثير ماغنوس، وتحليل رايلي.",
+   "options": [],
+   "context": [
+    "Mid-Term Exam، Date 24/4/2019، Time 30 min، No. of Questions 1 (٢٠ بند اختيار من متعدد)، No. of Pages 3."
+   ]
+  }
+ ]
+}
