@@ -1,0 +1,763 @@
+{
+ "subject": {
+  "name_ar": "ميكانيكا الموائع (1)",
+  "name_en": "Fluid Mechanics (1)",
+  "code": "MPE 122",
+  "year": 1,
+  "year_ar": "الفرقة الأولى",
+  "department_ar": "هندسة القوى الميكانيكية — كلية الهندسة، جامعة الزقازيق",
+  "source_page": "https://omar-elabbassy.github.io/Zagazig-mecha-Power/courses/fluid-1.html#exams",
+  "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
+ },
+ "generated_at": "2026-12-12",
+ "question_count": 25,
+ "paper_count": 1,
+ "papers": [
+  {
+   "id": "mid-2021",
+   "title": "ميد ٢٣/٦/٢٠٢١",
+   "date": "23/6/2021",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Fluid Mechanics (1) — MPE 122",
+   "pages": 3,
+   "question_count": 25,
+   "read_from": "image",
+   "note": "الورقة ٣ أسئلة (٢٥ سؤال اختيار من متعدد) و٣ صفحات، ودرجتها ٢٥. اتقرت من صور الصفحات.",
+   "pdf": "exams/papers/fluid-1/fl1-mid-2021.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 1,
+   "text": "Incompressible flow has constant value of .........",
+   "options": [
+    {
+     "key": "a",
+     "text": "velocity"
+    },
+    {
+     "key": "b",
+     "text": "density"
+    },
+    {
+     "key": "c",
+     "text": "viscosity"
+    },
+    {
+     "key": "d",
+     "text": "Cramer's rule"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 2,
+   "text": "Steady flow has characteristics that do not change with ............",
+   "options": [
+    {
+     "key": "a",
+     "text": "time"
+    },
+    {
+     "key": "b",
+     "text": "location"
+    },
+    {
+     "key": "c",
+     "text": "space"
+    },
+    {
+     "key": "d",
+     "text": "velocity"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 3,
+   "text": "Bernoulli's equation states that sum of ........., kinetic, and potential energies is constant.",
+   "options": [
+    {
+     "key": "a",
+     "text": "velocity"
+    },
+    {
+     "key": "b",
+     "text": "chemical"
+    },
+    {
+     "key": "c",
+     "text": "pressure"
+    },
+    {
+     "key": "d",
+     "text": "centrifugal"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 4,
+   "text": "Pitot-static tube is used to measure .........",
+   "options": [
+    {
+     "key": "a",
+     "text": "moment"
+    },
+    {
+     "key": "b",
+     "text": "pressure"
+    },
+    {
+     "key": "c",
+     "text": "viscosity"
+    },
+    {
+     "key": "d",
+     "text": "velocity"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 5,
+   "text": "Volume flow rate is measured in ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "m²/s"
+    },
+    {
+     "key": "b",
+     "text": "m³"
+    },
+    {
+     "key": "c",
+     "text": "m³/s²"
+    },
+    {
+     "key": "d",
+     "text": "m³/s"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 6,
+   "text": "A weir of type V-notch is used to measure .......",
+   "options": [
+    {
+     "key": "a",
+     "text": "velocity"
+    },
+    {
+     "key": "b",
+     "text": "flow rate"
+    },
+    {
+     "key": "c",
+     "text": "pressure"
+    },
+    {
+     "key": "d",
+     "text": "compressibility"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 7,
+   "text": "A fireman should hold the fire hose firmly due to .............",
+   "options": [
+    {
+     "key": "a",
+     "text": "strong heat"
+    },
+    {
+     "key": "b",
+     "text": "strong moment"
+    },
+    {
+     "key": "c",
+     "text": "strong force"
+    },
+    {
+     "key": "d",
+     "text": "strong deflection"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 8,
+   "text": "Uniform flow: ........... is the same magnitude and direction at every point of the flow.",
+   "options": [
+    {
+     "key": "a",
+     "text": "pressure"
+    },
+    {
+     "key": "b",
+     "text": "viscosity"
+    },
+    {
+     "key": "c",
+     "text": "density"
+    },
+    {
+     "key": "d",
+     "text": "velocity"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 9,
+   "text": "Flow is .......... if it can be assumed that the flow characteristics vary in the direction of flow and in one direction at right angles to this direction.",
+   "options": [
+    {
+     "key": "a",
+     "text": "one-dimensional"
+    },
+    {
+     "key": "b",
+     "text": "time-dependent"
+    },
+    {
+     "key": "c",
+     "text": "time-variant"
+    },
+    {
+     "key": "d",
+     "text": "two-dimensional"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 10,
+   "text": "Total moment/torque occurs due to change of ......... momentum",
+   "options": [
+    {
+     "key": "a",
+     "text": "linear"
+    },
+    {
+     "key": "b",
+     "text": "angular"
+    },
+    {
+     "key": "c",
+     "text": "circular"
+    },
+    {
+     "key": "d",
+     "text": "perpendicular"
+    }
+   ],
+   "context": [
+    "السؤال الأول"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 11,
+   "text": "The horizontal component of buoyancy force is ...........",
+   "options": [
+    {
+     "key": "a",
+     "text": "is very small"
+    },
+    {
+     "key": "b",
+     "text": "same as buoyancy force"
+    },
+    {
+     "key": "c",
+     "text": "zero"
+    },
+    {
+     "key": "d",
+     "text": "located at the center of pressure"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 12,
+   "text": "The two important forces for a floating body are ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "buoyancy and gravity"
+    },
+    {
+     "key": "b",
+     "text": "buoyancy and pressure"
+    },
+    {
+     "key": "c",
+     "text": "buoyancy and inertial"
+    },
+    {
+     "key": "d",
+     "text": "inertial and gravity"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 13,
+   "text": "An open tank contains water to depth of 2m and oil over it to a depth of 1m. If the specific gravity of oil is 0.8, then the pressure intensity at the interface of the two fluid layers will be..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "8720 N/m²"
+    },
+    {
+     "key": "b",
+     "text": "7848 N/m²"
+    },
+    {
+     "key": "c",
+     "text": "9747 N/m²"
+    },
+    {
+     "key": "d",
+     "text": "9750 N/m²"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 14,
+   "text": "For a body totally immersed in a fluid: I) The weight acts through the center of gravity of the body. II) The up thrust acts through the centroid of the body. Of these statements:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Neither I nor II is true"
+    },
+    {
+     "key": "b",
+     "text": "I is true but it is false"
+    },
+    {
+     "key": "c",
+     "text": "I is false but II is true"
+    },
+    {
+     "key": "d",
+     "text": "Both I and II are true"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 15,
+   "text": "A pressure of 2500 cm of head of water is equal to",
+   "options": [
+    {
+     "key": "a",
+     "text": "25 KN/m²"
+    },
+    {
+     "key": "b",
+     "text": "245 KN/m²"
+    },
+    {
+     "key": "c",
+     "text": "2500 KN/m²"
+    },
+    {
+     "key": "d",
+     "text": "2.5 KN/m²"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 16,
+   "text": "In a static fluid",
+   "options": [
+    {
+     "key": "a",
+     "text": "Resistance to shear stress is small"
+    },
+    {
+     "key": "b",
+     "text": "Fluid pressure is zero"
+    },
+    {
+     "key": "c",
+     "text": "Only normal stresses can exist"
+    },
+    {
+     "key": "d",
+     "text": "Viscosity is nil"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 17,
+   "text": "A piece of metal of specific gravity 13.6 is placed in mercury of specific gravity 13.6, what fraction of its volume is under mercury?",
+   "options": [
+    {
+     "key": "a",
+     "text": "the metal piece will be immersed in mercury by half"
+    },
+    {
+     "key": "b",
+     "text": "the metal piece will simply float over the mercury"
+    },
+    {
+     "key": "c",
+     "text": "whole of the metal piece will be immersed with its top surface just at mercury level"
+    },
+    {
+     "key": "d",
+     "text": "metal piece will sink to the bottom"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 18,
+   "text": "Manometer is used to measure",
+   "options": [
+    {
+     "key": "a",
+     "text": "pressure in pipes, channels etc."
+    },
+    {
+     "key": "b",
+     "text": "atmospheric pressure"
+    },
+    {
+     "key": "c",
+     "text": "difference of pressure between two points"
+    },
+    {
+     "key": "d",
+     "text": "velocity"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 19,
+   "text": "The depth of the center of pressure on a vertical rectangular gate 8 m wide and 6 m high, when the water surface coincides with the top of the gate, is ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.4 m"
+    },
+    {
+     "key": "b",
+     "text": "3.0 m"
+    },
+    {
+     "key": "c",
+     "text": "4.0 m"
+    },
+    {
+     "key": "d",
+     "text": "2.5 m"
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 20,
+   "text": "A body floats in stable equilibrium",
+   "options": [
+    {
+     "key": "a",
+     "text": "when its metacentric height is zero"
+    },
+    {
+     "key": "b",
+     "text": "when its C.G. is below its center of buoyancy"
+    },
+    {
+     "key": "c",
+     "text": "metacenter has nothing to do with position of C.G. for determining stability"
+    },
+    {
+     "key": "d",
+     "text": "when the metacenter is above C.G."
+    }
+   ],
+   "context": [
+    "السؤال الثاني"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 21,
+   "text": "Fluids are substances which",
+   "options": [
+    {
+     "key": "a",
+     "text": "Are comp. of flowing"
+    },
+    {
+     "key": "b",
+     "text": "Are not capable of flowing"
+    },
+    {
+     "key": "c",
+     "text": "Are not gases or liquids"
+    },
+    {
+     "key": "d",
+     "text": "None of these answers"
+    }
+   ],
+   "context": [
+    "السؤال الثالث"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 22,
+   "text": "Fluids are substances which",
+   "options": [
+    {
+     "key": "a",
+     "text": "Compressible to shape of containing vessels"
+    },
+    {
+     "key": "b",
+     "text": "Not conform to shape of containing vessels"
+    },
+    {
+     "key": "c",
+     "text": "Are vessels"
+    },
+    {
+     "key": "d",
+     "text": "None of these answers"
+    }
+   ],
+   "context": [
+    "السؤال الثالث"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 23,
+   "text": "Gases are practically",
+   "options": [
+    {
+     "key": "a",
+     "text": "Compressible"
+    },
+    {
+     "key": "b",
+     "text": "Incompressible"
+    },
+    {
+     "key": "c",
+     "text": "Compressible and incompressible"
+    },
+    {
+     "key": "d",
+     "text": "None of these answers"
+    }
+   ],
+   "context": [
+    "السؤال الثالث"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 24,
+   "text": "Density is",
+   "options": [
+    {
+     "key": "a",
+     "text": "The volume"
+    },
+    {
+     "key": "b",
+     "text": "Mass per unit value"
+    },
+    {
+     "key": "c",
+     "text": "The mass"
+    },
+    {
+     "key": "d",
+     "text": "None of these answers"
+    }
+   ],
+   "context": [
+    "السؤال الثالث"
+   ]
+  },
+  {
+   "paper_id": "mid-2021",
+   "paper_title": "ميد ٢٣/٦/٢٠٢١",
+   "paper_date": "23/6/2021",
+   "paper_kind": "mid",
+   "number": 25,
+   "text": "Air is kept at a pressure of 200 kpa and a temperature of 30C in a 500 liters container. What is the mass of the air in kg to 3 d.p.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.134"
+    },
+    {
+     "key": "b",
+     "text": "1.542"
+    },
+    {
+     "key": "c",
+     "text": "1.189"
+    },
+    {
+     "key": "d",
+     "text": "5.425"
+    }
+   ],
+   "context": [
+    "السؤال الثالث"
+   ]
+  }
+ ],
+ "notes": [
+  "الملف بيغطي ورقة واحدة من ٥ أوراق على صفحة المادة: ميد ٢٣/٦/٢٠٢١ (٢٥ سؤال). باقي أوراق الموائع لسه متفَرّغتش.",
+  "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها مفتاح (العلامات اللي عليها بخط اليد مش منقولة).",
+  "سؤال ١٤ فيه جزئين I و II والاختيارات بتقارن بينهم، فاتكتب زي ما هو في الورقة."
+ ],
+ "all_pages": 3
+}
