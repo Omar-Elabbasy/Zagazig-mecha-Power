@@ -1,12 +1,24 @@
 {
  "subject": "انتقال الحرارة (2) — Heat 2",
  "generated_at": "2026-12-12",
- "paper_count": 6,
- "question_count": 165,
+ "paper_count": 7,
+ "question_count": 170,
  "notes": [
   "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول."
  ],
  "papers": [
+  {
+   "id": "heat2-final-2026",
+   "title": "فاينل ١٠ يناير ٢٠٢٦ (نموذج ١)",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "١٠ يناير ٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/heat-2/heat2-final-2026.pdf",
+   "note": "٥ أسئلة على صفحتين، ٨٠ درجة، ٣ ساعات. الترم على الهيدر Autumn 2025، والتاريخ المطبوع ١٠ يناير ٢٠٢٦. إعداد مسألة اللوح في Q1 اتكرر من Q2 في ميد ٨ نوفمبر ٢٠٢٥، لكن المطلوب مختلف. في Q2 المائع مياه لكن المطلوب الخامس مكتوب air pressure drop، ووحدة μ مطبوعة m²/s. الرسومات في السكان، وإجابات الطالب المكتوبة بالقلم مش متفرّغة.",
+   "course": "انتقال الحرارة (2) — Heat 2",
+   "question_count": 5
+  },
   {
    "id": "heat2-mid-2026",
    "title": "ميد ٨ نوفمبر ٢٠٢٥ — Heat transfer (2)",
@@ -17,7 +29,7 @@
    "question_count": 3,
    "course": "انتقال الحرارة (2) — Heat 2",
    "pdf": "exams/papers/heat-2/heat2-mid-2026.pdf",
-   "note": "ميد ٨ نوفمبر ٢٠٢٥ — ٣ أسئلة، كل سؤال ١٠ درجات، ساعة واحدة، مادة Heat transfer (2) كود EMP، قسم Mechanical Power Engineering. مكتوب على الورقة «Choose one answer only» بس الأسئلة كلها مسائل كاملة مش اختيار من متعدد — سيبتها زي ما هي. الورقة مطبوعة «Semester: Second» وهي متصنّفة في فولدر الترم الأول عندك — التصنيف من الفولدر زي ما اتفقنا. مع الورقة ملف تاني لنفس الورقة عليه شخبطة وحل بخط طالب (مش حلول أصلية) — منزّل كزرار تحميل تاني، والشخبطة مش متسجلة في الأسئلة.",
+   "note": "ميد ٨ نوفمبر ٢٠٢٥ — ٣ أسئلة، كل سؤال ١٠ درجات، ساعة واحدة، مادة Heat transfer (2) كود EMP، قسم Mechanical Power Engineering. مكتوب على الورقة «Choose one answer only» بس الأسئلة كلها مسائل كاملة مش اختيار من متعدد — سيبتها زي ما هي. الورقة مطبوعة «Semester: Second» وهي متصنّفة في فولدر الترم الأول عندك — التصنيف من الفولدر زي ما اتفقنا. مع الورقة ملف تاني لنفس الورقة عليه شخبطة وحل بخط طالب (مش حلول أصلية) — منزّل كزرار تحميل تاني، والشخبطة مش متسجلة في الأسئلة. إعداد مسألة اللوح في Q2 اتكرر في Q1 من فاينل ١٠ يناير ٢٠٢٦، لكن المطلوب مختلف.",
    "downloads": [
     {
      "label": "الورقة (PDF)",
@@ -101,6 +113,69 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "heat2-final-2026",
+   "number": 1,
+   "text": "Q1 [15 marks] A plate 3 m long and 1 m wide is exposed to air at T∞ = 20°C flowing at V = 5 m/s. Heat transfer from the laminar zone only is Q_laminar = 638 W.",
+   "options": [],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Heat transfer (2), EMP321 | Final Exam | 3rd year، لائحة جديدة | Autumn 2025 | 10/1/2026 | 3 hrs | Total mark: 80 | M1.",
+    "For air: ρ = 1.109 kg/m³, c_p = 1007 J/(kg·K), Pr = 0.7241, k = 0.02699 W/(m·K), μ = 1.941 × 10⁻⁵ Pa·s.",
+    "Given: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3).",
+    "Find: 1) critical distance x_cr; 2) boundary layer thickness at x = x_cr; 3) boundary layer thickness at x = L; 4) plate surface temperature T_s; 5) rate of heat transfer from the entire plate Q_tot."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2026",
+   "number": 2,
+   "text": "Q2 [15 marks] Water at T_i = 10°C flows at V = 0.5 m/s into a tube of diameter d = 30 mm. The tube surface is maintained at T_s = 60°C. Water exits at T_o = 40°C.",
+   "options": [],
+   "context": [
+    "Given: f = 0.184 Re_D^(−0.2). For water: ρ = 997 kg/m³, Pr = 6.14, μ = 8.9 × 10⁻⁴ m²/s (unit as printed), k = 0.606 W/(m·K), c_p = 4182 J/(kg·K). Blanks for A_c and A_s (m²) are also printed.",
+    "Find: 1) water mass flow rate ṁ; 2) rate of heat transfer to water Q; 3) convective coefficient h; 4) required tube length L; 5) pressure drop ΔP_loss along the tube (printed as “air pressure drop” although the stated fluid is water)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2026",
+   "number": 3,
+   "text": "Q3 [18 marks] A thin plate, H = 1 m high and W = 0.25 m wide, is in a room at T∞ = 20°C. One side is maintained at T_s = 80°C; the other is insulated.",
+   "options": [],
+   "context": [
+    "For air at T_f: k = 0.02735 W/(m·K), Pr = 0.7228, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f = 0.003096.",
+    "Given: Nū_L = 0.15 Ra_L^(1/3); Nū_L = 0.27 Ra_L^(1/4); Nū_L = [0.825 + 0.387 Ra_L^(1/6) / (1 + (0.492/Pr)^(9/16))^(8/27)]².",
+    "Find the heat transfer rate for: 1) vertical plate Q_v; 2) horizontal plate with hot surface facing up Q_up; 3) horizontal plate with hot surface facing down Q_dn."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2026",
+   "number": 4,
+   "text": "Q4 [16 marks] Heat exchangers and fouling.",
+   "options": [],
+   "context": [
+    "(a) Fouling is the deposition of unwanted material on heat transfer surfaces. State its effect on a heat exchanger.",
+    "(b) State the types of heat exchangers based on flow arrangement, construction, and heat transfer process.",
+    "(c) State the factors for selecting a heat exchanger.",
+    "(d) A shell-and-tube heat exchanger has a clean overall heat transfer coefficient of 1000 W/(m²·K). Heat transfer area = 15 m², LMTD = 40°C, correction factor = 0.85. After operation, the hot- and cold-side fouling resistances are R_f,h = 0.0002 m²·K/W and R_f,c = 0.0003 m²·K/W. Find the heat transfer rate before fouling, the rate after fouling, and the percentage reduction.",
+    "(e) A counter-flow heat exchanger has hot fluid heat capacity rate 2.5 kW/K, cold fluid heat capacity rate 1.5 kW/K, overall heat transfer coefficient × area = 4 kW/K, hot inlet at 120°C, and cold inlet at 30°C. Find the heat transfer rate.",
+    "Given counter-flow relation: ε = {1 − exp[−NTU(1 − C_r)]} / {1 − C_r exp[−NTU(1 − C_r)]}."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2026",
+   "number": 5,
+   "text": "Q5 [16 marks] Boiling and condensation.",
+   "options": [],
+   "context": [
+    "(a) What are pool boiling and forced convection boiling?",
+    "(b) Sketch the pool boiling curve and identify key regimes and features.",
+    "(c) For laminar film condensation on a vertical surface, how do the local and average convection coefficients vary with distance from the leading edge?",
+    "(d) A multichip module is submerged in a saturated fluorocarbon liquid. Vapor generated by boiling at the module condenses on copper tubing suspended above the liquid. The thin-walled tubing has diameter D = 10 mm and is coiled in a horizontal plane. Cooling water enters at 285 K and leaves at 315 K. All heat dissipated by the chips is transferred from a 100 mm × 100 mm boiling surface at a heat flux of 10⁵ W/m². The fluorocarbon is at T_sat = 57°C.",
+    "Liquid properties: k_l = 0.0537 W/(m·K), c_p,l = 1100 J/(kg·K), h′_fg = h_fg = 84,400 J/kg, ρ_l = 1619.2 kg/m³, ρ_v = 13.4 kg/m³, σ = 8.1 × 10⁻³ N/m, μ_l = 440 × 10⁻⁶ kg/(m·s), Pr_l = 9.",
+    "(i) Prove that the liquid is in the nucleate boiling regime and find the module temperature. (ii) For the prescribed heat dissipation, find the condensation rate (kg/s) and water flow rate (kg/s). For water, use c_p = 4.18 kJ/(kg·K), μ = 0.001 kg/(m·s), k = 0.6 W/(m·K). (iii) Assuming an average tube surface temperature T_s = 53°C, find the overall heat transfer coefficient between condensing vapor and cooling water. (iv) Find the required coil length at constant T_sat = 57°C.",
+    "Given nucleate boiling: q″_s = μ_l h_fg [g(ρ_l − ρ_v)/σ]^(1/2) [c_p,l ΔT_e/(0.007 h_fg Pr_l)]³; q″_max = 0.149 h_fg [σgρ_v²(ρ_l − ρ_v)]^(1/4).",
+    "Given condensation on a horizontal tube: h̄ = 0.729 [gρ_l(ρ_l − ρ_v)k_l³ h′_fg / {μ_l(T_sat − T_s)D}]^(1/4)."
+   ]
+  },
   {
    "paper_id": "heat2-mid-2026",
    "number": 1,
