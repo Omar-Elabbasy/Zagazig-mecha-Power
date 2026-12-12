@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 2,
- "paper_count": 1,
+ "question_count": 22,
+ "paper_count": 2,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -15,6 +15,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-mid-2025-nov.pdf",
    "note": "ميدتيرم مطبوع من صفحتين بهيدر: Faculty of Engineering — Academic Year 4th year — Course Name Refrigeration and A/C (2) — Course Code MPE425 — Mech. Power Eng. Dept. — Zagazig University — MID-Term Exam — Date 8-11-2026 — Time 1.5 hrs — No. of Questions 2 — No. of Pages 2 — Model No. 1 — Prof. E. Zeden. الورقة سؤالين كبار بس: السؤال ١ حساب حمل تبريد مكتب بمخطط مساحة في الورقة، والسؤال ٢ تصميم شبكة دكتات بطريقة الاحتكاك المتساوي مع جدول أطوال. بعد كلمة Determine في السؤال ١ الرسم بيبدأ على طول، وبنود المطلوب بالتفصيل مش مطبوعة في الصفحة — الملاحظة دي مسجلة هنا. المخططات (مخطط المكتب وشبكة الدكتات) موجودة في الـ PDF المرفق بنفس الورقة. مفيش إجابات في السكان."
+  },
+  {
+   "id": "ac-final-2026",
+   "title": "فاينل ١١/١/٢٠٢٦ — Air Conditioning (2)",
+   "date": "11/1/2026",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 20,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-final-2026.pdf",
+   "note": "فاينل مطبوع من صفحتين بهيدر: Course Name Air Conditioning (2) — Course Code MPE — Level 4th year — Academic year 2025/2026 – First — Mechanical Power — Zagazig University — Final Exam — Date 11/1/2026 — Exam Time 3 Hours — No. of pages 2 — No. of Questions 6 — Total Marks 90. ٦ أسئلة: سؤال ١ تكملة عبارات وأسئلة نظرية، وسؤال ٢ و٣ و٥ مسائل تبريد وتكييف، وسؤال ٤ شرح نظري، وسؤال ٦ شبكة دكتات ومروحة. الرسم التخطيطي (كويل/سايكرومتريك) وشبكة الدكتات مرسومين في صفحة ٢ من الورقة. مفيش إجابات."
   }
  ],
  "questions": [
@@ -55,6 +67,224 @@
     "Duct lengths (m): A–B 10، B–C 7، C–D 20، C–E 5، E–F 20، E–G 10، G–H 4، G–I 5، B–J 7، J–K 20، J–L 7، L–M 10، L–N 25.",
     "Diffuser flow rates: N = 1000 L/s، K = 500 L/s، D = 500 L/s، H = 700 L/s، M = 800 L/s، F = 500 L/s، I = 1000 L/s.",
     "شبكة الدكتات مرسومة في صفحة ٢ من الورقة (AHU عند A–B، والفروع عند B و C و E و G و J و L)."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 1,
+   "text": "The portion of air not contacting the coil is called .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(A) أكمل العبارات الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 2,
+   "text": "Wet-bulb temperature is always ............. or ............ dry-bulb temperature.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(A) أكمل العبارات الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 3,
+   "text": "Cooling without dehumidification occurs when coil temperature is .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(A) أكمل العبارات الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 4,
+   "text": "Relative humidity reaches 100% when air is at .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(A) أكمل العبارات الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 5,
+   "text": "Dew-point temperature increases when .....................",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(A) أكمل العبارات الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 6,
+   "text": "What is comfort air conditioning and state this conditions?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 7,
+   "text": "Describe all basic air conditioning processes and show it on the psychrometric chart.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 8,
+   "text": "Define air conditioning.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 9,
+   "text": "Name types of air conditioning systems.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 10,
+   "text": "What is SHF?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 11,
+   "text": "What are the main properties of moist air?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 12,
+   "text": "What is bypass factor?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 13,
+   "text": "What is the function of air washer?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (١) — 15 درجة.",
+    "(B) أجب عن الأسئلة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 14,
+   "text": "Air at 35 °C DBT and 25 °C WBT is to be cooled and dehumidified by passing it over a direct expansion coil. The air leaves the coil at 15 °C DBT and 90% relative humidity. Show the process on psychrometric chart then find: (a) The moisture removed per kg of dry air. (b) The heat removed per kg of dry air. (c) The sensible heat factor. (d) The surface temperature of the cooling coil. (e) The bypass factor of the cooling coil.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٢) — 15 درجة — حل المسائل الآتية.",
+    "(A)"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 15,
+   "text": "Air is brought to final condition of 22 °C DBT and 35% relative humidity form an initial condition of –3 °C DBT and 90% relative humidity. In order to achieve the final condition of air, it was preheated, adiabatically humidified to 80% RH and then reheated. If 1200 kg of air per hour are handled. Show the processes on psychrometric chart then find: (a) The capacity of heaters in kW. (b) The quantity of water consumed in kg/hr. (c) The humidifying efficiency of the humidifier.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٢) — 15 درجة — حل المسائل الآتية.",
+    "(B)"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 16,
+   "text": "It is required to design an air conditioning system for an industrial process of the following summer conditions: Outdoor conditions: 32 °C DBT and 65% RH. Required industrial conditions: 25 °C DBT and 60% RH. Amount of free air circulated: 250 m³/min. Cooling coil effective surface temperature: 13 °C. The required condition is achieved first by cooling and dehumidifying and then sensible heating to 25 °C DBT and 60% RH. Show the processes on psychrometric chart then calculate (a) The cooling capacity of the cooling coil in kW and its bypass factor. (b) The heating capacity of the heating coil in kW and surface temperature of the heating coil if the bypass factor is 0.3. (c) The mass of water vapor removed per hour.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٣) — 15 درجة — حل المسألة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 17,
+   "text": "Aided with clear sketch and psychrometric diagram explain the processes undergoing through return air, cooling coil, and re-heater A/C summer cycle.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٤) — 10 درجات.",
+    "(A)"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 18,
+   "text": "State equations determining the capacities of both cooling and heating coils.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٤) — 10 درجات.",
+    "(B)"
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 19,
+   "text": "A south facing top-floor office 5m×5m×3m is maintained at 22 °C db and 50% RH. The office is surrounded by adjacent offices to the east and west, a corridor to the north, while the southern face, that has a single-glazed window with dimensions 2m×3m, is exposed to solar radiation. There are 4 sedentary occupants and two continuously used computers having power consumptions of 200W. There is 1.25 air change per hour due to the natural infiltration of outdoor air. The adjacent offices, corridors, and office below are maintained at the same temperature as the considered office. The overall heat transfer coefficients of glass, external wall, internal wall, floor, and roof are 3.3, 0.33, 1.7, 1.5 and 0.4 W/m².K, respectively. The outside condition are 33 °C db and 60% RH. The solar radiation intensity (I_t) for roof and walls is 400 W/m², while absorption factor is 0.4. I_glass = 500 W/m² and shading coefficient is 0.4. Lighting power density (L_i) equals 25 W per m² of the roof. Air density equals 1.2 kg/m³, heat emission for human body is 80 W/person and the enthalpies of the inside and outside air are 43 and 83 kJ/kg, respectively. Calculate: (a) Transmission load. (b) Solar radiation load. (c) Light Load. (d) Ventilation load. (e) Occupancy Load. (f) Equipment load.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٥) — 20 درجة — حل المسألة الآتية."
+   ]
+  },
+  {
+   "paper_id": "ac-final-2026",
+   "number": 20,
+   "text": "For the duct system shown in the following figure, determine the system total pressure loss and fan power (Take η_m = 0.8 and η_e = 0.85). Use the equal friction method in which the fittings pressure losses should be determined by equivalent length approach. The fan inlet and outlet connection has inlet loss of 50 Pa and outlet loss of 20 Pa. The total pressure at each outlet for proper distribution is 25 Pa. For an exit fan velocity of 10 m/s, the corresponding pressure drop per unit duct length, based on the total volume flow rate, is equal to 1.5 Pa/m and the duct diameter lies in the range of 700-750 mm. According to the duct sizing chart, at a pressure drop of 1.5 Pa/m, the required diameters for flow rates of 1000 L/s, 2000 L/s, and 3000 L/s are in the ranges of 400–450 mm, 500–550 mm, and 600–650 mm, respectively. As air is extracted along the system, the airflow in the main duct decreases after each branch, leading to a reduction in duct size downstream. Thus, only the main duct is considered for size reduction. The equivation length (L_eq) for the T, Elbow 90 and reduction are 4.56 m, 4.56m and 1.52m, respectively.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning (2) — Course Code MPE — 4th year — 2025/2026 First — Final Exam — Date 11/1/2026 — 3 Hours — 6 questions — Total 90 marks.",
+    "السؤال (٦) — 15 درجة — حل المسألة الآتية.",
+    "شبكة الدكتات: مروحة عند A، أطوال A–B 9 m، B–C 5 m، C–D 5 m، D–E 7 m، E–F 1 m، مع مخارج G و H و F تصرف 1000 L/s لكل واحد وخرج J عند C بتصرف 1000 L/s، وسرعة الهواء في الدكت 10 m/s — الرسم في صفحة ٢ من الورقة."
    ]
   }
  ],
