@@ -6,7 +6,7 @@
  "papers": [
   {
    "id": "el2-mid-2026",
-   "title": "ميد ١٢/١١/٢٠٢٦ — كفاءة الطاقة",
+   "title": "ميد ١٢/١١/٢٠٢٦",
    "kind": "mid",
    "kind_ar": "ميد",
    "date": "٢٠٢٦",
@@ -16,11 +16,12 @@
     "exams/papers/elective-2/el2-mid-2026-p-01.jpg",
     "exams/papers/elective-2/el2-mid-2026-p-02.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "ميد ١٢/١١/٢٠٢٦ — ٣ أسئلة، الدرجة الكلية ٣٠، والمدة ساعة ونص. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Mechanical Power Eng. Dept.، Course Name: Elective (2) – Energy Conservation، Course Code: MPE 331، Term: Fall 2026-2027، Level: 3rd Year، Time: 1.5 hrs، No. of Questions: 3، No. of Pages: 2، Total mark: 30، Date: 12/11/2026». الورقة نضيفة."
   },
   {
    "id": "el2-final-2025",
-   "title": "فاينل ٢٣/١٢/٢٠٢٥ — كفاءة الطاقة",
+   "title": "فاينل ٢٣/١٢/٢٠٢٥ (كفاءة الطاقة)",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٥",
@@ -30,11 +31,12 @@
     "exams/papers/elective-2/el2-final-2025-p-01.jpg",
     "exams/papers/elective-2/el2-final-2025-p-02.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "فاينل ٢٣/١٢/٢٠٢٥ (كفاءة الطاقة) — ٦ أسئلة، الدرجة الكلية ٨٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Mechanical Power Eng. Dept.، Course Name: Elective (2) – Energy Conservation، Course Code: MPE 331، Term: Fall 2025-2026، Level: 3rd Year، Time: 3 hrs، No. of Questions: 6، No. of Pages: 2، Total mark: 80، Date: 23/12/2025». الورقة نضيفة."
   },
   {
    "id": "el2-final-storage-2025",
-   "title": "فاينل ٢٣/١٢/٢٠٢٥ — تخزين الطاقة",
+   "title": "فاينل ٢٣/١٢/٢٠٢٥ (تخزين الطاقة)",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٥",
@@ -44,11 +46,12 @@
     "exams/papers/elective-2/el2-final-storage-2025-p-01.jpg",
     "exams/papers/elective-2/el2-final-storage-2025-p-02.jpg"
    ],
-   "course": "تخزين الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "فاينل ٢٣/١٢/٢٠٢٥ (تخزين الطاقة) — ٨ أسئلة، الدرجة الكلية ٨٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Energy Storage Systems، Course Code: MPE 332، Final Exam, Fall 2025، Time: 3 hrs.، No. of Questions: 8، No. of Pages: 2، Total mark: 80، Date: 23/12/2025». الورقة عليها علامات إجابات بالقلم في أسئلة الاختيار من متعدد — سايبينها زي ما هي، ومش بننقل أي إجابات."
   },
   {
    "id": "el2-mid-2025",
-   "title": "ميد ١٢/١١/٢٠٢٥ — كفاءة الطاقة",
+   "title": "ميد ١٢/١١/٢٠٢٥",
    "kind": "mid",
    "kind_ar": "ميد",
    "date": "٢٠٢٥",
@@ -58,30 +61,22 @@
     "exams/papers/elective-2/el2-mid-2025-p-01.jpg",
     "exams/papers/elective-2/el2-mid-2025-p-02.jpg"
    ],
-   "course": "كفاءة الطاقة"
-  },
-  {
-   "id": "el2-mid-2025-ans",
-   "title": "ميد ١٢/١١/٢٠٢٥ — نموذج الإجابة",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٥",
-   "pages": 6,
-   "pdf": "exams/papers/elective-2/el2-mid-2025-ans.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/elective-2/el2-mid-2025-ans-p-01.jpg",
-    "exams/papers/elective-2/el2-mid-2025-ans-p-02.jpg",
-    "exams/papers/elective-2/el2-mid-2025-ans-p-03.jpg",
-    "exams/papers/elective-2/el2-mid-2025-ans-p-04.jpg",
-    "exams/papers/elective-2/el2-mid-2025-ans-p-05.jpg",
-    "exams/papers/elective-2/el2-mid-2025-ans-p-06.jpg"
-   ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "ميد ١٢/١١/٢٠٢٥ — ٣ أسئلة. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Elective (2) Energy conservation، Course Code: MPE 331، Level: 3th year، Department: Mech. Power Eng. Dept.، Term No.: First، Mid Exam، Date: 12/11/2025، Time: 1.5 hours، No. of Pages: 2، No. of Questions: 3». الورقة نفسها بنسخة تانية عليها الحلول (٦ صفحات) — موجودة كزرار «الحلول الأصلية» على نفس البطاقة.",
+   "downloads": [
+    {
+     "label": "ورقة الامتحان",
+     "pdf": "exams/papers/elective-2/el2-mid-2025.pdf"
+    },
+    {
+     "label": "نسخة عليها الحل (Model Answer)",
+     "pdf": "exams/papers/elective-2/el2-mid-2025-ans.pdf"
+    }
+   ]
   },
   {
    "id": "el2-mid-storage-2026",
-   "title": "ميد تخزين الطاقة ٢٠٢٥/٢٠٢٦",
+   "title": "ميد ١٣/١١/٢٠٢٥ (تخزين الطاقة)",
    "kind": "mid",
    "kind_ar": "ميد",
    "date": "٢٠٢٥",
@@ -92,17 +87,18 @@
     "exams/papers/elective-2/el2-mid-storage-2026-p-02.jpg",
     "exams/papers/elective-2/el2-mid-storage-2026-p-03.jpg"
    ],
-   "course": "تخزين الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "ميد ١٣/١١/٢٠٢٥ (تخزين الطاقة) — ٣ أسئلة (٦ + ١٠ + ٢٤ درجة)، على ٣ صفحات. الهيدر المطبوع: «Mid term Exam, Term 1, 2025/2026, Energy storage, 3rd year mechanical power، Thursday 13/11/2025, from 2:15 to 3:45, 123 students, place: m2 and m1». الورقة فيها خانات «الاسم/الفصل» وسطور فاضية تحت كل سؤال للحل، ومفيش حلول مكتوبة."
   },
   {
    "id": "el2-mid-storage-2025-ans",
-   "title": "ميد تخزين الطاقة ٢٠٢٤/٢٠٢٥ — نموذج الإجابة",
+   "title": "نموذج إجابة ميد تخزين الطاقة ٢٠٢٤/٢٠٢٥",
    "kind": "solved",
    "kind_ar": "حل",
    "date": "٢٠٢٤",
    "pages": 5,
    "pdf": "exams/papers/elective-2/el2-mid-storage-2025-ans.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "نموذج إجابة ميد تخزين الطاقة — الترم الأول ٢٠٢٤/٢٠٢٥ (Model Answer، ٥ صفحات). الورقة الأصلية (الأسئلة من غير حل) مش موجودة في الفولدر، فسايبينها كارت لوحدها بعنوان واضح إنها نموذج إجابة.",
    "images": [
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-01.jpg",
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-02.jpg",
@@ -110,17 +106,17 @@
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-04.jpg",
     "exams/papers/elective-2/el2-mid-storage-2025-ans-p-05.jpg"
    ],
-   "course": "تخزين الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
   },
   {
    "id": "el2-mid-2022-ans",
-   "title": "ميد ١٣/٤/٢٠٢٢ — نموذج الإجابة",
+   "title": "نموذج إجابة ميد ١٣/٤/٢٠٢٢",
    "kind": "solved",
    "kind_ar": "حل",
    "date": "٢٠٢٢",
    "pages": 5,
    "pdf": "exams/papers/elective-2/el2-mid-2022-ans.pdf",
-   "note": "أصلها من الفرقة الرابعة (مقرر Energy Conservation) — زي ما هي في الأصل، وفيها الحل.",
+   "note": "نموذج إجابة ميد ١٣/٤/٢٠٢٢ — Model (A)- Ans، ٤ أسئلة + سؤال بونص، والمدة ساعة، على ٥ صفحات. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Energy Conservation، Course Code: MPE 433، Level: 4th year، Term No.: 2nd، Midterm Exam، Date: 13/04/2022، Time: 1 hour، No. of Pages: 4، No. of Questions: 4 + Bonus Question». الورقة الأصلية (الأسئلة من غير حل) مش موجودة في الفولدر، فسايبينها كارت لوحدها بعنوان واضح إنها نموذج إجابة.",
    "images": [
     "exams/papers/elective-2/el2-mid-2022-ans-p-01.jpg",
     "exams/papers/elective-2/el2-mid-2022-ans-p-02.jpg",
@@ -128,11 +124,11 @@
     "exams/papers/elective-2/el2-mid-2022-ans-p-04.jpg",
     "exams/papers/elective-2/el2-mid-2022-ans-p-05.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
   },
   {
    "id": "el2-final-2021",
-   "title": "فاينل ٢٣/٦/٢٠٢١ — كفاءة الطاقة",
+   "title": "فاينل ٢٣/٦/٢٠٢١",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢١",
@@ -147,11 +143,12 @@
     "exams/papers/elective-2/el2-final-2021-p-06.jpg",
     "exams/papers/elective-2/el2-final-2021-p-07.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "فاينل ٢٣/٦/٢٠٢١ — ٥ أسئلة، والمدة ٣ ساعات، على ٧ صفحات (٦ + ورقة إجابة). الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Energy Conservation، Course Code: MPE 433، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Four، Final Exam، Date: 23/06/2021، Time: 3 hrs، No. of Pages: (6) + Answer Sheet، No. of Questions: 5». الورقة نضيفة."
   },
   {
    "id": "el2-final-2020",
-   "title": "فاينل ١٦/٧/٢٠٢٠ — كفاءة الطاقة",
+   "title": "فاينل ١٦/٧/٢٠٢٠",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٠",
@@ -167,32 +164,33 @@
     "exams/papers/elective-2/el2-final-2020-p-07.jpg",
     "exams/papers/elective-2/el2-final-2020-p-08.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "فاينل ١٦/٧/٢٠٢٠ — ٨ أسئلة، والمدة ٣ ساعات، على ٨ صفحات + ورقة إجابة، Model (1). الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Energy Conservation، Course Code: MPE 433، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Four، Final Exam، Date: 16/07/2020، Time: 3 hrs، No. of Pages: (8) + Answer Sheet، No. of Questions: Model (1)». الورقة نضيفة."
   },
   {
    "id": "comp-elective-2-final",
-   "title": "تجميعة فاينل — كفاءة الطاقة",
+   "title": "تجميعة فاينل — كفاءة الطاقة (Energy Efficiency)",
    "kind": "compilation",
    "kind_ar": "تجميعة مراجعة",
    "pages": 4,
    "pdf": "exams/papers/elective-2/comp-elective-2-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وفيديوهات وسكاشن لمادة كفاءة الطاقة (Energy Efficiency) من ZigZag، سايبينها زي ما هي جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/elective-2/comp-elective-2-final-p-01.jpg",
     "exams/papers/elective-2/comp-elective-2-final-p-02.jpg",
     "exams/papers/elective-2/comp-elective-2-final-p-03.jpg",
     "exams/papers/elective-2/comp-elective-2-final-p-04.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
   },
   {
    "id": "comp-elective-2-final-b",
-   "title": "تجميعة فاينل — تخزين الطاقة",
+   "title": "تجميعة فاينل — تخزين الطاقة (Energy Storage)",
    "kind": "compilation",
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/elective-2/comp-elective-2-final-b.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وفيديوهات لمادة تخزين الطاقة (Energy Storage) من ZigZag، سايبينها زي ما هي جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/elective-2/comp-elective-2-final-b-p-01.jpg",
     "exams/papers/elective-2/comp-elective-2-final-b-p-02.jpg",
@@ -200,23 +198,23 @@
     "exams/papers/elective-2/comp-elective-2-final-b-p-04.jpg",
     "exams/papers/elective-2/comp-elective-2-final-b-p-05.jpg"
    ],
-   "course": "تخزين الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
   },
   {
    "id": "comp-elective-2-mid",
-   "title": "تجميعة ميد — كفاءة الطاقة",
+   "title": "تجميعة ميد — كفاءة الطاقة (Energy Efficiency)",
    "kind": "compilation",
    "kind_ar": "تجميعة مراجعة",
    "pages": 4,
    "pdf": "exams/papers/elective-2/comp-elective-2-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة — مش ورقة امتحان: فهرسة محاضرات وفيديوهات وسكاشن لمادة كفاءة الطاقة (Energy Efficiency) من ZigZag، سايبينها زي ما هي جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/elective-2/comp-elective-2-mid-p-01.jpg",
     "exams/papers/elective-2/comp-elective-2-mid-p-02.jpg",
     "exams/papers/elective-2/comp-elective-2-mid-p-03.jpg",
     "exams/papers/elective-2/comp-elective-2-mid-p-04.jpg"
    ],
-   "course": "كفاءة الطاقة"
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
   }
  ]
 }

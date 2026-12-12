@@ -343,9 +343,10 @@
     {
      "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
      "term": "الترم الأول",
-     "slug": "elective-2",
+     "slug": "elective-2-q",
      "papers": "data/past-exams-papers/elective-2.json",
-     "papers_slug": "elective-2"
+     "papers_slug": "elective-2",
+     "data": "data/past-exams/elective-2-q.json"
     },
     {
      "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
