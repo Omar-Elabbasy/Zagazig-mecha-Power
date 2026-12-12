@@ -27,36 +27,6 @@
    ]
   },
   {
-   "id": "heat-comp-rev-5",
-   "title": "مراجعة فاينل — فاينل ٢٠٢٢ بالحل (٥/٥)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 19,
-   "pdf": "exams/papers/heat/heat-comp-rev-5.pdf",
-   "note": "مراجعة — ملفات «Final Revision» المنشورة مجانًا، ٥ أجزاء، فيها ملخص وحلول امتحانات — مش من عندنا.",
-   "images": [
-    "exams/papers/heat/heat-comp-rev-5-p-01.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-02.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-03.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-04.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-05.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-06.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-07.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-08.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-09.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-10.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-11.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-12.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-13.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-14.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-15.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-16.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-17.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-18.jpg",
-    "exams/papers/heat/heat-comp-rev-5-p-19.jpg"
-   ]
-  },
-  {
    "id": "heat-final-2018",
    "title": "فاينل ٢٠١٨",
    "kind": "final",
@@ -161,6 +131,44 @@
     "exams/papers/heat/heat-comp-rev-4-p-15.jpg",
     "exams/papers/heat/heat-comp-rev-4-p-16.jpg",
     "exams/papers/heat/heat-comp-rev-4-p-17.jpg"
+   ]
+  },
+  {
+   "id": "heat-final-2022",
+   "title": "فاينل ٢٦ يناير ٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٦ يناير ٢٠٢٢",
+   "pages": 19,
+   "pdf": "exams/papers/heat/heat-comp-rev-5.pdf",
+   "question_count": 70,
+   "note": "فاينل ٢٦ يناير ٢٠٢٢ — ٧٠ بند اختيار من متعدد، والمدة ٣ ساعات. المصدر كتاب مراجعة مطبوع (Final Revision 2022/2023 — «Final Exam 2022»)، مش السكان الأصلي للورقة: التاريخ والمدة مطبوعين في هيدر الورقة جوه الكتاب («Final Exam، Date: 26/1/2022، Time: 3 hr»)، ومفيش عليها هيدر جامعة. الإجابة الصح معلّمة في الكتاب بمربع رمادي على كل سؤال — الإجابات مش متنقلة. صفحات ٩–١٩ من الملف فيها الحل التفصيلي. الاختيارين (b) و(c) في سؤال ٤٧ مطبوعين بنفس القيمة «T = 456 °C» في الأصل، وسايبينهم زي ما هما. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "الأسئلة والحل من كتاب المراجعة (PDF)",
+     "file": "exams/papers/heat/heat-comp-rev-5.pdf"
+    }
+   ],
+   "images": [
+    "exams/papers/heat/heat-comp-rev-5-p-01.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-02.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-03.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-04.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-05.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-06.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-07.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-08.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-09.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-10.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-11.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-12.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-13.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-14.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-15.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-16.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-17.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-18.jpg",
+    "exams/papers/heat/heat-comp-rev-5-p-19.jpg"
    ]
   }
  ]
