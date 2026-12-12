@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 27,
- "paper_count": 7,
+ "question_count": 34,
+ "paper_count": 8,
  "papers": [
   {
    "id": "m1-01",
@@ -77,6 +77,19 @@
    "read_from": "صور صفحات الورقة الأصلية (٤ صفحات)",
    "note": "الملف ده جزئي: فيه سؤال ٢ وسؤال ٣ بس من ورقة فاينل ٢٠٢٣ لقسم التصميم، ومفيش هيدر جامعة ولا تاريخ مطبوع عليه — التاريخ جاي من اسم الملف بس فمسيبتوش في خانة التاريخ. الحلول مش منقولة، الأسئلة بس. ملاحظة: سؤال ٣ هنا هو نفسه سؤال ١ اللي في ملف «فاينل ٢٠٢٢ — سؤال ١ وسؤال ٤» (نفس ميكانيزم AB و BC)، فهو مكرر بين الورقتين زي ما هو في الأصل.",
    "pdf": "exams/papers/mechanics-1/m1-05.pdf"
+  },
+  {
+   "id": "m1-13",
+   "title": "كويز ٢",
+   "date": "",
+   "kind": "quiz",
+   "kind_ar": "كويز",
+   "course": "Mechanics (1)",
+   "pages": 3,
+   "question_count": 7,
+   "read_from": "سكرين شوتس من فورم جوجل (٣ صفحات)",
+   "note": "الورقة دي سكرين شوتس من فورم جوجل (Google Forms) — مش ورقة مطبوعة، ومفيش عليها تاريخ ولا هيدر. الأسئلة كلها على نفس القرص (12 kg وقطره 20 cm) وسؤال بعد سؤال بيقول «For the previous problem». الأرقام اللي كانت مكتوبة في خانات الإجابة (0.24 و118 و75 و90 و15 و23.54) دي إجابات الطالب اللي بعت الفورم، مش مفتاح إجابة رسمي، فمش منقولة. سؤال عن قوة الاحتكاك في أول صفحة تانية متقطع في الصورة (بدايته مش ظاهرة)، والصفحتين ٢ و٣ فيهم نفس السؤال مكرر (23.54)، فالسؤال ده محسوب مرة واحدة.",
+   "pdf": "exams/papers/mechanics-1/m1-13.pdf"
   },
   {
    "id": "quiz1",
@@ -418,6 +431,106 @@
    "options": [],
    "context": [],
    "note": "الرسم في الورقة: وصلة A-B-C، AB رأسي طوله 175 mm، المسافة الأفقية من B لـ C = 150 mm، والمسافة الرأسية بين A و C = 125 mm."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "1",
+   "text": "For the 12 kg disk shown, the coefficients of kinetic and static friction between the disk and the ground are 0.15 and 0.2 respectively. If the disk is pulled by a horizontal force P (P = 270 N) causing the disk to roll, what is the value of the mass moment of inertia of the shown disk (expressed in kg.m²)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "سؤال إجابة قصيرة (مش اختيار من متعدد) — خانة الإجابة في الصورة فيها رقم الطالب ومش منقول."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "2",
+   "text": "For the previous problem, assuming that, rolling occurs without slipping; what is the value of the normal reaction between the disk and the ground (expressed in Newtons to nearest integer)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "إجابة قصيرة — رقم الطالب في خانة الإجابة مش منقول."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "3",
+   "text": "For the previous problem, on the assumption that, rolling occurs without slipping; what is the disk's angular acceleration. (expressed in rad/sec2)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "إجابة قصيرة — رقم الطالب في خانة الإجابة مش منقول."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "4",
+   "text": "For the previous problem, assuming that, rolling occurs without slipping; what is the value of the friction force between the disk and the ground (expressed in Newtons)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "نص السؤال متقطع في أعلى الصفحة التانية في السكان (بدايته مش ظاهرة)، واتكتب هنا بالشكل اللي بيتوافق مع بداية السؤال في الصفحة الأولى."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "5",
+   "text": "For the previous problem, on the assumption that, rolling occurs without slipping; what is the acceleration of the mass center of the disk (expressed in m/sec2)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "إجابة قصيرة — رقم الطالب في خانة الإجابة مش منقول."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "6",
+   "text": "For the previous problem, for the condition that, rolling occurs without slipping; what will be the maximum value of the friction force between the disk and the ground (expressed in Newtons to nearest hundredth)?",
+   "options": [],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "إجابة قصيرة — رقم الطالب في خانة الإجابة مش منقول (23.54)، والسؤال ده مكرر في الصفحتين ٢ و٣."
+  },
+  {
+   "paper_id": "m1-13",
+   "paper_title": "كويز ٢",
+   "paper_date": "",
+   "paper_kind": "quiz",
+   "number": "7",
+   "text": "For the previous problem, will the disk roll with or without slipping?",
+   "options": [
+    {
+     "key": "A",
+     "text": "The disk will roll with slipping."
+    },
+    {
+     "key": "B",
+     "text": "The disk will roll without slipping."
+    }
+   ],
+   "context": [
+    "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
+   ],
+   "note": "الاختيار اللي الطالب مختاره في الفورم مش منقول."
   }
  ],
  "notes": [
@@ -425,5 +538,5 @@
   "الأسئلة متفَرّغة بالحرف من صور الورقتين، والأرقام اللي مكتوبة جنب كل سؤال في الورقة هي إجابات طالب على النموذج، فمسيبتها بره الملف.",
   "كل سؤال محتاج شكل الورقة (الرسم والبيانات) — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 24
+ "all_pages": 27
 }
