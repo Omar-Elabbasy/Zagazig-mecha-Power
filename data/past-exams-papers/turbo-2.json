@@ -240,15 +240,16 @@
   },
   {
    "id": "turbo-final-2018",
-   "title": "فاينل ٢٠١٨",
+   "title": "فاينل ٢٠١٧/٢٠١٨",
    "kind": "final",
-   "date": "٢٠١٨",
+   "date": "٢٠١٧/٢٠١٨",
    "pages": 2,
    "pdf": "exams/papers/turbo/turbo-final-2018.pdf",
    "images": [
     "exams/papers/turbo/turbo-final-2018-p-01.jpg",
     "exams/papers/turbo/turbo-final-2018-p-02.jpg"
-   ]
+   ],
+   "note": "الهيدر مكتوب فيه Fluid Machinery II والسنة 2017-2018 من غير شهر امتحان. ٥ أسئلة على صفحتين، عليهم شخبطة طالب مش متنقلة. الأسئلة كلها متنقلة في صفحة الأسئلة. الملف تحت exams/papers/turbo/."
   }
  ]
 }

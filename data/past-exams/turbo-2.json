@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 10,
- "question_count": 41,
+ "paper_count": 11,
+ "question_count": 46,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -125,6 +125,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo/turbo-final-2023.pdf",
    "note": "فاينل يناير ٢٠٢٣: ٤ أسئلة بدرجات (20 / 25 / 15 / 20). السؤال ٣ مطبوع جزئين (3.a) و(3.b) بدرجات 7+8، وكل جزء مسألة مستقلة، فاتفرغوا كسؤالين وأرقام الورقة محفوظة في وصف كل كارت. الملف ١١ صفحة: الأسئلة على الصفحات ١ و٣ و٧ و٨ والباقي حلول مطبوعة — الملف فيه الحلول الأصلية للورقة (حلول مطبعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. الحلول مش متنقلة. في السؤال ٢ المعطى المطبوع للمرور المتوسط للريشة 250 m/s، والحل المطبوع جواه بيستخدم 240 m/s — فرق في الورقة نفسها، والسؤال متنقل بالمعطى المطبوع. القوانين المطبوعة في السؤال ١ وجزء (3.a) متنقلة زي ما هي."
+  },
+  {
+   "id": "turbo-final-2018",
+   "title": "فاينل ٢٠١٧/٢٠١٨ — Fluid Machinery II",
+   "date": "٢٠١٧/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 5,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo/turbo-final-2018.pdf",
+   "note": "فاينل ٢٠١٧/٢٠١٨ — الهيدر مكتوب فيه Fluid Machinery II والسنة الدراسية 2017-2018، ومفيش شهر امتحان مطبوع، فالتاريخ سنة دراسية مش شهر. ٥ أسئلة على صفحتين، وكل سؤال فيه جزء «قارن بين» وجزء مسألة. السكان عليه شخبطة طالب بالقلم الأزرق (صحّات وأرقام زي Cu2 = 132.97 وU1 = 300 m/s مكتوبة بإيده على الرسم) — الشخبطة دي مش متنقلة، الأسئلة المطبوعة بس. جدول السؤال ٣ وجدول المطلوب فيه والرسومات مطبوعة في الورقة، والقيم المطبوعة اتنقلت زي ما هي."
   }
  ],
  "questions": [
@@ -793,6 +805,58 @@
    "context": [
     "هيدر الورقة: Turbo-machinery II — Mechanical power Department — 4th year Mechanical power — January. 2023 — Final Term exam — Time: 3-hr — Closed book exam — Examiners: Prof. M.H. Gobran & Dr. M. H. Emera.",
     "Question 4 [20 Marks] — ضاغط طرد مركزي، ٦ مطلوبات (i)–(vi)، آخرها على الصفحة اللي بعدها."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2018",
+   "number": 1,
+   "text": "A. Compare between centrifugal compressor and radial turbine. B. A centrifugal compressor has the following data: Inlet total temperature T01 = 300 K — Inlet total pressure P01 = 300 kPa — Impeller inlet mean diameter D1m = 0.3 m — Impeller outlet diameter D2 = 0.6 m — Rotational speed N = 10,000 rpm — Slip factor σ = 0.96 — Power input factor ψ = 1.04 — Inlet absolute speed C1 = 120 m/s — Outlet relative speed W2 = 0.95 W1 — Compressor efficiency ηc = 0.82 — Air mass flow rate ṁa = 20 kg/s. It is required to: 1- Draw the inlet and outlet velocity triangles. 2- Calculate absolute outlet speed C2. 3- Calculate the stator depth b2.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — Faculty of Engineering — Mechanical Power Engineering Department — 4th Year — Fluid Machinery II — 2017-2018 — Examiners: Professor Dr. Ahmed Fayez Elsayad & Associate Professor Dr. Mohamed Hassan Gobran.",
+    "Question (1) — جزء A مقارنة، وجزء B بيانات ضاغط طرد مركزي و٣ مطلوبات."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2018",
+   "number": 2,
+   "text": "A two-stage centrifugal compressor has the following data: πoverall = 9.0 , T01 = 300 K , ηstage = 0.85. It is required to compare the following two-design options: a. Equal stage pressure ratio (πstage 1 = πstage 2). b. Equal temperature rise per stage: (ΔT0)stage 1 ≠ (ΔT0)stage 2. Calculate for the two design cases: 1- Pressure ratios (πstage 1 , πstage 2). 2- Temperatures rise per stage [(ΔT0)stage 1 , (ΔT0)stage 2]. 3- Overall compressor efficiency (ηc).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — Faculty of Engineering — Mechanical Power Engineering Department — 4th Year — Fluid Machinery II — 2017-2018 — Examiners: Professor Dr. Ahmed Fayez Elsayad & Associate Professor Dr. Mohamed Hassan Gobran.",
+    "Question (2) — ضاغط طرد مركزي مرحلتين ومقارنة تصميمين."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2018",
+   "number": 3,
+   "text": "A multi-stage axial compressor has a constant casing radius as shown in figure below. It is rotating at a speed of 6,000 rpm. Flow enters the first stage axially (α1 = 0). It has the data listed in the table. It is required to calculate the unknown listed in the following table.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — Faculty of Engineering — Mechanical Power Engineering Department — 4th Year — Fluid Machinery II — 2017-2018 — Examiners: Professor Dr. Ahmed Fayez Elsayad & Associate Professor Dr. Mohamed Hassan Gobran.",
+    "Question (3) — ضاغط محوري متعدد المراحل بقطر casing ثابت، وجدول بيانات مطبوع.",
+    "جدول المعطيات المطبوع: Stage 1: r1 = 0.40 m ، r2 = 0.42 m ، Ca = 180 m/s ، rotor De Haller dHr = 0.72 ، stator De Haller dHs = 0.90. Stage 2: r1 = 0.43 m ، r2 = 0.44 m ، Ca = 180 m/s ، dHr = 0.80 ، dHs = 0.85.",
+    "الجدول المطلوب تكميله أعمدته: U1 (m/s) ، U2 (m/s) ، β1 ، β2 ، α2 ، α3 ، α1 ، Cu1 (m/s) ، Cu2 (m/s) ، ΔT0 (K) — لمرحلتين."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2018",
+   "number": 4,
+   "text": "A. Compare between axial compressors and centrifugal compressors. B. The nearby figure illustrates a compressor map for an axial compressor. The shown (S-C) line illustrates a constant rotational speed line, where (S) and (C) represent the surge and chocking points. Consider a single stage having a constant inlet absolute angle α1 = 30°. The inlet total temperature and pressure are: T01 = 300 K , P01 = 101 kPa. Inlet flow area is A1 = 0.2 m². It is required to: a. Define surge, rotating stall and choking conditions. b. Calculate the mass flow rate at the chocking point (C). c. At the surge point (S), the axial velocity is (Ca1)s = 150 m/s, Calculate the mass flow rate at (S).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — Faculty of Engineering — Mechanical Power Engineering Department — 4th Year — Fluid Machinery II — 2017-2018 — Examiners: Professor Dr. Ahmed Fayez Elsayad & Associate Professor Dr. Mohamed Hassan Gobran.",
+    "Question (4) — جزء A مقارنة، وجزء B خريطة ضاغط محوري ونقطتي surge و choking."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2018",
+   "number": 5,
+   "text": "A. Compare between radial and axial turbines. B. An axial turbine stage is to be designed by Free vortex method. It has the following data: Rotational speed: N = 3000 rpm — Hub and tip diameters are: Dh = 600 mm , Dt = 1000 mm — Rotor absolute and relative inlet angles at hub: α2h = 65° , β2h = 50° — Rotor relative outlet angle at hub: β3h = 50°. It is required to calculate: a. Axial speed (Ca). b. Rotor absolute outlet angle at hub: α3h. c. Flow angles at mean section α2m , β2m , α3m , β3m.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — Faculty of Engineering — Mechanical Power Engineering Department — 4th Year — Fluid Machinery II — 2017-2018 — Examiners: Professor Dr. Ahmed Fayez Elsayad & Associate Professor Dr. Mohamed Hassan Gobran.",
+    "Question (5) — جزء A مقارنة، وجزء B تصميم مرحلة تربينة محورية بطريقة free vortex."
    ]
   }
  ],
