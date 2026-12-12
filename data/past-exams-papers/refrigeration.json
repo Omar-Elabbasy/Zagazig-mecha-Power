@@ -249,13 +249,13 @@
   },
   {
    "id": "refrig-final-2016-2017",
-   "title": "فاينل ٢٠١٦/٢٠١٧",
+   "title": "فاينل ٩ يناير ٢٠١٦",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٦",
+   "date": "٩ يناير ٢٠١٦",
    "pages": 15,
    "pdf": "exams/papers/refrigeration/refrig-final-2016-2017.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "٦ أسئلة (15/20/15/5/20/5). الملف ١٥ صفحة: الورقة المطبوعة صفحتين + كارت R22 + حلول ورسومات — الحلول مش متنقلة.",
    "images": [
     "exams/papers/refrigeration/refrig-final-2016-2017-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2016-2017-p-02.jpg",
@@ -272,7 +272,8 @@
     "exams/papers/refrigeration/refrig-final-2016-2017-p-13.jpg",
     "exams/papers/refrigeration/refrig-final-2016-2017-p-14.jpg",
     "exams/papers/refrigeration/refrig-final-2016-2017-p-15.jpg"
-   ]
+   ],
+   "question_count": 6
   },
   {
    "id": "refrig-final-2015",
