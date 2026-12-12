@@ -1,0 +1,23 @@
+{
+ "subject": "الآلات الكهربية والتحكم — Electrical Machines & Control (EPC 104)",
+ "term": "الترم الثاني",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "ctrl-final-2023",
+   "title": "فاينل ٢٠/٦/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 4,
+   "pdf": "exams/papers/control-1/ctrl-final-2023.pdf",
+   "images": [
+    "exams/papers/control-1/ctrl-final-2023-p-01.jpg",
+    "exams/papers/control-1/ctrl-final-2023-p-02.jpg",
+    "exams/papers/control-1/ctrl-final-2023-p-03.jpg",
+    "exams/papers/control-1/ctrl-final-2023-p-04.jpg"
+   ]
+  }
+ ]
+}
