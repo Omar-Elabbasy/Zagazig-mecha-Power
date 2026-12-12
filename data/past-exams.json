@@ -93,6 +93,13 @@
      "slug": "control-1",
      "papers": "data/past-exams-papers/control-1.json",
      "papers_slug": "control-1"
+    },
+    {
+     "course": "القضايا المعاصرة (اختياري جامعة)",
+     "term": "الترم الأول",
+     "slug": "qadaya-1",
+     "papers": "data/past-exams-papers/qadaya-1.json",
+     "papers_slug": "qadaya-1"
     }
    ]
   },

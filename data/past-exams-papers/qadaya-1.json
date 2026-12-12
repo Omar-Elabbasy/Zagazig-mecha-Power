@@ -1,0 +1,92 @@
+{
+ "subject": "القضايا المعاصرة — Contemporary Issues (اختياري جامعة)",
+ "term": "الترم الأول",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "comp-qad1-bank",
+   "title": "بنك أسئلة — القضايا المجتمعية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 24,
+   "pdf": "exams/papers/qadaya-1/comp-qad1-bank.pdf",
+   "note": "بنك أسئلة مجاب — مكتوب في أوله إنه لمقرر القضايا المجتمعية (كلية التربية النوعية)، ومش من عندنا.",
+   "images": [
+    "exams/papers/qadaya-1/comp-qad1-bank-p-01.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-02.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-03.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-04.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-05.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-06.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-07.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-08.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-09.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-10.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-11.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-12.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-13.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-14.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-15.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-16.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-17.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-18.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-19.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-20.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-21.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-22.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-23.jpg",
+    "exams/papers/qadaya-1/comp-qad1-bank-p-24.jpg"
+   ]
+  },
+  {
+   "id": "comp-qad1-exam1",
+   "title": "أسئلة امتحان مجابة",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/qadaya-1/comp-qad1-exam1.pdf",
+   "note": "أسئلة اختيار من متعدد مجابة — الورقة من غير تاريخ ومن غير كود مقرر، زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/qadaya-1/comp-qad1-exam1-p-01.jpg",
+    "exams/papers/qadaya-1/comp-qad1-exam1-p-02.jpg",
+    "exams/papers/qadaya-1/comp-qad1-exam1-p-03.jpg",
+    "exams/papers/qadaya-1/comp-qad1-exam1-p-04.jpg"
+   ]
+  },
+  {
+   "id": "comp-qad1-sol1",
+   "title": "حل امتحان ١",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 5,
+   "pdf": "exams/papers/qadaya-1/comp-qad1-sol1.pdf",
+   "note": "أسئلة اختيار من متعدد مجابة — الورقة من غير تاريخ ومن غير كود مقرر، زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/qadaya-1/comp-qad1-sol1-p-01.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol1-p-02.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol1-p-03.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol1-p-04.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol1-p-05.jpg"
+   ]
+  },
+  {
+   "id": "comp-qad1-sol2",
+   "title": "حل امتحان ٢",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 7,
+   "pdf": "exams/papers/qadaya-1/comp-qad1-sol2.pdf",
+   "note": "أسئلة اختيار من متعدد مجابة — الورقة من غير تاريخ ومن غير كود مقرر، زي ما هي في الأصل.",
+   "images": [
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-01.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-02.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-03.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-04.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-05.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-06.jpg",
+    "exams/papers/qadaya-1/comp-qad1-sol2-p-07.jpg"
+   ]
+  }
+ ]
+}
