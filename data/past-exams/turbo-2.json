@@ -1,0 +1,36 @@
+{
+ "subject": "آلات الموائع (2) — تربو 2",
+ "generated_at": "2026-12-12",
+ "paper_count": 1,
+ "question_count": 1,
+ "papers": [
+  {
+   "id": "turbo-mid-2022",
+   "title": "ميد نوفمبر ٢٠٢٢ — Turbo-machinery II",
+   "date": "نوفمبر ٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 4,
+   "question_count": 1,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo-2/turbo-mid-2022.pdf",
+   "note": "الورقة سؤال تصميم واحد بعشر نقاط (i–x) على صفحة ١، والباقي حل. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. صفحات ٢ و٣ حل مطبوع على الكمبيوتر، وصفحة ٤ رسومات سرعات (velocity diagrams) بخط اليد عند hub وmean وtip. الهيدر مطبوع NOV. 2022 من غير يوم، والتاريخ اتكتب زي ما هو. جدول بيانات المرحلة (Um وῳm وΨm وζ وηP وλ) مطبوع في الورقة، واتنقل زي ما هو."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "turbo-mid-2022",
+   "number": 1,
+   "text": "30 kg/s atmospheric air enters a single stage axial flow compressor, without inlet guide vane. The stage has the following data (see the paper for the table): Mean blade speed Um = 240 m/s — Mean radius flow coefficient ῳm = 0.6 — Mean radius stage loading coefficient Ψm = 0.4 — Hub-to-tip ratio ζ = 0.5 — polytropic efficiency ηP = 0.88 — work done factor λ = 0.9. Assuming free vortex design, calculate: i. The stage pressure ratio — ii. The stage isentropic efficiency — iii. hub, mean and tip radii — iv. The degree of reaction at mean, hub and tip radii — v. The compressor rotational speed, N — vi. The flow and stage loading coefficients at hub and tip radii — vii. blade twist angle (β1t − β1h) — viii. Draw the velocity diagrams at hub, mean and tip radii — ix. De-Haller at mean, hub and tip radii — x. If ten of such stage (equal work for each) are used to construct multi-stage compressor, calculate: - Compressor overall pressure ratio — - The compressor isentropic efficiency — - The Power required to drive the compressor assuming ηm = 0.92",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Mechanical power Department — 4th year Mechanical power — Turbo-machinery II — Mid Term exam — NOV. 2022 — Time: 1-hr — Closed book exam — Examiner: Prof. M.H. Gobran.",
+    "السؤال الوحيد في الورقة (صفحة ١).",
+    "مع أطيب تمنياتي بالتوفيق"
+   ]
+  }
+ ],
+ "notes": [
+  "الأسئلة هنا متنقّلة بالحرف من الأوراق المطبوعة. كل ورقة تحتها اسمها وتاريخها من هيدرها، والورقة اللي فيها حلول أصلية بيبقى مكتوب عليها كده صريح."
+ ]
+}
