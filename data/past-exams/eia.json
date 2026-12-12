@@ -1,10 +1,74 @@
 {
  "subject": "الأثر البيئي للمشروعات (EIA)",
  "generated_at": "2026-12-12",
- "paper_count": 0,
- "question_count": 0,
- "papers": [],
- "questions": [],
+ "paper_count": 1,
+ "question_count": 5,
+ "papers": [
+  {
+   "id": "eia-final-2017",
+   "title": "فاينل يونيو ٢٠١٧ — Environmental Impact Assessment",
+   "date": "يونيو ٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 5,
+   "course": "الأثر البيئي للمشروعات (EIA)",
+   "pdf": "exams/papers/eia/eia-final-2017.pdf",
+   "note": "فاينل ٢٠١٧ — ٥ أسئلة، كل سؤال ٨ درجات، وكل سؤال فيه أجزاء (A) و(B) و(C) و(د). الهيدر مكتوب فيه Department: Mechanical Design and production — يعني القسم مش ميكانيكا باور، وده مسجل هنا. المعادلات المطبوعة في السؤال ٤ (σy وσz) اتنقلت زي ما هي."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "eia-final-2017",
+   "number": 1,
+   "text": "(A) Explain the main sources of industrial wastewater, and mention the harmful effects of water pollution. (B) Explain the main tools of EIA implementation. (C) Mention the main sources of Air pollution and explain the harmful effects of SO2. (D) A stream flowing at 1000 m³/min has an industrial plant flowing into it at 100 L/S. The concentration of chlorides in the stream is 0.001 g/L and the plant's concentration is 70 mg/L. Find the concentration of chlorides downstream of the mixing point. Assume: the chloride is a conservative substance, and the process is steady state.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
+    "Question (1) (8 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2017",
+   "number": 2,
+   "text": "(A) Mention the characteristics of environmental impacts. (B) Explain the main methods for Post-combustion Air Emission Control. (C) Determine the stoichiometric air to fuel ratio for a fuel containing 35% by weight Octane (C8H18), 35% by weight Methanol (CH3OH), and Ethanol (C2H5OH), in kg of air per kg of fuel. Assume that oxygen in air 21% by volume. (Atomic mass C=12, O=16, H=1, molar mass of Air=28.82). (D) Consider a power plant stack with a diameter of ds = 1.4 m and the stack emission gas is discharged at a speed of vs = 7 m/s. Assume horizontal wind speed u = 1 m/s, and surrounding air temperature is Ta = 295 K. Plot the plume rise downwind the emission source for discharge temperature of Ts = 475 K.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
+    "Question (2) (8 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2017",
+   "number": 3,
+   "text": "(A) Mention the main sources of Air pollution impact during the operation of steel plant industry, and how this impact could be mitigated. (B) Explain the major steps of EIA process, and mention the methods of screening. (C) Define project alternatives, and Mention the main types of alternatives. (D) Dry air at 27 °C has 79% N2 and 21% O2 by volume. What is the concentration of each component in ppm and μg/m³. (Atomic mass N=14, O=16)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
+    "Question (3) (8 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2017",
+   "number": 4,
+   "text": "(A) Explain the main Methods of mitigation. (2 marks) (B) 1000 g of C10H20NS is burned completely to CO2, H2O, NO, and SO2. Assume that there is no formation of thermal NO, and oxygen in air is 21% by volume. Calculate the air fuel ratio and determine the masses of NO, and SO2 produced (C=12, N=14, S=32, H=1, Molar mass of Air = 28.82). (3 marks) (C) For power plant at rural area has a stack of 150 m high with an inner diameter of 2 m. Continuously discharges SO2 into the atmosphere at a concentration of 120 mg/m³, and the discharge of air flow rate is 3 million m³/hr. The plume rise is 80 m. On a slightly sunny day, the wind speed at 10 m high is about 5.5 m/s. assume z0 = 0.25. Ignore the chemical reactions in the atmosphere, and estimate. (a) The SO2 concentration at the center of the plume 3 km downwind from the stack. (b) The SO2 concentration on the ground level under the plume centerline at 7 km downwind. (3 marks) المعادلات المطبوعة: σy = 0.11x/√(1 + 0.0001x) , σz = 0.08x/√(1 + 0.0002x)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
+    "Question (4) (8 marks)."
+   ]
+  },
+  {
+   "paper_id": "eia-final-2017",
+   "number": 5,
+   "text": "(A) Compare between: (4 marks) Primary and Secondary air pollutants — Stable and Unstable atmosphere — Checklists and Matrices for identification — Fuel Cleaning and Fuel Substitution. (B) Mention the Main Steps of the EIA Review. (2 marks) (C) A power plant burns coal at a rate of 5,000 tons/day. The coal has 4% of ash content and 4% of sulfur content by weight. Calculate the amount of calcium oxide (CaO) needed to capture 90% of the Sulfur dioxide. Atomic mass of Ca = 40, C=12, O=16, S=32. (2 marks)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Design and production — Course Name: Environmental Impact Assessment — Course Code: 402 — Academic year: 2016-2017 — Final Exam — Date: 7/6/2017 — Exam Time: 2 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 40.",
+    "Question (5) (8 marks)."
+   ]
+  }
+ ],
  "notes": [
   "الأسئلة هنا متنقّلة بالحرف من الأوراق المطبوعة. كل ورقة تحتها اسمها وتاريخها من هيدرها، والورقة اللي فيها حلول أصلية بيبقى مكتوب عليها كده."
  ]

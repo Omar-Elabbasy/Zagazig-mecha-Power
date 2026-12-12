@@ -94,16 +94,16 @@
   },
   {
    "id": "eia-final-2017",
-   "title": "فاينل ٢٠١٧",
+   "title": "فاينل يونيو ٢٠١٧",
    "kind": "final",
-   "date": "مايو ٢٠١٧",
+   "date": "يونيو ٢٠١٧",
    "pages": 2,
    "pdf": "exams/papers/eia/eia-final-2017.pdf",
    "images": [
     "exams/papers/eia/eia-final-2017-p-01.jpg",
     "exams/papers/eia/eia-final-2017-p-02.jpg"
    ],
-   "note": "الورقة دي أصلها من قسم التصميم الميكانيكي (كود 402) — موجودة هنا لأنها في ملفات رابعة."
+   "note": "٥ أسئلة × ٨ درجات. الهيدر مكتوب فيه Department: Mechanical Design and production، مسجل في نوت صفحة الأسئلة. الأسئلة كلها متنقلة."
   }
  ]
 }
