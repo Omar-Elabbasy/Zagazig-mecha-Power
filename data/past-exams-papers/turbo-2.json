@@ -36,17 +36,18 @@
   },
   {
    "id": "turbo-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل يناير ٢٠٢٦",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
+   "date": "يناير ٢٠٢٦",
    "pages": 3,
    "pdf": "exams/papers/turbo-2/turbo-final-2026.pdf",
    "images": [
     "exams/papers/turbo-2/turbo-final-2026-p-01.jpg",
     "exams/papers/turbo-2/turbo-final-2026-p-02.jpg",
     "exams/papers/turbo-2/turbo-final-2026-p-03.jpg"
-   ]
+   ],
+   "note": "السؤال الأول مش موجود في السكان — الملف بيبدأ من Question 2، وترتيب الصفحات (Page 1 / Page 2 / 3/3) والبرواز المختلِف على آخر صفحة مذكورين في نوت صفحة الأسئلة. فيه سؤالين مرقمين «Question 3» في الورقة، والأسئلة اللي موجودة متنقلة."
   },
   {
    "id": "turbo-comp-mid",
