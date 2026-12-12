@@ -6,7 +6,7 @@
  "papers": [
   {
    "id": "turbo1-final-2026",
-   "title": "فاينل ٢٠٢٦",
+   "title": "فاينل ٢/٦/٢٠٢٦",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٦",
@@ -16,7 +16,8 @@
     "exams/papers/turbo-1/turbo1-final-2026-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2026-p-02.jpg",
     "exams/papers/turbo-1/turbo1-final-2026-p-03.jpg"
-   ]
+   ],
+   "note": "فاينل ٢/٦/٢٠٢٦ — ٦ أسئلة على ٣ صفحات، الدرجة الكلية ٩٠، والمدة ٣ ساعات. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Third year، Course Name: Turbo-Machines (1)، Final-Term، Date: 02/06/2026، Time: 3 hrs، No. of Questions: 6، No. of Pages: 3، Full Mark: 90». الورقة مطبوعة ونضيفة من غير أي كتابة بخط اليد. ملاحظة على الأصل: الفوتر في الصفحة الأولى والتانية مطبوع غلط «3 of 3 Page» بدل رقم الصفحة الصح — سايبينه زي ما هو."
   },
   {
    "id": "turbo1-mid-2026",
@@ -29,35 +30,21 @@
    "images": [
     "exams/papers/turbo-1/turbo1-mid-2026-p-01.jpg",
     "exams/papers/turbo-1/turbo1-mid-2026-p-02.jpg"
-   ]
-  },
-  {
-   "id": "turbo1-mid-2026-ans",
-   "title": "ميد ٥/٤/٢٠٢٦ — نموذج الإجابة",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٦",
-   "pages": 2,
-   "pdf": "exams/papers/turbo-1/turbo1-mid-2026-ans.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/turbo-1/turbo1-mid-2026-ans-p-01.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2026-ans-p-02.jpg"
-   ]
-  },
-  {
-   "id": "turbo1-mid-2026-sol",
-   "title": "حل ميد ٥/٤/٢٠٢٦",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٦",
-   "pages": 3,
-   "pdf": "exams/papers/turbo-1/turbo1-mid-2026-sol.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-01.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-02.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2026-sol-p-03.jpg"
+   ],
+   "note": "ميد ٥/٤/٢٠٢٦ — سؤالين على صفحتين، الدرجة الكلية ٣٠، والمدة ٤٥ دقيقة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechanical Power، Academic year: Third، Course Name: Turbo-Machines (1)، Exam: Mid-Term Exam، Date: 05/04/2026، Time: 45 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree» — والورقة في الأصل على صفحتين. الورقة مطبوعة ونضيفة. ملاحظة على الأصل: الفوتر مطبوع غلط «2 of 1Page» في الصفحة الأولى و«2 of 2Page» في التانية. في الدرايف كمان نسخة من نفس الورقة عليها الحل بخط اليد، وكراسة حلول بخط اليد بتحل نفس الأسئلة — مرفوعين كأزرار تحميل تانية على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/turbo-1/turbo1-mid-2026.pdf"
+    },
+    {
+     "label": "نسخة عليها الحل بخط اليد (نموذج الإجابة)",
+     "file": "exams/papers/turbo-1/turbo1-mid-2026-ans.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/turbo-1/turbo1-mid-2026-sol.pdf"
+    }
    ]
   },
   {
@@ -71,7 +58,8 @@
    "images": [
     "exams/papers/turbo-1/turbo1-final-2025-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2025-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٢٤/٥/٢٠٢٥ — ٥ أسئلة على صفحتين، الدرجة الكلية ٩٠، والمدة ٣ ساعات، ومكتوب في الهيدر «3rd year». الهيدر المطبوع: «Date: 2025-05-24، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 90». الورقة عليها علامات وأقلام رصاص بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد. الملف عليه ووتر مارك CamScanner «الممسوحة ضوئيًا بـ» — سايبينه زي ما هو."
   },
   {
    "id": "turbo1-mid-2025",
@@ -84,7 +72,8 @@
    "images": [
     "exams/papers/turbo-1/turbo1-mid-2025-p-01.jpg",
     "exams/papers/turbo-1/turbo1-mid-2025-p-02.jpg"
-   ]
+   ],
+   "note": "ميد ٦/٤/٢٠٢٥ — ٣ أسئلة على صفحتين، الدرجة الكلية ٣٠، والمدة ٩٠ دقيقة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechatronics Eng. Prog.، Academic year: 3rd Mech Power، Course Name: Turbo-Machinery، Exam: Mid-term Exam، Date: 2025-04-06، Time: 90 mins.، No. of Pages: 2، No. of Questions: 3، Full Mark: 30»، والممتحن Assoc. Prof. Mohamed Said Emeara. الورقة مطبوعة ونضيفة. الملف عليه ووتر مارك CamScanner — سايبينه زي ما هو."
   },
   {
    "id": "turbo1-final-2024",
@@ -99,11 +88,12 @@
     "exams/papers/turbo-1/turbo1-final-2024-p-02.jpg",
     "exams/papers/turbo-1/turbo1-final-2024-p-03.jpg",
     "exams/papers/turbo-1/turbo1-final-2024-p-04.jpg"
-   ]
+   ],
+   "note": "فاينل ٢٥/٥/٢٠٢٤ — ٦ أسئلة على ٤ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 2024-05-25، Time: 3 hrs، No. of Pages: 4، No. of Questions: 6، Full Mark: 100». الورقة عليها شخبطة وقوانين بخط يد طالب على الصفحات — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد. ملاحظة على الأصل: ترقيم الأسئلة في الورقة نفسها مش متسلسل — «Question Five (20 points)» جوّاها 4-1 و4-2، و«Question Six (20 points)» جوّاها 5-1 و5-2 — سايبينه زي ما هو."
   },
   {
    "id": "turbo1-final-2023",
-   "title": "فاينل ٢٠٢٣",
+   "title": "فاينل ١٠/٦/٢٠٢٣",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٣",
@@ -112,7 +102,8 @@
    "images": [
     "exams/papers/turbo-1/turbo1-final-2023-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2023-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ١٠/٦/٢٠٢٣ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 2023-06-10، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100»."
   },
   {
    "id": "turbo1-mid-2023",
@@ -125,23 +116,17 @@
    "images": [
     "exams/papers/turbo-1/turbo1-mid-2023-p-01.jpg",
     "exams/papers/turbo-1/turbo1-mid-2023-p-02.jpg"
-   ]
-  },
-  {
-   "id": "turbo1-mid-2023-sol",
-   "title": "حل ميد ٢٠٢٣",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٣",
-   "pages": 5,
-   "pdf": "exams/papers/turbo-1/turbo1-mid-2023-sol.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-01.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-02.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-03.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-04.jpg",
-    "exams/papers/turbo-1/turbo1-mid-2023-sol-p-05.jpg"
+   ],
+   "note": "ميد ١/٤/٢٠٢٣ — ٤ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ساعة. الهيدر المطبوع: «Zagazig University — Faculty of Engineering، Department: Mechanical power Eng.، Academic year: 3rd year، Course Name: Theory of turbomachinery، Exam: midterm Exam، Date: April 1, 2023، Time: 1 hr، No. of Pages: 2، No. of Questions: 4، Full Mark: 100». في الدرايف كراسة حلول بخط اليد عنوانها «Solution (mid-term 2023)» بتحل أسئلة الورقة دي — مرفوعة كزر تحميل تاني على نفس البطاقة. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. الملف عليه ووتر مارك CamScanner — سايبينه زي ما هو.",
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/turbo-1/turbo1-mid-2023.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/turbo-1/turbo1-mid-2023-sol.pdf"
+    }
    ]
   },
   {
@@ -156,7 +141,7 @@
     "exams/papers/turbo-1/turbo1-final-2022-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2022-p-02.jpg"
    ],
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا."
+   "note": "فاينل ٢٥/٦/٢٠٢٢ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 25/06/2022، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree». الورقة عليها إجابات بخط يد طالب بالقلم الأزرق — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد."
   },
   {
    "id": "turbo1-mid-2022",
@@ -166,14 +151,14 @@
    "date": "٢٠٢٢",
    "pages": 1,
    "pdf": "exams/papers/turbo-1/turbo1-mid-2022.pdf",
-   "note": "الورقة دي فيها كتابة بخط اليد — زي ما هي في الأصل.",
+   "note": "ميد ٩/٤/٢٠٢٢ — سؤالين على صفحة واحدة، الدرجة الكلية ٣٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: «Date: 09/04/2022، Time: 60 min.، No. of Pages: 1، No. of Questions: 2، Full Mark: 30 degree». الورقة عليها علامات رصاص بسيطة — سايبينها زي ما هي.",
    "images": [
     "exams/papers/turbo-1/turbo1-mid-2022-p-01.jpg"
    ]
   },
   {
    "id": "turbo1-final-2021",
-   "title": "فاينل ٢٠٢١",
+   "title": "فاينل ١٥/٦/٢٠٢١",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢١",
@@ -182,11 +167,12 @@
    "images": [
     "exams/papers/turbo-1/turbo1-final-2021-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2021-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ١٥/٦/٢٠٢١ — ٥ أسئلة على صفحتين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 15/6/2021، Time: 3 hrs، No. of Pages: 2، No. of Questions: 5، Full Mark: 100 degree». الورقة عليها حلول بخط يد طالب (أحمر ورصاص) — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد."
   },
   {
    "id": "turbo1-final-2017",
-   "title": "فاينل ٢٠١٧",
+   "title": "فاينل ١٣/٦/٢٠١٧",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠١٧",
@@ -196,41 +182,8 @@
     "exams/papers/turbo-1/turbo1-final-2017-p-01.jpg",
     "exams/papers/turbo-1/turbo1-final-2017-p-02.jpg",
     "exams/papers/turbo-1/turbo1-final-2017-p-03.jpg"
-   ]
-  },
-  {
-   "id": "comp-turbo-1-final",
-   "title": "تجميعة فاينل — التربومشينري 1",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 7,
-   "pdf": "exams/papers/turbo-1/comp-turbo-1-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
-   "images": [
-    "exams/papers/turbo-1/comp-turbo-1-final-p-01.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-02.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-03.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-04.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-05.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-06.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-final-p-07.jpg"
-   ]
-  },
-  {
-   "id": "comp-turbo-1-mid",
-   "title": "تجميعة ميد — التربومشينري 1",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 5,
-   "pdf": "exams/papers/turbo-1/comp-turbo-1-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
-   "images": [
-    "exams/papers/turbo-1/comp-turbo-1-mid-p-01.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-mid-p-02.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-mid-p-03.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-mid-p-04.jpg",
-    "exams/papers/turbo-1/comp-turbo-1-mid-p-05.jpg"
-   ]
+   ],
+   "note": "فاينل ١٣/٦/٢٠١٧ — ٥ أسئلة على ٣ صفحات، الدرجة الكلية ١٠٠، والمدة ٣ ساعات. الهيدر المطبوع: «Date: 13/6/2017، Time: 3 hrs، No. of Pages: 3، No. of Questions: 5، Full Mark: 100 degree، Course Name: Fluid Machines (1)». الممتحنين: Prof. Nabil H. Mostafa، Asso. Prof. Mohamed H. Gobran، Dr. Mostafa M. Ibrahim."
   }
  ]
 }
