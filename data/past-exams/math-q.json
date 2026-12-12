@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صورة الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12T11:41:57",
- "question_count": 311,
- "paper_count": 7,
+ "question_count": 382,
+ "paper_count": 10,
  "papers": [
   {
    "id": "math-mid-2018",
@@ -66,6 +66,19 @@
    "pdf": "exams/papers/math/math-final-2018.pdf"
   },
   {
+   "id": "math-mid-2019",
+   "title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "date": "٠٩/١١/٢٠١٩",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Engineering Mathematics",
+   "pages": 3,
+   "question_count": 28,
+   "read_from": "image",
+   "note": "ورقة قسم الهندسة الكهربية (First Elect. Eng.) — كود EMP 101، نفس المقرر — زي ما هي في الأصل. سؤال ١٥: الاختيارين (a) و(d) مطبوعين بنفس القيم (m₁=12, m₂=81)، وسؤال ١٧: الاختيارين (a) و(d) مطبوعين بنفس الشكل — منقولين زي ما هما.",
+   "pdf": "exams/papers/math/math-mid-2019.pdf"
+  },
+  {
    "id": "math-final-2019",
    "title": "فاينل ٢٨/١٢/٢٠١٩ — نموذج ٧٠٣٢",
    "date": "٢٨/١٢/٢٠١٩",
@@ -77,6 +90,32 @@
    "read_from": "image",
    "note": "الورقة الأصلية EMP101 من ملف فيه ست امتحانات؛ المعادلات صور فاتقرت من الصور.",
    "pdf": "exams/papers/math/math-final-2019.pdf"
+  },
+  {
+   "id": "math-mid-2020",
+   "title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "date": "١٢/١٢/٢٠٢٠",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Engineering Mathematics",
+   "pages": 2,
+   "question_count": 19,
+   "read_from": "image",
+   "note": "ورقة EMP 102a (First Mech. Eng.) — نفس المقرر — زي ما هي في الأصل.",
+   "pdf": "exams/papers/math/math-mid-2020.pdf"
+  },
+  {
+   "id": "math-mid-2021",
+   "title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "date": "٢٨/١١/٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "course": "Engineering Mathematics",
+   "pages": 3,
+   "question_count": 24,
+   "read_from": "image",
+   "note": "ورقة EMP 102a (First Civil & Mech. Eng.) — نفس المقرر — زي ما هي في الأصل.",
+   "pdf": "exams/papers/math/math-mid-2021.pdf"
   },
   {
    "id": "math-final-2021",
@@ -4602,6 +4641,818 @@
    ]
   },
   {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "Determine if the differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Partial, NonLinear d. e"
+    },
+    {
+     "key": "b",
+     "text": "Ordinary, Linear d. e"
+    },
+    {
+     "key": "c",
+     "text": "Partial, Linear d. e"
+    },
+    {
+     "key": "d",
+     "text": "Ordinary, NonLinear d. e"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: ∂³u/∂x³ + ∂³u/∂y³ + y⁵(∂u/∂x)³ + e^(4x)(∂u/∂y)³ + xy = 9"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The differential equation is of",
+   "options": [
+    {
+     "key": "a",
+     "text": "Order 3 and degree 3"
+    },
+    {
+     "key": "b",
+     "text": "Order 1 and degree 5"
+    },
+    {
+     "key": "c",
+     "text": "Order 3 and degree 1"
+    },
+    {
+     "key": "d",
+     "text": "Order 1 and degree 3"
+    }
+   ],
+   "context": [
+    "(I) Consider the following differential equation: ∂³u/∂x³ + ∂³u/∂y³ + y⁵(∂u/∂x)³ + e^(4x)(∂u/∂y)³ + xy = 9"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "The suitable methods which are used to solve the given equation are",
+   "options": [
+    {
+     "key": "a",
+     "text": "Separation method, Homogenous method and Exact method"
+    },
+    {
+     "key": "b",
+     "text": "Homogenous method only"
+    },
+    {
+     "key": "c",
+     "text": "Exact method and Homogenous method"
+    },
+    {
+     "key": "d",
+     "text": "Separation method, Homogenous method and Linear method"
+    }
+   ],
+   "context": [
+    "(II) Given: (38x¹⁸ − 3y¹⁸)dx − 54xy¹⁷dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "If the Homogenous method is used and using the substitution u = y/x, the equation will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "x du/dx = (38+57u¹⁸)/(54u¹⁸)"
+    },
+    {
+     "key": "b",
+     "text": "x du/dx = (38−57u¹⁷)/(54u¹⁸)"
+    },
+    {
+     "key": "c",
+     "text": "x du/dx = (38−57u¹⁸)/(54u¹⁷)"
+    },
+    {
+     "key": "d",
+     "text": "x du/dx = (54+19u¹⁷)/(38u¹⁷)"
+    }
+   ],
+   "context": [
+    "(II) Given: (38x¹⁸ − 3y¹⁸)dx − 54xy¹⁷dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "The equation after separating both variables is",
+   "options": [
+    {
+     "key": "a",
+     "text": "38u¹⁷ du/(54+19u¹⁷) = dx/x"
+    },
+    {
+     "key": "b",
+     "text": "54u¹⁸ du/(38+57u¹⁸) = dx/x"
+    },
+    {
+     "key": "c",
+     "text": "54u¹⁸ du/(38−57u¹⁷) = dx/x"
+    },
+    {
+     "key": "d",
+     "text": "54u¹⁷ du/(38−57u¹⁸) = dx/x"
+    }
+   ],
+   "context": [
+    "(II) Given: (38x¹⁸ − 3y¹⁸)dx − 54xy¹⁷dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "The solution after integration and back substitution is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(38 − 57y¹⁷/x¹⁷) + c/x¹⁸ = 0"
+    },
+    {
+     "key": "b",
+     "text": "(38 − 57y¹⁸/x¹⁸) + c/x¹⁹ = 0"
+    },
+    {
+     "key": "c",
+     "text": "(38 + 57y¹⁸/x¹⁸) + c/x¹⁸ = 0"
+    },
+    {
+     "key": "d",
+     "text": "(54 − 57y¹⁷/x¹⁷) + c/x¹⁷ = 0"
+    }
+   ],
+   "context": [
+    "(II) Given: (38x¹⁸ − 3y¹⁸)dx − 54xy¹⁷dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "The suitable methods which are used to solve the given equation",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous equation method and Integrating factor method"
+    },
+    {
+     "key": "b",
+     "text": "Integrating factor method and Separation method"
+    },
+    {
+     "key": "c",
+     "text": "Only, Integrating factor method"
+    },
+    {
+     "key": "d",
+     "text": "Integrating factor method and Linear method"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "If the integrating factor method is used to solve the given equation, the differentiate function My is",
+   "options": [
+    {
+     "key": "a",
+     "text": "My = −25sin5x"
+    },
+    {
+     "key": "b",
+     "text": "My = 10 + 5cos5x + 10y"
+    },
+    {
+     "key": "c",
+     "text": "My = 10x"
+    },
+    {
+     "key": "d",
+     "text": "My = 10"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "And the integrating factor will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = e^y"
+    },
+    {
+     "key": "b",
+     "text": "μ = e^(−x)"
+    },
+    {
+     "key": "c",
+     "text": "μ = y"
+    },
+    {
+     "key": "d",
+     "text": "μ = e^(−y)"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "The general solution is u(x, y) = u1(x, y) + f(y) = C, where",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(y) = 0"
+    },
+    {
+     "key": "b",
+     "text": "f(y) = −6e^y"
+    },
+    {
+     "key": "c",
+     "text": "f(y) = 6e^y"
+    },
+    {
+     "key": "d",
+     "text": "f(y) = −6y"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "The general solution is u(x, y) = u2(x, y) + g(x) = C, where",
+   "options": [
+    {
+     "key": "a",
+     "text": "g(x) = 6e^x"
+    },
+    {
+     "key": "b",
+     "text": "g(x) = −6e^x"
+    },
+    {
+     "key": "c",
+     "text": "g(x) = 0"
+    },
+    {
+     "key": "d",
+     "text": "g(x) = −6x"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "Get the value of Constant C, if y(π) = 0 as",
+   "options": [
+    {
+     "key": "a",
+     "text": "C = −6e"
+    },
+    {
+     "key": "b",
+     "text": "C = −6"
+    },
+    {
+     "key": "c",
+     "text": "C = 6"
+    },
+    {
+     "key": "d",
+     "text": "C = 0"
+    }
+   ],
+   "context": [
+    "(III) Find general solution for: (5cos5x + 10y) + (10x + sin5x + 10xy − 6)dy/dx = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "The L.D.E is classified as",
+   "options": [
+    {
+     "key": "a",
+     "text": "Homogenous with variable coefficients"
+    },
+    {
+     "key": "b",
+     "text": "Non Homogenous with variable coefficients"
+    },
+    {
+     "key": "c",
+     "text": "Non Homogenous with constant coefficients"
+    },
+    {
+     "key": "d",
+     "text": "Homogenous with constant coefficients"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following L.D.E: ((D + 12)(D² − 81)(D² − 5D + 9)²)y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "The L.D.E has",
+   "options": [
+    {
+     "key": "a",
+     "text": "Number of roots=4"
+    },
+    {
+     "key": "b",
+     "text": "Number of roots=7"
+    },
+    {
+     "key": "c",
+     "text": "Number of roots=6"
+    },
+    {
+     "key": "d",
+     "text": "Number of roots=5"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following L.D.E: ((D + 12)(D² − 81)(D² − 5D + 9)²)y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "Two roots of them are",
+   "options": [
+    {
+     "key": "a",
+     "text": "m₁=12 , m₂=81"
+    },
+    {
+     "key": "b",
+     "text": "m₁=−12 , m₂=9"
+    },
+    {
+     "key": "c",
+     "text": "m₁=11i , m₂=12"
+    },
+    {
+     "key": "d",
+     "text": "m₁=12 , m₂=81"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following L.D.E: ((D + 12)(D² − 81)(D² − 5D + 9)²)y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "The L.D.E contains the following terms in its general solution",
+   "options": [
+    {
+     "key": "a",
+     "text": "C₁e¹²ˣ + (C₂cos11x + C₃sin11x)"
+    },
+    {
+     "key": "b",
+     "text": "C₁e⁻¹²ˣ + C₂e⁹ˣ"
+    },
+    {
+     "key": "c",
+     "text": "C₁e⁸¹ˣ + C₂e¹²ˣ"
+    },
+    {
+     "key": "d",
+     "text": "C₁e¹²ˣ + C₂xe⁹ˣ"
+    }
+   ],
+   "context": [
+    "(IV) Consider the following L.D.E: ((D + 12)(D² − 81)(D² − 5D + 9)²)y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "100/s¹⁶ + 34s"
+    },
+    {
+     "key": "b",
+     "text": "100·15!/s¹⁶ + 34/s"
+    },
+    {
+     "key": "c",
+     "text": "100·14!/s¹⁵ + 34/s"
+    },
+    {
+     "key": "d",
+     "text": "100·15!/s¹⁵ + 34/s"
+    }
+   ],
+   "context": [
+    "(V) For f(t) = 100t¹⁵ + 34"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(s−8)/((s−8)²+121)"
+    },
+    {
+     "key": "b",
+     "text": "11/((s−8ln35)²+121)"
+    },
+    {
+     "key": "c",
+     "text": "(s−8ln35)/((s−8ln35)²+121)"
+    },
+    {
+     "key": "d",
+     "text": "11/((s+8ln35)²+121)"
+    }
+   ],
+   "context": [
+    "(VI) For f(t) = 35⁸cos(11t)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "The complete square form is",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 4/((s+5)²−16)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 4s/((s+5)²+16)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 4/((s−5)²+16)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = 4/((s+5)²+16)"
+    }
+   ],
+   "context": [
+    "(VII) Given the function F(s) = 4/(s² + 10s + 41)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "4e^(5t)cos(4t)"
+    },
+    {
+     "key": "b",
+     "text": "1e^(−5t)sinh(4t)"
+    },
+    {
+     "key": "c",
+     "text": "1e^(5t)sin(4t)"
+    },
+    {
+     "key": "d",
+     "text": "1e^(−5t)sin(4t)"
+    }
+   ],
+   "context": [
+    "(VII) Given the function F(s) = 4/(s² + 10s + 41)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "The inverse Laplace of F(s) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (19+2cos(5t)−21e^(19t))/t"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = t(19 + 2cos(5t) − 21e^(19t))"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 19 + 2cos(5t) − 21e^(19t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (19+2sin(5t)−21e^(19t))/t"
+    }
+   ],
+   "context": [
+    "(VIII) Given the function F(s) = ln((s−19)²¹/(s¹⁹(s²+25)))"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "Applying Laplace transform to both sides leads to",
+   "options": [
+    {
+     "key": "a",
+     "text": "s²Y(s) − 15Y(s) = 74/s"
+    },
+    {
+     "key": "b",
+     "text": "Y(s)/s − 15Y(s) = 74e^(−29s)/s"
+    },
+    {
+     "key": "c",
+     "text": "sY(s) − 15Y(s) = 74e^(−29s)/s"
+    },
+    {
+     "key": "d",
+     "text": "sY(s) − 15Y(s) = 74/(s+29)"
+    }
+   ],
+   "context": [
+    "(IX) For dy/dt − 15y = 74U(t − 29), y(0) = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "23",
+   "text": "Separating Y(s) in the left-hand side",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 74e^(−29s)/(1−15s)"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 74/(s(s²−15))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 74e^(−29s)/(s(s−15))"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 74/((s−15)(s−29))"
+    }
+   ],
+   "context": [
+    "(IX) For dy/dt − 15y = 74U(t − 29), y(0) = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "24",
+   "text": "After using partial fraction method and taking inverse Laplace y(t) will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (−74/15 t + 74/15 e^(−15t))"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = (−74/15 + 74/15 e^(15(t−29)))U(t−29)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = (−74/15 + 74/15 e^(15t))U(t−29)"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = −74/15 U(t−29)"
+    }
+   ],
+   "context": [
+    "(IX) For dy/dt − 15y = 74U(t − 29), y(0) = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "25",
+   "text": "Fourier series coefficient a₀ equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "224"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "3584"
+    },
+    {
+     "key": "d",
+     "text": "112"
+    }
+   ],
+   "context": [
+    "(X) For f(t) = 112 + 7t, −16 < t < 16, period = 32"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "26",
+   "text": "Fourier series coefficient aₙ is",
+   "options": [
+    {
+     "key": "a",
+     "text": "−224/(nπ)(−1)ⁿ"
+    },
+    {
+     "key": "b",
+     "text": "−3584/(nπ)(−1)ⁿ"
+    },
+    {
+     "key": "c",
+     "text": "3584/n(−1)ⁿ"
+    },
+    {
+     "key": "d",
+     "text": "0"
+    }
+   ],
+   "context": [
+    "(X) For f(t) = 112 + 7t, −16 < t < 16, period = 32"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "27",
+   "text": "Fourier series coefficient bₙ is calculate from",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/16)∫₋₁₆¹⁶(112+7t)cos(nπt)dt"
+    },
+    {
+     "key": "b",
+     "text": "∫₋₁₆¹⁶(112+7t)dt"
+    },
+    {
+     "key": "c",
+     "text": "∫₋₁₆¹⁶(112+7t)sin(nπt/16)dt"
+    },
+    {
+     "key": "d",
+     "text": "(1/16)∫₋₁₆¹⁶(112+7t)sin(nπt/16)dt"
+    }
+   ],
+   "context": [
+    "(X) For f(t) = 112 + 7t, −16 < t < 16, period = 32"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2019",
+   "paper_title": "ميد ٠٩/١١/٢٠١٩ — نموذج ٧١٨٠",
+   "paper_date": "٠٩/١١/٢٠١٩",
+   "paper_kind": "mid",
+   "number": "28",
+   "text": "Fourier series coefficient bₙ equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "3584/n(−1)ⁿ"
+    },
+    {
+     "key": "b",
+     "text": "0"
+    },
+    {
+     "key": "c",
+     "text": "−224/(nπ)(−1)ⁿ"
+    },
+    {
+     "key": "d",
+     "text": "−3584/(nπ)(−1)ⁿ"
+    }
+   ],
+   "context": [
+    "(X) For f(t) = 112 + 7t, −16 < t < 16, period = 32"
+   ]
+  },
+  {
    "paper_id": "math-final-2019",
    "paper_title": "فاينل ٢٨/١٢/٢٠١٩ — نموذج ٧٠٣٢",
    "paper_date": "٢٨/١٢/٢٠١٩",
@@ -6252,6 +7103,1253 @@
    ],
    "context": [
     "(XIX) Given: ∮_c 9(x-y)dx + 5(x+y)dy between the curves y = x², x = y²"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "The solution takes the form u(x,y)=C. u(x,y) can be obtained as",
+   "options": [
+    {
+     "key": "a",
+     "text": "u(x,y) = ∫(x⁷e^y − 31y⁶)∂y + g(x)"
+    },
+    {
+     "key": "b",
+     "text": "u(x,y) = ∫7x⁶e^y∂x + g(x)"
+    },
+    {
+     "key": "c",
+     "text": "u(x,y) = ∫7x⁶e^y∂y + F(y)"
+    },
+    {
+     "key": "d",
+     "text": "u(x,y) = ∫(x⁷e^y − 31y⁶)∂x + F(y)"
+    }
+   ],
+   "context": [
+    "(I) For this differential equation: (7x⁶e^y)dx + (x⁷e^y − 31y⁶)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The function g(x) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "g(x) = x⁶"
+    },
+    {
+     "key": "b",
+     "text": "g(x) = 0"
+    },
+    {
+     "key": "c",
+     "text": "g(x) = 31eˣ"
+    },
+    {
+     "key": "d",
+     "text": "g(x) = 7x⁷"
+    }
+   ],
+   "context": [
+    "(I) For this differential equation: (7x⁶e^y)dx + (x⁷e^y − 31y⁶)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "So, the general solution is",
+   "options": [
+    {
+     "key": "a",
+     "text": "x⁷e^y = C"
+    },
+    {
+     "key": "b",
+     "text": "x⁶e^y − (7/6)y⁶ = C"
+    },
+    {
+     "key": "c",
+     "text": "x⁶e^y − (31/6)y⁷x = C"
+    },
+    {
+     "key": "d",
+     "text": "x⁷e^y − (31/7)y⁷ = C"
+    }
+   ],
+   "context": [
+    "(I) For this differential equation: (7x⁶e^y)dx + (x⁷e^y − 31y⁶)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "The suitable substitution to transform the differential equation to linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y⁸"
+    },
+    {
+     "key": "b",
+     "text": "u = y⁻⁷"
+    },
+    {
+     "key": "c",
+     "text": "u = y⁻⁸"
+    },
+    {
+     "key": "d",
+     "text": "u = y⁷"
+    }
+   ],
+   "context": [
+    "(II) Given: dy/dx + (11/x)y = x⁷⁷sin(7x)y⁸"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "The resulting linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "du/dx − (77/7)u = −7x⁷⁷sin(7x)"
+    },
+    {
+     "key": "b",
+     "text": "du/dx + (11/x)u = x⁷⁷sin(7x)"
+    },
+    {
+     "key": "c",
+     "text": "du/dx − 11xu = x⁷⁷sin(7x)"
+    },
+    {
+     "key": "d",
+     "text": "du/dx + u = x⁷⁷sin(7x)"
+    }
+   ],
+   "context": [
+    "(II) Given: dy/dx + (11/x)y = x⁷⁷sin(7x)y⁸"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "The integrating factor of the resulting linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = 1/x¹¹"
+    },
+    {
+     "key": "b",
+     "text": "μ = x⁷⁷"
+    },
+    {
+     "key": "c",
+     "text": "μ = 1/x⁷⁷"
+    },
+    {
+     "key": "d",
+     "text": "μ = x¹¹"
+    }
+   ],
+   "context": [
+    "(II) Given: dy/dx + (11/x)y = x⁷⁷sin(7x)y⁸"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "After integration and back substitution, the general solution of the nonlinear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "y⁷ = 1/(cos(7x)+C)"
+    },
+    {
+     "key": "b",
+     "text": "y⁷ = 1/(x⁷⁷cos(7x)+Cx⁷⁷)"
+    },
+    {
+     "key": "c",
+     "text": "y⁷ = x⁷⁷cos(7x) + C"
+    },
+    {
+     "key": "d",
+     "text": "y⁷ = x⁻⁷⁷cos(7x) + Cx⁻⁷⁷"
+    }
+   ],
+   "context": [
+    "(II) Given: dy/dx + (11/x)y = x⁷⁷sin(7x)y⁸"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "The differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fourth order homogenous differential equation with constant coefficient."
+    },
+    {
+     "key": "b",
+     "text": "Fourth order homogenous differential equation with variable coefficient."
+    },
+    {
+     "key": "c",
+     "text": "Six order homogenous differential equation with constant coefficient."
+    },
+    {
+     "key": "d",
+     "text": "Six order homogenous differential equation with variable coefficient."
+    }
+   ],
+   "context": [
+    "(III) Given: (D² − 121)(D² − 10D − 11)²y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "Three of the roots of the characteristic equation are",
+   "options": [
+    {
+     "key": "a",
+     "text": "11, 11, 11"
+    },
+    {
+     "key": "b",
+     "text": "1, −1, 11"
+    },
+    {
+     "key": "c",
+     "text": "−11, −11, 11"
+    },
+    {
+     "key": "d",
+     "text": "11, −11i, −11i"
+    }
+   ],
+   "context": [
+    "(III) Given: (D² − 121)(D² − 10D − 11)²y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "The Homogenous solution of the LDE contains the term",
+   "options": [
+    {
+     "key": "a",
+     "text": "c₁e¹¹ˣ + (c₂ + c₃x)e⁻¹¹ˣ"
+    },
+    {
+     "key": "b",
+     "text": "c₁e⁻¹¹ˣ + (c₂ + c₃x)e⁻ˣ"
+    },
+    {
+     "key": "c",
+     "text": "c₁e¹¹ˣ + c₂cos(11x) + c₃sin(11x)"
+    },
+    {
+     "key": "d",
+     "text": "c₁e¹¹ˣ + (c₂ + c₃x)eˣ"
+    }
+   ],
+   "context": [
+    "(III) Given: (D² − 121)(D² − 10D − 11)²y = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "12 d¹⁰/ds¹⁰(9/(s²+81))"
+    },
+    {
+     "key": "b",
+     "text": "(12·10!/s¹⁰)(s/(s²+81))"
+    },
+    {
+     "key": "c",
+     "text": "6 ∗ 10!(1/(s−9)¹¹ + 1/(s+9)¹¹)"
+    },
+    {
+     "key": "d",
+     "text": "6 ∗ 10!(1/(s−9)¹⁰ + 1/(s+9)¹⁰)"
+    }
+   ],
+   "context": [
+    "(IV) For 12t¹⁰cosh(9t)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "The first step to find Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "9(d/ds · 10/(s²+100))"
+    },
+    {
+     "key": "b",
+     "text": "9(d/ds · 10/(s²+100))e⁻¹¹ˢ"
+    },
+    {
+     "key": "c",
+     "text": "(∫₀^∞ 10/(s²+100)ds)e¹¹ˢ"
+    },
+    {
+     "key": "d",
+     "text": "9(∫_s^∞ 10/(s²+100)ds)e⁻¹¹ˢ"
+    }
+   ],
+   "context": [
+    "(V) For f(t) = 9 sin(10(t−11))/(t−11) U(t − 11)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "Then Laplace transform of f(t) will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.5π − 9tan⁻¹(s/10)"
+    },
+    {
+     "key": "b",
+     "text": "(4.5π − 9sin⁻¹(s/10))e¹¹ˢ"
+    },
+    {
+     "key": "c",
+     "text": "(9/(s²+100)²)e⁻¹¹ˢ"
+    },
+    {
+     "key": "d",
+     "text": "(4.5π − 9tan⁻¹(s/10))e⁻¹¹ˢ"
+    }
+   ],
+   "context": [
+    "(V) For f(t) = 9 sin(10(t−11))/(t−11) U(t − 11)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "After completing the square F(s) will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "(6s−30)/((s+10)²+9)"
+    },
+    {
+     "key": "b",
+     "text": "(6s−30)/((s−5)²+9)"
+    },
+    {
+     "key": "c",
+     "text": "(6s−30)/((s−10s)²+9)"
+    },
+    {
+     "key": "d",
+     "text": "(6s−30)/((s+5)²−9)"
+    }
+   ],
+   "context": [
+    "(VI) Given the function F(s) = (6s−30)/(s²−10s+34)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "Then Inverse Laplace Transform of F(s) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "6sin(5t)e⁻⁵ᵗ"
+    },
+    {
+     "key": "b",
+     "text": "6sinh(3t)e⁵ᵗ"
+    },
+    {
+     "key": "c",
+     "text": "6cos(3t)"
+    },
+    {
+     "key": "d",
+     "text": "6cos(3t)e⁵ᵗ"
+    }
+   ],
+   "context": [
+    "(VI) Given the function F(s) = (6s−30)/(s²−10s+34)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "Inverse Laplace Transform of F(s) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(9cos(8t))/t"
+    },
+    {
+     "key": "b",
+     "text": "(9cosh(8t)e⁹ᵗ)/(8t)"
+    },
+    {
+     "key": "c",
+     "text": "(9sin(8t)e⁹ᵗ)/t"
+    },
+    {
+     "key": "d",
+     "text": "9sinh(8t)e⁻⁹ᵗ"
+    }
+   ],
+   "context": [
+    "(VII) Given the function F(s) = 9tan⁻¹(8/(s+9))"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "Applying Laplace transform to both sides leads to",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/s²)Y(s) + (14/s)Y(s) + 49Y(s) = 20/s"
+    },
+    {
+     "key": "b",
+     "text": "s²Y(s) + 14sY(s) + 49 = 20"
+    },
+    {
+     "key": "c",
+     "text": "s²Y(s) + 14sY(s) + 49Y(s) = 20s"
+    },
+    {
+     "key": "d",
+     "text": "s²Y(s) + 14sY(s) + 49Y(s) = 20/s"
+    }
+   ],
+   "context": [
+    "(VIII) For d²y/dt² + 14dy/dt + 49y = 20, initial: y(0) = 0, dy(0)/dt = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "Separating Y(s) in the left-hand side",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 20/(s+7)²"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 20/(s(s+7))"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = 20/(s(s+7)²)"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 20/(s(s−7)(s+7))"
+    }
+   ],
+   "context": [
+    "(VIII) For d²y/dt² + 14dy/dt + 49y = 20, initial: y(0) = 0, dy(0)/dt = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2020",
+   "paper_title": "ميد ١٢/١٢/٢٠٢٠ — نموذج ٧٠٠١",
+   "paper_date": "١٢/١٢/٢٠٢٠",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "After taking inverse Laplace y(t) will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = 20/49 − 20/49 e⁻⁷ᵗ − 20/7 t e⁻⁷ᵗ"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = 20 − 20/49 e⁷ᵗ − 20/7 e⁻⁷ᵗ"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = 20/49 − 20/7 t² e⁻⁷ᵗ"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = 20/49 − 20/49 e⁻⁷ᵗ"
+    }
+   ],
+   "context": [
+    "(VIII) For d²y/dt² + 14dy/dt + 49y = 20, initial: y(0) = 0, dy(0)/dt = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "1",
+   "text": "The equation after separation will be on the form",
+   "options": [
+    {
+     "key": "a",
+     "text": "x¹⁶dx = dy/(6+24y)"
+    },
+    {
+     "key": "b",
+     "text": "x¹⁶dx = (6+24y)dy"
+    },
+    {
+     "key": "c",
+     "text": "dx/x¹⁶ = dy/(6−24y)"
+    },
+    {
+     "key": "d",
+     "text": "x¹⁶dx = dy/(6−24y)"
+    }
+   ],
+   "context": [
+    "(I) Given: dy/dx − 6x¹⁶ = 24x¹⁶y"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "2",
+   "text": "The solution after integration is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(6+24y)² = (24/17)x¹⁷ + C"
+    },
+    {
+     "key": "b",
+     "text": "ln(6−24y) = (−2/5)x⁻¹⁵ + C"
+    },
+    {
+     "key": "c",
+     "text": "ln(6+24y) = (24/17)x¹⁷ + C"
+    },
+    {
+     "key": "d",
+     "text": "ln(6−24y) = (−24/17)x¹⁷ + C"
+    }
+   ],
+   "context": [
+    "(I) Given: dy/dx − 6x¹⁶ = 24x¹⁶y"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "3",
+   "text": "The solution takes the form u(x,y)=C. u(x,y) can be obtained as",
+   "options": [
+    {
+     "key": "a",
+     "text": "u(x,y) = ∫5x⁶sin(5y)∂x + g(x)"
+    },
+    {
+     "key": "b",
+     "text": "u(x,y) = ∫(6x⁵cos(5y) + 39)∂y + g(x)"
+    },
+    {
+     "key": "c",
+     "text": "u(x,y) = ∫5x⁶sin(5y)∂y + F(y)"
+    },
+    {
+     "key": "d",
+     "text": "u(x,y) = ∫(6x⁵cos(5y) + 39)∂x + F(y)"
+    }
+   ],
+   "context": [
+    "(II) For this differential equation: (6x⁵cos(5y) + 39)dx − 5x⁶sin(5y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "4",
+   "text": "The function F(y) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(y) = sin(5y)"
+    },
+    {
+     "key": "b",
+     "text": "F(y) = cos(5y)"
+    },
+    {
+     "key": "c",
+     "text": "F(y) = 39y"
+    },
+    {
+     "key": "d",
+     "text": "F(y) = 0"
+    }
+   ],
+   "context": [
+    "(II) For this differential equation: (6x⁵cos(5y) + 39)dx − 5x⁶sin(5y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "5",
+   "text": "So, the general solution is",
+   "options": [
+    {
+     "key": "a",
+     "text": "cos(5y) + sin(5y) = C"
+    },
+    {
+     "key": "b",
+     "text": "x⁶cos(5y) = C"
+    },
+    {
+     "key": "c",
+     "text": "x⁶cos(5y) + 39x = C"
+    },
+    {
+     "key": "d",
+     "text": "(1/6)x⁵sin(5y) + 39x + 5y = C"
+    }
+   ],
+   "context": [
+    "(II) For this differential equation: (6x⁵cos(5y) + 39)dx − 5x⁶sin(5y)dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "6",
+   "text": "The suitable methods which are used to solve the given equation are",
+   "options": [
+    {
+     "key": "a",
+     "text": "Bernoulli method only."
+    },
+    {
+     "key": "b",
+     "text": "Exact, Homogenous and Bernoulli methods."
+    },
+    {
+     "key": "c",
+     "text": "Exact and Homogenous methods."
+    },
+    {
+     "key": "d",
+     "text": "Exact and Bernoulli methods."
+    }
+   ],
+   "context": [
+    "(III) Given: (12x¹¹y¹² − 9sin(9x))dx + 12x¹²y¹¹dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "7",
+   "text": "The suitable substitution to transform the differential equation to linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "u = y⁻¹²"
+    },
+    {
+     "key": "b",
+     "text": "u = y⁻¹¹"
+    },
+    {
+     "key": "c",
+     "text": "u = y¹²"
+    },
+    {
+     "key": "d",
+     "text": "u = y¹¹"
+    }
+   ],
+   "context": [
+    "(III) Given: (12x¹¹y¹² − 9sin(9x))dx + 12x¹²y¹¹dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "8",
+   "text": "The resulting linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "x¹²du/dx + 12x¹¹u = 9sin(9x)"
+    },
+    {
+     "key": "b",
+     "text": "du/dx + u = 9sin(9x)"
+    },
+    {
+     "key": "c",
+     "text": "du/dx + 12x¹¹u = 9sin(9x)"
+    },
+    {
+     "key": "d",
+     "text": "x¹²du/dx + 12u = 9sin(9x)"
+    }
+   ],
+   "context": [
+    "(III) Given: (12x¹¹y¹² − 9sin(9x))dx + 12x¹²y¹¹dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "9",
+   "text": "The integrating factor of the resulting linear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "μ = x¹²"
+    },
+    {
+     "key": "b",
+     "text": "μ = x¹¹"
+    },
+    {
+     "key": "c",
+     "text": "μ = x⁻¹²"
+    },
+    {
+     "key": "d",
+     "text": "μ = x⁻¹¹"
+    }
+   ],
+   "context": [
+    "(III) Given: (12x¹¹y¹² − 9sin(9x))dx + 12x¹²y¹¹dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "10",
+   "text": "After integration and back substitution, the general solution of the nonlinear differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "y = x(−cos(9x) + C)^(1/11)"
+    },
+    {
+     "key": "b",
+     "text": "y = (1/x)cos(9x) + C"
+    },
+    {
+     "key": "c",
+     "text": "y = 1/(x(−cos(9x)+C))"
+    },
+    {
+     "key": "d",
+     "text": "y = (1/x)(−cos(9x) + C)^(1/12)"
+    }
+   ],
+   "context": [
+    "(III) Given: (12x¹¹y¹² − 9sin(9x))dx + 12x¹²y¹¹dy = 0"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "11",
+   "text": "The differential equation is",
+   "options": [
+    {
+     "key": "a",
+     "text": "Fifth order homogenous differential equation with variable coefficient."
+    },
+    {
+     "key": "b",
+     "text": "Seventh order nonhomogenous differential equation with constant coefficient."
+    },
+    {
+     "key": "c",
+     "text": "Fifth order nonhomogeneous differential equation with constant coefficient."
+    },
+    {
+     "key": "d",
+     "text": "Seventh order homogenous differential equation with constant coefficient."
+    }
+   ],
+   "context": [
+    "(IV) Given: (D − 1)(D² + 12D)²(D² + 13D + 12)y = 24e¹³ˣ"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "12",
+   "text": "Three of the roots of the characteristic equation are",
+   "options": [
+    {
+     "key": "a",
+     "text": "1, −1, 12"
+    },
+    {
+     "key": "b",
+     "text": "12, −12, −12"
+    },
+    {
+     "key": "c",
+     "text": "0, 0, −12"
+    },
+    {
+     "key": "d",
+     "text": "0, 12, −12"
+    }
+   ],
+   "context": [
+    "(IV) Given: (D − 1)(D² + 12D)²(D² + 13D + 12)y = 24e¹³ˣ"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "13",
+   "text": "The Homogenous solution of the LDE contains the term",
+   "options": [
+    {
+     "key": "a",
+     "text": "c₁eˣ + c₂e⁻ˣ + c₃e¹²ˣ + c₄e⁻¹²ˣ"
+    },
+    {
+     "key": "b",
+     "text": "(c₁ + c₂x)eˣ + (c₃ + c₄x)e⁻¹²ˣ"
+    },
+    {
+     "key": "c",
+     "text": "c₁ + c₂x + c₃eˣ + c₄e⁻ˣ"
+    },
+    {
+     "key": "d",
+     "text": "c₁ + c₂x + (c₃ + c₄x)e¹²ˣ"
+    }
+   ],
+   "context": [
+    "(IV) Given: (D − 1)(D² + 12D)²(D² + 13D + 12)y = 24e¹³ˣ"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "14",
+   "text": "Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 5!/(s+8)⁶ + 49/(s+8)"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 1/(s−8)⁶ + 49/(s−8)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = 5!/(s−8)⁶ − 49/(s−8)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = (5!/s⁶ − 49/s)(1/(s−8))"
+    }
+   ],
+   "context": [
+    "(V) For f(t) = (√5 + 7)(√5 − 7)e⁸ᵗ"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "15",
+   "text": "Laplace transform of f(t) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(s) = 8ln((s−12)/(s+12))"
+    },
+    {
+     "key": "b",
+     "text": "F(s) = 8s/((s²−144)²)"
+    },
+    {
+     "key": "c",
+     "text": "F(s) = (8/2)ln(s² − 144)"
+    },
+    {
+     "key": "d",
+     "text": "F(s) = (8/2)ln((s+12)/(s−12))"
+    }
+   ],
+   "context": [
+    "(VI) For f(t) = 8sinh(12t)/t"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "16",
+   "text": "The inverse Laplace of F(s) is",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (10+2cos(3t)−12e¹²ᵗ)/t"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (10+2sin(3t)−12e¹²ᵗ)/t"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = t(10 + 2cos(3t) − 12e¹²ᵗ)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 10 + 2cos(3t) − 12e¹²ᵗ"
+    }
+   ],
+   "context": [
+    "(VII) Given the function F(s) = ln((s−12)¹²/(s¹⁰(s²+9)))"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "17",
+   "text": "The Inverse Laplace Transform is",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/4)cos(4(t+12))u(t+12)"
+    },
+    {
+     "key": "b",
+     "text": "(1/4)cos(4(t−12))u(t−12)"
+    },
+    {
+     "key": "c",
+     "text": "(1/4)sin(4t)u(t−12)"
+    },
+    {
+     "key": "d",
+     "text": "(1/4)sin(4(t−12))u(t−12)"
+    }
+   ],
+   "context": [
+    "(VIII) Given the function F(s) = e⁻¹²ˢ/(s²+16)"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "18",
+   "text": "The Laplace Transform of the equation after applying initial condition",
+   "options": [
+    {
+     "key": "a",
+     "text": "sY(s) + 49(Y(s)/s) = 38/s + 3"
+    },
+    {
+     "key": "b",
+     "text": "s²Y(s) − 3s + 49(Y(s)/s) = 38/s"
+    },
+    {
+     "key": "c",
+     "text": "Y(s)/s + 49sY(s) = 38/s + 3"
+    },
+    {
+     "key": "d",
+     "text": "sY(s) + 49(Y(s)/s) = 38/s"
+    }
+   ],
+   "context": [
+    "(IX) Given the following intro-differential equation: dy/dt + 49∫₀ᵗ y(t)dt = 38, y(0) = 3"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "19",
+   "text": "Seperating Y(s)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y(s) = 38/s"
+    },
+    {
+     "key": "b",
+     "text": "Y(s) = 38/(s²+49) + 3s/(s²+49)"
+    },
+    {
+     "key": "c",
+     "text": "Y(s) = (38+3s)/(49s²+1)"
+    },
+    {
+     "key": "d",
+     "text": "Y(s) = 38/(s²+49)"
+    }
+   ],
+   "context": [
+    "(IX) Given the following intro-differential equation: dy/dt + 49∫₀ᵗ y(t)dt = 38, y(0) = 3"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "20",
+   "text": "Then y(t) will be",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(t) = (38/7)sin(7t)e³ᵗ + 3cos(7t)e³ᵗ"
+    },
+    {
+     "key": "b",
+     "text": "y(t) = (38/7)sin(7t) + 3cos(7t)"
+    },
+    {
+     "key": "c",
+     "text": "y(t) = 38"
+    },
+    {
+     "key": "d",
+     "text": "y(t) = 38 − sinh(7t) + 3cosh(7t)"
+    }
+   ],
+   "context": [
+    "(IX) Given the following intro-differential equation: dy/dt + 49∫₀ᵗ y(t)dt = 38, y(0) = 3"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "21",
+   "text": "This function is",
+   "options": [
+    {
+     "key": "a",
+     "text": "periodic and neither even nor odd"
+    },
+    {
+     "key": "b",
+     "text": "periodic and odd"
+    },
+    {
+     "key": "c",
+     "text": "periodic and even"
+    },
+    {
+     "key": "d",
+     "text": "not periodic and neither even nor odd"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 5(t+π) if −π ≤ t < 0 ; 3π if 0 < t ≤ π"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "22",
+   "text": "The Fourier constant bₙ is given by",
+   "options": [
+    {
+     "key": "a",
+     "text": "bₙ = (5/π)∫₋π^π(t+π)sin(nt)dt + 3∫₋π^π sin(nt)dt"
+    },
+    {
+     "key": "b",
+     "text": "bₙ = (5/π)∫₋π⁰(t+π)cos(nt)dt + 3∫₀^π cos(nt)dt"
+    },
+    {
+     "key": "c",
+     "text": "bₙ = (5/π)∫₋π⁰(t+π)sin(nt)dt + 3∫₀^π sin(nt)dt"
+    },
+    {
+     "key": "d",
+     "text": "bₙ = 5∫₋π⁰(t+π)dt + 3π∫₀^π sin(nt)dt"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 5(t+π) if −π ≤ t < 0 ; 3π if 0 < t ≤ π"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "23",
+   "text": "The Fourier constant a₀ equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "a₀ = 3π"
+    },
+    {
+     "key": "b",
+     "text": "a₀ = 2.5π"
+    },
+    {
+     "key": "c",
+     "text": "a₀ = 5.5π"
+    },
+    {
+     "key": "d",
+     "text": "a₀ = 5.5π²"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 5(t+π) if −π ≤ t < 0 ; 3π if 0 < t ≤ π"
+   ]
+  },
+  {
+   "paper_id": "math-mid-2021",
+   "paper_title": "ميد ٢٨/١١/٢٠٢١ — نموذج ٧٠٠٤",
+   "paper_date": "٢٨/١١/٢٠٢١",
+   "paper_kind": "mid",
+   "number": "24",
+   "text": "The Fourier constant aₙ equals",
+   "options": [
+    {
+     "key": "a",
+     "text": "aₙ = 5/n², n = 1, 3, 5, …"
+    },
+    {
+     "key": "b",
+     "text": "aₙ = 10/(nπ), n = 1, 3, 5, …"
+    },
+    {
+     "key": "c",
+     "text": "aₙ = 5/(n²π), n = 2, 4, 6, …"
+    },
+    {
+     "key": "d",
+     "text": "aₙ = 10/(n²π), n = 1, 3, 5, …"
+    }
+   ],
+   "context": [
+    "(X) For the periodic function f(t) = 5(t+π) if −π ≤ t < 0 ; 3π if 0 < t ≤ π"
    ]
   },
   {
@@ -9125,7 +11223,7 @@
   }
  ],
  "notes": [
-  "الصفحة فيها ٧ أوراق رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، فاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢)، فاينل ٢٧/٠٢/٢٠٢١ (نموذج ٧٠٥٤ — ٥٤ سؤال)، وفاينل ١٥/٠١/٢٠٢٢ (نموذج ٧٠٠٢ — ٤٥ سؤال). الاتنين الأخيرين ورقة قسم مدني EMP 102a لنفس المقرر. لسه فاضل: ميد ٢٢/١١/٢٠٢٣ وميدات ٢٠١٩/٢٠٢٠/٢٠٢١. كل الأسئلة اتقرت من صور الورق الأصلية.",
+  "الصفحة فيها ١٠ أوراق رياضة: ميد ١٠/١١/٢٠١٨ بنموذجيه (٧٠٩٥ و٧٠٩٦)، فاينل ٢٩/١٢/٢٠١٨ بنموذجيه (٧٠٣٣ و٧٠٣٤)، ميد ٠٩/١١/٢٠١٩ (نموذج ٧١٨٠)، فاينل ٢٨/١٢/٢٠١٩ (نموذج ٧٠٣٢)، ميد ١٢/١٢/٢٠٢٠ (نموذج ٧٠٠١)، ميد ٢٨/١١/٢٠٢١ (نموذج ٧٠٠٤)، فاينل ٢٧/٠٢/٢٠٢١ (نموذج ٧٠٥٤ — ٥٤ سؤال)، وفاينل ١٥/٠١/٢٠٢٢ (نموذج ٧٠٠٢ — ٤٥ سؤال). التلاتة الأخيرين ورقة قسم مدني/ميكانيكا EMP 102a لنفس المقرر. لسه فاضل: ميد ٢٢/١١/٢٠٢٣. كل الأسئلة اتقرت من صور الورق الأصلية.",
   "الاختيارات في الورقة دي معادلات مطبوعة كصور، فاتكتبت هنا كنص رياضي (كسور وأسس وأقواس) بنفس ترتيبها. الأجزاء اللي كانت مش واضحة في السكان سيبتها زي ما هي مطبوعة.",
   "كل سؤال هنا محتاج المعادلة الأصلية اللي في أول كل مجموعة (مكتوبة فوق السؤال)، والورقة نفسها على صفحة المادة.",
   "فاينل ٢٧/٠٢/٢٠٢١: خيارات سؤال ٢٧ مطبوعة في الأصل بكسر مكسور (البسط ظاهر 12! والمقام s^12) — منقولة زي ما هي ومحاولة تصحيحها هتبقى تخمين. سؤال ٢٨ في الورق فيه كلمة Error حمراء مطبوعة جوّه نص السؤال، مش جزء من المسألة."
