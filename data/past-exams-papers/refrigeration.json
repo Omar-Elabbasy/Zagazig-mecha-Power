@@ -341,13 +341,13 @@
   },
   {
    "id": "refrig-final-2014",
-   "title": "فاينل ٢٠١٤",
+   "title": "فاينل ٢٣ يناير ٢٠١٤",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٤",
+   "date": "٢٣ يناير ٢٠١٤",
    "pages": 19,
    "pdf": "exams/papers/refrigeration/refrig-final-2014.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "٦ أسئلة (10/15/5/15/20/15). الورقة المطبوعة في الملف صفحتين بس من ٤ مطبوعين في الهيدر، والباقي حل بخط اليد — الحلول مش متنقلة.",
    "images": [
     "exams/papers/refrigeration/refrig-final-2014-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2014-p-02.jpg",
@@ -368,7 +368,8 @@
     "exams/papers/refrigeration/refrig-final-2014-p-17.jpg",
     "exams/papers/refrigeration/refrig-final-2014-p-18.jpg",
     "exams/papers/refrigeration/refrig-final-2014-p-19.jpg"
-   ]
+   ],
+   "question_count": 6
   },
   {
    "id": "refrig-final-2011",
