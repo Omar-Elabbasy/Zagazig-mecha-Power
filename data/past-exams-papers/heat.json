@@ -27,69 +27,6 @@
    ]
   },
   {
-   "id": "heat-comp-rev-1",
-   "title": "مراجعة فاينل — ملخص المقرر (١/٥)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 26,
-   "pdf": "exams/papers/heat/heat-comp-rev-1.pdf",
-   "note": "مراجعة — ملفات «Final Revision» المنشورة مجانًا، ٥ أجزاء، فيها ملخص وحلول امتحانات — مش من عندنا.",
-   "images": [
-    "exams/papers/heat/heat-comp-rev-1-p-01.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-02.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-03.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-04.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-05.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-06.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-07.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-08.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-09.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-10.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-11.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-12.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-13.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-14.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-15.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-16.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-17.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-18.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-19.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-20.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-21.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-22.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-23.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-24.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-25.jpg",
-    "exams/papers/heat/heat-comp-rev-1-p-26.jpg"
-   ]
-  },
-  {
-   "id": "heat-comp-rev-2",
-   "title": "مراجعة فاينل — فاينل ٢٠١٨ بالحل (٢/٥)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 15,
-   "pdf": "exams/papers/heat/heat-comp-rev-2.pdf",
-   "note": "مراجعة — ملفات «Final Revision» المنشورة مجانًا، ٥ أجزاء، فيها ملخص وحلول امتحانات — مش من عندنا.",
-   "images": [
-    "exams/papers/heat/heat-comp-rev-2-p-01.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-02.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-03.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-04.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-05.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-06.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-07.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-08.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-09.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-10.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-11.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-12.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-13.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-14.jpg",
-    "exams/papers/heat/heat-comp-rev-2-p-15.jpg"
-   ]
-  },
-  {
    "id": "heat-comp-rev-3",
    "title": "مراجعة فاينل — فاينل ٢٠٢٠ بالحل (٣/٥)",
    "kind": "compilation",
@@ -174,6 +111,40 @@
     "exams/papers/heat/heat-comp-rev-5-p-17.jpg",
     "exams/papers/heat/heat-comp-rev-5-p-18.jpg",
     "exams/papers/heat/heat-comp-rev-5-p-19.jpg"
+   ]
+  },
+  {
+   "id": "heat-final-2018",
+   "title": "فاينل ٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 15,
+   "pdf": "exams/papers/heat/heat-comp-rev-2.pdf",
+   "question_count": 60,
+   "note": "فاينل ٢٠١٨ — ٦٠ بند اختيار من متعدد. المصدر كتاب مراجعة مطبوع (ZigZag، Final Revision 2022/2023 — الجزء ٢/٥، «Final Exam 2018 Solved»)، مش السكان الأصلي للورقة: مفيش عليها هيدر جامعة ولا يوم ولا شهر، السنة ٢٠١٨ هي المطبوعة في الكتاب بس. الأسئلة مطبوعة والإجابة الصح معلّمة في الكتاب بمربع رمادي على كل سؤال — الإجابات مش متنقلة. صفحات ٨–١٥ من الملف فيها الحل التفصيلي. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "الأسئلة والحل من كتاب المراجعة (PDF)",
+     "file": "exams/papers/heat/heat-comp-rev-2.pdf"
+    }
+   ],
+   "images": [
+    "exams/papers/heat/heat-comp-rev-2-p-01.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-02.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-03.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-04.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-05.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-06.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-07.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-08.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-09.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-10.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-11.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-12.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-13.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-14.jpg",
+    "exams/papers/heat/heat-comp-rev-2-p-15.jpg"
    ]
   }
  ]
