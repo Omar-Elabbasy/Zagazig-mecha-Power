@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 15,
- "question_count": 147,
+ "paper_count": 16,
+ "question_count": 233,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -197,6 +197,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-final-2011.pdf",
    "note": "فاينل ١١/١/٢٠١١ — ٥ أسئلة (20/15/20/10/15)، ٣ ساعات، الدرجة الكلية ٨٠، والورقة المطبوعة صفحتين. الهيدر مطبوع فيه Course Name: Air conditioning control (1) وCourse Code: MPE23، والكود مختلف عن باقي أوراق الفولدر (Refrigeration and A/C (1) MPE323) — الورقة سايباها في التبريد حسب مكانها في الفولدر، والكود المطبوع مسجل هنا زي ما هو. خانة No. of parts مطبوعة فاضية. الملف ٢٣ صفحة: الورقة المطبوعة أول صفحتين، وباقي الصفحات مش متنقلة. الصفحات من ٣ لـ ٢٣ حل بخط اليد للورقة (مكتوب عليها Refrigeration & A/C — final term 2010/2011). الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا؛ الحلول مش متنقلة. وده سبب إنها متصنفة تحت التبريد رغم اسم المادة المطبوع في الهيدر."
+  },
+  {
+   "id": "refrig-final-2023",
+   "title": "فاينل ٣ يناير ٢٠٢٣ — Refrigeration and A/C (1) (Model No. 2)",
+   "date": "٣ يناير ٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 8,
+   "question_count": 86,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2023.pdf",
+   "note": "فاينل ٣/١/٢٠٢٣ — Model No. 2 — ٨٦ سؤال اختيار من متعدد على ست مسائل، ٣ ساعات، ٨ صفحات، ومكتوب على الورقة «Use the given values». الورقة سكان كامل من غير طبقة نص، فكل الأسئلة اتقرت من صور الصفحات. القيم المطبوعة لكل مسألة (الإنثالبي والأبعاد والجداول) متنقلة في مقدمة أسئلة المسألة زي ما هي. الاختيارات الأربعة متنقلة زي ما هي مطبوعة، وأي اختيار متعلَّم بالقلم على الورق **متنقلش**. نواقص في السكان مسجلة زي ما هي: السؤال ٢١ مطبوع بتلات اختيارات بس (a,b,c)، والسؤال ٤٧ كمان بتلات اختيارات، والسؤال ٥١ اختياره c ناقص آخره، والسؤال ٣٤ الوحدة المطبوعة عليه bar رغم إنه بيحسب حجم نوعي. رسومات المسائل (دورة R22 بتلات مبخرات، الدورة p-h، مخطط الحرارة، وطبقات الأرضية والسقف) في صورة الورقة. في آخر الورقة: Good luck — Prof. Dr. Emad Zedan & Dr. Mohamed Atia & Dr. Mohamed Lotfy."
   }
  ],
  "questions": [
@@ -3300,6 +3312,2423 @@
    "options": [],
    "context": [
     "هيدر الورقة: Faculty: Faculty of Engineering — Academic Year: Third — Specialization: Refrigeration & Air cond. — Course Name: Air conditioning control (1) — Course Code: MPE23 — Department: Mechanical Power — Zagazig University — Final First Term Exam — Date: 11/1/2011 — Time: 3 hours — No. of pages: 2 — No. of Questions: 5 — Full Mark: 80."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 1,
+   "text": "Q1: The refrigerant mass flow rate at point [11], (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.18"
+    },
+    {
+     "key": "b",
+     "text": "0.2"
+    },
+    {
+     "key": "c",
+     "text": "0.25"
+    },
+    {
+     "key": "d",
+     "text": "0.29"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 2,
+   "text": "Q2: The refrigerant mass flow rate at point [14], (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.221053"
+    },
+    {
+     "key": "b",
+     "text": "0.1011"
+    },
+    {
+     "key": "c",
+     "text": "0.241152"
+    },
+    {
+     "key": "d",
+     "text": "0.1944"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 3,
+   "text": "Q3: The refrigerant mass flow rate at point [17], (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.31324"
+    },
+    {
+     "key": "b",
+     "text": "0.274676"
+    },
+    {
+     "key": "c",
+     "text": "0.20115"
+    },
+    {
+     "key": "d",
+     "text": "0.233333"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 4,
+   "text": "Q4: The enthalpy of refrigerant at point [1], kJ/kg.",
+   "options": [
+    {
+     "key": "a",
+     "text": "383.644645"
+    },
+    {
+     "key": "b",
+     "text": "389.396634"
+    },
+    {
+     "key": "c",
+     "text": "382.546922"
+    },
+    {
+     "key": "d",
+     "text": "381.347413"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 5,
+   "text": "Q5: The refrigerant mass flow rate at point [3], (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.624854"
+    },
+    {
+     "key": "b",
+     "text": "0.654386"
+    },
+    {
+     "key": "c",
+     "text": "0.692302"
+    },
+    {
+     "key": "d",
+     "text": "0.568576"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 6,
+   "text": "Q6: The refrigerant mass flow rate at point [4], (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.0654386"
+    },
+    {
+     "key": "b",
+     "text": "0.0565232"
+    },
+    {
+     "key": "c",
+     "text": "0.0624854"
+    },
+    {
+     "key": "d",
+     "text": "0.0602522"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 7,
+   "text": "Q7: The enthalpy of refrigerant at point [5], kJ/kg.",
+   "options": [
+    {
+     "key": "a",
+     "text": "445.07144"
+    },
+    {
+     "key": "b",
+     "text": "451.71243"
+    },
+    {
+     "key": "c",
+     "text": "447.27313"
+    },
+    {
+     "key": "d",
+     "text": "446.36364"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 8,
+   "text": "Q8: The power required by the compressor [1], kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "51.569375"
+    },
+    {
+     "key": "b",
+     "text": "57.2280699"
+    },
+    {
+     "key": "c",
+     "text": "60.543941"
+    },
+    {
+     "key": "d",
+     "text": "54.6454056"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 9,
+   "text": "Q9: The power required by the compressor [2], kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.216664"
+    },
+    {
+     "key": "b",
+     "text": "6.564987"
+    },
+    {
+     "key": "c",
+     "text": "5.958246"
+    },
+    {
+     "key": "d",
+     "text": "5.559256"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 10,
+   "text": "Q10: The coefficient of performance of the system.",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.42175"
+    },
+    {
+     "key": "b",
+     "text": "1.98598"
+    },
+    {
+     "key": "c",
+     "text": "1.87623"
+    },
+    {
+     "key": "d",
+     "text": "2.73336"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 11,
+   "text": "Q11: The heat rejected at the condenser, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "166.32924"
+    },
+    {
+     "key": "b",
+     "text": "169.72965"
+    },
+    {
+     "key": "c",
+     "text": "176.35688"
+    },
+    {
+     "key": "d",
+     "text": "175.48324"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 12,
+   "text": "Q12: The heat rejected at the water intercooler, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "12.20553"
+    },
+    {
+     "key": "b",
+     "text": "19.94565"
+    },
+    {
+     "key": "c",
+     "text": "14.51434"
+    },
+    {
+     "key": "d",
+     "text": "13.08772"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 13,
+   "text": "Q13: The water mass flow rate required for the intercooler, (kg/s).",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.1736165"
+    },
+    {
+     "key": "b",
+     "text": "0.213746"
+    },
+    {
+     "key": "c",
+     "text": "0.1565517"
+    },
+    {
+     "key": "d",
+     "text": "0.145999"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 14,
+   "text": "Q14: The dryness fraction (x) at point [8].",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.090909"
+    },
+    {
+     "key": "b",
+     "text": "0.125825"
+    },
+    {
+     "key": "c",
+     "text": "0.190864"
+    },
+    {
+     "key": "d",
+     "text": "0.071435"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 15,
+   "text": "Q15: The dryness fraction (x) at point [16], assume: [hf-at P=1 bar = 120 kJ/kg].",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.2155"
+    },
+    {
+     "key": "b",
+     "text": "0.33"
+    },
+    {
+     "key": "c",
+     "text": "0.0648"
+    },
+    {
+     "key": "d",
+     "text": "0.28"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q1: The schematic diagram for a refrigeration installation using [R22], with three evaporators of [42 kW] each is described in the figure below. Calculate:",
+    "الرسم: Compressor [1] و Compressor [2]، Water intercooler (ΔT2-3 = 20 °C)، Condenser P = 10 bar، Flash gas removal P = 7 bar، Back pressure valve، Evaporator [1] P = 1 bar، Evaporator [2] P = 2 bar، Evaporator [3] P = 4 bar، النقاط من 1 لـ 17.",
+    "القيم المعطاة: h7 = 210 kJ/kg، h9 = 190، h11 = 400، h14 = 380، h17 = 370، h4 = 410، h2 = 470، h3 = 450، h6 = 455، RC1 = RC2 = RC3 = 42 kW"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 16,
+   "text": "Q16: The refrigerant R-744 is",
+   "options": [
+    {
+     "key": "a",
+     "text": "air"
+    },
+    {
+     "key": "b",
+     "text": "water"
+    },
+    {
+     "key": "c",
+     "text": "ammonia"
+    },
+    {
+     "key": "d",
+     "text": "carbon dioxide"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 17,
+   "text": "Q17: The ozone-friendly refrigerant R-134a contains",
+   "options": [
+    {
+     "key": "a",
+     "text": "one chlorine atom"
+    },
+    {
+     "key": "b",
+     "text": "two chlorine atoms"
+    },
+    {
+     "key": "c",
+     "text": "four chlorine atoms"
+    },
+    {
+     "key": "d",
+     "text": "no chlorine atom"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 18,
+   "text": "Q18: Environmental protection agencies advise against the use of chlorofluorocarbon (CFC) refrigerants since",
+   "options": [
+    {
+     "key": "a",
+     "text": "these react with water vapour and cause acid rain"
+    },
+    {
+     "key": "b",
+     "text": "these react with plants and cause greenhouse effect"
+    },
+    {
+     "key": "c",
+     "text": "these react with oxygen and cause its depletion"
+    },
+    {
+     "key": "d",
+     "text": "these react with ozone layer"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 19,
+   "text": "Q19: Which of the following statements are TRUE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "A refrigerant having high critical temperature yields high COP and high volumetric capacity"
+    },
+    {
+     "key": "b",
+     "text": "A refrigerant having high critical temperature yields low COP and high volumetric capacity"
+    },
+    {
+     "key": "c",
+     "text": "A refrigerant having high critical temperature yields low COP and low volumetric capacity"
+    },
+    {
+     "key": "d",
+     "text": "A refrigerant having high critical temperature yields high COP and low volumetric capacity"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 20,
+   "text": "Q20: What is the meaning of using three digits after the R letter?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Propane based refrigerants"
+    },
+    {
+     "key": "b",
+     "text": "Number of molecules"
+    },
+    {
+     "key": "c",
+     "text": "Number of refrigerants in the mixture"
+    },
+    {
+     "key": "d",
+     "text": "Methane based refrigerants"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 21,
+   "text": "Q21: What is the meaning of the last digit in three digits after R type of halo-carbon refrigerants?...",
+   "options": [
+    {
+     "key": "a",
+     "text": "hydrogen atoms"
+    },
+    {
+     "key": "b",
+     "text": "fluorine atom"
+    },
+    {
+     "key": "c",
+     "text": "carbon atoms"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 22,
+   "text": "Q22: What is the general chemical formula to be fulfilled by the number of atoms present in a refrigerant?",
+   "options": [
+    {
+     "key": "a",
+     "text": "n + p + m = 2q + 2"
+    },
+    {
+     "key": "b",
+     "text": "n + p + q = 2m + 2"
+    },
+    {
+     "key": "c",
+     "text": "n + m + q = 2p + 2"
+    },
+    {
+     "key": "d",
+     "text": "m + p + q = 2n"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 23,
+   "text": "Q23: The chemical formula of refrigerant R12 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "CClHF"
+    },
+    {
+     "key": "b",
+     "text": "CClF3"
+    },
+    {
+     "key": "c",
+     "text": "CCl2F2"
+    },
+    {
+     "key": "d",
+     "text": "CHF"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 24,
+   "text": "Q24: For larger capacity machines, a --- vapor density is desirable",
+   "options": [
+    {
+     "key": "a",
+     "text": "high"
+    },
+    {
+     "key": "b",
+     "text": "low"
+    },
+    {
+     "key": "c",
+     "text": "fixed"
+    },
+    {
+     "key": "d",
+     "text": "None of above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 25,
+   "text": "Q25: What is desirable in the following properties of a refrigerant?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Low critical temperature"
+    },
+    {
+     "key": "b",
+     "text": "high Boiling temperature"
+    },
+    {
+     "key": "c",
+     "text": "high viscosity"
+    },
+    {
+     "key": "d",
+     "text": "low specific volume"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 26,
+   "text": "Q26: Ammonia is used only with iron or steel material equipment.",
+   "options": [
+    {
+     "key": "a",
+     "text": "False"
+    },
+    {
+     "key": "b",
+     "text": "True"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 27,
+   "text": "Q27: Which of the following statements are FALSE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "At a given temperature, as the latent heat of vaporization increases, the saturation pressure decreases"
+    },
+    {
+     "key": "b",
+     "text": "For given evaporator and condenser temperatures, as the latent heat of vaporization increases, the pressure ratio decreases"
+    },
+    {
+     "key": "c",
+     "text": "As the latent heat of vaporization increases, the required mass flow rate of refrigerant, becomes smaller for a given capacity"
+    },
+    {
+     "key": "d",
+     "text": "For a given pressure ratio, as the isentropic index of compression increases, the compressor discharge temperature increases"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 28,
+   "text": "Q28: What is the ability of refrigerant to mix with oil called?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Toxicity"
+    },
+    {
+     "key": "b",
+     "text": "Flammability"
+    },
+    {
+     "key": "c",
+     "text": "Miscibility"
+    },
+    {
+     "key": "d",
+     "text": "Solubility of water"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 29,
+   "text": "Q29: Which of the following statements are TRUE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "A primary refrigerant does not undergo phase change in a refrigeration cycle"
+    },
+    {
+     "key": "b",
+     "text": "A secondary refrigerant does not undergo phase change in a refrigeration cycle"
+    },
+    {
+     "key": "c",
+     "text": "The freezing point of a brine is generally lower than the freezing point of its constituents"
+    },
+    {
+     "key": "d",
+     "text": "The freezing point of a brine is generally higher than the freezing point of its constituents"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 30,
+   "text": "Q30: A refrigerant should have a low latent heat of vaporization at the evaporator temperature.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 31,
+   "text": "Q31: The suction pressure of a refrigerant should be as ---- as possible",
+   "options": [
+    {
+     "key": "a",
+     "text": "high"
+    },
+    {
+     "key": "b",
+     "text": "low"
+    },
+    {
+     "key": "c",
+     "text": "fixed"
+    },
+    {
+     "key": "d",
+     "text": "None of above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (2): أسئلة نظرية عن المبردات (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 32,
+   "text": "Q32: The compressor suction pressure, bar.",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.4"
+    },
+    {
+     "key": "b",
+     "text": "1.8"
+    },
+    {
+     "key": "c",
+     "text": "2.35"
+    },
+    {
+     "key": "d",
+     "text": "9.25"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 33,
+   "text": "Q33: The compressor discharge pressure, bar.",
+   "options": [
+    {
+     "key": "a",
+     "text": "9.3"
+    },
+    {
+     "key": "b",
+     "text": "8.75"
+    },
+    {
+     "key": "c",
+     "text": "8.7"
+    },
+    {
+     "key": "d",
+     "text": "9.25"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 34,
+   "text": "Q34: The specific volume of point [2'], bar.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.219941927"
+    },
+    {
+     "key": "b",
+     "text": "0.23164522"
+    },
+    {
+     "key": "c",
+     "text": "0.211741178"
+    },
+    {
+     "key": "d",
+     "text": "0.32996332"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 35,
+   "text": "Q35: The refrigerant mass flow rate, kg/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.035398"
+    },
+    {
+     "key": "b",
+     "text": "0.023154"
+    },
+    {
+     "key": "c",
+     "text": "0.023978"
+    },
+    {
+     "key": "d",
+     "text": "0.031459"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 36,
+   "text": "Q36: The actual power, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "12.27173"
+    },
+    {
+     "key": "b",
+     "text": "9.7278234"
+    },
+    {
+     "key": "c",
+     "text": "8.353928"
+    },
+    {
+     "key": "d",
+     "text": "13.203454"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 37,
+   "text": "Q37: The indicated power, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "12.27173"
+    },
+    {
+     "key": "b",
+     "text": "9.826794"
+    },
+    {
+     "key": "c",
+     "text": "8.353928"
+    },
+    {
+     "key": "d",
+     "text": "11.71875"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 38,
+   "text": "Q38: The compressor efficiency.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.805642717"
+    },
+    {
+     "key": "b",
+     "text": "0.88687278"
+    },
+    {
+     "key": "c",
+     "text": "0.785575171"
+    },
+    {
+     "key": "d",
+     "text": "0.85011734"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 39,
+   "text": "Q39: If the mechanical efficiency = 0.8, calculate the input power, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "12.2834925"
+    },
+    {
+     "key": "b",
+     "text": "10.7278646"
+    },
+    {
+     "key": "c",
+     "text": "9.51717890"
+    },
+    {
+     "key": "d",
+     "text": "11.7187767"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 40,
+   "text": "Q40: The actual COP for the cycle (based on indicated power).",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.2427545"
+    },
+    {
+     "key": "b",
+     "text": "3.5422456"
+    },
+    {
+     "key": "c",
+     "text": "3.0966567"
+    },
+    {
+     "key": "d",
+     "text": "4.0705036"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 41,
+   "text": "Q41: The volumetric displacement, m³/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.0390445788"
+    },
+    {
+     "key": "b",
+     "text": "0.0333339977"
+    },
+    {
+     "key": "c",
+     "text": "0.0403456768"
+    },
+    {
+     "key": "d",
+     "text": "0.027434577"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 42,
+   "text": "Q42: The compressor bore, m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.1403877"
+    },
+    {
+     "key": "b",
+     "text": "0.39547414"
+    },
+    {
+     "key": "c",
+     "text": "0.4463183"
+    },
+    {
+     "key": "d",
+     "text": "0.53054565"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 43,
+   "text": "Q43: The compressor stroke, m.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.593211210"
+    },
+    {
+     "key": "b",
+     "text": "0.66947745"
+    },
+    {
+     "key": "c",
+     "text": "0.210581563"
+    },
+    {
+     "key": "d",
+     "text": "0.72344174"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 44,
+   "text": "Q44: The compressor piston speed, m/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.8509859"
+    },
+    {
+     "key": "b",
+     "text": "6.0705280"
+    },
+    {
+     "key": "c",
+     "text": "5.0463434"
+    },
+    {
+     "key": "d",
+     "text": "2.1549513"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 45,
+   "text": "Q45: The ideal COP for the cycle.",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.2166667"
+    },
+    {
+     "key": "b",
+     "text": "4.943543"
+    },
+    {
+     "key": "c",
+     "text": "5.2167656"
+    },
+    {
+     "key": "d",
+     "text": "3.843435"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 46,
+   "text": "Q46: The relative efficiency for the actual cycle.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.6343534"
+    },
+    {
+     "key": "b",
+     "text": "0.803406"
+    },
+    {
+     "key": "c",
+     "text": "0.9653368"
+    },
+    {
+     "key": "d",
+     "text": "0.764465"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q3: A system operates with R-717 at condenser temperature of [40 °C] and an evaporator temperature of [−20 °C]. The refrigerant leaves the evaporator and enters the compressor at [−12 °C]. Liquid refrigerant enters the expansion valve at [28 °C]. The suction and discharge pressure drops are [0.3 bar and 0.25 bar] respectively. and [volumetric efficiency = 86 %] when running at 307 r.p.m. The compressor has [two-cylinders] System refrigeration capacity is [40 kW], and stroke to bore ratio (L/D) is [1.5]. Assume that the compression is polytropic with (n = 1.22). Calculate:",
+    "القيم المعطاة: h1 = 1450 kJ/kg، h1' = 1464 kJ/kg، h2 = 1700 kJ/kg، h4 = 320 kJ/kg، v1' = 0.81 m³/kg، PE = 2.1 bar، PC = 9 bar",
+    "الرسم: رسم p-h للدورة (النقاط 1، 1'، 2، 2'، 3، 4) — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 47,
+   "text": "Q47: Which of the following statements are true?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Natural convection type condensers are used in small capacity systems as the overall heat transfer coefficient obtained is small"
+    },
+    {
+     "key": "b",
+     "text": "Evaporative condensers are normally used in small capacity refrigeration systems."
+    },
+    {
+     "key": "c",
+     "text": "Compared to water cooled condensers, the water consumption is high in evaporative condensers."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 48,
+   "text": "Q48: Which of the following statements are true?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Compared to water cooled condensers, the maintenance cost is low in air cooled condensers."
+    },
+    {
+     "key": "b",
+     "text": "Normally, systems with water cooled condensers operate at lower condensing temperature as compared to systems with air cooled condensers."
+    },
+    {
+     "key": "c",
+     "text": "The initial cost of water-cooled condenser is high compared to air cooled condensers."
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 49,
+   "text": "Q49: Presence of non-condensable gases in a condenser",
+   "options": [
+    {
+     "key": "a",
+     "text": "increases and condenser pressure"
+    },
+    {
+     "key": "b",
+     "text": "Increases resistance to heat transfer"
+    },
+    {
+     "key": "c",
+     "text": "Decreases COP"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 50,
+   "text": "Q50: The area of the condenser from outside in the airflow direction is called",
+   "options": [
+    {
+     "key": "a",
+     "text": "Surface area"
+    },
+    {
+     "key": "b",
+     "text": "Projected area"
+    },
+    {
+     "key": "c",
+     "text": "Frontal area"
+    },
+    {
+     "key": "d",
+     "text": "Face area"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 51,
+   "text": "Q51: Which of the following statements is TRUE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Shell-and-tube evaporators are available in small to very large capacities"
+    },
+    {
+     "key": "b",
+     "text": "In dry expansion type evaporator, refrigerant flows through the shell while the external fluid flows through the tubes"
+    },
+    {
+     "key": "c",
+     "text": "In shell-and-coil type evaporators, thermal storage can be obtained by having"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 52,
+   "text": "Q52: Which of the following statements is NOT TRUE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "In evaporators using air as an external fluid, fins are frequently required on the refrigerant side"
+    },
+    {
+     "key": "b",
+     "text": "In evaporators using water as an external fluid, fins may be required on the refrigerant side to enhance heat transfer"
+    },
+    {
+     "key": "c",
+     "text": "Flooded type evaporators yield higher heat transfer coefficients compared to direct expansion type evaporators"
+    },
+    {
+     "key": "d",
+     "text": "In general heat transfer enhancement techniques yield more compact heat exchangers, but may also increase pressure drop"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 53,
+   "text": "Q53: What is the pressure side of a refrigerating system in which condenser is used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Low pressure"
+    },
+    {
+     "key": "b",
+     "text": "Zero pressure"
+    },
+    {
+     "key": "c",
+     "text": "Negative pressure"
+    },
+    {
+     "key": "d",
+     "text": "High pressure"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 54,
+   "text": "Q54: What is the pressure side of a refrigerating system in which evaporator is used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Low pressure"
+    },
+    {
+     "key": "b",
+     "text": "Zero pressure"
+    },
+    {
+     "key": "c",
+     "text": "Negative pressure"
+    },
+    {
+     "key": "d",
+     "text": "High pressure"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 55,
+   "text": "Q55: An evaporator is also known as",
+   "options": [
+    {
+     "key": "a",
+     "text": "freezing coil"
+    },
+    {
+     "key": "b",
+     "text": "cooling coil"
+    },
+    {
+     "key": "c",
+     "text": "chilling coil"
+    },
+    {
+     "key": "d",
+     "text": "all of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 56,
+   "text": "Q56: The evaporator generally used for ving and milk cooling is",
+   "options": [
+    {
+     "key": "a",
+     "text": "plate evaporator"
+    },
+    {
+     "key": "b",
+     "text": "finned evaporator"
+    },
+    {
+     "key": "c",
+     "text": "plate and baudelot evaporator"
+    },
+    {
+     "key": "d",
+     "text": "shell and tube evaporator"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 57,
+   "text": "Q57: The evaporator used in multi-evaporator systems is",
+   "options": [
+    {
+     "key": "a",
+     "text": "liquid overfeed evaporator"
+    },
+    {
+     "key": "b",
+     "text": "plate evaporator"
+    },
+    {
+     "key": "c",
+     "text": "defrosting evaporator"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 58,
+   "text": "Q58: Which of the following is true about shell and coil condensers?",
+   "options": [
+    {
+     "key": "a",
+     "text": "water flows in the shell and refrigerant in the coil"
+    },
+    {
+     "key": "b",
+     "text": "refrigerant flows in the shell and water in the coil"
+    },
+    {
+     "key": "c",
+     "text": "water and refrigerant flow in the coil"
+    },
+    {
+     "key": "d",
+     "text": "water and refrigerant flow in the shell"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 59,
+   "text": "Q59: What is the condensing medium used in evaporative condensers?",
+   "options": [
+    {
+     "key": "a",
+     "text": "air only"
+    },
+    {
+     "key": "b",
+     "text": "water only"
+    },
+    {
+     "key": "c",
+     "text": "ammonia"
+    },
+    {
+     "key": "d",
+     "text": "air and water"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 60,
+   "text": "Q60: Which of the following cooling towers possess maximum heat transfer from air to water?",
+   "options": [
+    {
+     "key": "a",
+     "text": "natural Draft"
+    },
+    {
+     "key": "b",
+     "text": "mechanical Draft"
+    },
+    {
+     "key": "c",
+     "text": "natural and mechanical Draft"
+    },
+    {
+     "key": "d",
+     "text": "atmospheric Draft"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 61,
+   "text": "Q61: How is the performance of the cooling tower indicated?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wet-bulb temperature"
+    },
+    {
+     "key": "b",
+     "text": "Dry bulb temperature"
+    },
+    {
+     "key": "c",
+     "text": "Approach"
+    },
+    {
+     "key": "d",
+     "text": "Range"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 62,
+   "text": "Q62: What is the difference between the temperature of entering and leaving water in the cooling tower?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Wet-bulb temperature"
+    },
+    {
+     "key": "b",
+     "text": "Dry bulb temperature"
+    },
+    {
+     "key": "c",
+     "text": "Approach"
+    },
+    {
+     "key": "d",
+     "text": "Range"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "Question (4): أسئلة نظرية عن المكثفات والمبخرات وأبراج التبريد (من غير مقدمة مسألة)."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 63,
+   "text": "Q63: The refrigeration effect, qe, kJ/kg.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1130"
+    },
+    {
+     "key": "b",
+     "text": "930"
+    },
+    {
+     "key": "c",
+     "text": "1100"
+    },
+    {
+     "key": "d",
+     "text": "1160"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 64,
+   "text": "Q64: The actual compressor work, kJ/kg.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1650"
+    },
+    {
+     "key": "b",
+     "text": "400"
+    },
+    {
+     "key": "c",
+     "text": "320"
+    },
+    {
+     "key": "d",
+     "text": "520"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 65,
+   "text": "Q65: The specific heat rejected, qc, kJ/kg.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1560"
+    },
+    {
+     "key": "b",
+     "text": "1650"
+    },
+    {
+     "key": "c",
+     "text": "400"
+    },
+    {
+     "key": "d",
+     "text": "1480"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 66,
+   "text": "Q66: The actual COP for the cycle.",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.625"
+    },
+    {
+     "key": "b",
+     "text": "1.78"
+    },
+    {
+     "key": "c",
+     "text": "2.9"
+    },
+    {
+     "key": "d",
+     "text": "2.014"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 67,
+   "text": "Q67: The ideal COP for the cycle.",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.147540984"
+    },
+    {
+     "key": "b",
+     "text": "3.815384615"
+    },
+    {
+     "key": "c",
+     "text": "0.3970588235"
+    },
+    {
+     "key": "d",
+     "text": "4.411764706"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 68,
+   "text": "Q68: The relative efficiency for the actual cycle.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.7600806452"
+    },
+    {
+     "key": "b",
+     "text": "0.6233333333"
+    },
+    {
+     "key": "c",
+     "text": "0.7086918876"
+    },
+    {
+     "key": "d",
+     "text": "0.9501008065"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 69,
+   "text": "Q69: The refrigeration capacity for the evaporator [Cooling load], (kW).",
+   "options": [
+    {
+     "key": "a",
+     "text": "55.50833333"
+    },
+    {
+     "key": "b",
+     "text": "48.33125"
+    },
+    {
+     "key": "c",
+     "text": "59.85578704"
+    },
+    {
+     "key": "d",
+     "text": "57.35833"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 70,
+   "text": "Q70: The refrigerant mass flow rate, kg/s.",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.04469764009"
+    },
+    {
+     "key": "b",
+     "text": "0.0469553834"
+    },
+    {
+     "key": "c",
+     "text": "0.0427710177"
+    },
+    {
+     "key": "d",
+     "text": "0.0515998164"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 71,
+   "text": "Q71: The Power required, P, kW.",
+   "options": [
+    {
+     "key": "a",
+     "text": "17.96382743"
+    },
+    {
+     "key": "b",
+     "text": "25.01365079"
+    },
+    {
+     "key": "c",
+     "text": "20.63992656"
+    },
+    {
+     "key": "d",
+     "text": "16.51194125"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: Q5: An ice making plant, using (R717) simple vapor compression cycle, produces (11 tons) of ice per day at (−20 °C) from water at (23 °C). The evaporating and condensing temperatures are (−25 °C) and (40 °C) respectively. Modified cycle with liquid-Vapor heat exchanger is used to achieve [Δh = 70 kJ/kg] sub-cooling before entering the expansion valve. The compressor efficiency = 80 %. Calculate for the modified cycle:",
+    "القيم المعطاة: h1 = 1500 kJ/kg، h3 = 1890 kJ/kg، h4 = 410 kJ/kg، S2-3 = constant، Cice = 2000 J/kg.K، Latent heat of water freezing = 334 kJ/kg",
+    "الرسم: رسم الدورة: Condenser، Compressor، Heat exchanger، Evaporator، والنقاط 1–6 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 72,
+   "text": "Q72: For the following floor layout, name the material used in layer # 3",
+   "options": [
+    {
+     "key": "a",
+     "text": "Insulation material"
+    },
+    {
+     "key": "b",
+     "text": "Concrete"
+    },
+    {
+     "key": "c",
+     "text": "Vapor seal"
+    },
+    {
+     "key": "d",
+     "text": "Sand"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 73,
+   "text": "Q73: For the following ceiling layout, name the material used in layer # 2",
+   "options": [
+    {
+     "key": "a",
+     "text": "Insulation material"
+    },
+    {
+     "key": "b",
+     "text": "Concrete"
+    },
+    {
+     "key": "c",
+     "text": "Vapor seal"
+    },
+    {
+     "key": "d",
+     "text": "Sand"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 74,
+   "text": "Q74: Which techniques are used to prevent freezing and expansion of soil with high moisture in refrigeration spaces below 0 °C.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Electrical cables"
+    },
+    {
+     "key": "b",
+     "text": "Heating coil"
+    },
+    {
+     "key": "c",
+     "text": "Heating tubes"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 75,
+   "text": "Q75: Which of the following statements are TRUE?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Infiltration load is a part of the building load"
+    },
+    {
+     "key": "b",
+     "text": "Infiltration load is not a part of the building load"
+    },
+    {
+     "key": "c",
+     "text": "Infiltration rate increases as the pressure difference across the building decreases"
+    },
+    {
+     "key": "d",
+     "text": "Infiltration rate is uncontrollable"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 76,
+   "text": "Q76: The human body in a cooled space constitutes cooling load of",
+   "options": [
+    {
+     "key": "a",
+     "text": "sensible heat only"
+    },
+    {
+     "key": "b",
+     "text": "latent heat only"
+    },
+    {
+     "key": "c",
+     "text": "sensible heat and latent heat"
+    },
+    {
+     "key": "d",
+     "text": "none of these"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 77,
+   "text": "Q77: The overall heat transfer coefficient is [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.310"
+    },
+    {
+     "key": "b",
+     "text": "0.384"
+    },
+    {
+     "key": "c",
+     "text": "0.408"
+    },
+    {
+     "key": "d",
+     "text": "0.448"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 78,
+   "text": "Q78: Wall gain load [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.748"
+    },
+    {
+     "key": "b",
+     "text": "1.874"
+    },
+    {
+     "key": "c",
+     "text": "1.987"
+    },
+    {
+     "key": "d",
+     "text": "2.097"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 79,
+   "text": "Q79: Infiltration rate [L/s]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.954"
+    },
+    {
+     "key": "b",
+     "text": "4.591"
+    },
+    {
+     "key": "c",
+     "text": "5.293"
+    },
+    {
+     "key": "d",
+     "text": "6.159"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 80,
+   "text": "Q80: Enthalpy removed in cooling outside air to storage conditions [kJ/L]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.105"
+    },
+    {
+     "key": "b",
+     "text": "0.117"
+    },
+    {
+     "key": "c",
+     "text": "0.127"
+    },
+    {
+     "key": "d",
+     "text": "0.138"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 81,
+   "text": "Q81: Infiltration load [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.395"
+    },
+    {
+     "key": "b",
+     "text": "0.583"
+    },
+    {
+     "key": "c",
+     "text": "0.619"
+    },
+    {
+     "key": "d",
+     "text": "0.836"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 82,
+   "text": "Q82: Product load [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.036"
+    },
+    {
+     "key": "b",
+     "text": "3.055"
+    },
+    {
+     "key": "c",
+     "text": "4.074"
+    },
+    {
+     "key": "d",
+     "text": "5.093"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 83,
+   "text": "Q83: Lighting load [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.025"
+    },
+    {
+     "key": "b",
+     "text": "0.035"
+    },
+    {
+     "key": "c",
+     "text": "0.040"
+    },
+    {
+     "key": "d",
+     "text": "0.050"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 84,
+   "text": "Q84: Occupancy load [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.110"
+    },
+    {
+     "key": "b",
+     "text": "0.120"
+    },
+    {
+     "key": "c",
+     "text": "0.130"
+    },
+    {
+     "key": "d",
+     "text": "0.140"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 85,
+   "text": "Q85: Total load (add 10% safety factor) [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "6.889"
+    },
+    {
+     "key": "b",
+     "text": "7.578"
+    },
+    {
+     "key": "c",
+     "text": "8.415"
+    },
+    {
+     "key": "d",
+     "text": "9.257"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2023",
+   "number": 86,
+   "text": "Q86: Required equipment capacity [kW]:",
+   "options": [
+    {
+     "key": "a",
+     "text": "10.10"
+    },
+    {
+     "key": "b",
+     "text": "12.62"
+    },
+    {
+     "key": "c",
+     "text": "13.89"
+    },
+    {
+     "key": "d",
+     "text": "15.28"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Academic Year: 3rd year — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date: 3-1-2023 — Time: 3 hours — Model No. 2 — No. of Questions: 86 — No. of Pages: 8 — Use the given values.",
+    "مقدمة المسألة: 2500 liters of partially frozen ice cream at − 5 °C are entering a hardening room (4 m × 5 m × 3 m) each day. Hardening process is completed, and the temperature of ice cream is lowered to − 25 °C. The outside air temperature is 35 °C, and its relative humidity is 50%. Two persons of 420 W/person work in the space during the loading periods, 4 h/day on average. The lighting load is 300 W, and the lights are in use 4 h/day. The walls, floor, and ceiling of the room are 10 cm concrete slab, insulated with 15 cm cork board and finished with 1 cm cement plaster. The thermal conductivity of concrete, cork, and cement plaster is 1.5, 0.05, and 1 W/m-K, respectively. Take the convection heat transfer coefficient for inside and outside surfaces as 10 W/m²-K and 22 W/m²-K, respectively.",
+    "جداول المسألة: Ice cream data: Density 550 kg/m³، Specific heat before freezing 3 kJ/kg·K، Specific heat after freezing 2 kJ/kg·K، Latent heat of fusion 200 kJ/kg، Chilling rate factor 0.75. | Average air infiltration rate: Room volume 25 m³ → 4.2 L/s، 30 → 4.6، 40 → 5.4، 50 → 5.8. | Enthalpy removed in cooling outside air to storage conditions [kJ/L] — صفوف درجة حرارة الغرفة (−15/−20/−25/−30/−35 °م) وأعمدة (25/30/35 °م داخل، كل واحد 50% و60% RH): −15: 0.073 / 0.079 / 0.087 / 0.095 / 0.104 / 0.114 — −20: 0.080 / 0.086 / 0.094 / 0.101 / 0.110 / 0.120 — −25: 0.087 / 0.092 / 0.100 / 0.108 / 0.117 / 0.127 — −30: 0.093 / 0.099 / 0.107 / 0.114 / 0.123 / 0.133 — −35: 0.099 / 0.105 / 0.113 / 0.120 / 0.128 / 0.138.",
+    "Based on 16 h/day operating time for the equipment, compute the following:",
+    "السؤال ٧٢ فيه رسم أرضية بطبقات مرقمة 1–6، والسؤال ٧٣ فيه رسم سقف بطبقات مرقمة 1–6 — الرسمين في صورة الورقة."
    ]
   }
  ],
