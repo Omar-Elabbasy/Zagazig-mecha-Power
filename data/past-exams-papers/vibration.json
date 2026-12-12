@@ -234,24 +234,6 @@
    "note": "٦ أسئلة والطالب يحل ٥ منهم. قريبة جداً من فاينل ١٨ ديسمبر ٢٠١٧ (نفس الأسئلة تقريباً، بس هنا m = 5 kg في سؤال ٣). رسم سؤال ٣ مطبوع غلط في الأصل (رسم البكرة) ومسيب زي ما هو."
   },
   {
-   "id": "comp-vibration-final",
-   "title": "تجميعة الاهتزازات — ملف روابط (مش امتحان)",
-   "kind": "compilation",
-   "kind_ar": "تجميعة",
-   "pages": 6,
-   "pdf": "exams/papers/vibration/comp-vibration-final.pdf",
-   "note": "ملف تجميعة فيه روابط محاضرات وفيديوهات (Introduction، Free Undamped System، Free Damped System) — مش ورقة امتحان، فمفيش أسئلة متسجلة منه.",
-   "images": [
-    "exams/papers/vibration/comp-vibration-final-p-01.jpg",
-    "exams/papers/vibration/comp-vibration-final-p-02.jpg",
-    "exams/papers/vibration/comp-vibration-final-p-03.jpg",
-    "exams/papers/vibration/comp-vibration-final-p-04.jpg",
-    "exams/papers/vibration/comp-vibration-final-p-05.jpg",
-    "exams/papers/vibration/comp-vibration-final-p-06.jpg"
-   ],
-   "question_count": 0
-  },
-  {
    "id": "vib-mid-2022",
    "title": "ميد نوفمبر ٢٠٢٢",
    "kind": "mid",
