@@ -240,7 +240,8 @@
      "term": "الترم الأول",
      "slug": "heat",
      "papers": "data/past-exams-papers/heat.json",
-     "papers_slug": "heat"
+     "papers_slug": "heat-papers",
+     "data": "data/past-exams/heat.json"
     },
     {
      "course": "مصادر الطاقة",
