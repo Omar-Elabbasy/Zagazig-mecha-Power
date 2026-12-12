@@ -1,8 +1,8 @@
 {
  "subject": "محطات قوى — MPE 411",
  "generated_at": "2026-12-10",
- "question_count": 482,
- "paper_count": 7,
+ "question_count": 499,
+ "paper_count": 8,
  "papers": [
   {
    "id": "pp-final-2022",
@@ -82,6 +82,17 @@
    "course": "محطات قوى — MPE 411",
    "pdf": "exams/papers/power-plants/pp-mid-2027.pdf",
    "note": "الورقة صفحة واحدة بهيدر القسم: Power Plant — كود MPE 423 — Term Fall 2026-2027 — تاريخ 9/11/2026 — إجمالي 80 درجة — عدد الأسئلة 2 — Level 4th Year. الأسئلة منقولة بالحرف مع درجات كل جزء، ومفيش إجابات."
+  },
+  {
+   "id": "pp-mid-2026",
+   "title": "امتحان الميد — 11/11/2025 (Model 3)",
+   "date": "11/11/2025",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "pages": 2,
+   "question_count": 17,
+   "course": "محطات قوى — MPE 411",
+   "note": "الورقة ممسوحة وصورها الأصلية على الموقع. هيدرها: Power plant — كود MPE — تاريخ 11-11-2025 — Time 90 minutes — عدد الصفحات 2 — عدد الأسئلة 5 — Term Four — Level B.Sc. الصفحة التانية مكتوب تحت Page 2 / 2 Model 3. في السؤال ٣ الورقة مكتوب فيها enthalpy of formation for ethane في مسألة عن البروبان، والوحدات مكتوبة kJ/kg K — منقولة زي ما هي. الأسئلة منقولة بالحرف ومفيش إجابات."
   }
  ],
  "questions": [
@@ -11636,6 +11647,329 @@
    "options": [],
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Eng. Dept. — Level 4th Year — Course: power plant — Code MPE 423 — Term Fall 2026-2027 — Date 9/11/2026 — Total mark 80 — No. of Questions 2 — No. of Pages 1 — Time 1.5 hrs."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 1,
+   "text": "QUESTION (1) a- Discuss briefly the methods which usually used to improve the efficiency of the steam power plant.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 2,
+   "text": "b- Discuss briefly the heat balance in steam boiler",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 3,
+   "text": "c- Compare between fire tube boiler and water tube boilers",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 4,
+   "text": "QUESTION (2) A steam power plant operates on an ideal regenerative Rankine cycle with two open feed water heaters, Steam enters the turbine at 6 MPa and 600 C and exhausted to the condenser at 10 kPa. Steam is extracted from the turbine at 1 and 0.6 MPa. Water leaves both feed water heaters as a saturated liquid. The mass flow rate of steam through the boiler is 6 kg/s. Show the cycle on T-s and h-s diagrams and determine (a) the net power output of the power plant and (b) the thermal efficiency of the cycle. Compare with the efficiency of simple Rankine operating between the same conditions.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 5,
+   "text": "QUESTION (3) For a combustion of Propane as a fuel, the enthalpy of formation for ethane, CO2 and H2O in vapor form are -2,356, -8,946 and -13,430 kJ/kg K respectively. Take the latent heat of vaporization at 2,300 kJ/kg. Find out: a. The specific heat under constant pressure for the fuel and products of combustion b. The lower heating per kg and m3 of the fuel. c. The higher heating value per kg and m3 of the fuel",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 6,
+   "text": "QUESTION (4) Please answer the following questions a. State the main requirements for a combustion system.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 7,
+   "text": "b. what is met by hydrocracking of hydrocarbon",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 8,
+   "text": "QUESTION (5) Check the right answer. The gas turbine has the advantages of",
+   "options": [
+    {
+     "key": "A",
+     "text": "No need for cooling water"
+    },
+    {
+     "key": "B",
+     "text": "High efficiency"
+    },
+    {
+     "key": "C",
+     "text": "High response rate"
+    },
+    {
+     "key": "D",
+     "text": "High reliability"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 9,
+   "text": "Combined Cycle power plant has the advantage of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fuel flexibility"
+    },
+    {
+     "key": "B",
+     "text": "High efficiency"
+    },
+    {
+     "key": "C",
+     "text": "High reliability"
+    },
+    {
+     "key": "D",
+     "text": "No need for cooling water"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 10,
+   "text": "Steam turbine Power plants has the advantage of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "High thermal efficiency"
+    },
+    {
+     "key": "B",
+     "text": "High reliability"
+    },
+    {
+     "key": "C",
+     "text": "No need for cooling water"
+    },
+    {
+     "key": "D",
+     "text": "Simplicity"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 11,
+   "text": "Distributed power system has the advantage of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "High reliability"
+    },
+    {
+     "key": "B",
+     "text": "Simplicity"
+    },
+    {
+     "key": "C",
+     "text": "Depends on limited number of plants"
+    },
+    {
+     "key": "D",
+     "text": "Low electricity losses"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 12,
+   "text": "The main dominant type of plants in the Power system of Egypt is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Steam plants"
+    },
+    {
+     "key": "B",
+     "text": "Gas turbine plants"
+    },
+    {
+     "key": "C",
+     "text": "Combined Cycle Plants"
+    },
+    {
+     "key": "D",
+     "text": "Hydraulic plants"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 13,
+   "text": "Which of the following plants has the highest ramp rate?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Steam plants"
+    },
+    {
+     "key": "B",
+     "text": "Gas turbine plants"
+    },
+    {
+     "key": "C",
+     "text": "Combined Cycle Plants"
+    },
+    {
+     "key": "D",
+     "text": "Hydraulic plants"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 14,
+   "text": "The capacity factor of the wind plant in comparison with the solar PV plant for sites with good resources is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Higher than the Solar PV plant"
+    },
+    {
+     "key": "B",
+     "text": "Same as the Solar PV plant"
+    },
+    {
+     "key": "C",
+     "text": "Lower than the Solar PV plant"
+    },
+    {
+     "key": "D",
+     "text": "Haas no relation with the Capacity factor of the Solar PV plant."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 15,
+   "text": "Fuel cells have the advantage of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Efficiency higher than Carnot efficiency"
+    },
+    {
+     "key": "B",
+     "text": "Quietness"
+    },
+    {
+     "key": "C",
+     "text": "Use different types of fuels"
+    },
+    {
+     "key": "D",
+     "text": "Low cost"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 16,
+   "text": "The type of plants which is usually used as peaking load plant is:",
+   "options": [
+    {
+     "key": "A",
+     "text": "Steam plants"
+    },
+    {
+     "key": "B",
+     "text": "Gas turbine plants"
+    },
+    {
+     "key": "C",
+     "text": "Combined Cycle Plants"
+    },
+    {
+     "key": "D",
+     "text": "Solar PV plants"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
+   ]
+  },
+  {
+   "paper_id": "pp-mid-2026",
+   "number": 17,
+   "text": "Renewable energy plants have the advantage of:",
+   "options": [
+    {
+     "key": "A",
+     "text": "No emissions"
+    },
+    {
+     "key": "B",
+     "text": "Stable supply"
+    },
+    {
+     "key": "C",
+     "text": "Less investment cost compared with conventional plants"
+    },
+    {
+     "key": "D",
+     "text": "No site constraints."
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Course Name Power plant — Course Code MPE — Level B.Sc. — Department Mechanical Power Engineering, Zagazig University — Term No. Four — Mid Term Exam — Date 11-11-2025 — Time 90 minutes — No. of Pages 2 — No. of Questions 5. مكتوب فوق: Answer the following questions, Steam tables and h-s chart are allowed."
    ]
   }
  ],
