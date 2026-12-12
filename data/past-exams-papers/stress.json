@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/stress/stress-final-2024-p-01.jpg",
     "exams/papers/stress/stress-final-2024-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٣١/١٢/٢٠٢٣ — ٥ أسئلة، ٣ ساعات، صفحتين. الهيدر المطبوع: Stress Analysis — MDP201 — Second level، Mechanical Power Eng. — 31-12-2023 — No. of Questions: 5. الورقة عليها علامات ودواير بالقلم (شغل الطالب) — منقول منها الأسئلة بس.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
   },
   {
    "id": "stress-mid-2024",
@@ -28,7 +31,10 @@
    "images": [
     "exams/papers/stress/stress-mid-2024-p-01.jpg",
     "exams/papers/stress/stress-mid-2024-p-02.jpg"
-   ]
+   ],
+   "note": "ميد ٢٠٢٤ — سؤالان، ساعة واحدة. الهيدر المطبوع: Mid Term 2024 — Stress Analysis (2nd year Mech.) — Time Allowed: 60 minutes. في السؤال الأول الورقة مطبوعة «(a)» مرتين بدل (a) و (b) — غلطة مطبعية في الأصل، سايبينها زي ما هي.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 2
   },
   {
    "id": "stress-mid-2023-sol",
@@ -38,10 +44,28 @@
    "date": "٢٠٢٣",
    "pages": 2,
    "pdf": "exams/papers/stress/stress-mid-2023-sol.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد ٢٠٢٣ — الورقة نفسها عليها الحلول بخط اليد (٩٠ دقيقة، سؤالان). الهيدر المطبوع: Mid Term 2023 — Stress Analysis (2nd year Mech.) — Time Allowed: 90 minutes. المنقول هو الأسئلة المطبوعة بس؛ الحلول بخط اليد سايبينها في الـPDF زي ما هي ومش منقولة ولا متصححة.",
    "images": [
     "exams/papers/stress/stress-mid-2023-sol-p-01.jpg",
     "exams/papers/stress/stress-mid-2023-sol-p-02.jpg"
+   ],
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 2
+  },
+  {
+   "id": "comp-stress-mid",
+   "title": "تجميعة مراجعة ميد — تحليل إجهادات (ZigZag Club)",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 4,
+   "pdf": "exams/papers/stress/comp-stress-mid.pdf",
+   "note": "تجميعة مراجعة ميد من ZigZag Club — ٤ صفحات: غلاف، وصفحة فهرس روابط مذكرات وفيديوهات لكل شابتر، وصفحة روابط امتحانات ميد. دي فهرس/ملخص مراجعة، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الميد. اللينكات اللي جوه الملف مش من عندنا ومش مضمونة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "images": [
+    "exams/papers/stress/comp-stress-mid-p-01.jpg",
+    "exams/papers/stress/comp-stress-mid-p-02.jpg",
+    "exams/papers/stress/comp-stress-mid-p-03.jpg",
+    "exams/papers/stress/comp-stress-mid-p-04.jpg"
    ]
   },
   {
@@ -55,7 +79,10 @@
    "images": [
     "exams/papers/stress/stress-final-2022-p-01.jpg",
     "exams/papers/stress/stress-final-2022-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٢/٢/٢٠٢٢ — ٤ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2021-2022 (1st term) — Stress Analysis DPE 221 — 2nd year — Feb 2, 2022 — 4 questions — 80 marks. الورقة عليها شخبطة بالقلم — الأسئلة بس هي المنقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
   },
   {
    "id": "stress-final-2021",
@@ -68,7 +95,10 @@
    "images": [
     "exams/papers/stress/stress-final-2021-p-01.jpg",
     "exams/papers/stress/stress-final-2021-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ١٤/٣/٢٠٢١ — ٤ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2020-2021 (1st term) — Stress Analysis DPE 221 — Mar 14, 2021 — 4 questions — 80 marks. في الصفحة التانية كتابة بالقلم لمعادلات وحلول الطالب — مش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
   },
   {
    "id": "stress-final-makeup-2021",
@@ -85,7 +115,10 @@
     "exams/papers/stress/stress-final-makeup-2021-p-04.jpg",
     "exams/papers/stress/stress-final-makeup-2021-p-05.jpg",
     "exams/papers/stress/stress-final-makeup-2021-p-06.jpg"
-   ]
+   ],
+   "note": "فاينل تخلفات ٢٠٢٠/٢٠٢١ — ٤ أسئلة، ٣ ساعات، ٧٠ درجة. الهيدر المطبوع: Final Exam — Stress Analysis — Mechanical Design Dept — 1st Term 2020-2021 — Total Mark: 70. الملف اللي عليه الكارت ده ٦ صفحات: صفحة الورقة المطبوعة وبعدها ٥ صفحات حلول بخط اليد لنفس الأسئلة — الحلول سايبينها في الـPDF زي ما هي ومش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
   },
   {
    "id": "stress-final-2020",
@@ -109,7 +142,9 @@
      "file": "exams/papers/stress/stress-final-2020-sol.pdf"
     }
    ],
-   "note": "الورقة دي معاها نموذج الحل — زي ما هو في الأصل، ومش من عندنا."
+   "note": "فاينل ٢٠١٩/٢٠٢٠ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2019-2020 (1st term) — Stress Analysis DPE 221 — 2nd year — 5 questions — 80 marks. الكارت فيه زرار تاني «نموذج الحل» لملف الحلول المنفصل.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
   },
   {
    "id": "stress-final-2019",
@@ -122,7 +157,10 @@
    "images": [
     "exams/papers/stress/stress-final-2019-p-01.jpg",
     "exams/papers/stress/stress-final-2019-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٢٣/١/٢٠١٩ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2018-2019 (1st term) — Stress Analysis DPE 221 — 23-1-2019 — 5 questions — 80 marks. الورقة عليها أرقام صفحات بالقلم (60/67، 61/67) — الأسئلة بس المنقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
   },
   {
    "id": "stress-final-2018",
@@ -141,31 +179,20 @@
     "exams/papers/stress/stress-final-2018-p-06.jpg",
     "exams/papers/stress/stress-final-2018-p-07.jpg",
     "exams/papers/stress/stress-final-2018-p-08.jpg"
-   ]
-  },
-  {
-   "id": "comp-stress-mid",
-   "title": "تجميعة ميد — الاستريس",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 4,
-   "pdf": "exams/papers/stress/comp-stress-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
-   "images": [
-    "exams/papers/stress/comp-stress-mid-p-01.jpg",
-    "exams/papers/stress/comp-stress-mid-p-02.jpg",
-    "exams/papers/stress/comp-stress-mid-p-03.jpg",
-    "exams/papers/stress/comp-stress-mid-p-04.jpg"
-   ]
+   ],
+   "note": "فاينل ١٧/١/٢٠١٨ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة. الهيدر المطبوع: Final Exam 2017-2018 (1st term) — Stress Analysis DPE 221 — 17-1-2018 — 5 questions — 80 marks. الملف اللي عليه الكارت ده ٨ صفحات: أول صفحتين الورقة المطبوعة وبعدهم ٦ صفحات حلول بخط اليد لنفس الأسئلة — الحلول سايبينها في الـPDF زي ما هي ومش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
   },
   {
    "id": "comp-stress-rev-1",
-   "title": "مراجعة — استريس (جزء ١)",
+   "title": "حلول مسائل — ميد نوفمبر ٢٠١٧ ومسائل تانية",
    "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
+   "kind_ar": "تجميعة حلول",
    "pages": 26,
    "pdf": "exams/papers/stress/comp-stress-rev-1.pdf",
-   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "note": "ملف حلول بخط اليد — ٢٦ صفحة، أوله Midterm Nov 2017 (DPE 221، Level Second، 1.5 hrs، 3 صفحات، 3 أسئلة) محلول، وبعده مسائل محلولة تانية. ده ملف حلول ومسائل، مش ورقة امتحان — سايبينه زي ما هو. الحلول مش من عندنا.",
+   "course": "تحليل الاجهادات — Stress Analysis",
    "images": [
     "exams/papers/stress/comp-stress-rev-1-p-01.jpg",
     "exams/papers/stress/comp-stress-rev-1-p-02.jpg",
@@ -197,12 +224,13 @@
   },
   {
    "id": "comp-stress-rev-2",
-   "title": "مراجعة — استريس (جزء ٢)",
+   "title": "حلول مسائل — إعداد م. شريف يوسف",
    "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
+   "kind_ar": "تجميعة حلول",
    "pages": 49,
    "pdf": "exams/papers/stress/comp-stress-rev-2.pdf",
-   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "note": "ملف حلول بخط اليد «Prepared By: Eng. Sherif M.Yousef» — ٤٩ صفحة، فيه حلول فاينل ٢٠١٧-٢٠١٨ وفاينل ٢٠١٩-٢٠٢٠ ومسائل تانية. بيلخبط إنه يتحوّل زرار «الحلول الأصلية» على كارت ورقة واحدة لأنه بيحل أكتر من ورقة — فسايبينه كارت لوحده. الحلول مش من عندنا.",
+   "course": "تحليل الاجهادات — Stress Analysis",
    "images": [
     "exams/papers/stress/comp-stress-rev-2-p-01.jpg",
     "exams/papers/stress/comp-stress-rev-2-p-02.jpg",

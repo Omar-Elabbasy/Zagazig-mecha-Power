@@ -1,0 +1,457 @@
+{
+ "subject": "تحليل الاجهادات — Stress Analysis",
+ "generated_at": "2026-12-12",
+ "paper_count": 9,
+ "question_count": 36,
+ "notes": [
+  "امتحانات تحليل الاجهادات (DPE 221 / MDP201) — الفرقة التانية ميكانيكا، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي إجابات أو شخبطة أو علامات بخط اليد مش منقولة.",
+  "الأوراق كلها سكانر، فالنقل تم من صور الصفحات. أي غلطة مطبعية في الأصل مذكورة في نوت الورقة وسايبينها زي ما هي."
+ ],
+ "papers": [
+  {
+   "id": "stress-final-2024",
+   "title": "فاينل ٣١/١٢/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2024.pdf",
+   "note": "فاينل ٣١/١٢/٢٠٢٣ — ٥ أسئلة، ٣ ساعات، صفحتين. الهيدر المطبوع: Stress Analysis — MDP201 — Second level، Mechanical Power Eng. — 31-12-2023 — No. of Questions: 5. الورقة عليها علامات ودواير بالقلم (شغل الطالب) — منقول منها الأسئلة بس.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
+  },
+  {
+   "id": "stress-mid-2024",
+   "title": "ميد ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-mid-2024.pdf",
+   "note": "ميد ٢٠٢٤ — سؤالان، ساعة واحدة. الهيدر المطبوع: Mid Term 2024 — Stress Analysis (2nd year Mech.) — Time Allowed: 60 minutes. في السؤال الأول الورقة مطبوعة «(a)» مرتين بدل (a) و (b) — غلطة مطبعية في الأصل، سايبينها زي ما هي.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 2
+  },
+  {
+   "id": "stress-mid-2023-sol",
+   "title": "ميد ٢٠٢٣ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-mid-2023-sol.pdf",
+   "note": "ميد ٢٠٢٣ — الورقة نفسها عليها الحلول بخط اليد (٩٠ دقيقة، سؤالان). الهيدر المطبوع: Mid Term 2023 — Stress Analysis (2nd year Mech.) — Time Allowed: 90 minutes. المنقول هو الأسئلة المطبوعة بس؛ الحلول بخط اليد سايبينها في الـPDF زي ما هي ومش منقولة ولا متصححة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 2
+  },
+  {
+   "id": "stress-final-2022",
+   "title": "فاينل ٢/٢/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2022.pdf",
+   "note": "فاينل ٢/٢/٢٠٢٢ — ٤ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2021-2022 (1st term) — Stress Analysis DPE 221 — 2nd year — Feb 2, 2022 — 4 questions — 80 marks. الورقة عليها شخبطة بالقلم — الأسئلة بس هي المنقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
+  },
+  {
+   "id": "stress-final-2021",
+   "title": "فاينل ١٤/٣/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2021.pdf",
+   "note": "فاينل ١٤/٣/٢٠٢١ — ٤ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2020-2021 (1st term) — Stress Analysis DPE 221 — Mar 14, 2021 — 4 questions — 80 marks. في الصفحة التانية كتابة بالقلم لمعادلات وحلول الطالب — مش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
+  },
+  {
+   "id": "stress-final-makeup-2021",
+   "title": "فاينل تخلفات ٢٠٢٠/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 6,
+   "pdf": "exams/papers/stress/stress-final-makeup-2021.pdf",
+   "note": "فاينل تخلفات ٢٠٢٠/٢٠٢١ — ٤ أسئلة، ٣ ساعات، ٧٠ درجة. الهيدر المطبوع: Final Exam — Stress Analysis — Mechanical Design Dept — 1st Term 2020-2021 — Total Mark: 70. الملف اللي عليه الكارت ده ٦ صفحات: صفحة الورقة المطبوعة وبعدها ٥ صفحات حلول بخط اليد لنفس الأسئلة — الحلول سايبينها في الـPDF زي ما هي ومش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 4
+  },
+  {
+   "id": "stress-final-2020",
+   "title": "فاينل ٢٠١٩/٢٠٢٠",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٠",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2020.pdf",
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/stress/stress-final-2020.pdf"
+    },
+    {
+     "label": "نموذج الحل",
+     "file": "exams/papers/stress/stress-final-2020-sol.pdf"
+    }
+   ],
+   "note": "فاينل ٢٠١٩/٢٠٢٠ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2019-2020 (1st term) — Stress Analysis DPE 221 — 2nd year — 5 questions — 80 marks. الكارت فيه زرار تاني «نموذج الحل» لملف الحلول المنفصل.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
+  },
+  {
+   "id": "stress-final-2019",
+   "title": "فاينل ٢٣/١/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/stress/stress-final-2019.pdf",
+   "note": "فاينل ٢٣/١/٢٠١٩ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة، صفحتين. الهيدر المطبوع: Final Exam 2018-2019 (1st term) — Stress Analysis DPE 221 — 23-1-2019 — 5 questions — 80 marks. الورقة عليها أرقام صفحات بالقلم (60/67، 61/67) — الأسئلة بس المنقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
+  },
+  {
+   "id": "stress-final-2018",
+   "title": "فاينل ١٧/١/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 8,
+   "pdf": "exams/papers/stress/stress-final-2018.pdf",
+   "note": "فاينل ١٧/١/٢٠١٨ — ٥ أسئلة، ٣ ساعات، ٨٠ درجة. الهيدر المطبوع: Final Exam 2017-2018 (1st term) — Stress Analysis DPE 221 — 17-1-2018 — 5 questions — 80 marks. الملف اللي عليه الكارت ده ٨ صفحات: أول صفحتين الورقة المطبوعة وبعدهم ٦ صفحات حلول بخط اليد لنفس الأسئلة — الحلول سايبينها في الـPDF زي ما هي ومش منقولة.",
+   "course": "تحليل الاجهادات — Stress Analysis",
+   "question_count": 5
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "stress-final-2024",
+   "number": 1,
+   "text": "Question 1 (20 Marks) — The two rods shown are pinned at B and pin supported at A and C. They are subjected to the distributed load shown (w = 6 kN/m). Rod BC has a circular cross section with 20 mm in diameter. If young's modulus of the steel used for rod CB is 200 GPa (Esteel = 200 GPa), determine the following: (a) The reaction components at the smooth pin A. (b) The force developed in the steel rod BC. (c) The average normal stress and average shear stress acting at section a-a (section a-a is perpendicular to CB).",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis MDP201، Year Level Second، Dept. Mechanical Power Eng.، Date 31-12-2023، Exam Time 3 hours، No. of pages 2، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2024",
+   "number": 2,
+   "text": "Question 2 (17 Marks) — For the steel bar shown in figure 1 (Est. = 200 GPa), it is required to: (a) Determine the reactions at A and H. (b) Draw the normal force diagram of the bar. (c) Determine the average normal stress in the portions AD, DC, CK, and KB of the bar.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis MDP201، Year Level Second، Dept. Mechanical Power Eng.، Date 31-12-2023، Exam Time 3 hours، No. of pages 2، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2024",
+   "number": 3,
+   "text": "Question 3 (16 Marks) — The T-beam is nailed together as shown in figure 2 and it is made of wood. If the allowable shear stress for the wood is τallow = 3 MPa and the nails can each support a shear force of 4.5 kN, it is required to: (a) Determine the maximum shear force V that the beam can support. (b) Based on the calculated V, determine the corresponding maximum nail spacing S. (c) Draw the shear stress distribution in the beam's cross-section.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis MDP201، Year Level Second، Dept. Mechanical Power Eng.، Date 31-12-2023، Exam Time 3 hours، No. of pages 2، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2024",
+   "number": 4,
+   "text": "Question 4 (17 Marks) — The state of stress at a point on an element is shown. Determine: (a) The principal stresses and (θp1, θp2). (b) The maximum in-plane shear stress and average normal stress at the point & (θs1, θs2). (c) The normal stresses and shear stress acting on a plan inclined 30° counterclockwise to x-axis. (d) Draw Mohr's circle. (e) The equivalent stress as the max. Distortion Energy Theory.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis MDP201، Year Level Second، Dept. Mechanical Power Eng.، Date 31-12-2023، Exam Time 3 hours، No. of pages 2، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2024",
+   "number": 5,
+   "text": "Question 5 (10 Marks) — A cylindrical gas tank has an inner radius of r = 1.5 m. If it is subjected to an internal pressure of p = 350 kPa, determine its required thickness if the material has yielding stress of 16 MPa using: (a) The max. Normal Stress Theory. (b) The max. Distortion Energy Theory.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis MDP201، Year Level Second، Dept. Mechanical Power Eng.، Date 31-12-2023، Exam Time 3 hours، No. of pages 2، No. of Questions 5."
+   ]
+  },
+  {
+   "paper_id": "stress-mid-2024",
+   "number": 1,
+   "text": "(1) The piece of plastic shown is originally rectangular. If this piece of plastic is distorted as shown by the dashed lines, determine the following: (a) The average normal strain that occurs along the diagonal AC. (a) The shear strain at corners A and B with respect to x and y axis.",
+   "options": [],
+   "context": [
+    "Mid Term 2024، Stress Analysis (2nd year Mech.)، Dept. of Mech. Design & Production، Time Allowed 60 minutes."
+   ]
+  },
+  {
+   "paper_id": "stress-mid-2024",
+   "number": 2,
+   "text": "(2) The two-member frame shown is subjected to the distributed loading shown. Member CB has a square cross-section having a side of 30 mm. It is required to do the following: (a) Determine the force developed in the member BC as a function of the intensity of the uniform loading \"w\". (b) Determine the normal force and the shear force at section a-a as a function of \"w\". (c) Determine the maximum value of \"w\" that can be applied to the frame without causing either the average normal stress or the average shear stress at section a-a to exceed σ = 18 MPa, and τ = 20 MPa respectively.",
+   "options": [],
+   "context": [
+    "Mid Term 2024، Stress Analysis (2nd year Mech.)، Dept. of Mech. Design & Production، Time Allowed 60 minutes."
+   ]
+  },
+  {
+   "paper_id": "stress-mid-2023-sol",
+   "number": 1,
+   "text": "(1) The piece of plastic shown is originally rectangular. If this piece of plastic is distorted as shown by the dashed lines, determine the shear strain at corners D and C with respect to x and y axis.",
+   "options": [],
+   "context": [
+    "Mid Term 2023، Stress Analysis (2nd year Mech.)، Dept. of Mech. Design & Production، Time Allowed 90 minutes."
+   ]
+  },
+  {
+   "paper_id": "stress-mid-2023-sol",
+   "number": 2,
+   "text": "(2) A rigid pipe AC is supported by a pin at A and a steel wire BD as shown. If the wire BD has a diameter of 8 mm, determine the load P which is necessary to displace the end C by 2.4 mm downward. The young's modulus of the steel used for wire BD is 200 GPa (Est = 200 GPa).",
+   "options": [],
+   "context": [
+    "Mid Term 2023، Stress Analysis (2nd year Mech.)، Dept. of Mech. Design & Production، Time Allowed 90 minutes."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2022",
+   "number": 1,
+   "text": "Question (1) (20 marks) — For the steel bar shown in figure 1 (Est. = 200 GPa), it is required to: a) Determine the reactions at A and H. b) Draw the normal force diagram of the bar. c) Determine the average normal stress in the portions AD, DC, CK, and KB of the bar.",
+   "options": [],
+   "context": [
+    "Final Exam 2021-2022 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Date Feb 2 2022، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2022",
+   "number": 2,
+   "text": "Question (2) (20 marks) — The solid steel shaft AC (Est. = 200 GPa, Gst. = 75 GPa) shown in figure 2 has a diameter of 25 mm and is supported by a smooth bearing at D and E. The shaft is coupled to a motor at C, which deliver 3 kW of power to the shaft while it is turning at 50 rev/s. The gears A and B remove 1 kW and 2 kW, respectively. If the shaft is free to turn in its support bearings D and E, it is required to: a) Draw the torque diagram of the shaft AC. b) Determine the maximum shear stress developed in the shaft within regions AB and BC. c) Determine the twist angle developed in the shaft within regions AB and BC.",
+   "options": [],
+   "context": [
+    "Final Exam 2021-2022 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Date Feb 2 2022، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2022",
+   "number": 3,
+   "text": "Question (3) (25 marks) — For the given state of stress Determine: 1. The principal stress, and its orientation. 2. The maximum in-plane shear stress and the corresponding normal stress and its orientation. 3. The state of stress on element oriented 30° counterclockwise from the position shown. 4. Calculate the equivalent stress by the maximum Distortion Stress Theory. 5. Draw Mohr's circle.",
+   "options": [],
+   "context": [
+    "Final Exam 2021-2022 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Date Feb 2 2022، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2022",
+   "number": 4,
+   "text": "Question (4) (15 marks) — A spherical pressure vessel of 750-mm outer diameter is to be fabricated from a steel having an ultimate stress = 400 MPa. Knowing that a factor of safety of 4 is desired and that the gage pressure can reach 4.2 MPa, determine the smallest wall thickness that should be used using the Maximum normal stress Theory.",
+   "options": [],
+   "context": [
+    "Final Exam 2021-2022 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Date Feb 2 2022، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2021",
+   "number": 1,
+   "text": "Question (1) (20 marks) — The composite bar shown in figure 1 consists of a 20 mm diameter steel segment AB (Est. = 200 GPa and νst = 0.3) and 50 mm diameter red brass end segments DA and CB (Ebr. = 101 GPa and νbr. = 0.33). If the bar is loaded as shown, determine: a) the average normal stress in each segment. b) the displacement of A with respect to B. c) the final dimensions of the steel segment AB.",
+   "options": [],
+   "context": [
+    "Final Exam 2020-2021 (1st term)، Stress Analysis DPE 221، Date Mar 14 2021، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2021",
+   "number": 2,
+   "text": "Question (2) (20 marks) — The compound beam shown in figure 2 is pin connected at B. The cross-sections of the two segments AB and BC of the beam are rectangular and they are similar. It is required to: a) Draw the shear and moment diagrams for the compound beam. b) If the width of the beam's cross section is 60 mm and the allowable bending stress of its material is 170 MPa, determine the required height of the beam's cross-section. c) If the pin at B is made of steel with allowable shear stress of 100 MPa, determine the required diameter of the pin. d) Based on the computed diameter of the pin, what is the bearing stress in the beam due to the pin at B?",
+   "options": [],
+   "context": [
+    "Final Exam 2020-2021 (1st term)، Stress Analysis DPE 221، Date Mar 14 2021، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2021",
+   "number": 3,
+   "text": "Question (3) (20 marks) — For the given state of stress shown in figure 3, determine: a) The principal stress and its orientation. b) The maximum in-plane shear stress and the corresponding normal stress and its orientation. c) The state of stress on element oriented 30° clockwise from the position shown in figure 3. d) Draw Mohr's circle.",
+   "options": [],
+   "context": [
+    "Final Exam 2020-2021 (1st term)، Stress Analysis DPE 221، Date Mar 14 2021، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2021",
+   "number": 4,
+   "text": "Question (4) (20 marks) — A compressed air tank is shown in figure 4. The cylindrical body has a 750-mm outer diameter and is fabricated from 10-mm steel plate by butt welding forms an angle of 25° with a transverse plane. The ends of the tank are spherical and have wall thickness of 8-mm. The internal gage pressure of 1.2 MPa. Determine: a) The normal stress and max. shearing stress in the spherical end. b) The normal and shear stresses at the cylindrical body.",
+   "options": [],
+   "context": [
+    "Final Exam 2020-2021 (1st term)، Stress Analysis DPE 221، Date Mar 14 2021، Exam Time 3 Hrs، No. of pages 2، No. of Questions 4، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-makeup-2021",
+   "number": 1,
+   "text": "Q1 (15 Marks) — The brace and drill bit is used to drill a hole at O. If the drill bit jams when the brace is subjected to the forces shown, determine the resultant internal loadings acting on the cross section of the drill bit at A.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis، Mechanical Design Dept، Academic Year 2020-2021 (1st Term)، Time 3 Hours، No. of Pages 1، Total Mark 70."
+   ]
+  },
+  {
+   "paper_id": "stress-final-makeup-2021",
+   "number": 2,
+   "text": "Q2 (15 Marks) — The copper shaft is subjected to the axial loads shown. Determine the displacement of end A with respect to end D. The diameters of each segment are dAB=75 mm, dBC=50 mm, and dCD=25 mm. Take Ecu=126 GPa.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis، Mechanical Design Dept، Academic Year 2020-2021 (1st Term)، Time 3 Hours، No. of Pages 1، Total Mark 70."
+   ]
+  },
+  {
+   "paper_id": "stress-final-makeup-2021",
+   "number": 3,
+   "text": "Q3 (15 Marks) — The turbine develops 150 kW of power, which is transmitted to the gears such that C receives 70% and D receives 30%. If the rotation of the 100-mm-diameter A-36 steel shaft is 800 rev/min., determine the absolute maximum shear stress in the shaft and the angle of twist of end E of the shaft relative to B. The journal bearing at E allows the shaft to turn freely about its axis.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis، Mechanical Design Dept، Academic Year 2020-2021 (1st Term)، Time 3 Hours، No. of Pages 1، Total Mark 70."
+   ]
+  },
+  {
+   "paper_id": "stress-final-makeup-2021",
+   "number": 4,
+   "text": "Q4 (25 Marks) — The 50-mm-diameter rod is subjected to the loads shown. Determine the state of stress at the point A, and show the results on a volume element located at this point.",
+   "options": [],
+   "context": [
+    "Final Exam، Stress Analysis، Mechanical Design Dept، Academic Year 2020-2021 (1st Term)، Time 3 Hours، No. of Pages 1، Total Mark 70."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2020",
+   "number": 1,
+   "text": "Question (1) (18 marks) — The 12.5 mm diameter rod CE and the 19 mm diameter rod DF are attached to the rigid bar ABCD as shown in figure 1. The two rods are made of aluminum (Ea. = 73 GPa and νa = 0.33). If a force of 44.5 kN is applied to the rigid bar ABCD at point A as shown, determine: a) the deflection of point A and the corresponding extensions of the rods CE and DF. b) the average normal stress in the rod CE. c) the average normal strain in the rod DF and its new diameter.",
+   "options": [],
+   "context": [
+    "Final Exam 2019-2020 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2020",
+   "number": 2,
+   "text": "Question (2) (12 marks) — The bar shown in figure 2 has a circular cross section of 16 mm diameter. Knowing that a = 32 mm, it is required to: a) Determine the stress at the points A and B. b) Sketch the axial, the bending and the total stress distributions at the cross section passing through the points A and B.",
+   "options": [],
+   "context": [
+    "Final Exam 2019-2020 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2020",
+   "number": 3,
+   "text": "Question (3) (18 marks) — For the state of stress shown in figure 3, determine: a) The principal stresses, the maximum in-plane shear stress and the corresponding normal stress. b) The orientation of each case that calculated in (a). c) The state of stress on the shown element when it is oriented 30° clockwise from the current position. d) Draw Mohr's circle for the state of stress shown in figure 3.",
+   "options": [],
+   "context": [
+    "Final Exam 2019-2020 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2020",
+   "number": 4,
+   "text": "Question (4) (18 marks) — The beam shown in figure 4 is subjected to a bending moment of 30 N.m and a shear force of 800 N, it is required to: a) Calculate the principal stresses at the points A, B, C and D. b) Draw the normal and the shear stress distributions on the cross-section.",
+   "options": [],
+   "context": [
+    "Final Exam 2019-2020 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2020",
+   "number": 5,
+   "text": "Question (5) (14 marks) — A steel spherical pressure vessel has 1.488 m inner radius and its wall thickness is 12 mm, knowing that the used steel has allowable stress of σall = 80 MPa, Young's modulus E = 200 GPa and Poisson's ratio ν = 0.29, it is required to determine: a) The allowable gage pressure using Von Mises and Tresca criteria. b) The corresponding increase in diameter of the vessel.",
+   "options": [],
+   "context": [
+    "Final Exam 2019-2020 (1st term)، Stress Analysis DPE 221، 2nd year Mechanical engineering، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2019",
+   "number": 1,
+   "text": "Question (1) (20 marks) — In Figure 1, the steel rod BA has a diameter of 20 mm and the stiffness of the spring is k = 50 MN/m. The modulus of elasticity and the poisson's ratio of the steel are Est = 200 GPa and νst = 0.32, respectively. For the 60 KN applied force, determine: (a) The displacement of the end A. (b) The average normal strain and the average normal stress in the rod BA. (c) The new length and the new diameter of the rod BA.",
+   "options": [],
+   "context": [
+    "Final Exam 2018-2019 (1st term)، Stress Analysis DPE 221، Date 23-1-2019، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2019",
+   "number": 2,
+   "text": "Question (2) (15 marks) — The shaft shown in Figure 2 has a diameter of 40 mm. a) Find the magnitudes of the bearing reactions (Cy, Cz, Dy, Dz), assuming the bearings act as simple supports. b) Draw the bending-moment and the torque diagrams for the shaft. c) At the point of maximum bending moment, determine the bending stress, the torsional shear stress, the principal stresses and the maximum shear stress.",
+   "options": [],
+   "context": [
+    "Final Exam 2018-2019 (1st term)، Stress Analysis DPE 221، Date 23-1-2019، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2019",
+   "number": 3,
+   "text": "Question (3) (15 marks) — For the crane hook shown in Figure 3, a) Determine the stress components acting on the crane hook at points A and B of section a-a. b) Show the results of (a) on volume elements. For the obtained state of stress at A and B, c) Determine the principal stresses. d) Determine the maximum shear stress and the associated normal stress.",
+   "options": [],
+   "context": [
+    "Final Exam 2018-2019 (1st term)، Stress Analysis DPE 221، Date 23-1-2019، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2019",
+   "number": 4,
+   "text": "Question (4) (15 marks) — A thick cylinder with closed ends has an internal diameter of 150 mm and 250 mm outer diameter is subjected to an internal pressure of Pi = 5 MPa. The material tests Syp = 32 MPa. a) Determine the radial and tangential stress distribution. b) Examine if it is safe or not by the distortion energy theory.",
+   "options": [],
+   "context": [
+    "Final Exam 2018-2019 (1st term)، Stress Analysis DPE 221، Date 23-1-2019، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2019",
+   "number": 5,
+   "text": "Question (5) (15 marks) — A circular cylinder of 30 mm in diameter is subjected to a tensile force of 5 KN, a bending moment of 4 KN.m, and a twisting moment of 6 KN.m. a) Determine the principal stresses then, b) Find the equivalent stress by: 1) The distortion energy theory, and 2) The maximum shear theory, and 3) The maximum normal theory.",
+   "options": [],
+   "context": [
+    "Final Exam 2018-2019 (1st term)، Stress Analysis DPE 221، Date 23-1-2019، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2018",
+   "number": 1,
+   "text": "Question (1) (20 marks) — Knowing that a 0.5 mm gap exists between the rods shown in Fig. 1 when the temperature is 20 °C, determine: (a) The temperature at which there is no gap. (b) The temperature at which the normal stress in the stainless steel rod will be σ = −150 MPa. What is the normal stress at the aluminum rod at this temperature? (c) The exact lengths of the steel and the aluminum rods at the calculated temperature in point (b).",
+   "options": [],
+   "context": [
+    "Final Exam 2017-2018 (1st term)، Stress Analysis DPE 221، Date 17-1-2018، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2018",
+   "number": 2,
+   "text": "Question (2) (15 marks) — A countershaft carrying two V-belt pulleys is shown in Figure 1. Pulley A receives power from a motor through a belt with the belt tensions shown. The power is transmitted through the shaft and delivered to the belt on pulley B. Assume the belt tension on the tight side at B is T1 = 2880 N and in the tension on the loose side is T2 = 432 N. a) Determine the precise location of the critical stress element. b) Use the maximum shear stress theory to determine the factor of safety for the shaft. Assume the yield strength in shear equals 250 MPa.",
+   "options": [],
+   "context": [
+    "Final Exam 2017-2018 (1st term)، Stress Analysis DPE 221، Date 17-1-2018، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2018",
+   "number": 3,
+   "text": "Question (3) (15 marks) — The steel pipe AB has a 72-mm outer diameter and a 5-mm wall thickness. Knowing that, the arm CDE is rigidly attached to the pipe AB. a) Determine the stress components acting on the steel pipe AB at points G and H. b) Show the results of (a) on volume elements. For the obtained state of stress at G, c) Determine the principal stresses. d) Determine the maximum shear stress and the associated normal stress.",
+   "options": [],
+   "context": [
+    "Final Exam 2017-2018 (1st term)، Stress Analysis DPE 221، Date 17-1-2018، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2018",
+   "number": 4,
+   "text": "Question (4) (15 marks) — The state of plane stress at a point is given as σx = 16 MPa, σy = −48 MPa and τxy = −60 MPa. Determine: 1. The state of stress at the point on another element oriented 30° clockwise from the position of x-axis. 2. The principal stresses and their orientation. 3. The maximum shear stress and its orientation and the associated normal stress. 4. Verify the answers by drawing Mohr's circle.",
+   "options": [],
+   "context": [
+    "Final Exam 2017-2018 (1st term)، Stress Analysis DPE 221، Date 17-1-2018، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  },
+  {
+   "paper_id": "stress-final-2018",
+   "number": 5,
+   "text": "Question (5) (15 marks) — A cylindrical pressure vessel has an inner diameter of 1.6 m and a thickness of 18 mm. Determine the maximum internal pressure it can sustain using: 1. The maximum principal stress criterion. 2. The maximum shear stress criterion. 3. Distortional energy theory. Yield stress of the material equals 14 MPa.",
+   "options": [],
+   "context": [
+    "Final Exam 2017-2018 (1st term)، Stress Analysis DPE 221، Date 17-1-2018، Exam Time 3 Hrs، No. of pages 2، No. of Questions 5، Full Mark 80 marks."
+   ]
+  }
+ ]
+}

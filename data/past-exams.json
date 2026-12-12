@@ -191,9 +191,10 @@
     {
      "course": "تحليل الاجهادات",
      "term": "الترم الأول",
-     "slug": "stress",
+     "slug": "stress-q",
      "papers": "data/past-exams-papers/stress.json",
-     "papers_slug": "stress"
+     "papers_slug": "stress",
+     "data": "data/past-exams/stress-q.json"
     },
     {
      "course": "ديناميكا حرارية (2)",
