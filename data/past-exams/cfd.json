@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 2,
- "question_count": 27,
+ "paper_count": 3,
+ "question_count": 89,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -27,6 +27,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-final-2016.pdf",
    "note": "فاينل من صفحتين، ورق مطبوع فيه طبقة نص فاتنقل بالحرف. الهيدر مش مطبوع فيه عدد أسئلة ولا كود مادة؛ الورقة ٦ أسئلة بدرجاتها: Q1 (17) وQ2 (17) وQ3 (17) وQ4 (16) وQ5 (17) وQ6 (16). فيه أسئلة بتشاور على أشكال مرسومة (شبكة مجال سريان، مجال بتوزيع حرارة وحدود Dirichlet، أنبوبة مقفولة، شبكة نقط، وثلاث صيغ شبكية) — الأشكال دي في صور الورقة على صفحة الأوراق. توقيع الورقة: Prof. Dr. Ahmed Farouk Abdel Gawad & Assoc. Prof. Mofreh Melad & Dr. Mohammed Boraey. مفيش إجابات متنقلة."
+  },
+  {
+   "id": "cfd-final-2022",
+   "title": "فاينل ٢٦/١/٢٠٢٢ — MPE 424 Computational Methods",
+   "date": "26/1/2022",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 8,
+   "question_count": 62,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-final-2022.pdf",
+   "note": "فاينل من ٨ صفحات، ورق مطبوع فيه طبقة نص فاتنقل بالحرف من غير إجابات. الهيدر بيقول No. of Questions: 3 وTotal Score: 100: السؤال الأول ٦٠ اختيار من متعدد (٦٠ درجة)، والتاني مسألة حيطة + قراءة كود MATLAB (٢٠ درجة)، والتالت ٣ أجزاء نظرية/تصميم (٢٠ درجة). الاختيارات اتفصلت بند بند زي باقي المواد. البنود 37–44 بتخص شكل سريان على ريشة NACA 0012، والبنود 45–53 بتخص ٤ أشكال لحل معادلة الموجة بأرقام كورت، والبنود 54–60 بتخص شكل لوح ألومنيوم مربع 10 cm × 10 cm — الأشكال دي مطبوعة في الورقة ومش متنقلة، والسؤال محال عليها. في البند ٥ حروف الاختيارات مطبوعة (a) (c) (c) (d) — تكرار حرف c زي ما هو في الأصل. وفي البند ٥٦ الاختيارين (c) و(d) مكتوبين «None» و«None of the above» — زي ما هما. السكان عليه علامات صح بخط اليد (حل طالب) ومتنقلتش."
   }
  ],
  "questions": [
@@ -651,6 +663,1675 @@
     "السؤال السادس [16 marks].",
     "شكل النقط الشبكية للثلاث صيغ مطبوع مع السؤال في صفحة ٢.",
     "توقيع الورقة: With our best wishes — Prof. Dr. Ahmed Farouk Abdel Gawad & Assoc. Prof. Mofreh Melad & Dr. Mohammed Boraey."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 1,
+   "text": "The mixed operator (∆x∇x)² f_i is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f_i+2 − 4f_i−1 + f_i−2 + 6f_i"
+    },
+    {
+     "key": "b",
+     "text": "f_i+2 − 2f_i+1 + 6f_i − 4f_i−1 + f_i−2"
+    },
+    {
+     "key": "c",
+     "text": "6f_i − f_i+2 + f_i−2"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 2,
+   "text": "In a linear PDE, there is NOT ………of the dependent variable or its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Product"
+    },
+    {
+     "key": "b",
+     "text": "No product"
+    },
+    {
+     "key": "c",
+     "text": "Addition"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 3,
+   "text": "The general form of the 2nd Order PDEs is: A ∂²∅/∂x² + B ∂²∅/∂x∂y + … + D ∂∅/∂x + E ∂∅/∂y + F∅ + G = 0",
+   "options": [
+    {
+     "key": "a",
+     "text": "C ∂∅/∂y"
+    },
+    {
+     "key": "b",
+     "text": "H ∂²∅/∂y²"
+    },
+    {
+     "key": "c",
+     "text": "C ∂³∅/∂y³"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 4,
+   "text": "The equation y ∂²u/∂x² = − ∂²u/∂y² for y < 0 is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Parabolic"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 5,
+   "text": "The equation ∂²∅/∂y² = (M² − 1) ∂²∅/∂x² for M = |−1| is classified as … … … ..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Elliptic"
+    },
+    {
+     "key": "b",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "c",
+     "text": "Parabolic"
+    },
+    {
+     "key": "d",
+     "text": "Mixed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 6,
+   "text": "The general form of the system of first order PDEs is given by: … … + [A] ∂∅/∂x + [B] ∂∅/∂y + ∅ = 0",
+   "options": [
+    {
+     "key": "a",
+     "text": "x"
+    },
+    {
+     "key": "b",
+     "text": "∂z"
+    },
+    {
+     "key": "c",
+     "text": "∂t"
+    },
+    {
+     "key": "d",
+     "text": "∂²∅/∂x²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 7,
+   "text": "An initial condition is a requirement for which the dependent variable is specified at ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Some boundary state"
+    },
+    {
+     "key": "b",
+     "text": "final state"
+    },
+    {
+     "key": "c",
+     "text": "any state"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 8,
+   "text": "A boundary condition is a requirement that the …………..must satisfy on the boundary of the domain of the PDE",
+   "options": [
+    {
+     "key": "a",
+     "text": "dependent variable"
+    },
+    {
+     "key": "b",
+     "text": "derivatives of dependent variable"
+    },
+    {
+     "key": "c",
+     "text": "either (a) or (b)"
+    },
+    {
+     "key": "d",
+     "text": "None of above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 9,
+   "text": "The first forward difference approximation of ∂f/∂x of order (∆X):",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i − f_i−1)/(2∆X) + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i−1 + f_i)/∆X"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−1 + f_i+1)/(2∆X)"
+    },
+    {
+     "key": "d",
+     "text": "(f_i+1 − f_i)/∆X + o(∆X)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 10,
+   "text": "The central difference approximation of ∂f/∂x is of order………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "∆X"
+    },
+    {
+     "key": "b",
+     "text": "(∆X)⁴"
+    },
+    {
+     "key": "c",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 11,
+   "text": "The backward difference approximation of ∂²f/∂x² is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(f_i − 2f_i−1)/(∆X)² + o(∆X)"
+    },
+    {
+     "key": "b",
+     "text": "(f_i − f_i−1)/∆X + o(∆X)"
+    },
+    {
+     "key": "c",
+     "text": "(f_i−2 + f_i − f_i−1)/(∆X·∆X)"
+    },
+    {
+     "key": "d",
+     "text": "(f_i + f_i−2 − 2f_i−1)/(∆X·∆X) + o(∆X)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 12,
+   "text": "The operator ∆²x f_i is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f_i − f_i+1 + f_i+2 − f_i+1"
+    },
+    {
+     "key": "b",
+     "text": "2f_i+2 + f_i+3 − f_i"
+    },
+    {
+     "key": "c",
+     "text": "−3f_i+1 + f_i"
+    },
+    {
+     "key": "d",
+     "text": "f_i+1 + f_i−1"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 13,
+   "text": "For an Elliptic PDE…………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²≤ 4AC"
+    },
+    {
+     "key": "b",
+     "text": "B²≥ 4AC"
+    },
+    {
+     "key": "c",
+     "text": "B² < 4AC"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 14,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Linear"
+    },
+    {
+     "key": "b",
+     "text": "second order"
+    },
+    {
+     "key": "c",
+     "text": "one space dimension"
+    },
+    {
+     "key": "d",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 15,
+   "text": "For Parabolic PDE…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "C²-4AB=0"
+    },
+    {
+     "key": "b",
+     "text": "B²+ 4AC=0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 16,
+   "text": "The unsteady heat conduction equation is …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "hyperbolic"
+    },
+    {
+     "key": "b",
+     "text": "elliptic"
+    },
+    {
+     "key": "c",
+     "text": "transient"
+    },
+    {
+     "key": "d",
+     "text": "modified elliptic"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 17,
+   "text": "u_i^(n+1) = u_i^n + (α(∆t)/(∆x)²)(u_i+1^n − 2u_i^n + u_i−1^n) : This equation is ………………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Algebraic"
+    },
+    {
+     "key": "b",
+     "text": "PDE"
+    },
+    {
+     "key": "c",
+     "text": "explicit-implicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 18,
+   "text": "∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Two-dimensional"
+    },
+    {
+     "key": "b",
+     "text": "one-space dimension"
+    },
+    {
+     "key": "c",
+     "text": "ODE"
+    },
+    {
+     "key": "d",
+     "text": "three-dimensional"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 19,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² : This equation is ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "PDE"
+    },
+    {
+     "key": "b",
+     "text": "one-space dimension"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "ODE"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 20,
+   "text": "This graph represents an ………….formulation. (الرسم مطبوع في صفحة ٢: مستويين زمنيين، n معروف و n+1 غير معروف)",
+   "options": [
+    {
+     "key": "a",
+     "text": "explicit"
+    },
+    {
+     "key": "b",
+     "text": "implicit"
+    },
+    {
+     "key": "c",
+     "text": "PDE"
+    },
+    {
+     "key": "d",
+     "text": "ordinary"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 21,
+   "text": "(u_i^(n+1) − u_i^n)/∆t = α[β(u_i+1^(n+1) − 2u_i^(n+1) + u_i−1^(n+1))/(∆x)² + (1 − β)(u_i+1^n − 2u_i^n + u_i−1^n)/(∆x)²] : The Beta formulation is conditionally stable when",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.5 ≤ β < 2"
+    },
+    {
+     "key": "b",
+     "text": "0.5 ≤ β ≤ 1"
+    },
+    {
+     "key": "c",
+     "text": "0 ≤ β ≤ 1"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 22,
+   "text": "(u_i,j^(n+1) − u_i,j^n)/∆t = α[(u_i+1,j^n − 2u_i,j^n + u_i−1,j^n)/(∆x)² + (u_i,j+1^n − 2u_i,j^n + u_i,j−1^n)/(∆y)²] : For the unsteady heat conduction equation in two-space dimensions, with dx = α ∆t/(∆x)², dy = α ∆t /(∆y)², ∆x = ∆y, the stability condition is ……………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "(dx + dy) ≤ 1"
+    },
+    {
+     "key": "b",
+     "text": "(dx + dy) ≤ 0.25"
+    },
+    {
+     "key": "c",
+     "text": "dx ≤ 0.25"
+    },
+    {
+     "key": "d",
+     "text": "(dx + dy) ≤ 2"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 23,
+   "text": "DuFort-Frankel method is ……… unstable.",
+   "options": [
+    {
+     "key": "a",
+     "text": "unconditionally"
+    },
+    {
+     "key": "b",
+     "text": "never"
+    },
+    {
+     "key": "c",
+     "text": "conditionally"
+    },
+    {
+     "key": "d",
+     "text": "periodically"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 24,
+   "text": "The forward difference approximation of order (∆X) for ∂⁴f/∂x⁴ is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(1/(∆x)⁴)[2f_i+4 − 4f_i+3 + 6f_i+2 + 4f_i+1 − f_i]"
+    },
+    {
+     "key": "b",
+     "text": "(1/(∆x)³)[f_i+4 − 3f_i+3 + 6f_i+2 + f_i]"
+    },
+    {
+     "key": "c",
+     "text": "(1/(∆x)⁴)[f_i − 4f_i+1 + 6f_i+2 − 4f_i+3 + f_i+4]"
+    },
+    {
+     "key": "d",
+     "text": "(1/(∆x)³)[f_i+4 − f_i−2 + 6f_i+2 + f_i]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 25,
+   "text": "The Taylor Series expansion up to the 2nd order of f(x + ∆x, y + ∆y) is of order……….…",
+   "options": [
+    {
+     "key": "a",
+     "text": "(∆X, ∆y)"
+    },
+    {
+     "key": "b",
+     "text": "((∆X)², ∆y)"
+    },
+    {
+     "key": "c",
+     "text": "((∆X)³, (∆y)³)"
+    },
+    {
+     "key": "d",
+     "text": "(∆X, (∆y)²)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 26,
+   "text": "The accurate expression for the 1st forward difference approximation is of order …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "(∆X)²"
+    },
+    {
+     "key": "b",
+     "text": "∆X"
+    },
+    {
+     "key": "c",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "d",
+     "text": "(∆X)⁴"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 27,
+   "text": "The central difference approximation for ∂²f/∂x² is of order………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "∆X ∆y"
+    },
+    {
+     "key": "b",
+     "text": "(∆X)³"
+    },
+    {
+     "key": "c",
+     "text": "(∆X ∆y)²"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 28,
+   "text": "Laplace's equation is ………….. PDE",
+   "options": [
+    {
+     "key": "a",
+     "text": "parabolic"
+    },
+    {
+     "key": "b",
+     "text": "elliptic"
+    },
+    {
+     "key": "c",
+     "text": "hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "non-uniform"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 29,
+   "text": "∂²u/∂x² + ∂²u/∂y² = f(x, y) : This equation is called …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Laplace"
+    },
+    {
+     "key": "b",
+     "text": "Runge-kutta"
+    },
+    {
+     "key": "c",
+     "text": "Poisson"
+    },
+    {
+     "key": "d",
+     "text": "Fourier"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 30,
+   "text": "For Hyperbolic PDE…………",
+   "options": [
+    {
+     "key": "a",
+     "text": "B²-4DC> 0"
+    },
+    {
+     "key": "b",
+     "text": "B²-4AC> 0"
+    },
+    {
+     "key": "c",
+     "text": "B²-4AC≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B>4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 31,
+   "text": "In a non Linear PDE, there is product of the………..and/or of its derivatives",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dependent constant"
+    },
+    {
+     "key": "b",
+     "text": "variable"
+    },
+    {
+     "key": "c",
+     "text": "dependent variable"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 32,
+   "text": "Five-point formula of elliptic PDE is ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "first-order accurate"
+    },
+    {
+     "key": "b",
+     "text": "third-order accurate"
+    },
+    {
+     "key": "c",
+     "text": "second-order accurate"
+    },
+    {
+     "key": "d",
+     "text": "not accurate"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 33,
+   "text": "To solve a system of simultaneous linear algebraic equations, ….. can be used as an iterative method.",
+   "options": [
+    {
+     "key": "a",
+     "text": "iterative method"
+    },
+    {
+     "key": "b",
+     "text": "Jacobi method"
+    },
+    {
+     "key": "c",
+     "text": "Fourier method"
+    },
+    {
+     "key": "d",
+     "text": "Cramer's rule"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 34,
+   "text": "Five-point formula is based on …………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "forward differencing"
+    },
+    {
+     "key": "b",
+     "text": "step differencing"
+    },
+    {
+     "key": "c",
+     "text": "backward differencing"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 35,
+   "text": "After generating the geometry and creating the computational grid, you start solve the governing equations to find the values of solution variables. This step is called…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Initializing the solution"
+    },
+    {
+     "key": "b",
+     "text": "Processing"
+    },
+    {
+     "key": "c",
+     "text": "Post-Processing"
+    },
+    {
+     "key": "d",
+     "text": "Pre-processing"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 36,
+   "text": "To reduce round-off errors……",
+   "options": [
+    {
+     "key": "a",
+     "text": "reduce the under-relaxation factors"
+    },
+    {
+     "key": "b",
+     "text": "use tighter convergence criteria"
+    },
+    {
+     "key": "c",
+     "text": "use very fine mesh"
+    },
+    {
+     "key": "d",
+     "text": "use relatively coarse mesh"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 37,
+   "text": "Regarding the computational domain, all the following is correct EXCEPT:",
+   "options": [
+    {
+     "key": "a",
+     "text": "The computational domain should be extended at least 3C behind the airfoil"
+    },
+    {
+     "key": "b",
+     "text": "The computational domain can be outlined to generate a structured grid"
+    },
+    {
+     "key": "c",
+     "text": "It is better to extend the computational domain to ensure fully developed flow"
+    },
+    {
+     "key": "d",
+     "text": "Symmetry Boundary Condition can be used to save computational resources"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 38,
+   "text": "The flow is ……..and ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Laminar- Compressible"
+    },
+    {
+     "key": "b",
+     "text": "Laminar-Incompressible"
+    },
+    {
+     "key": "c",
+     "text": "Not Laminar- Compressible"
+    },
+    {
+     "key": "d",
+     "text": "Turbulent-Incompressible"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 39,
+   "text": "To accurately predict the drag coefficient, you need to …….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Use the wall function approach"
+    },
+    {
+     "key": "b",
+     "text": "Resolve all the way to the wall"
+    },
+    {
+     "key": "c",
+     "text": "Use a coarse mesh"
+    },
+    {
+     "key": "d",
+     "text": "All of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 40,
+   "text": "The mesh expansion ratio in the wall normal direction should be around 1.2 ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "To capture the high gradients of solution variables in the wall normal direction"
+    },
+    {
+     "key": "b",
+     "text": "To keep the grid volume change in a reasonable range"
+    },
+    {
+     "key": "c",
+     "text": "To limit the mesh count and thus reduce the computational time"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 41,
+   "text": "What are the set of equations you need to solve for this problem?",
+   "options": [
+    {
+     "key": "a",
+     "text": "continuity, and momentum"
+    },
+    {
+     "key": "b",
+     "text": "momentum, energy, and continuity"
+    },
+    {
+     "key": "c",
+     "text": "continuity, turbulence, and momentum"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 42,
+   "text": "To accurately predict the drag coefficient, the first cell height should be around ………mm",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.001"
+    },
+    {
+     "key": "b",
+     "text": "0.1"
+    },
+    {
+     "key": "c",
+     "text": "10"
+    },
+    {
+     "key": "d",
+     "text": "100"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 43,
+   "text": "The Aspect Ratio of this particular grid should not exceed…….",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "5"
+    },
+    {
+     "key": "c",
+     "text": "500"
+    },
+    {
+     "key": "d",
+     "text": "30"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 44,
+   "text": "The primary disadvantage of the method of Characteristics …. ",
+   "options": [
+    {
+     "key": "a",
+     "text": "it hardly solves linear hyperbolic equations"
+    },
+    {
+     "key": "b",
+     "text": "it reduces the governing PDE into ODE along the characteristics"
+    },
+    {
+     "key": "c",
+     "text": "it works easier in 2D problems than in 3D problems"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 37–44 على الشكل: سريان على ريشة NACA 0012 متماثلة، طول الوتر C = 1.0 m، عند درجة حرارة محيطة 10 °C (اللزوجة 1.789E-05 kg/m.s)، والمطلوب معاملَي السحب والرفع."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 45,
+   "text": "Which of the following statements is correct about the two solutions (1) and (2) ?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1) is produced by an implicit first-order accurate FD formulation while solution (2) is produced by an explicit first-order accurate FD formulation"
+    },
+    {
+     "key": "b",
+     "text": "Solution (1) is produced by an explicit first-order accurate FD formulation while solution (2) is produced by an implicit first-order accurate FD formulation"
+    },
+    {
+     "key": "c",
+     "text": "Solution (2) is produced by an explicit first-order accurate FD formulation while solution (1) is produced by an explicit second-order accurate FD formulation"
+    },
+    {
+     "key": "d",
+     "text": "Both solutions are produced by an implicit first-order accurate FD formulation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 46,
+   "text": "Comparing both solutions (1) and (2) to the provided exact solution, we can state that …..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1) is more dissipative than solution (2)"
+    },
+    {
+     "key": "b",
+     "text": "Solution (2) is more dispersive than solution (1)"
+    },
+    {
+     "key": "c",
+     "text": "Solution (2) is more dissipative than solution (1)"
+    },
+    {
+     "key": "d",
+     "text": "Solution (2) is less dispersive than solution (1)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 47,
+   "text": "At Courant number C=1, minimum error is produced from",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solution (1)"
+    },
+    {
+     "key": "b",
+     "text": "solution (2)"
+    },
+    {
+     "key": "c",
+     "text": "Both Solutions"
+    },
+    {
+     "key": "d",
+     "text": "none of the solutions"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 48,
+   "text": "To enhance the accuracy of the solutions (1) and (2), one needs to ….",
+   "options": [
+    {
+     "key": "a",
+     "text": "switch to a second-order accurate method"
+    },
+    {
+     "key": "b",
+     "text": "coarsen the grid (reduce no. of cells)"
+    },
+    {
+     "key": "c",
+     "text": "add a damping term"
+    },
+    {
+     "key": "d",
+     "text": "switch to a first-order accurate method"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 49,
+   "text": "As time passes, the solution (3) becomes..……",
+   "options": [
+    {
+     "key": "a",
+     "text": "more dissipative"
+    },
+    {
+     "key": "b",
+     "text": "more dispersive"
+    },
+    {
+     "key": "c",
+     "text": "less dissipative"
+    },
+    {
+     "key": "d",
+     "text": "less dispersive"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 50,
+   "text": "Based on the behavior of solution (3), one can conclude that the XX- Scheme is …",
+   "options": [
+    {
+     "key": "a",
+     "text": "third-order accurate"
+    },
+    {
+     "key": "b",
+     "text": "first order accurate"
+    },
+    {
+     "key": "c",
+     "text": "has a dominating error term with even derivative"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 51,
+   "text": "In order to reduce the oscillations in solution (3), one can….",
+   "options": [
+    {
+     "key": "a",
+     "text": "switch to a second-order accurate method"
+    },
+    {
+     "key": "b",
+     "text": "increase the time step size"
+    },
+    {
+     "key": "c",
+     "text": "add a smoothing term"
+    },
+    {
+     "key": "d",
+     "text": "switch to a first-order accurate method"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 52,
+   "text": "Based on the behavior of solution (3), one can conclude that the XX formulation is ….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Explicit"
+    },
+    {
+     "key": "b",
+     "text": "Implicit"
+    },
+    {
+     "key": "c",
+     "text": "Explicit-Implicit"
+    },
+    {
+     "key": "d",
+     "text": "Cannot decide"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 53,
+   "text": "Based on the behavior of the three solutions, which conclusion is correct? ……….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Implicit methods are more accurate than explicit methods"
+    },
+    {
+     "key": "b",
+     "text": "Second-order accurate methods are more stable than first-order accurate methods"
+    },
+    {
+     "key": "c",
+     "text": "Adding a damping term to the first-order accurate methods makes them more stable"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 45–53 على ٤ أشكال: التوزيع الابتدائي عند t = 0.0 sec، Solution (1)، Solution (2)، Solution (3) — حلول معادلة الموجة الخطية من الدرجة الأولى بنصف موجة جيبية، والحلول (1) و(2) من صيغ فروق منتهية مختلفة عند t = 0.5 sec لأرقام كورت مختلفة، والحل (3) من XX-Scheme."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 54,
+   "text": "The governing equation of this problem can be written as ……",
+   "options": [
+    {
+     "key": "a",
+     "text": "∂²T/∂x² + ∂²T/∂y² = 100"
+    },
+    {
+     "key": "b",
+     "text": "∂²T/∂x² + ∂²T/∂y² + 100 = 0"
+    },
+    {
+     "key": "c",
+     "text": "∂T/∂t = ∂²T/∂x² + ∂²T/∂y²"
+    },
+    {
+     "key": "d",
+     "text": "∂²T/∂x² = − ∂²T/∂y²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 55,
+   "text": "What is the type of the boundary conditions used? ………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Jacobi BC"
+    },
+    {
+     "key": "b",
+     "text": "Neumann BC"
+    },
+    {
+     "key": "c",
+     "text": "Mixed BCs"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 56,
+   "text": "How many initial conditions are needed to specify the problem?",
+   "options": [
+    {
+     "key": "a",
+     "text": "One"
+    },
+    {
+     "key": "b",
+     "text": "Four"
+    },
+    {
+     "key": "c",
+     "text": "None"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 57,
+   "text": "If the five-point formula was used to get the discretized eqn. T_i,j = ¼(T_i+1,j + T_i−1,j + T_i,j+1 + T_i,j−1) with a grid size ∆x = 0.20 cm, How many unknown temperatures need to be found?",
+   "options": [
+    {
+     "key": "a",
+     "text": "81"
+    },
+    {
+     "key": "b",
+     "text": "361"
+    },
+    {
+     "key": "c",
+     "text": "1521"
+    },
+    {
+     "key": "d",
+     "text": "2401"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 58,
+   "text": "If you arrange the equations in the matrix form, the coefficient matrix will be ………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "pentadiagonal matrix with adjacent diagonals"
+    },
+    {
+     "key": "b",
+     "text": "tridiagonal matrix with non-adjacent diagonals"
+    },
+    {
+     "key": "c",
+     "text": "pentadiagonal matrix with non-adjacent diagonals"
+    },
+    {
+     "key": "d",
+     "text": "tridiagonal matrix with adjacent diagonals"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 59,
+   "text": "To increase the accuracy of the solution one should……",
+   "options": [
+    {
+     "key": "a",
+     "text": "Switch to 2nd order accurate method"
+    },
+    {
+     "key": "b",
+     "text": "reduce the timestep size"
+    },
+    {
+     "key": "c",
+     "text": "use the nine-point formula"
+    },
+    {
+     "key": "d",
+     "text": "increase the number of iterations"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 60,
+   "text": "For faster convergence, which of these solution methods should be used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "The Point Gauss-Seidel Iteration Method"
+    },
+    {
+     "key": "b",
+     "text": "Cramer's method"
+    },
+    {
+     "key": "c",
+     "text": "The Jacobi Iteration Method"
+    },
+    {
+     "key": "d",
+     "text": "None of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (١): Choose the correct answer (٦٠ درجة).",
+    "البنود 54–60 على الشكل: توزيع حرارة في حالة مستقرة على لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 61,
+   "text": "Solve the following problem in the answer booklet. (I) A wall 1.0 meter thick and infinite in other directions has an initial uniform temperature (Ti) of 30 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 320 °C and 100 °C at the left and right side, respectively. The wall diffusivity coefficient is α = 0.1 m²/s. It is required to compute the temperature distribution within the wall as a function of time. (a) Write down the mathematical formulation of the problem. (b) Construct a 5-points grid that covers the length of the wall and use the FTCS technique to find the temperature distribution within the wall after 3 time steps [Use the maximum possible time step]. (c) Repeat what you did at (b) using the Laasonen method. Can you increase your time step above the value obtained at (b)? Why? (d) Plot a schematic showing the temperature distribution evolution (3 time steps) inside the body and clearly show the approximate steady state temperature distribution. (e) If you increased the number of points to 500 and then to 600000, what will the quality of results be in both cases? Comment based on your understanding of the used finite difference formulation. (II) The following MATLAB code was developed to solve a certain problem using a certain Finite Difference Formulation. Read through the code and answer the following questions: (a) Fully describe the problem being solved (sketch) and write down the mathematical formulation (Governing Equations and Boundary Conditions). (b) What is the Finite Difference Formulation used and its order of accuracy? (c) What is the number of grid points and time steps? (d) Can you freely increase the time step size? (e) What part of the code is used to impose the boundary conditions? (f) Is there any validation of the computational solution? (g) Plot the output of the code against the steady state analytical solution.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (٢): Solve the following problem in the answer booklet (٢٠ درجة).",
+    "الجزء الأول: حيطة 1.0 m سميكة وغير متناهية في الاتجاهات التانية، درجة حرارتها الابتدائية المنتظمة Ti = 30 °C، ودرجات حرارة السطحين اتزودت فجأة وثبتت على 320 °C (يسار) و100 °C (يمين)، ومعامل الانتشار α = 0.1 m²/s.",
+    "الجزء الثاني: كود MATLAB مطبوع في صفحات ٦–٧ من الورقة، ومعطياته: nu = 0.000217 m²/s (لزوجة حركية)، h = 0.06 m (ارتفاع)، Uo = 50، dh = 0.001 m (تباعد الشبكة)، tf = 4.0 s (زمن النهاية)، dt = 0.0021 s (خطوة الزمن)، ny = round((h/dh)+1)، nt = round((tf/dt)+1)، nd = (nu*dt)/(dh^2)، ومصفوفات u وut وue، وحل تحليلي تقريبي بدوال erfc، ورسم plot(ue,y,u(nt,:),y,ut(nt,:),y). الكود نفسه مش متنقل هنا؛ موجود في صورة الورقة على صفحة الأوراق."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2022",
+   "number": 62,
+   "text": "Solve the following problem in the answer booklet. (I) It is required to obtain the steady state temperature distribution on a 10 cm × 10 cm two-dimensional square Aluminium plate with the imposed boundary conditions as shown in figure. (a) Write down the mathematical formulation of the problem. (b) Consider a 5 × 5 grid system for the solution domain with Dirichlet boundary conditions. Use the five-point formula to develop the System of Algebraic Equations and put them in the matrix form. (c) Describe how can you effectively solve the equations to get the temperature field and plot a qualitative steady state temperature contour. (d) Can Symmetry be used to reduce the computational effort? Show how does that affect the mathematical formulation and the system of equations obtained. (e) Write a Pseudo-Code that helps you automate the calculation process. (II) Computational study of a high-pressure turbine nozzle guide vane is to be conducted to study the effects of inflow conditions on the exit isentropic Mach Number. The turbine profile is denoted as the VKI LS89 blade, was designed and optimized for a downstream isentropic Mach number equal to 0.9. The blade chord C = 1 m, the pitch g = 60 cm, inlet Mach number is 0.5, total pressure is 15 atm, and inlet temperature is 1200 K. (a) Construct the computational domain to solve the problem. Justify the shape and dimensions of the domain you suggest. Suggest a suitable set of Boundary Conditions. (b) Write down the mathematical formulation of this problem. (c) Construct a suitable grid and roughly estimate the necessary number of cells to provide a reasonable solution. Mention the measures you use to judge the mesh quality that you suggest. (d) Discuss the conditions necessary to provide useful engineering results from your simulation. Consider the turbulence problem and discuss how to incorporate it in your simulation. (e) How can you judge the convergence of your simulation for this particular problem? (f) Finally, how can you validate your results? (III) Consider the following modified equation of the first order linear wave equation produced from a certain Finite Difference formulation: ∂u/∂t = −a ∂u/∂x − (a²∆t/2)∂²u/∂x² − (a³∆t² − a²∆x·∆t/2)∂³u/∂x³ + (a∆x²/2)∂²u/∂x² + (a³(∆t)²/6)∂³u/∂x³ − (a(∆x)²/6)∂³u/∂x³ + ……. (a) What is the order of accuracy of the finite difference formulation? How does that affect the solution accuracy? How to improve the accuracy of the numerical solution? (b) Based on this equation, define Artificial Viscosity and discuss its effect on the accuracy and stability of the numerical solution? How can you distinguish Artificial Viscosity from Smoothing Terms?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Final Exam — Date: 26-01-2022 — Time: 3 Hrs — No. of Pages: 8 — Total Score: 100 — No. of Questions: 3, Model (1).",
+    "السؤال (٣): Solve the following problem in the answer booklet (٢٠ درجة) — ٣ أجزاء.",
+    "الجزء الأول على شكل لوح ألومنيوم مربع 10 cm × 10 cm بحدود Dirichlet مطبوعة على الرسم (صفحة ٧).",
+    "الجزء الثالث: معادلة الموجة المعدلة مطبوعة بالتفصيل في صفحة ٨، والمعادلة اللي فوق إعادة كتابة تقريبية ليها بنفس الحدود؛ الشكل المطبوع هو المرجع.",
+    "في آخر الورقة: End of Exam — You may need some of these formulas — Speed of Sound = √(γRT)."
    ]
   }
  ],
