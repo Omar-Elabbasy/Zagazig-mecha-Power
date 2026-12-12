@@ -1,0 +1,194 @@
+{
+ "subject": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+ "generated_at": "2026-12-12",
+ "paper_count": 3,
+ "question_count": 16,
+ "notes": [
+  "امتحانات مقرر اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems، MPE 333) — الفرقة التالتة، الترم الثاني.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو حلول أو علامات مكتوبة على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "el3-final-2026",
+   "title": "فاينل ٢٣/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/elective-3/el3-final-2026.pdf",
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "note": "فاينل ٢٣/٦/٢٠٢٦ — ٦ أسئلة، الدرجة الكلية ٨٤، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Title: Hybrid Energy Systems، Course Code: MPE 333، Academic Year 2025-2026، Mechanical Power Engineering Department، Date of Exam: 23/6/2026، Total Marks: 84، Time Allowed: 3 hours، No. of questions: 6، No. of pages: 2. الورقة نضيفة.",
+   "question_count": 6
+  },
+  {
+   "id": "el3-mid-2026-comp",
+   "title": "ميد تكميلي مايو ٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "pdf": "exams/papers/elective-3/el3-mid-2026-comp.pdf",
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "note": "ميد تكميلي مايو ٢٠٢٦ — ٤ أسئلة، والمدة ساعة واحدة، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Engineering Dept.، Term: 3rd year, 2nd term، Course: Hybrid Energy Systems، Time allowed: one hr، No. of Pages: 1، No. of Questions: 4، Complementary exam، May 2026. امتحان تكميلي — زي ما هو في الأصل.",
+   "question_count": 4
+  },
+  {
+   "id": "el3-final-2025",
+   "title": "فاينل ١٧/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/elective-3/el3-final-2025.pdf",
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "note": "فاينل ١٧/٦/٢٠٢٥ — ٦ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Name: Hybrid Energy Systems، Course Code: MPE 333، Level: 3rd Year Mech. Power، Department: Mechanical Power Engineering، Final Exam، Date: 17-6-2025، Time: 3 hrs، Zagazig University Faculty of Engineering، No. of Pages: 2، Full Mark: 90، No. of Questions: 6. الصفحة التانية عليها كتابة وحلول بالقلم على الأسئلة — سايبينها زي ما هي ومش بننقل أي إجابات.",
+   "question_count": 6
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "el3-final-2026",
+   "number": 1,
+   "text": "Question 1 (١٥ درجة) — أسئلة قصيرة: (أ) المقصود بـ REEV وPHEV. (ب) أي أنواع أنظمة القدرة أكترها تعقيدًا في التحكم وأقلها فقدًا. (ج) أفضل خليتين وقود للاستخدام في الـ cogeneration. (د) لو مصنع حراري/كهربي = ١٥، إيه تصميم الـ cogeneration المناسب؟ وارسم دياجرام بسيط. (هـ) الـ COP لـ vapor compression chiller مقابل double effect absorption chiller وإيه مميزات الـ absorption. (و) إيه هو Pearson Correlation Coefficient وصيغته الرياضية واستخدامه.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2026",
+   "number": 2,
+   "text": "Question 2 (١٥ درجة) — مصنع أسمدة ينتج مليون طن أمونيا سنويًا، ساعات تشغيل ٨٠٠٠ ساعة/سنة، استهلاك الغاز النوعي ١٠٠٠ م³/طن أمونيا، حرارة المحيط ٢٥°م، ضغط تغذية الغاز ٤٤ بار مطلق، وضغط تشغيل المصنع ٨ بار مطلق، والـ turboexpander بكفاءة isentropic ٨٣٪ وكفاءة كلية ٧٣٪، كثافة الغاز الطبيعي ٠٫٧٠٤ كجم/م³، والأس البوليمتري k = 1.325: (أ) ثابت الغاز NG باعتباره ميثان وغاز مثالي. (ب) الحرارة النوعية عند ثبوت الضغط. (ج) درجة حرارة الغاز الخارج من الـ turboexpander. (د) درجة حرارة التسخين المسبق اللي تضمن إن حرارة الغاز متقلش عن ١٥°م. (هـ) قدرة الخرج للـ turboexpander بالكيلووات.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2026",
+   "number": 3,
+   "text": "Question 3 (١٢ درجة) — مصنع سيراميك عنده dryer يحتاج ١٥ ميجاوات غازات ساخنة عند ٤٠٠°م وغاز العادم عند ١٢٠°م، والـ dryer شغال عند الضغط الجوي، والحرارة النوعية لغازات العادم ١ كيلوجول/كجم·كلفن، وتوربين غازي بنسبة ضغط ١٥، والظروف المحيطة ٢٥°م وضغط جوي، مع كفاءة نقل وكفاءة مولد ٩٨٪ لكل منهما وk = 1.4: (أ) أقصى حرارة للتوربين الغازي. (ب) قدرة خرج التوربين بالميجاوات. (ج) النسبة الحرارية/الكهربية لنظام الـ cogeneration.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2026",
+   "number": 4,
+   "text": "Question 4 (٢٠ درجة) — (أ) أكمل (١٠ درجات، درجة لكل فراغ): الهيدروجين بيتعامل كـ ........، وتقنيات إنتاج الهيدروجين تشمل ........، وفي تفاعل water gas shift يتفاعل ........ لإنتاج ........، والـ steam methane reforming بيحصل في مدى حرارة ........، والـ PEMFC بيشتغل في مدى حرارة ........، وبرنامج HOMER هو برنامج ......... (ب) أجب (١٠ درجات، درجتين لكل نقطة): إيه القطاعات اللي بتستخدم الهيدروجين؟ إيه أنواع خلايا الوقود اللي بتشتغل على حرارة عالية؟ عرّف pyrolysis. إزاي بتضيف خلايا الوقود في HOMER؟ إيه أنواع الأحمال المتاحة في HOMER؟",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2026",
+   "number": 5,
+   "text": "Question 5 (١٢ درجة) — اشرح في كلمات قليلة السبب في: (١) الهجين بين CSP وPV مفيد اقتصاديًا. (٢) الهجين بين الكتلة الحيوية وCSP خيار واعد لإنتاج الطاقة الحرارية والكهربية. (٣) استخدام الإلكتروليتات الصلبة (SSEs) بيوفر أمان أكتر لبطاريات السيارات الكهربية. (٤) بطاريات Dual Carbon صديقة للبيئة.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2026",
+   "number": 6,
+   "text": "Question 6 (١٠ درجات) — ٥ بنود اختيار من متعدد: حل مشكلة التقطع في مصادر الطاقة المتجددة (hybridization / energy storage / كل ما سبق)، وCSP مع تخزين حراري وPV بيدّي طاقة ........ (stabile / intermittent / ...)، والـ Anaerobic Digestion بيستخدم أكسجين ........ مقارنة بتغويز الكتلة الحيوية، وIGCC بيستخدم ........ كوقود (syngas)، وأغلب بطاريات الليثيوم بتعاني من ........ (dendritic growth).",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، Date 23/6/2026، Time 3 hours، Total Marks 84، No. of questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-mid-2026-comp",
+   "number": 1,
+   "text": "Question 1 (٢ درجتين) — ارسم منحنيين لسلسلتين بينهم ارتباط عكسي (negative cross correlation)، ومنحنيين لسلسلتين بينهم ارتباط طردي (positive cross correlation).",
+   "options": [],
+   "context": [
+    "Complementary Mid Term Exam، Hybrid Energy Systems، 3rd year 2nd term، May 2026، Time one hr، No. of Questions 4."
+   ]
+  },
+  {
+   "paper_id": "el3-mid-2026-comp",
+   "number": 2,
+   "text": "Question 2 (٥ درجات) — اختر الإجابة الصحيحة: ترتيب أنظمة الـ cogeneration حسب نسبة الحرارة/الكهرباء من الأقل للأعلى، وأنواع السيارات الهجينة (Parallel / Series REEV / Mixed / PHEV / Electric / FC)، وأقصى COP لمبرد امتصاصي مزدوج التأثير، وتأثير معامل Joule-Thomson على حرارة الغاز عند خفض الضغط، وخلايا الوقود الأعلى كفاءة.",
+   "options": [],
+   "context": [
+    "Complementary Mid Term Exam، Hybrid Energy Systems، 3rd year 2nd term، May 2026، Time one hr، No. of Questions 4."
+   ]
+  },
+  {
+   "paper_id": "el3-mid-2026-comp",
+   "number": 3,
+   "text": "Question 3 (٧ درجات) — اشرح في كلمات قليلة السبب في: الهجين بين CSP وPV مفيد اقتصاديًا، والهجين بين الكتلة الحيوية وCSP خيار واعد، واستخدام الإلكتروليتات الصلبة (SSEs) بيوفر أمان أكتر للبطاريات، وبطاريات Dual Carbon صديقة للبيئة.",
+   "options": [],
+   "context": [
+    "Complementary Mid Term Exam، Hybrid Energy Systems، 3rd year 2nd term، May 2026، Time one hr، No. of Questions 4."
+   ]
+  },
+  {
+   "paper_id": "el3-mid-2026-comp",
+   "number": 4,
+   "text": "Question 4 (٧ درجات) — أكمل: الهيدروجين بيتعامل كـ ........، وتقنيات إنتاج الهيدروجين تشمل ........ و........، والـ steam methane reforming بيحصل في مدى حرارة ........، وفي water gas shift يتفاعل ........ لإنتاج ........، والـ pyrolysis تغويز لـ ........ في غياب ........، و........ و........ أنواع خلايا وقود بتشتغل على حرارة عالية، والـ PEMFC في مدى ........، والهيدروجين بيُستخدم في ........ و........، وبرنامج HOMER .........",
+   "options": [],
+   "context": [
+    "Complementary Mid Term Exam، Hybrid Energy Systems، 3rd year 2nd term، May 2026، Time one hr، No. of Questions 4."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 1,
+   "text": "Q1 (٢٥ درجة) — أسئلة قصيرة: (أ) ارسم منحنيين لسلسلتين بارتباط عكسي ومنحنيين بارتباط طردي. (ب) رتّب أنواع السيارات الهجينة حسب كونها أفضل بيئيًا (Parallel، Series، Plug in، Mild). (ج) رتّب أنظمة القدرة (Unified، Distributed، Isolated) حسب الكفاءة والموثوقية وقابلية الإرسال والتعقيد. (د) اذكر أربع تحديات رئيسية لتكامل الشبكة مع أنظمة الطاقة الهجينة، وأربع تقنيات للتغلب عليها. (هـ) حدد نوع الـ cogeneration المناسب لكل صناعة: مصنع سكر (T/E = 15)، مصنع غزل ونسيج (T/E = 5)، مصنع منظفات (T/E = 2)، مصنع ألومنيوم (T/E = 0.8)، فندق (T/E = 1). (و) رتّب خلايا الوقود (MCFC، SOFC، PAFC) حسب ملاءمتها للاستخدام كـ cogen. (ز) ارسم عملية خنق (throttling) بين ٧٠ بار و٧ بار على رسم T-s للغازات CO2 وH2 والغاز الطبيعي مع تفسير النتيجة.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 2,
+   "text": "Q2 (١٥ درجة) — توربين غازي في نظام cogeneration بنسبة ضغط ١٥، وظروف السحب ١٥°م و١ ضغط جوي، ومعدل تدفق الهواء ١١٫٥ كجم/ث، وأقصى حرارة ١٢٠٠°م، وكفاءة isentropic للضاغط ٨٧٪ وللتوربين ٩٠٪، وk = 1.4 والحرارة النوعية للهواء والعادم ١٫٠٣ كيلوجول/كجم·كلفن، وكفاءة النقل والمولد المجمعة ٩٤٪: (١) حرارة الخروج من الضاغط والتوربين. (٢) استهلاك الضاغط والتوربين وصافي قدرة التوربين. (٣) كفاءة التوربين الغازي. (٤) لو غازات العادم استُخدمت في dryer وحرارة الخروج من الـ dryer ١٥٠°م، احسب النسبة الحرارية/الكهربية للـ cogeneration.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 3,
+   "text": "Q3 (١٥ درجة) — مصنع أسمدة ينتج مليون طن أمونيا سنويًا، ساعات تشغيل ٨٠٠٠ ساعة/سنة، استهلاك الغاز النوعي ١٠٠٠ م³/طن أمونيا، حرارة المحيط ٢٥°م، ضغط تغذية الغاز ٤٤ بار مطلق، وضغط التشغيل ٨ بار مطلق، والـ turboexpander بكفاءة isentropic ٨٣٪ وكفاءة كلية ٧٣٪، وكثافة الغاز ٠٫٧٠٤ كجم/م³، والأس البوليمتري k = 1.325، وثابت الغاز R = 0.48 كيلوجول/كجم·كلفن: (١) حرارة الغاز الخارج من الـ turboexpander. (٢) حرارة التسخين المسبق اللي تضمن إن حرارة الغاز متقلش عن ١٥°م. (٣) قدرة الخرج للـ turboexpander بالكيلووات.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 4,
+   "text": "Q4 (٢٠ درجة) — (١) اشرح في كلمات قليلة السبب في (٣ درجات لكل بند): الهجين بين CSP وPV مفيد اقتصاديًا، والهجين بين الكتلة الحيوية وCSP خيار واعد، وأغلب بطاريات الليثيوم بتعاني من dendritic growth، واستخدام الإلكتروليتات الصلبة (SSEs) بيوفر أمان أكتر، وبطاريات Dual Carbon صديقة للبيئة. (٢) اختر الإجابة الصحيحة (درجة لكل بند): حل مشكلة التقطع في مصادر الطاقة المتجددة، وCSP مع تخزين حراري وPV، والـ Anaerobic Digestion والأكسجين، ووقود IGCC، ومشكلة بطاريات الليثيوم.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 5,
+   "text": "Q5 (١١ درجة) — أكمل العبارات: تقنيات إنتاج الهيدروجين تنقسم إلى ........ و........، والتقنيات الكيميائية الحرارية تشمل ........ و........، وأنواع خلايا الوقود زي ........ و........ و........، ومدى حرارة PEMFC ........ وSOFC ........، وكفاءة خلية الوقود أكتر من ........٪، والطلب العالمي على الهيدروجين سنة ٢٠٢٣ ........ وسنة ٢٠٢٤ ........، والطلب على الهيدروجين منخفض الانبعاثات تقريبًا ........، والهيدروجين بيُستخدم في قطاعات زي ........ و........ و........، وتخزين الهيدروجين في metal hydrides مناسب لـ ........، وبرنامج HOMER بيُستخدم في ........، وHOMER بيسمح بإضافة مكوّنات زي ........ و........",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  },
+  {
+   "paper_id": "el3-final-2025",
+   "number": 6,
+   "text": "Q6 (٤ درجات) — رسم بياني لطلب الكهرباء في منزل على مدار اليوم: احسب (أ) متوسط قدرة الإنتاج. (ب) سعة التخزين المطلوبة.",
+   "options": [],
+   "context": [
+    "Final Exam، Hybrid Energy Systems MPE 333، 3rd Year Mech. Power، Date 17-6-2025، Time 3 hrs، Full Mark 90، No. of Questions 6."
+   ]
+  }
+ ]
+}

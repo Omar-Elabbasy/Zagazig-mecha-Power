@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/elective-3/el3-final-2026-p-01.jpg",
     "exams/papers/elective-3/el3-final-2026-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٢٣/٦/٢٠٢٦ — ٦ أسئلة، الدرجة الكلية ٨٤، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Title: Hybrid Energy Systems، Course Code: MPE 333، Academic Year 2025-2026، Mechanical Power Engineering Department، Date of Exam: 23/6/2026، Total Marks: 84، Time Allowed: 3 hours، No. of questions: 6، No. of pages: 2. الورقة نضيفة.",
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "question_count": 6
   },
   {
    "id": "el3-mid-2026-comp",
@@ -25,10 +28,12 @@
    "date": "٢٠٢٦",
    "pages": 1,
    "pdf": "exams/papers/elective-3/el3-mid-2026-comp.pdf",
-   "note": "امتحان تكميلي — زي ما هو في الأصل.",
+   "note": "ميد تكميلي مايو ٢٠٢٦ — ٤ أسئلة، والمدة ساعة واحدة، والورقة صفحة واحدة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Engineering Dept.، Term: 3rd year, 2nd term، Course: Hybrid Energy Systems، Time allowed: one hr، No. of Pages: 1، No. of Questions: 4، Complementary exam، May 2026. امتحان تكميلي — زي ما هو في الأصل.",
    "images": [
     "exams/papers/elective-3/el3-mid-2026-comp-p-01.jpg"
-   ]
+   ],
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "question_count": 4
   },
   {
    "id": "el3-final-2025",
@@ -41,7 +46,10 @@
    "images": [
     "exams/papers/elective-3/el3-final-2025-p-01.jpg",
     "exams/papers/elective-3/el3-final-2025-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ١٧/٦/٢٠٢٥ — ٦ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات، والورقة صفحتين. الهيدر المطبوع: Course Name: Hybrid Energy Systems، Course Code: MPE 333، Level: 3rd Year Mech. Power، Department: Mechanical Power Engineering، Final Exam، Date: 17-6-2025، Time: 3 hrs، Zagazig University Faculty of Engineering، No. of Pages: 2، Full Mark: 90، No. of Questions: 6. الصفحة التانية عليها كتابة وحلول بالقلم على الأسئلة — سايبينها زي ما هي ومش بننقل أي إجابات.",
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
+   "question_count": 6
   },
   {
    "id": "comp-elective-3-final",
@@ -50,14 +58,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/elective-3/comp-elective-3-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/elective-3/comp-elective-3-final-p-01.jpg",
     "exams/papers/elective-3/comp-elective-3-final-p-02.jpg",
     "exams/papers/elective-3/comp-elective-3-final-p-03.jpg",
     "exams/papers/elective-3/comp-elective-3-final-p-04.jpg",
     "exams/papers/elective-3/comp-elective-3-final-p-05.jpg"
-   ]
+   ],
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)"
   },
   {
    "id": "comp-elective-3-mid",
@@ -66,13 +75,14 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 4,
    "pdf": "exams/papers/elective-3/comp-elective-3-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/elective-3/comp-elective-3-mid-p-01.jpg",
     "exams/papers/elective-3/comp-elective-3-mid-p-02.jpg",
     "exams/papers/elective-3/comp-elective-3-mid-p-03.jpg",
     "exams/papers/elective-3/comp-elective-3-mid-p-04.jpg"
-   ]
+   ],
+   "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)"
   }
  ]
 }

@@ -353,9 +353,10 @@
     {
      "course": "اختياري ٣ — الطاقة الهجينة (Hybrid Energy Systems)",
      "term": "الترم الثاني",
-     "slug": "elective-3",
+     "slug": "elective-3-q",
      "papers": "data/past-exams-papers/elective-3.json",
-     "papers_slug": "elective-3"
+     "papers_slug": "elective-3",
+     "data": "data/past-exams/elective-3-q.json"
     }
    ]
   },
