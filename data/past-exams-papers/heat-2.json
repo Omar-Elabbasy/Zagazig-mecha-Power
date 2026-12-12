@@ -33,32 +33,23 @@
   },
   {
    "id": "heat2-mid-2025",
-   "title": "ميد ٢٠٢٥",
+   "title": "ميد ٢٠ نوفمبر ٢٠٢٤",
    "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٥",
+   "kind_ar": "ميدترم",
+   "date": "٢٠ نوفمبر ٢٠٢٤",
    "pages": 3,
    "pdf": "exams/papers/heat-2/heat2-mid-2025.pdf",
-   "images": [
-    "exams/papers/heat-2/heat2-mid-2025-p-01.jpg",
-    "exams/papers/heat-2/heat2-mid-2025-p-02.jpg",
-    "exams/papers/heat-2/heat2-mid-2025-p-03.jpg"
-   ]
-  },
-  {
-   "id": "heat2-mid-2025-sol",
-   "title": "حل ميد ٢٠٢٥",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٥",
-   "pages": 4,
-   "pdf": "exams/papers/heat-2/heat2-mid-2025-sol.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/heat-2/heat2-mid-2025-sol-p-01.jpg",
-    "exams/papers/heat-2/heat2-mid-2025-sol-p-02.jpg",
-    "exams/papers/heat-2/heat2-mid-2025-sol-p-03.jpg",
-    "exams/papers/heat-2/heat2-mid-2025-sol-p-04.jpg"
+   "question_count": 12,
+   "note": "ميد ٢٠ نوفمبر ٢٠٢٤ — ٣ أسئلة كل سؤال ١٠ درجات، ساعة واحدة، Heat transfer (2) كود EMP، Mechanical Power Engineering. سؤال ١ عشر اختيارات من متعدد (a–d) على tube bank، وسؤال ٢ و٣ مسائل بأجزاء (7 و8). الورقة عليها شخبطة طالب (دوائر على الاختيارات وكتابات على الهوامش) — الاختيارات متسجلة من غير ما أعلّم اللي اتحلّ. الورقة مطبوعة «Semester: Second» ومصنّفة في فولدر الترم الأول عندك. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "الورقة (PDF)",
+     "file": "exams/papers/heat-2/heat2-mid-2025.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/heat-2/heat2-mid-2025-sol.pdf"
+    }
    ]
   },
   {
@@ -84,20 +75,6 @@
      "label": "نسخة عليها حل بخط طالب (مش حلول أصلية)",
      "file": "exams/papers/heat-2/heat2-mid-2026-answered.pdf"
     }
-   ]
-  },
-  {
-   "id": "heat2-mid-2026-answered",
-   "title": "ميد ٨/١١/٢٠٢٥ — نسخة عليها الحل بخط اليد",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٥",
-   "pages": 2,
-   "pdf": "exams/papers/heat-2/heat2-mid-2026-answered.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/heat-2/heat2-mid-2026-answered-p-01.jpg",
-    "exams/papers/heat-2/heat2-mid-2026-answered-p-02.jpg"
    ]
   },
   {
