@@ -15,7 +15,8 @@
    "images": [
     "exams/papers/water-desalination/wd-final-2025-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2025-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٢١/١/٢٠٢٥ — ٣ أجزاء، الدرجة الكلية ٥٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 50، Date: 21-1-2025، Time: 3 hr، No. of Pages: 2، No. of Parts: 3»، والممتحنين: Dr. Radwan، Dr. A. Zoklot، Dr. Emira (3rd year 2025). الورقة عليها شخبطة وقوانين بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد."
   },
   {
    "id": "wd-mid-2025",
@@ -30,7 +31,8 @@
     "exams/papers/water-desalination/wd-mid-2025-p-02.jpg",
     "exams/papers/water-desalination/wd-mid-2025-p-03.jpg",
     "exams/papers/water-desalination/wd-mid-2025-p-04.jpg"
-   ]
+   ],
+   "note": "ميد ٢٠٢٥ — ٤ أسئلة على ٤ صفحات. الورقة مطبوعة من غير هيدر رسمي، ومكتوب في أولها بخط اليد «Desalination mid-term exam - 2025 - Third year - MEP Dept.» وخانة Name، ومفيش تاريخ مطبوع ولا درجة — عشان كده عنوانها بالسنة بس. الورقة نضيفة من غير أي كتابة بخط اليد."
   },
   {
    "id": "wd-mid-2024",
@@ -40,7 +42,7 @@
    "date": "٢٠٢٤",
    "pages": 6,
    "pdf": "exams/papers/water-desalination/wd-mid-2024.pdf",
-   "note": "الورقة دي نسخة مصححة فيها درجات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد نوفمبر ٢٠٢٤ — ٣ أسئلة (٢٥ + ١٥ + ١٠ درجات) والمدة ساعة ونص. الهيدر المطبوع: «ZAGAZIG UNIVERSITY، FACULTY OF ENGINEERING، 3rd Year Mechanical Power، Water Desalination، Midterm Exam، No. of Questions: 3، No. of pages: 1، Time: 1.5 Hours»، وفوقه سطر مطبوع «Mid Term Exam- Turbo machinery II, Nov. 2024» — السطر ده مطبوع غلط على الورقة نفسها (المادة مكتوبة Water Desalination في الهيدر)، سايبينه زي ما هو. الممتحنين: Dr. Radwan M. Kamal & Dr. M.S. Emeara. الورقة نضيفة.",
    "images": [
     "exams/papers/water-desalination/wd-mid-2024-p-01.jpg",
     "exams/papers/water-desalination/wd-mid-2024-p-02.jpg",
@@ -61,11 +63,12 @@
    "images": [
     "exams/papers/water-desalination/wd-final-2022-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2022-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٥/٧/٢٠٢٢ — جزئين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 5-7-2022، Time: 3 hr، No. of Pages: 1، No. of Questions: 2» (عدد الصفحات مطبوع غلط، الملف صفحتين). الممتحنين: Dr. A. Zoklot and Dr. R. Kmal. الورقة مطبوعة ونضيفة."
   },
   {
    "id": "wd-final-2021",
-   "title": "فاينل ١٤/١/٢٠٢١",
+   "title": "فاينل ٤/١/٢٠٢١",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢١",
@@ -74,7 +77,8 @@
    "images": [
     "exams/papers/water-desalination/wd-final-2021-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2021-p-02.jpg"
-   ]
+   ],
+   "note": "فاينل ٤/١/٢٠٢١ — جزئين، الدرجة الكلية ٥٠ (٢٥ + ٢٥)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع نسخة قديمة منقول عليها بالكمبيوتر: «Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Date: 4-1-2021، Time: 3 hr، No. of Pages: 2، No. of Parts: 2». الممتحنين: Dr. A. Zoklot and Dr. R. Kmal. الورقة نضيفة."
   },
   {
    "id": "wd-final-2019",
@@ -84,7 +88,7 @@
    "date": "٢٠١٩",
    "pages": 2,
    "pdf": "exams/papers/water-desalination/wd-final-2019.pdf",
-   "note": "الورقة دي نسخة مصححة فيها درجات وعلامات بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "فاينل ١١/٦/٢٠١٩ — سؤالين، الدرجة الكلية ١٠٠ (٥٠ + ٥٠)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 11-6-2019، Time: 3 hr، No. of Pages: 2، No. of Questions: 2». الممتحنين: Dr. A. Zoklot, and Dr. R. Kmal. الورقة عليها درجات وعلامات بالقلم — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
    "images": [
     "exams/papers/water-desalination/wd-final-2019-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2019-p-02.jpg"
@@ -92,7 +96,7 @@
   },
   {
    "id": "wd-final-2018",
-   "title": "فاينل مارس ٢٠١٨",
+   "title": "فاينل ١٢/٦/٢٠١٨",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠١٨",
@@ -101,23 +105,8 @@
    "images": [
     "exams/papers/water-desalination/wd-final-2018-p-01.jpg",
     "exams/papers/water-desalination/wd-final-2018-p-02.jpg"
-   ]
-  },
-  {
-   "id": "comp-water-desalination-final",
-   "title": "تجميعة فاينل — تحلية المياه",
-   "kind": "compilation",
-   "kind_ar": "تجميعة مراجعة",
-   "pages": 5,
-   "pdf": "exams/papers/water-desalination/comp-water-desalination-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
-   "images": [
-    "exams/papers/water-desalination/comp-water-desalination-final-p-01.jpg",
-    "exams/papers/water-desalination/comp-water-desalination-final-p-02.jpg",
-    "exams/papers/water-desalination/comp-water-desalination-final-p-03.jpg",
-    "exams/papers/water-desalination/comp-water-desalination-final-p-04.jpg",
-    "exams/papers/water-desalination/comp-water-desalination-final-p-05.jpg"
-   ]
+   ],
+   "note": "فاينل ١٢/٦/٢٠١٨ — جزئين، الدرجة الكلية ١٠٠ (٥٠ + ٥٠)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 12-6-2018، Time: 3 hr، No. of Pages: 2، No. of Questions: 2». الممتحنين: Dr. A. Zoklot, and Dr. R. Kmal. الورقة عليها شخبطة وحلول بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد."
   }
  ]
 }

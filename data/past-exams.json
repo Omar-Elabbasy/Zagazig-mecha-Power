@@ -305,9 +305,10 @@
     {
      "course": "تحلية المياه — Water Desalination",
      "term": "الترم الأول",
-     "slug": "water-desalination",
+     "slug": "water-desalination-q",
      "papers": "data/past-exams-papers/water-desalination.json",
-     "papers_slug": "water-desalination"
+     "papers_slug": "water-desalination",
+     "data": "data/past-exams/water-desalination-q.json"
     },
     {
      "course": "إدارة المشروعات الهندسية — Engineering Project Management",

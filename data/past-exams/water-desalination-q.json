@@ -1,0 +1,512 @@
+{
+ "subject": "تحلية المياه — Water Desalination",
+ "generated_at": "2026-12-12",
+ "paper_count": 7,
+ "question_count": 46,
+ "notes": [
+  "امتحانات مقرر تحلية المياه — الفرقة التالتة، الترم الأول.",
+  "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو درجات أو كتابة بخط اليد على الأوراق مش منقولة."
+ ],
+ "papers": [
+  {
+   "id": "wd-final-2025",
+   "title": "فاينل ٢١/١/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2025.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "فاينل ٢١/١/٢٠٢٥ — ٣ أجزاء، الدرجة الكلية ٥٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 50، Date: 21-1-2025، Time: 3 hr، No. of Pages: 2، No. of Parts: 3»، والممتحنين: Dr. Radwan، Dr. A. Zoklot، Dr. Emira (3rd year 2025). الورقة عليها شخبطة وقوانين بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 9
+  },
+  {
+   "id": "wd-mid-2025",
+   "title": "ميد ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٥",
+   "pages": 4,
+   "pdf": "exams/papers/water-desalination/wd-mid-2025.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "ميد ٢٠٢٥ — ٤ أسئلة على ٤ صفحات. الورقة مطبوعة من غير هيدر رسمي، ومكتوب في أولها بخط اليد «Desalination mid-term exam - 2025 - Third year - MEP Dept.» وخانة Name، ومفيش تاريخ مطبوع ولا درجة — عشان كده عنوانها بالسنة بس. الورقة نضيفة من غير أي كتابة بخط اليد.",
+   "question_count": 4
+  },
+  {
+   "id": "wd-mid-2024",
+   "title": "ميد نوفمبر ٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 6,
+   "pdf": "exams/papers/water-desalination/wd-mid-2024.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "ميد نوفمبر ٢٠٢٤ — ٣ أسئلة (٢٥ + ١٥ + ١٠ درجات) والمدة ساعة ونص. الهيدر المطبوع: «ZAGAZIG UNIVERSITY، FACULTY OF ENGINEERING، 3rd Year Mechanical Power، Water Desalination، Midterm Exam، No. of Questions: 3، No. of pages: 1، Time: 1.5 Hours»، وفوقه سطر مطبوع «Mid Term Exam- Turbo machinery II, Nov. 2024» — السطر ده مطبوع غلط على الورقة نفسها (المادة مكتوبة Water Desalination في الهيدر)، سايبينه زي ما هو. الممتحنين: Dr. Radwan M. Kamal & Dr. M.S. Emeara. الورقة نضيفة.",
+   "question_count": 3
+  },
+  {
+   "id": "wd-final-2022",
+   "title": "فاينل ٥/٧/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2022.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "فاينل ٥/٧/٢٠٢٢ — جزئين، الدرجة الكلية ١٠٠، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 5-7-2022، Time: 3 hr، No. of Pages: 1، No. of Questions: 2» (عدد الصفحات مطبوع غلط، الملف صفحتين). الممتحنين: Dr. A. Zoklot and Dr. R. Kmal. الورقة مطبوعة ونضيفة.",
+   "question_count": 10
+  },
+  {
+   "id": "wd-final-2021",
+   "title": "فاينل ٤/١/٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2021.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "فاينل ٤/١/٢٠٢١ — جزئين، الدرجة الكلية ٥٠ (٢٥ + ٢٥)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع نسخة قديمة منقول عليها بالكمبيوتر: «Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Date: 4-1-2021، Time: 3 hr، No. of Pages: 2، No. of Parts: 2». الممتحنين: Dr. A. Zoklot and Dr. R. Kmal. الورقة نضيفة.",
+   "question_count": 6
+  },
+  {
+   "id": "wd-final-2019",
+   "title": "فاينل ١١/٦/٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٩",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2019.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "فاينل ١١/٦/٢٠١٩ — سؤالين، الدرجة الكلية ١٠٠ (٥٠ + ٥٠)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 11-6-2019، Time: 3 hr، No. of Pages: 2، No. of Questions: 2». الممتحنين: Dr. A. Zoklot, and Dr. R. Kmal. الورقة عليها درجات وعلامات بالقلم — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 8
+  },
+  {
+   "id": "wd-final-2018",
+   "title": "فاينل ١٢/٦/٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠١٨",
+   "pages": 2,
+   "pdf": "exams/papers/water-desalination/wd-final-2018.pdf",
+   "course": "تحلية المياه — Water Desalination",
+   "note": "فاينل ١٢/٦/٢٠١٨ — جزئين، الدرجة الكلية ١٠٠ (٥٠ + ٥٠)، والمدة ٣ ساعات، على صفحتين. الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Desalination، Course Code: MPE، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Third yr. mech.، Mark: 100، Date: 12-6-2018، Time: 3 hr، No. of Pages: 2، No. of Questions: 2». الممتحنين: Dr. A. Zoklot, and Dr. R. Kmal. الورقة عليها شخبطة وحلول بخط يد طالب — سايبينها زي ما هي، ومش بننقل أي كتابة بخط اليد.",
+   "question_count": 6
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "wd-final-2025",
+   "number": 1,
+   "text": "Part (1) — 20 درجة. 1-a) اكتب وناقش بإيجاز طرق عمليات التحلية. b) لمقطر شمسي واحد (single solar still)، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية. c) ناقش بإيجاز تأثير الصبغة ودرجة حرارة الجو والإشعاع الشمسي على أداء المقطر الشمسي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 2,
+   "text": "Part (1) — 2-a) برسم توضيحي، اوصف المقطر الشمسي نوع المدخنة (Bartali et al 1976) واشرح طريقة عمله. b) برسم توضيحي، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe 1976) واشرح طريقة عمله، ولو معدل تدفق المحلول الملحي 10⁹ كجم/ساعة.م² ودرجة حرارة الدخول ٢٦°م ودرجة حرارة الجو ٣٦°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 3,
+   "text": "Part (2) — 20 درجة. Q1: عرّف كلاً من: Coagulation، وstage، وSDI، وBeta factor (٢ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 4,
+   "text": "Part (2) — A) ارسم مخطط التدفق (block diagram) لمحطة RO من مرحلة واحدة وبمرورين (one stage 2 passes) تكون فيها المعالجة الأولية ٣ عمليات ترشيح (اذكرها)، والماء الناتج (permeate) بيستخدم كمياه صناعية — واذكر الـ TDS المتوقعة في الماء الناتج بالملجم/لتر (٢ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 5,
+   "text": "Part (2) — B) اذكر ٤ متغيرات يمكن بها متابعة أداء محطة RO (٢ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 6,
+   "text": "Part (2) — Q2: اشرح بالرسم معادلتي التوازن لمحطة RO (٢ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 7,
+   "text": "Part (2) — A) محطة SWRO بمرحلتين، معدل تدفق التغذية ٥٠٠٠ م³/يوم وTDS = ١٢٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمحلول المرتجع (reject) من المرحلة التانية TDS = ٧٥٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج للمحطة وإجمالي الاسترجاع (Recovery)، بافتراض أن الـ TDS للناتج ٥٠٠ جزء في المليون وأن استرجاع المرحلة الأولى لا يزيد عن ٤٠٪، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي المستخدمة في التصميم ده (٨ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 8,
+   "text": "Part (2) — Q3: شاحن توربيني (turbocharger) بكفاءة ٦٥٪ بيستقبل تدفق المرتجع من محطة SWRO اللي يساوي ٣٠٠٠ م³/يوم عند ضغط ٥٧ بار، ولو ضغط صرف المرتجع النهائي ٢ بار وضغط تغذية المحطة ٦٠ بار ومعدل تدفق التغذية ٥٠٠٠ م³/يوم → احسب ضغط الصرف المطلوب من مضخة الضغط العالي (٤ درجات).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2025",
+   "number": 9,
+   "text": "Part (3) — 10 درجات. بمساعدة الرسم، وضّح البنود الآتية: ١) «Osmosis» و«Reverse Osmosis»، ٢) تصنيف طرق التحلية حسب «إيه اللي بيتشال؟»، ٣) التحلية بالتبخير الوميضي متعدد المراحل (MSF)، ٤) Surface loading factor للفلتر متعدد الوسائط (multi-media filter)، ٥) معادلة كفاءة الاسترجاع بناءً على قيم TDS للمياه.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 21-1-2025، Time 3 hr، Mark 50، No. of Pages 2، No. of Parts 3، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2025",
+   "number": 1,
+   "text": "بمساعدة الرسم، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe) واشرح عملية عمله. ولو معدل تدفق المحلول الملحي 10⁸ كجم/ساعة.م² ودرجة حرارة الدخول ٢٦°م ودرجة حرارة الجو ٣٦°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Mid-term Exam 2025، Third year MEP Dept. مفيش تاريخ ولا درجة مطبوعة على الورقة."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2025",
+   "number": 2,
+   "text": "لمقطر شمسي واحد، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية، وناقش كذلك تأثير اليوم والإشعاع الشمسي على أداء المقطر الشمسي.",
+   "options": [],
+   "context": [
+    "Mid-term Exam 2025، Third year MEP Dept. مفيش تاريخ ولا درجة مطبوعة على الورقة."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2025",
+   "number": 3,
+   "text": "عرّف كلاً من: BOD، وCOD، وTDS، وTSS، وRecovery، واذكر ٤ عمليات معالجة أولية لمياه التغذية الخام قبل وحدة RO. وعّرّف بمساعدة الرسم محطة RO بثلاث مراحل.",
+   "options": [],
+   "context": [
+    "Mid-term Exam 2025، Third year MEP Dept. مفيش تاريخ ولا درجة مطبوعة على الورقة."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2025",
+   "number": 4,
+   "text": "شاحن توربيني بكفاءة ٦٥٪ بيستقبل تدفق المرتجع من محطة SWRO اللي يساوي ٢٤٠٠ م³/يوم عند ضغط ٥٨ بار، ولو ضغط صرف المرتجع النهائي ٣ بار وضغط تغذية محطة SWRO ٦٢ بار ومعدل تدفق التغذية ٤٠٠٠ م³/يوم → احسب القدرة المطلوبة من مضخة الضغط العالي لإكمال دورة التدفق.",
+   "options": [],
+   "context": [
+    "Mid-term Exam 2025، Third year MEP Dept. مفيش تاريخ ولا درجة مطبوعة على الورقة."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2024",
+   "number": 1,
+   "text": "Q1 (٢٥ درجة) — A) اذكر العائلتين الأساسيتين لتقنيات التحلية. B) عرّف كلاً من: BOD، وCOD، وTDS، وRecovery، وBeta factor. C) اذكر ٣ تقنيات لعملية التهوية (aeration). D) بمساعدة الرسم، اعمل مقارنة بين: i. «Osmosis» و«Reverse Osmosis»، ii. استخدام «برج التبريد» و«degasifier» في محطات تحلية المياه، iii. محطات BWRO وSWRO، iv. الفلتر الإعلامي المضغوط وغير المضغوط، v. MF وUF وNF وRO.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Nov. 2024، Time 1.5 Hours، 3rd Year Mechanical Power، Water Desalination."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2024",
+   "number": 2,
+   "text": "Q2 (١٥ درجة) — محطة BWRO بثلاث مراحل، معدل تدفق التغذية للمرحلة الأولى ٢٠٠٠ م³/يوم وتركيز الـ TDS = ٣٠٠٠ جزء في المليون. لو استرجاع المرحلة دي ٤٥٪ احسب معدلي تدفق الناتج والمرتجع للمرحلة دي. ولو أقصى تركيز مسموح من المرحلة التانية والتالتة ٤٠٠٠٠ و٨٠٠٠٠ جزء في المليون، احسب إجمالي تدفق الناتج والاسترجاع الكلي للمحطة (بافتراض جودة الناتج طبقًا لتوصيات WHO = ٥٠٠ ملجم/لتر)، مع ملاحظة أن أقصى جودة للناتج في المراحل الثلاثة TDS = ١٥٠ و٥٠٠ و٨٠٠ جزء في المليون.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Nov. 2024، Time 1.5 Hours، 3rd Year Mechanical Power، Water Desalination."
+   ]
+  },
+  {
+   "paper_id": "wd-mid-2024",
+   "number": 3,
+   "text": "Q3 (١٠ درجات) — شاحن توربيني (كفاءته ٦٥٪) بيستقبل تدفق المرتجع من محطة SWRO ٢٤٠٠ م³/يوم وضغط ٥٨ بار، ولو ضغط صرف المرتجع النهائي ٣ بار وأوعية الضغط في محطة SWRO فيها ٦ عناصر وفقد ضغط ٠٫٥ بار لكل عنصر، ومعدل تدفق التغذية ٤٠٠٠ م³/يوم → احسب القدرة المطلوبة من مضخة الضغط العالي لإكمال دورة التدفق.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Nov. 2024، Time 1.5 Hours، 3rd Year Mechanical Power، Water Desalination."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 1,
+   "text": "Part (1) — 50 درجة. A-1) اكتب وناقش بإيجاز طرق عمليات التحلية. 2) لمقطر شمسي واحد، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية. 3) ناقش بإيجاز تأثير النهار (Daye) والإشعاع الشمسي على أداء المقطر الشمسي. 4) ناقش بإيجاز الجانب الاقتصادي للتقطير الشمسي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 2,
+   "text": "Part (1) — B-1) بمساعدة الرسم، اوصف المقطر الشمسي نوع المدخنة (Bartali et al 1976) واشرح طريقة عمله. 2) بمساعدة الرسم، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe 1976) واشرح طريقة عمله، ولو معدل تدفق المحلول الملحي 10⁸ كجم/ساعة.م² ودرجة حرارة الدخول ٢٥°م ودرجة حرارة الجو ٣٦°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 3,
+   "text": "Part (2) — Q1-A (١٠ درجات) عرّف كلاً من: Recovery، وCoagulation، وRejection، وTDS، وTSS.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 4,
+   "text": "Part (2) — Q1-B (١٠ درجات) ارسم مخطط التدفق لمحطة RO بمرحلتين وبمرورين، تكون فيها المعالجة الأولية ٣ عمليات ترشيح (اذكرها)، والماء الناتج بيستخدم لغلاية مياه صناعية (مع تضمين المعالجة النهائية post treatment) — واذكر الـ TDS المتوقعة في الماء الناتج بالملجم/لتر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 5,
+   "text": "Part (2) — Q2-A (٥ درجات) وضّح بالرسم معادلتي التوازن لمحطة RO.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 6,
+   "text": "Part (2) — Q2-B (١٥ درجة) محطة SWRO بمرحلتين، معدل تدفق التغذية ٣٠٠٠ م³/يوم وTDS = ٢٥٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمرتجع من المرحلة التانية TDS = ٨٥٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج للمحطة وإجمالي الاسترجاع (بافتراض أن الـ TDS للناتج أقل من ٧٠٠ جزء في المليون، واسترجاع المرحلة الأولى ٤٨٪)، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي المستخدمة في التصميم ده.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 7,
+   "text": "Part (2) — Q3-A (٥ درجات) عرّف بالرسم نوعين مختلفين من تهوية مياه الصرف (wastewater aeration).",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 8,
+   "text": "Part (2) — Q3-B (١٥ درجة) محطة BWRO بثلاث مراحل، معدل تدفق التغذية ٥٠٠٠ م³/يوم وTDS = ٣٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمرتجع من المرحلة التالتة TDS = ١٢٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج وإجمالي الاسترجاع (بافتراض أن الـ TDS للناتج أقل من ٥٠٠ جزء في المليون، واسترجاع المرحلة الأولى ٥٢٪)، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 9,
+   "text": "Part (2) — Q4-A (١٠ درجات) شاحن توربيني بكفاءة ٦٠٪ بيستقبل تدفق المرتجع من محطة SWRO اللي يساوي ١٢٠٠ م³/يوم عند ضغط ٥٧ بار، ولو ضغط صرف المرتجع النهائي ٢ بار وضغط تغذية المحطة ٦٠ بار ومعدل تدفق التغذية ٢٠٠٠ م³/يوم → احسب ضغط الصرف من مضخة الضغط العالي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2022",
+   "number": 10,
+   "text": "Part (2) — Q4-B (٥ درجات) ارسم أي مخطط تدفق لمحطة معالجة مياه صرف.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 5-7-2022، Time 3 hr، Mark 100، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 1,
+   "text": "Part (1) — 25 درجة. A-1) اكتب وناقش بإيجاز طرق عمليات التحلية. 2) لمقطر شمسي واحد، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية. 3) ناقش بإيجاز تأثير النهار والإشعاع الشمسي على أداء المقطر الشمسي. 4) ناقش بإيجاز الجانب الاقتصادي للتقطير الشمسي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 2,
+   "text": "Part (1) — B-1) بمساعدة الرسم، اوصف المقطر الشمسي نوع المدخنة (Bartali et al 1976) واشرح طريقة عمله. 2) بمساعدة الرسم، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe 1976) واشرح طريقة عمله، ولو معدل تدفق المحلول الملحي 10⁸ كجم/ساعة.م² ودرجة حرارة الدخول ٢٦°م ودرجة حرارة الجو ٣٧°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 3,
+   "text": "Part (2) — Q1 (١٠ درجات) A- عرّف كلاً من: BOD، وCOD، وTDS، وTSS، وDO. B- عرّف محطة RO بمرحلتين ومحطة RO بمرورين. C- عرّف ٣ عمليات معالجة أولية مختلفة قبل وحدة RO.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 4,
+   "text": "Part (2) — Q2 (١٠ درجات) محطة BWRO بمرحلتين، معدل تدفق التغذية للمرحلة الأولى ٢٠٠٠ م³/يوم وتركيز الـ TDS = ٣٠٠٠ جزء في المليون. لو استرجاع المرحلة دي ٤٥٪ احسب معدلي تدفق الناتج والمرتجع للمرحلة دي. ولو أقصى تركيز مسموح من المرحلة التانية ١٢٠٠٠ جزء في المليون، احسب إجمالي تدفق الناتج والاسترجاع الكلي للمحطة، مع ملاحظة أن أقصى جودة للناتج في المرحلتين TDS = ٢٠٠ و٥٠٠ جزء في المليون.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 5,
+   "text": "Part (2) — Q3 (٥ درجات) شاحن توربيني بكفاءة ٦٥٪ بيستقبل تدفق المرتجع من محطة SWRO ٢٤٠٠ م³/يوم وضغط ٥٨ بار، ولو ضغط صرف المرتجع النهائي ٣ بار وضغط تغذية محطة SWRO ٦٢ بار ومعدل تدفق التغذية ٤٠٠٠ م³/يوم → احسب القدرة المطلوبة من مضخة الضغط العالي لإكمال دورة التدفق.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2021",
+   "number": 6,
+   "text": "Part (2) — Q4 (١٠ درجات) اذكر ٣ أنواع من أجهزة استرجاع الطاقة (energy recovery devices) ووضّحها برسم يدوي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 4-1-2021، Time 3 hr، No. of Parts 2، Third yr. mech."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 1,
+   "text": "Question (1) — 50 درجة. a) اكتب عن طرق عمليات التحلية. b) لمقطر شمسي واحد، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية. c) ناقش بإيجاز تأثير الصبغة والإشعاع الشمسي على أداء المقطر الشمسي. d) ناقش بإيجاز الجانب الاقتصادي للتقطير الشمسي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 2,
+   "text": "Question (1) — 2-a) بمساعدة الرسم، اوصف المقطر الشمسي نوع المدخنة (Bartali et al 1976) واشرح طريقة عمله. b) بمساعدة الرسم، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe 1976) واشرح طريقة عمله، ولو معدل تدفق المحلول الملحي ١١٠ كجم/ساعة.م² ودرجة حرارة الدخول ٢٢°م ودرجة حرارة الجو ٣٥°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 3,
+   "text": "Question (2) — 50 درجة. 1) عرّف كلاً من: Recovery، وOsmosis، وRejection، وstage، وpass، وTDS، وTSS.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 4,
+   "text": "Question (2) — 2) ارسم مخطط التدفق لمحطة RO من مرحلة واحدة وبمرورين تكون فيها المعالجة الأولية ٣ عمليات ترشيح (اذكرها)، والماء الناتج بيستخدم كمياه صناعية (مع تضمين المعالجة النهائية) — واذكر الـ TDS المتوقعة في الماء الناتج بالملجم/لتر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 5,
+   "text": "Question (2) — 3) وضّح بالرسم معادلتي التوازن لمحطة RO.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 6,
+   "text": "Question (2) — 4) محطة SWRO بمرحلتين، معدل تدفق التغذية ٤٠٠٠ م³/يوم وTDS = ٢٣٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمرتجع من المرحلة التانية TDS = ٧٢٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج وإجمالي الاسترجاع (بافتراض أن الـ TDS للناتج ٧٠٠ جزء في المليون، واسترجاع المرحلة الأولى لا يزيد عن ٤٥٪)، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي في التصميم ده.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 7,
+   "text": "Question (2) — 5) شاحن توربيني بكفاءة ٦٥٪ بيستقبل تدفق المرتجع من محطة SWRO اللي يساوي ١٢٠٠ م³/يوم عند ضغط ٥٨ بار، ولو ضغط صرف المرتجع النهائي ٣ بار وضغط تغذية المحطة ٦٢ بار ومعدل تدفق التغذية ٢٠٠٠ م³/يوم → احسب ضغط الصرف من مضخة الضغط العالي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2019",
+   "number": 8,
+   "text": "Question (2) — 6) ارسم غشاء الملف الحلزوني (spiral wound membrane) ووضّح الطبقات الثلاث له واشرح وظيفتها. 7) اذكر ٥ متغيرات يمكن بها متابعة أداء محطة RO.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 11-6-2019، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 1,
+   "text": "Part (1) — 50 درجة. 1-a) اكتب عن طرق عمليات التحلية. b) لمقطر شمسي واحد، ناقش بإيجاز التوازن الحراري في قناة الطاقة الشمسية. c) ناقش بإيجاز تأثير الصبغة ودرجة حرارة الجو والإشعاع الشمسي على أداء المقطر الشمسي. d) ناقش بإيجاز الجانب الاقتصادي للتقطير الشمسي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 2,
+   "text": "Part (1) — 2-a) بمساعدة الرسم، اوصف المقطر الشمسي نوع المدخنة (Bartali et al 1976) واشرح طريقة عمله. b) بمساعدة الرسم، اوصف المقطر الشمسي الأنبوبي (Tleimet and Howe 1976) واشرح طريقة عمله، ولو معدل تدفق المحلول الملحي 10⁹ كجم/ساعة.م² ودرجة حرارة الدخول ٢٨°م ودرجة حرارة الجو ٣٨°م احسب إنتاج المقطر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 3,
+   "text": "Part (2) — 50 درجة. 3-a) عرّف كلاً من: Recovery، وOsmosis، وRejection، وTDS، وTSS. b) ارسم مخطط التدفق لمحطة RO من مرحلة واحدة وبمرورين تكون فيها المعالجة الأولية ٣ عمليات ترشيح (اذكرها)، والماء الناتج بيستخدم كمياه صناعية (مع تضمين المعالجة النهائية) — واذكر الـ TDS المتوقعة في الماء الناتج بالملجم/لتر.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 4,
+   "text": "Part (2) — 4-a) وضّح بالرسم معادلتي التوازن لمحطة RO. b) محطة SWRO بمرحلتين، معدل تدفق مياه التغذية ٥٠٠٠ م³/يوم وTDS = ١٥٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمرتجع من المرحلة التانية TDS = ٦٥٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج للمحطة وإجمالي الاسترجاع (بافتراض أن الـ TDS للناتج أقل من ٥٠٠ جزء في المليون، واسترجاع المرحلة الأولى ٤٥٪)، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي المستخدمة في التصميم ده.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 5,
+   "text": "Part (2) — 5-a) عرّف متغيرات الأداء لتشغيل محطة RO في الظروف الطبيعية. b) محطة BWRO بثلاث مراحل، معدل تدفق مياه التغذية ٥٠٠٠ م³/يوم وTDS = ٣٠٠٠ جزء في المليون، وأقصى تركيز مسموح للمرتجع من المرحلة التالتة TDS = ٩٠٠٠ جزء في المليون → احسب أقصى معدل تدفق كلي للناتج وإجمالي الاسترجاع (بافتراض أن الـ TDS للناتج أقل من ٥٠٠ جزء في المليون، واسترجاع المرحلة الأولى ٥٠٪)، واذكر الضغط الأقصى المتوقع لمضخة الضغط العالي.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  },
+  {
+   "paper_id": "wd-final-2018",
+   "number": 6,
+   "text": "Part (2) — 6-a) شاحن توربيني بكفاءة ٦٥٪ بيستقبل تدفق المرتجع من محطة SWRO اللي يساوي ١٢٠٠ م³/يوم عند ضغط ٥٨ بار، ولو ضغط صرف المرتجع النهائي ٣ بار وضغط التغذية المطلوب ٦٢ بار ومعدل تدفق التغذية ٢٠٠٠ م³/يوم → احسب ضغط الصرف من مضخة الضغط العالي. b) ارسم غشاء الملف الحلزوني ووضّح الطبقات الثلاث له واشرح وظيفتها.",
+   "options": [],
+   "context": [
+    "Final Exam، Date 12-6-2018، Time 3 hr، Mark 100، No. of Pages 2، No. of Questions 2."
+   ]
+  }
+ ]
+}
