@@ -283,7 +283,7 @@
    "date": "١٠ يناير ٢٠١٥",
    "pages": 20,
    "pdf": "exams/papers/refrigeration/refrig-final-2015.pdf",
-   "note": "٥ أسئلة (16/5/15/20/24). الملف ٢٠ صفحة: الورقة المطبوعة صفحتين + كارت R717 + حلول ورسومات — الحلول مش متنقلة.",
+   "note": "٥ أسئلة (16/5/15/20/24). الملف ٢٠ صفحة: الورقة المطبوعة صفحتين + كارت R717 + حلول ورسومات — الحلول مش متنقلة. نفس الورقة موجودة كمان في ملف refrig-final-2015-2016 (زرار تحميل تاني، مش إدخال لوحده).",
    "images": [
     "exams/papers/refrigeration/refrig-final-2015-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2015-p-02.jpg",
@@ -306,7 +306,13 @@
     "exams/papers/refrigeration/refrig-final-2015-p-19.jpg",
     "exams/papers/refrigeration/refrig-final-2015-p-20.jpg"
    ],
-   "question_count": 5
+   "question_count": 5,
+   "downloads": [
+    {
+     "label": "الورقة — نسخة تانية (الاسم في الفولدر: refrig-final-2015-2016)",
+     "file": "exams/papers/refrigeration/refrig-final-2015-2016.pdf"
+    }
+   ]
   },
   {
    "id": "refrig-final-2015-2016",
