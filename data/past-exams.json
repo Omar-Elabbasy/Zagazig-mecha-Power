@@ -239,9 +239,10 @@
     {
      "course": "ديناميكا الغازات",
      "term": "الترم الثاني",
-     "slug": "gas-dynamics",
+     "slug": "gas-dynamics-q",
      "papers": "data/past-exams-papers/gas-dynamics.json",
-     "papers_slug": "gas-dynamics"
+     "papers_slug": "gas-dynamics",
+     "data": "data/past-exams/gas-dynamics-q.json"
     },
     {
      "course": "انتقال حرارة (1)",
