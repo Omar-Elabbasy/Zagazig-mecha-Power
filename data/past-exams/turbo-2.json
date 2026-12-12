@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 5,
- "question_count": 7,
+ "paper_count": 6,
+ "question_count": 9,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -63,6 +63,20 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo-2/turbo-mid-2021.pdf",
    "note": "الورقة مطبوع فيها «No. of Question 1» بس فيها جزئين A و B، فاتفرغوا كسؤال واحد بأجزائه زي ما الورقة سامّياه. معادلة درجة التفاعل في الجزء A محطوطة كصورة في الورقة، واتنقلت: Λ = 1 − 0.5/(r/r_m)². الملف ٥ صفحات: أول صفحة ورقة الأسئلة، والباقي حلول مطبوعة على الكمبيوتر — الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. أرقام الحل وخطواته مش متنقلة هنا، الأسئلة بس."
+  },
+  {
+   "id": "turbo-mid-2025",
+   "title": "ميد نوفمبر ٢٠٢٥ — Turbomachinery II",
+   "date": "نوفمبر ٢٠٢٥",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 1,
+   "question_count": 2,
+   "course": "آلات الموائع (2) — تربو 2",
+   "images": [
+    "exams/papers/turbo-2/turbo-mid-2025-p-01.jpg"
+   ],
+   "note": "ميد نوفمبر ٢٠٢٥ من صفحة واحدة فيها سؤالين: سؤال ضاغط محوري (٤ أجزاء)، وسؤال ضاغط طرد مركزي أحادي الجانب بريش شعاعية وجدول بيانات (٥ أجزاء). الورقة موجودة كصورة بس — مفيش PDF لها في الفولدر، فالصورة هي الأصل الوحيد. الورقة مطبوعة واضحة من غير شخبطة، والتفريغ من الصورة نفسها."
   }
  ],
  "questions": [
@@ -137,6 +151,26 @@
    "context": [
     "هيدر الورقة: Mid Term Exam- Turbo machinery II, Nov. 2021 — Mechanical Power Engineering Dept., Fourth Year — Fluid Machinery II — Time: 1 Hour — No. of papers: 1 — No. of Question 1 — Professor Dr. M. H. Gobran.",
     "السؤال الوحيد في الورقة — الجزء A (نصف القطر والتفاعل)، والجزء B (ضاغط محوري متعدد المراحل)."
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2025",
+   "number": 1,
+   "text": "An axial flow compressor is to be designed to generate a total pressure ratio of 4.0 with an overall isentropic efficiency of 0.85. The inlet and outlet blade angles of the rotor blades are 45 degree & 10 degree, respectively and compressor stage has a degree of reaction of 50 percent (α1 = β2 and α2 = β1). If the blade speed is 220 m/s and the work done factor is 0.86. The ambient air static temperature is 290 K and the air enters the compressor through guide vanes. a) Find the flow coefficient, b) Find the stage loading coefficient, c) Find the number of compressor stages required, d) Is it likely that the compressor will suffer from shock losses?",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPT. — Fourth year — Turbomachinery II — TIME: One hour — Mid Term Exam(Nov., 2025) — Professor: Mohamed Hassan Gobran — Page 1.",
+    "Question 1 — ضاغط محوري."
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2025",
+   "number": 2,
+   "text": "The following data are suggested as a basis for the design of a single-sided radial bladed compressor: Power input factor, = 1.04 — Slip factor, = 0.9 — Rotational speed, = 290 rev/s — Overall diameter of impeller = 0.5 m — Eye tip diameter = 0.3 m — Eye root diameter = 0.15 m — Air mass flow, ṁ = 9 kg/s — Inlet stagnation temperature, T01 = 295 K — Inlet stagnation pressure, P01 = 1.1 bar — isentropic efficiency = 0.78. Determine: i. the pressure ratio of the compressor. ii. the power required to drive it assuming that iii. the velocity of the air at inlet is axial. iv. the inlet angle of the impeller vanes at the root and tip radii of the eye, assuming that: constant axial velocity along inlet eye radii. v. the axial depth of the impeller channels at the periphery of the impeller.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — MECHANICAL POWER DEPT. — Fourth year — Turbomachinery II — TIME: One hour — Mid Term Exam(Nov., 2025) — Professor: Mohamed Hassan Gobran — Page 1.",
+    "Question 2 — ضاغط طرد مركزي، وجدول البيانات مطبوع في الورقة (٩ صفوف)."
    ]
   }
  ],
