@@ -1,8 +1,8 @@
 {
  "subject": "هيدروليك (Hydraulics)",
  "generated_at": "2026-12-12",
- "paper_count": 2,
- "question_count": 10,
+ "paper_count": 3,
+ "question_count": 25,
  "papers": [
   {
    "id": "hyd-final-2014",
@@ -27,6 +27,18 @@
    "course": "هيدروليك (Hydraulics)",
    "pdf": "exams/papers/hydraulics/hyd-final-2017.pdf",
    "note": "فاينل، ٥ أسئلة بدرجات (20 / 20 / 24 / 24 / 22). الورقة من الفرقة التالتة بالاسم (Academic year: Third، Course Name: Hydraulic circuits) — مكانها في الموقع على صفحة الرابعة لأنها في فولدر الهيدروليك في الدرايف، والهيدر مسجل هنا زي ما هو. تناقض في الورقة: سطر الامتحان مطبوع «Final Exam, May, 2016» وخانة التاريخ مطبوع فيها 17/6/2017 — الاتنين متسجلين. السؤال ٣ فيه جدول قيم مطلوب تكميله ومعادلات تحمّل الانبعاج، والسؤال ٥ فيه رسم شحن وتفريغ الـaccumulator، وجدول مقاسات الأسطوانات القياسية مطبوع في آخر صفحة — المعطيات والقيم المطبوعة اتنقلت، والرسومات نفسها في صور الورقة."
+  },
+  {
+   "id": "hyd-final-2018",
+   "title": "فاينل ٢٠١٨ — Hydraulic circuits",
+   "date": "مايو ٢٠١٨",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 4,
+   "question_count": 15,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-final-2018.pdf",
+   "note": "فاينل ٢٠١٨ — ٦ أسئلة: الأول اختيار من متعدد ١٠ بنود (١٠ درجات) والباقي مسائل (٢٠ درجة لكل سؤال). مجموع درجات الأسئلة المطبوعة ١١٠ في حين الدرجة الكلية المطبوعة ١٠٠ — اتنقلوا زي ما هما. الورقة من الفرقة التالتة بالاسم (Academic year: Third، Hydraulic circuits)، ومكانها على صفحة الرابعة لأنها في فولدر الهيدروليك في الدرايف. السؤال ٦ فيه معادلة الـaccumulator للشحن الأيزوثيرمال والتفريغ الأدياباتي، والسؤال ٣ فيه جدول مقاسات أسطوانات مطبوع — المعادلات والقيم اتنقلت، والرسومات في صور الورقة."
   }
  ],
  "questions": [
@@ -129,6 +141,326 @@
    "context": [
     "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
     "Question (5)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 1,
+   "text": "Pumps used in hydraulic applications are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Positive displacement pumps"
+    },
+    {
+     "key": "b",
+     "text": "Variable displacement pumps"
+    },
+    {
+     "key": "c",
+     "text": "Fixed displacement pumps"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 1 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 2,
+   "text": "Electric motor has a speed of 1200 rpm and output rate of pump is 6 cm³/rev. Calculate theoretical flow rate of pump in L/min",
+   "options": [
+    {
+     "key": "a",
+     "text": "6 L/min"
+    },
+    {
+     "key": "b",
+     "text": "7.2 L/min"
+    },
+    {
+     "key": "c",
+     "text": "5 L/min"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 2 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 3,
+   "text": "Calculate the power absorbed by the pump if, it has a flow rate of 20 cm³/rev and develops a maximum pressure of 70 bar, when electric motor runs at a speed of 1200 rpm.",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.9 kW"
+    },
+    {
+     "key": "b",
+     "text": "2.8 kW"
+    },
+    {
+     "key": "c",
+     "text": "2.3 kW"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 3 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 4,
+   "text": "The rotation of gears in external gear pump takes place in:",
+   "options": [
+    {
+     "key": "a",
+     "text": "same direction"
+    },
+    {
+     "key": "b",
+     "text": "opposite direction"
+    },
+    {
+     "key": "c",
+     "text": "both (a) and (b)"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 4 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 5,
+   "text": "Which type of motion is transmitted by hydraulic actuators?",
+   "options": [
+    {
+     "key": "a",
+     "text": "linear motion"
+    },
+    {
+     "key": "b",
+     "text": "rotary motion"
+    },
+    {
+     "key": "c",
+     "text": "both (a) and (b)"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 5 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 6,
+   "text": "Which formula is used to calculate head loss in valves?",
+   "options": [
+    {
+     "key": "a",
+     "text": "K2 (v / 2g)"
+    },
+    {
+     "key": "b",
+     "text": "K (v / 2g)"
+    },
+    {
+     "key": "c",
+     "text": "K (v² / 2g)"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 6 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 7,
+   "text": "A hydraulic cylinder has a rod diameter equal to one–half the piston diameter in simpe circuit. The ratio of the extension velocity to the retraction velocity is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/4"
+    },
+    {
+     "key": "b",
+     "text": "2/4"
+    },
+    {
+     "key": "c",
+     "text": "3/4"
+    },
+    {
+     "key": "d",
+     "text": "4/3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 7 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 8,
+   "text": "A hydraulic cylinder has a rod diameter equal to one–half the piston diameter in simpe circuit. The ratio of the extension load to the retraction load is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/4"
+    },
+    {
+     "key": "b",
+     "text": "2/4"
+    },
+    {
+     "key": "c",
+     "text": "3/4"
+    },
+    {
+     "key": "d",
+     "text": "4/3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 8 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 9,
+   "text": "A hydraulic cylinder has a rod diameter equal to one–half the piston diameter in regenerative circuit. The ratio of the extension velocity to the retraction velocity is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/3"
+    },
+    {
+     "key": "b",
+     "text": "4/3"
+    },
+    {
+     "key": "c",
+     "text": "2"
+    },
+    {
+     "key": "d",
+     "text": "3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 9 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 10,
+   "text": "A hydraulic cylinder has a rod diameter equal to one–half the piston diameter in regenerative circuit. The ratio of the extension load to the retraction load is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/3"
+    },
+    {
+     "key": "b",
+     "text": "4/3"
+    },
+    {
+     "key": "c",
+     "text": "2"
+    },
+    {
+     "key": "d",
+     "text": "3"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1) — Choose the correct answer — بند 10 من ١٠ (١٠ درجات للسؤال كله)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 11,
+   "text": "(a) Show that the relation between the flow rate and pressure drop through a shape–edge orifice is given by: Q = Cd·A0·√(2(P1 − P2)/ρ) [b] A Vehicle weighting 2 tones is to be driven up a slope of 1 in 10 (1 vertical in 10 measured along the slop) at a speed of 21.5 km/hr. The coefficient of rolling resistance may be taken as 0.1. The vehicle is driven hydraulically by two fixed displacement motors, fitted in the rear wheels which have an effective diameter of 850 mm. The volumetric and torque efficiency of the motors are both 0.95. The maximum pressure drop across the motor is 250 bar. Determine: (1) The required motor displacement. (2) The fluid flow from the pump at maximum speed. (3) The pump displacement if it has a 0.95 volumetric efficiency and running at 1450 rpm. (4) The power required to drive the pump if its mechanical efficiency is 0.92. (5) The system overall efficiency. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (2) — ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 12,
+   "text": "For the system shown in figure for θ = 60°: (1) Calculate the cylinder length LK if L = 1 m. (2) calculate the cylinder force Fcyl. (3) Size the cylinder (D,d) if the maximum pressure is 250 bar and the limiting for buckling for steel is given by: Fb = 3 × 10¹⁰ · d⁴/LK N . (4) Find the ratio between extend and retract speed. (5) The pump discharge if the extend speed is 5 m/min. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (3) — ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 13,
+   "text": "A press cylinder having a bore of 140 mm and 100 mm diameter rod is to have an initial approach speed of 5 m/min and a final pressing speed of 0.5 m/min. The system pressure for rapid approach is 40 bar and for final pressing 350 bar. A two pump, high–low system is to be used; both pumps may be assumed to have volumetric and overall efficiencies of 0.95 and 0.85 respectively. Determine: (1) The flows to the cylinder for rapid approach and final pressing. (2) Suitable delivers for each pump. (3) The displacement for each pump if the drive speed is 1720 rpm. (4) The pump power required during rapid approach and during final pressing. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (4) — ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 14,
+   "text": "The Circuit shows a simple way to synchronize two cylinders. Fluid from the pump is delivered to the blank of cylinder (1), and the fluid from the rod end of cylinder (1) is delivered to the blank end of cylinder (2). Fluid returns to the tank from the rod end of cylinder (2). The Piston area of cylinder (2) is equal to the annulus area of cylinder (1) and the rod diameter of cylinder (2) equals one half of its piston diameter (d2 = 0.5D2). The following data are considered: Pump delivery pressure P1 is 250 bar — Piston diameter of cylinder (1) is 20 cm — Rod diameter of cylinder (1) is 10 cm — The force F1 = 450 kN — The pressure P3 = 0. Determine: (1) The pressure P2. (2) The force F2. (3) The pump flow rate if the extend velocity is 3 m/min. (4) The dimensions of cylinder (2), (D2, d2). [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (5) — ٢٠ درجة."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2018",
+   "number": 15,
+   "text": "(a) For Isothermal charging and Adiabatic discharging, prove that the accumulator volume (V1) is given by: V1 = (P2 − P1) / ((P2/P3)^(1/γ) − 1) · ΔV Where: ΔV = The volume of the oil stored, P1 = The pre-charge pressure, P2 = The accumulator maximum pressure, P3 = The system working pressure. (b) A pump/accumulator power pack is to supply the fluid flow demand by the system as shown in figure. The system working pressure is 200 bar, the maximum pressure at accumulator is 300 bar and the accumulator pre–charge pressure is 90% of the working pressure. The charging and discharging processes are considered isothermal and adiabatic, respectively. Calculate: (a) The actual pump delivery. (b) The maximum volume of fluid to be stored in the accumulator. (c) The accumulator volume. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2018 — Date: 2/6/2018 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 6 — Full Mark: 100 Mark — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (6) — ٢٠ درجة."
    ]
   }
  ],
