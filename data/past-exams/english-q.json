@@ -23,8 +23,8 @@
    "pages": 4,
    "question_count": 35,
    "read_from": "image",
-   "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتساب بره لأن مواضع الحروف تحت الكلمات مش مقروءة بثقة.",
-   "pdf": "exams/papers/english/final-2023.pdf"
+   "note": "الورقة أربع صفحات: Reading Comprehension + Content Focus + Language Focus. اتقرت من صور الصفحات. قسم تصحيح الخطأ (١٠ أسئلة) اتساب بره لأن مواضع الحروف تحت الكلمات مش مقروءة بثقة. الـ PDF المرفق هو نفس الورقة (٤ صفحات، مكتوب عليها 21/1/2023 — Model A).",
+   "pdf": "exams/papers/english/eng-final-2023.pdf"
   },
   {
    "id": "final-2021",
@@ -36,8 +36,8 @@
    "pages": 6,
    "question_count": 35,
    "read_from": "image",
-   "note": "الورقة ٦ صفحات و٣ أسئلة. صفحة ٣ من السكان نصها تالف، فأسئلة ١-٥ من قسم القواعد مش موجودة في الملف. قسم Find the mistake اتساب بره.",
-   "pdf": "exams/papers/english/final-2021.pdf"
+   "note": "السكان ٧ صفحات والورقة ٦ صفحات و٣ أسئلة. صفحة ٣ من السكان نصها تالف، فأسئلة ١-٥ من قسم القواعد مش موجودة في الملف. قسم Find the mistake اتساب بره.",
+   "pdf": "exams/papers/english/eng-final-2021.pdf"
   }
  ],
  "questions": [
