@@ -1,8 +1,8 @@
 {
  "subject": "التبريد (Refrigeration)",
  "generated_at": "2026-12-12",
- "paper_count": 8,
- "question_count": 113,
+ "paper_count": 9,
+ "question_count": 116,
  "papers": [
   {
    "id": "refrig-final-2026",
@@ -107,6 +107,18 @@
    "course": "التبريد (Refrigeration)",
    "pdf": "exams/papers/refrigeration/refrig-mid-2020.pdf",
    "note": "ميد ٩/١٢/٢٠٢٠ — ساعة واحدة، سؤال مسألة (21 درجة) + سؤال اختيار من متعدد (14 درجة، ٧ بنود). الملف ٥ صفحات وترتيبها مش زي الورقة: الصفحة ٥ فيها الورقة المطبوعة صفحة ١ (السؤال ١)، والصفحة ٣ فيها الورقة المطبوعة صفحة ٢ (السؤال ٢)، والصفحتين ١ و٢ حل الطالب بخط اليد، والصفحة ٤ رسم فريون R22. الحل بخط اليد مش متنقل، وصفحة السؤال ٢ عليها علامات صح بالقلم على الإجابات — مش متنقلة، والمتنقل هو نص الأسئلة والخيارات بس."
+  },
+  {
+   "id": "refrig-final-2019-2020",
+   "title": "فاينل ٢٨ ديسمبر ٢٠١٩ — Refrigeration and A/C (1)",
+   "date": "٢٨ ديسمبر ٢٠١٩",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 14,
+   "question_count": 3,
+   "course": "التبريد (Refrigeration)",
+   "pdf": "exams/papers/refrigeration/refrig-final-2019-2020.pdf",
+   "note": "فاينل ٢٨/١٢/٢٠١٩ — ٣ أسئلة (25/30/25)، ٣ ساعات، والورقة المطبوعة صفحة واحدة بس (مطبوع في الهيدر «No. of Pages: 1»). الملف ١٤ صفحة: الصفحة الأولى هي الورقة المطبوعة، والباقي حل بخط اليد للطالب ورسمات فريون — مش متنقلة، والمتنقل هو الأسئلة المطبوعة بس."
   }
  ],
  "questions": [
@@ -2898,6 +2910,33 @@
    "context": [
     "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE323 — Mech. Power Eng. Dept. — Mid-Term Exam — Date: 9-12-2020 — Time: 1 hour — No. of Questions: 2 — No. of Pages: 2 — [Assume any missing data].",
     "السؤال ٢ — Choose the correct answer (14 marks) — بند 7 من ٧"
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2019-2020",
+   "number": 1,
+   "text": "Q1: (25 marks) [300 m³] of air is supplied per minute from outdoor conditions of [36 °C DBT] and [40% RH] to an air-conditioning room. The air is cooled by a dehumidified cooling coil with a contact factor [0.8] to [24 °C DBT and 17 °C WBT]. Calculate: • The capacity of the cooling coil. • The coil surface temperature.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE-323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 28-12-2019 — Time: 3 hours — No. of Questions: 3 — No. of Pages: 1 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2019-2020",
+   "number": 2,
+   "text": "Q2: (30 marks) Illustrate the p-h diagram and schematic diagram for the refrigeration installation cycle using [R717]. The installation contains: • One Condenser with a pressure of [Pc = 12 bar]. • One evaporator of [4 TR] with a pressure of [Pe = 0.9 bar]. • Two-stage compressor (Compound compression). • Flash gas removal with an intermediate pressure of Pf where: (Pe < Pf < Pc). Calculate: 1. The mass flow rate for the evaporator. 2. The compressor power [assume compression follows isentropic compression]. 3. The COP.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE-323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 28-12-2019 — Time: 3 hours — No. of Questions: 3 — No. of Pages: 1 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
+   ]
+  },
+  {
+   "paper_id": "refrig-final-2019-2020",
+   "number": 3,
+   "text": "Q3: (25 marks) [2500] liters of partially frozen ice-cream at [−6 °C] are entering a hardening room of 5 m × 5 m × 4 m height each day. Hardening process is completed and the temperature of ice-cream is lowered to [−32 °C]. The walls, including floor and ceiling, are insulated with [110 mm] of polyurethane [insulation k factor = 0.035 W/m.K] and the overall thickness of the walls is [210 mm]. The ambient temperature is [35 °C] and the RH is 60 %. Assume: • Average density of ice-cream is 0.7 kg/L. • For ice-cream: the average specific heat below freezing is 2.2 (kJ/kg. K), and the average latent heat of freezing is 234 (kJ/kg), and the freezing point temperature is (−2 °C to −18 °C). • Two persons of 0.38 (kW/person) and one battery operated lift-truck of [3 kW] work in the space during the loading periods (3 h/day), usage in average. • The lighting load is 400 W and the lights are in use (3 h/day). Compute the cooling load in kW based on [17] h/day operating time for the equipment.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — Zagazig University — Academic Year: Third — Course Name: Refrigeration and A/C (1) — Course Code: MPE-323 — Mech. Power Eng. Dept. — Final-Term Exam — Date: 28-12-2019 — Time: 3 hours — No. of Questions: 3 — No. of Pages: 1 — [Assume any missing data] — Prof. Dr. Sayed Ahmed & Prof. Dr. Emad Zedan & Dr. Mohamed Atia."
    ]
   }
  ],
