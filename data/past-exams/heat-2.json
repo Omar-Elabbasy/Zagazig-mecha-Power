@@ -1,8 +1,8 @@
 {
  "subject": "انتقال الحرارة (2) — Heat 2",
  "generated_at": "2026-12-12",
- "paper_count": 5,
- "question_count": 105,
+ "paper_count": 6,
+ "question_count": 165,
  "notes": [
   "امتحانات انتقال الحرارة (2) — الفرقة التالتة، الترم الأول."
  ],
@@ -86,6 +86,18 @@
    "course": "انتقال الحرارة (2) — Heat 2",
    "pdf": "exams/papers/heat-2/heat2-mid-2019-2.pdf",
    "note": "ده نموذج ٢ من امتحان ٣١ مارس ٢٠١٩ (Academic 2018-2019)، مش نسخة من نموذج ١. نفس الجلسة، لكن ترتيب المسائل والمعطيات والاختيارات مختلفة: حزمة أنابيب (1–10)، دكت مستطيل (11–20)، لوح مستوي (21–30). ساعة واحدة، ٣٠ درجة، EMP، Mechanical Power Engineering. أول صفحة في الـPDF ورقة إجابات فاضية، وبعدها ٣ صفحات أسئلة. اتكتبت الكسور في سؤال [30] في سطر واحد، والاختيار (d) مش واضح في السكان. مفيش حلول مرفقة."
+  },
+  {
+   "id": "heat2-final-2019",
+   "title": "فاينل ٢٥ مايو ٢٠١٩ (نموذج ٤)",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٥ مايو ٢٠١٩",
+   "pages": 6,
+   "pdf": "exams/papers/heat-2/heat2-final-2019.pdf",
+   "question_count": 60,
+   "note": "فاينل ٢٥ مايو ٢٠١٩، نموذج ٤، ٣ ساعات، EMP، Mechanical Power Engineering. ٦٠ اختيار من متعدد على ٦ صفحات. الهيدر كاتب Semester: Second، والتصنيف هنا من فولدر الترم الأول. في Q1 النص كاتب water وcommercial steel، بينما الرسم وبعض الأسئلة كاتبة air وsmooth tube؛ اتنقلوا زي ما هم. في [22] السؤال بيطلب heat flux، بس وحدة الاختيارات مطبوعة W/m²K. سطر A_s في Q2 موجود في سياق المسألة، مش سؤال مرقّم. الكسور اتكتبت على سطر واحد، والرسومات في السكان الأصلي. مفيش حلول مرفقة.",
+   "course": "انتقال الحرارة (2) — Heat 2"
   }
  ],
  "questions": [
@@ -3101,6 +3113,1729 @@
     "الرسم: T∞ = 20°C، V = 6 m/s، T_s = 80°C، L = 5 m.",
     "خواص الهواء: ν = 1.798×10⁻⁵ m²/s، k = 0.02735 W/m.K، Pr = 0.7228، ρ = 1.092 kg/m³، c_p = 1007 J/kg.K.",
     "المعادلات: Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3) — Nū_L = 0.664 Re_L^0.5 Pr^(1/3)"
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 1,
+   "text": "[1] Air mass flow rate: ṁ =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.1552 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "2.2 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "1.2 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "0.0214 kg/s"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 2,
+   "text": "[2] Reynolds number: Re_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "764"
+    },
+    {
+     "key": "b",
+     "text": "18064"
+    },
+    {
+     "key": "c",
+     "text": "27814.57"
+    },
+    {
+     "key": "d",
+     "text": "35000"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 3,
+   "text": "[3] The entry length: L_fd =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2 m"
+    },
+    {
+     "key": "b",
+     "text": "1.714 m"
+    },
+    {
+     "key": "c",
+     "text": "0.5 m"
+    },
+    {
+     "key": "d",
+     "text": "0.2 m"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 4,
+   "text": "[4] The Nusselt number: Nu_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "115.3"
+    },
+    {
+     "key": "b",
+     "text": "72.57"
+    },
+    {
+     "key": "c",
+     "text": "97.11"
+    },
+    {
+     "key": "d",
+     "text": "248"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 5,
+   "text": "[5] Heat transfer coefficient: h_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "39.7 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "3127 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "10.7 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "17.16 W/m².K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 6,
+   "text": "[6] The heat flux: q''_s =",
+   "options": [
+    {
+     "key": "a",
+     "text": "51640.58 W/m²"
+    },
+    {
+     "key": "b",
+     "text": "4560 W/m²"
+    },
+    {
+     "key": "c",
+     "text": "1202.6 W/m²"
+    },
+    {
+     "key": "d",
+     "text": "1374.56 W/m²"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 7,
+   "text": "[7] The surface temperature at the exit is: T_s,e =",
+   "options": [
+    {
+     "key": "a",
+     "text": "96.51 °C"
+    },
+    {
+     "key": "b",
+     "text": "41.31 °C"
+    },
+    {
+     "key": "c",
+     "text": "114.63 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 8,
+   "text": "[8] At x = L/2 = 3 m, the air temperature: T_m,x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "75 °C"
+    },
+    {
+     "key": "b",
+     "text": "31.31 °C"
+    },
+    {
+     "key": "c",
+     "text": "50 °C"
+    },
+    {
+     "key": "d",
+     "text": "25.6 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 9,
+   "text": "[9] At x = L/2 = 3 m, the surface temperature is: T_s,x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "75 °C"
+    },
+    {
+     "key": "b",
+     "text": "66.51 °C"
+    },
+    {
+     "key": "c",
+     "text": "50 °C"
+    },
+    {
+     "key": "d",
+     "text": "84.63 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 10,
+   "text": "[10] The pressure drop for the flow in smooth tube: ΔP =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1920.07 Pa"
+    },
+    {
+     "key": "b",
+     "text": "155.71 Pa"
+    },
+    {
+     "key": "c",
+     "text": "14742 Pa"
+    },
+    {
+     "key": "d",
+     "text": "2.34 Pa"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q1. A 6-m-long and D = 50 mm-inner-diameter pipe made of commercial steel is used to heat water in an industrial process. The water enters the pipe with T_i = 20°C, V = 10 m/s. A uniform heat flux is maintained by an electric resistance heater wrapped around the outer surface of the pipe, so that the fluid exits at T_o = 80°C. The friction factor for the flow in smooth tube by f = 0.184 Re^(−0.2).",
+    "ρ = 1.092 kg/m³, k = 0.02735 W/m.K, Pr = 0.7228, c_p = 1007 J/kg.K, μ = 1.963 × 10⁻⁵ m²/s (الرمز والوحدة زي المطبوع).",
+    "النص بيقول water وcommercial steel، لكن الرسم والأسئلة بيقولوا air، ومعادلة الاحتكاك وسؤال [10] بيقولوا smooth tube. الرسم موجود في صفحة ١ من السكان."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 11,
+   "text": "[11] 1- For vertical plate: L_c =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.6 m"
+    },
+    {
+     "key": "b",
+     "text": "1.6 m"
+    },
+    {
+     "key": "c",
+     "text": "0.4 m"
+    },
+    {
+     "key": "d",
+     "text": "0.2 m"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 12,
+   "text": "[12] 1- For vertical plate: Ra_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "8.159 × 10⁹"
+    },
+    {
+     "key": "b",
+     "text": "1.81 × 10¹¹"
+    },
+    {
+     "key": "c",
+     "text": "1.4505 × 10¹⁰"
+    },
+    {
+     "key": "d",
+     "text": "3.7773 × 10⁷"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 13,
+   "text": "[13] 1- For vertical plate: Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "33.33"
+    },
+    {
+     "key": "b",
+     "text": "284.37"
+    },
+    {
+     "key": "c",
+     "text": "16.66"
+    },
+    {
+     "key": "d",
+     "text": "237.06"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 14,
+   "text": "[14] 1- For vertical plate: h =",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.99 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "42.3 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "5.55 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "22.3 W/m².K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 15,
+   "text": "[15] 1- For vertical plate: The rate of heat transfer: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1250 W"
+    },
+    {
+     "key": "b",
+     "text": "319.51 W"
+    },
+    {
+     "key": "c",
+     "text": "342.36 W"
+    },
+    {
+     "key": "d",
+     "text": "191.64 W"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 16,
+   "text": "[16] 2- For horizontal, hot surface facing up: L_c =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.4 m"
+    },
+    {
+     "key": "b",
+     "text": "0.8 m"
+    },
+    {
+     "key": "c",
+     "text": "0.16 m"
+    },
+    {
+     "key": "d",
+     "text": "1.6 m"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 17,
+   "text": "[17] Ra_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2.83 × 10⁹"
+    },
+    {
+     "key": "b",
+     "text": "1.4505 × 10¹⁰"
+    },
+    {
+     "key": "c",
+     "text": "1.4505 × 10⁷"
+    },
+    {
+     "key": "d",
+     "text": "1.22 × 10⁸"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 18,
+   "text": "[18] Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "237.6"
+    },
+    {
+     "key": "b",
+     "text": "16.66"
+    },
+    {
+     "key": "c",
+     "text": "284.37"
+    },
+    {
+     "key": "d",
+     "text": "33.33"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 19,
+   "text": "[19] The rate of heat transfer: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "224.58 W"
+    },
+    {
+     "key": "b",
+     "text": "319.51 W"
+    },
+    {
+     "key": "c",
+     "text": "342.36 W"
+    },
+    {
+     "key": "d",
+     "text": "460 W"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 20,
+   "text": "[20] 3- For horizontal with hot surface facing down: h =",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.99 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "5.55 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "2.92 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "5.85 W/m².K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q2. Consider a 1.6 m-high and 0.4 m-wide thin plate in a room at T∞ = 30°C. One side of the plate is maintained at a temperature of T_s = 90°C, while the other side is insulated. Determine:",
+    "For air at T_f: k = 0.02808 W/m.K, Pr = 0.7202, ν = 1.896 × 10⁻⁵ m²/s, β = 1/T_f.",
+    "Nū_L = 0.27 Ra_L^(1/4); Nū_L = 0.54 Ra_L^(1/4); Nū_L = {0.825 + 0.387 Ra_L^(1/6) / [1 + (0.492/Pr)^(9/16)]^(8/27)}².",
+    "قبل [11] فيه سطر غير مرقّم: A_s = (من غير اختيارات)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 21,
+   "text": "[21] Evaporation of a refrigerant flowing in the evaporator of a house refrigerator is categorized as ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "Forced convection"
+    },
+    {
+     "key": "b",
+     "text": "pool boiling"
+    },
+    {
+     "key": "c",
+     "text": "Subcooled boiling"
+    },
+    {
+     "key": "d",
+     "text": "Saturated boiling"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. Choose one answer only."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 22,
+   "text": "[22] If the Lieden-Frost point for water at atmospheric pressure occurs at (surface temperature 220 °C and q''_s = 2 × 10⁴ W/m²), the minimum heat flux is equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "168 W/m²K"
+    },
+    {
+     "key": "b",
+     "text": "300 W/m²K"
+    },
+    {
+     "key": "c",
+     "text": "91 W/m²K"
+    },
+    {
+     "key": "d",
+     "text": "1000 W/m²K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. Choose one answer only."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 23,
+   "text": "[23] Film boiling is associated with ... heat transfer modes.",
+   "options": [
+    {
+     "key": "a",
+     "text": "conduction and radiation"
+    },
+    {
+     "key": "b",
+     "text": "convection and conduction"
+    },
+    {
+     "key": "c",
+     "text": "convection and radiation"
+    },
+    {
+     "key": "d",
+     "text": "radiation and phase change"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. Choose one answer only."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 24,
+   "text": "[24] The nucleate boiling heat flux ... as the liquid is pressurized.",
+   "options": [
+    {
+     "key": "a",
+     "text": "increases"
+    },
+    {
+     "key": "b",
+     "text": "decreases"
+    },
+    {
+     "key": "c",
+     "text": "remains constant"
+    },
+    {
+     "key": "d",
+     "text": "has not a specific trend"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. Choose one answer only."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 25,
+   "text": "[25] The amount of liquid subcooling is defined as ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "T_s − T_sat"
+    },
+    {
+     "key": "b",
+     "text": "T_sat − T_liquid"
+    },
+    {
+     "key": "c",
+     "text": "T_s − T_liquid"
+    },
+    {
+     "key": "d",
+     "text": "T_sat − T_s"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. Choose one answer only."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 26,
+   "text": "[26] The convection heat transfer coefficient is equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "510 W/m²K"
+    },
+    {
+     "key": "b",
+     "text": "245 W/m²K"
+    },
+    {
+     "key": "c",
+     "text": "555 W/m²K"
+    },
+    {
+     "key": "d",
+     "text": "333 W/m²K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A 1-mm-diameter horizontal platinum wire of emissivity ε = 0.25 is operated in saturated water at 1-atm pressure, where ρ_l = 957.9 kg/m³, h_fg = 2257 kJ/kg. The wire surface temperature is T_s = 800 K, and the generated vapor properties are:",
+    "ρ_v = 0.3744 kg/m³, c_p,v = 2018 J/kg.K, ν_v = 54.11 × 10⁻⁶ m²/s, k_v = 41.1 × 10⁻³ W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 27,
+   "text": "[27] The radiation heat transfer coefficient is equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "22 W/m²K"
+    },
+    {
+     "key": "b",
+     "text": "16 W/m²K"
+    },
+    {
+     "key": "c",
+     "text": "13 W/m²K"
+    },
+    {
+     "key": "d",
+     "text": "30 W/m²K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A 1-mm-diameter horizontal platinum wire of emissivity ε = 0.25 is operated in saturated water at 1-atm pressure, where ρ_l = 957.9 kg/m³, h_fg = 2257 kJ/kg. The wire surface temperature is T_s = 800 K, and the generated vapor properties are:",
+    "ρ_v = 0.3744 kg/m³, c_p,v = 2018 J/kg.K, ν_v = 54.11 × 10⁻⁶ m²/s, k_v = 41.1 × 10⁻³ W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 28,
+   "text": "[28] The power dissipated from the wire if its surface temperature is maintained at 800 K is ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "146 kW/m²"
+    },
+    {
+     "key": "b",
+     "text": "123 kW/m²"
+    },
+    {
+     "key": "c",
+     "text": "70 kW/m²"
+    },
+    {
+     "key": "d",
+     "text": "95 kW/m²"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A 1-mm-diameter horizontal platinum wire of emissivity ε = 0.25 is operated in saturated water at 1-atm pressure, where ρ_l = 957.9 kg/m³, h_fg = 2257 kJ/kg. The wire surface temperature is T_s = 800 K, and the generated vapor properties are:",
+    "ρ_v = 0.3744 kg/m³, c_p,v = 2018 J/kg.K, ν_v = 54.11 × 10⁻⁶ m²/s, k_v = 41.1 × 10⁻³ W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 29,
+   "text": "[29] The flow in the condensate layer is ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "laminar"
+    },
+    {
+     "key": "b",
+     "text": "wavy laminar"
+    },
+    {
+     "key": "c",
+     "text": "Turbulent"
+    },
+    {
+     "key": "d",
+     "text": "wavy turbulent"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A vertical plate 500 mm high and 200 mm wide is to be used to condense saturated steam at 1 atm. The plate must condensate 25 kg/h, assuming the condensate properties as h_fg = 2257 kJ/kg, ρ_l = 967.1 kg/m³, c_p,l = 4203 J/kg.K, μ_l = 324 × 10⁻⁶ N.s/m², k_l = 0.674 W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 30,
+   "text": "[30] The average heat transfer coefficient along the plate surface is ... W/m²K.",
+   "options": [
+    {
+     "key": "a",
+     "text": "7320"
+    },
+    {
+     "key": "b",
+     "text": "8530"
+    },
+    {
+     "key": "c",
+     "text": "6780"
+    },
+    {
+     "key": "d",
+     "text": "5500"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A vertical plate 500 mm high and 200 mm wide is to be used to condense saturated steam at 1 atm. The plate must condensate 25 kg/h, assuming the condensate properties as h_fg = 2257 kJ/kg, ρ_l = 967.1 kg/m³, c_p,l = 4203 J/kg.K, μ_l = 324 × 10⁻⁶ N.s/m², k_l = 0.674 W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 31,
+   "text": "[31] The plate should be maintained at temperature T_s equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "80 °C"
+    },
+    {
+     "key": "b",
+     "text": "65 °C"
+    },
+    {
+     "key": "c",
+     "text": "68 °C"
+    },
+    {
+     "key": "d",
+     "text": "78 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q3. A vertical plate 500 mm high and 200 mm wide is to be used to condense saturated steam at 1 atm. The plate must condensate 25 kg/h, assuming the condensate properties as h_fg = 2257 kJ/kg, ρ_l = 967.1 kg/m³, c_p,l = 4203 J/kg.K, μ_l = 324 × 10⁻⁶ N.s/m², k_l = 0.674 W/m.K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 32,
+   "text": "[32] The maximum velocity: V_max =",
+   "options": [
+    {
+     "key": "a",
+     "text": "9 m/s"
+    },
+    {
+     "key": "b",
+     "text": "14 m/s"
+    },
+    {
+     "key": "c",
+     "text": "6 m/s"
+    },
+    {
+     "key": "d",
+     "text": "4.1 m/s"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 33,
+   "text": "[33] The Reynolds number: Re_D,max =",
+   "options": [
+    {
+     "key": "a",
+     "text": "14766.93"
+    },
+    {
+     "key": "b",
+     "text": "13729"
+    },
+    {
+     "key": "c",
+     "text": "9018.2"
+    },
+    {
+     "key": "d",
+     "text": "6328.69"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 34,
+   "text": "[34] The average Nusselt number Nu_D =",
+   "options": [
+    {
+     "key": "a",
+     "text": "60"
+    },
+    {
+     "key": "b",
+     "text": "74.7"
+    },
+    {
+     "key": "c",
+     "text": "126.5"
+    },
+    {
+     "key": "d",
+     "text": "102.014"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 35,
+   "text": "[35] The average heat transfer coefficient over the tube: h =",
+   "options": [
+    {
+     "key": "a",
+     "text": "107.6 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "84.16 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "143.22 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "207.4 W/m².K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 36,
+   "text": "[36] The total number of tubes: N =",
+   "options": [
+    {
+     "key": "a",
+     "text": "20"
+    },
+    {
+     "key": "b",
+     "text": "280"
+    },
+    {
+     "key": "c",
+     "text": "14"
+    },
+    {
+     "key": "d",
+     "text": "560"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 37,
+   "text": "[37] The total heat transfer surface area: A_s =",
+   "options": [
+    {
+     "key": "a",
+     "text": "17.59 m²"
+    },
+    {
+     "key": "b",
+     "text": "15.08 m²"
+    },
+    {
+     "key": "c",
+     "text": "0.5025 m²"
+    },
+    {
+     "key": "d",
+     "text": "1.005 m²"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 38,
+   "text": "[38] The mass flow rate of air: ṁ_i =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.4448 kg/s"
+    },
+    {
+     "key": "b",
+     "text": "1.25 kg/s"
+    },
+    {
+     "key": "c",
+     "text": "4.15 kg/s"
+    },
+    {
+     "key": "d",
+     "text": "4.719 kg/s"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 39,
+   "text": "[39] The fluid exit temperature: T_o =",
+   "options": [
+    {
+     "key": "a",
+     "text": "56.5 °C"
+    },
+    {
+     "key": "b",
+     "text": "49.2 °C"
+    },
+    {
+     "key": "c",
+     "text": "61.15 °C"
+    },
+    {
+     "key": "d",
+     "text": "101.48 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 40,
+   "text": "[40] The log mean temperature difference: ΔT_m =",
+   "options": [
+    {
+     "key": "a",
+     "text": "77.61 °C"
+    },
+    {
+     "key": "b",
+     "text": "35.8 °C"
+    },
+    {
+     "key": "c",
+     "text": "93.4 °C"
+    },
+    {
+     "key": "d",
+     "text": "70.44 °C"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 41,
+   "text": "[41] The rate of heat transfer: Q =",
+   "options": [
+    {
+     "key": "a",
+     "text": "65.225 kW"
+    },
+    {
+     "key": "b",
+     "text": "118.548 kW"
+    },
+    {
+     "key": "c",
+     "text": "55.644 kW"
+    },
+    {
+     "key": "d",
+     "text": "195.575 kW"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q4. A tube bank of 1-m-long and outer tube diameter of 2 cm consists of tubes at a distance of 4 cm between the centerlines of any two adjacent tubes (S_L = S_T = 4 cm). Air approaches the tube bank in the normal direction at T∞ = 20°C and 1 atm with a mean velocity V = 3 m/s. There are N_L = 24 rows in the flow direction with N_T = 10 tubes in each row with an average surface temperature T_s = 160°C. Determine:",
+    "At T_f: ρ = 1.059 kg/m³, k = 0.02808 W/m.K, c_p = 1007 J/kg.K, Pr = 0.7202, μ = 2.008 × 10⁻⁵ kg/m.s. At T_s = 160°C: Pr_s = 0.7014. At T_i = T∞ = 20°C: ρ_i = 1.204 kg/m³.",
+    "Nū_D = 0.27 Re_D,max^0.63 Pr^0.36 (Pr/Pr_s)^0.25."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 42,
+   "text": "[42] Total fouling resistance (fouling factor = R_ft) is given by ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/U_f − 1/U_c"
+    },
+    {
+     "key": "b",
+     "text": "1/U_f + 1/U_c"
+    },
+    {
+     "key": "c",
+     "text": "1/U_f + 1/U_c − 1"
+    },
+    {
+     "key": "d",
+     "text": "1/U_f + 1/U_c + 1"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. Choose one answer only. You may use the following correlations:",
+    "Nusselt number for film boiling on a horizontal cylinder: Nu_D = 0.62 [g(ρ_l − ρ_v) h′_fg D³ / (ν_v k_v (T_s − T_sat))]^(1/4).",
+    "Modified Nusselt number for film condensation over a vertical plate: Nū_D = 1.47 Re_δ^(−1/3) for laminar; Nū_D = Re_δ / (1.08 Re_δ^1.22 − 5.2) for wavy; Nū_D = Re_δ / [8750 + 58 Pr_l^0.5 × 1.08 (Re_δ^0.75 − 253)] for turbulent."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 43,
+   "text": "[43] Erosion inside tubes depend on ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "Flow velocity"
+    },
+    {
+     "key": "b",
+     "text": "Type of material"
+    },
+    {
+     "key": "c",
+     "text": "Size of particles"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. Choose one answer only. You may use the following correlations:",
+    "Nusselt number for film boiling on a horizontal cylinder: Nu_D = 0.62 [g(ρ_l − ρ_v) h′_fg D³ / (ν_v k_v (T_s − T_sat))]^(1/4).",
+    "Modified Nusselt number for film condensation over a vertical plate: Nū_D = 1.47 Re_δ^(−1/3) for laminar; Nū_D = Re_δ / (1.08 Re_δ^1.22 − 5.2) for wavy; Nū_D = Re_δ / [8750 + 58 Pr_l^0.5 × 1.08 (Re_δ^0.75 − 253)] for turbulent."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 44,
+   "text": "[44] Fouling results in ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "higher thermal resistance"
+    },
+    {
+     "key": "b",
+     "text": "higher pressure drop"
+    },
+    {
+     "key": "c",
+     "text": "higher pumping power"
+    },
+    {
+     "key": "d",
+     "text": "all the above"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. Choose one answer only. You may use the following correlations:",
+    "Nusselt number for film boiling on a horizontal cylinder: Nu_D = 0.62 [g(ρ_l − ρ_v) h′_fg D³ / (ν_v k_v (T_s − T_sat))]^(1/4).",
+    "Modified Nusselt number for film condensation over a vertical plate: Nū_D = 1.47 Re_δ^(−1/3) for laminar; Nū_D = Re_δ / (1.08 Re_δ^1.22 − 5.2) for wavy; Nū_D = Re_δ / [8750 + 58 Pr_l^0.5 × 1.08 (Re_δ^0.75 − 253)] for turbulent."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 45,
+   "text": "[45] Baffles are used in a shell-and-tube heat exchanger to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "enhance heat transfer"
+    },
+    {
+     "key": "b",
+     "text": "reduce the mass flow rate"
+    },
+    {
+     "key": "c",
+     "text": "enhance heat transfer and support the tubes"
+    },
+    {
+     "key": "d",
+     "text": "reduce pressure drop"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. Choose one answer only. You may use the following correlations:",
+    "Nusselt number for film boiling on a horizontal cylinder: Nu_D = 0.62 [g(ρ_l − ρ_v) h′_fg D³ / (ν_v k_v (T_s − T_sat))]^(1/4).",
+    "Modified Nusselt number for film condensation over a vertical plate: Nū_D = 1.47 Re_δ^(−1/3) for laminar; Nū_D = Re_δ / (1.08 Re_δ^1.22 − 5.2) for wavy; Nū_D = Re_δ / [8750 + 58 Pr_l^0.5 × 1.08 (Re_δ^0.75 − 253)] for turbulent."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 46,
+   "text": "[46] The effectiveness of a heat exchanger increases with ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "decreasing mass flow rate"
+    },
+    {
+     "key": "b",
+     "text": "increasing the thermal capacity ratio"
+    },
+    {
+     "key": "c",
+     "text": "increasing mass flow rate"
+    },
+    {
+     "key": "d",
+     "text": "decreasing the thermal capacity ratio"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. Choose one answer only. You may use the following correlations:",
+    "Nusselt number for film boiling on a horizontal cylinder: Nu_D = 0.62 [g(ρ_l − ρ_v) h′_fg D³ / (ν_v k_v (T_s − T_sat))]^(1/4).",
+    "Modified Nusselt number for film condensation over a vertical plate: Nū_D = 1.47 Re_δ^(−1/3) for laminar; Nū_D = Re_δ / (1.08 Re_δ^1.22 − 5.2) for wavy; Nū_D = Re_δ / [8750 + 58 Pr_l^0.5 × 1.08 (Re_δ^0.75 − 253)] for turbulent."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 47,
+   "text": "[47] The log mean temperature difference for counter flow configuration is equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "305.15 K"
+    },
+    {
+     "key": "b",
+     "text": "204.58 K"
+    },
+    {
+     "key": "c",
+     "text": "230.85"
+    },
+    {
+     "key": "d",
+     "text": "195.32"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. A recuperator is a heat exchanger that heats air used in a combustion process by extracting energy from the products of combustion. It can be used to increase the efficiency of a gas turbine by increasing the temperature of air entering the combustor. Consider a system for which the recuperator is a crossflow heat exchanger with both fluids unmixed and the flow rates associated with the turbine exhaust and the air are ṁ_h = 6.5 kg/s and ṁ_c = 6.2 kg/s, respectively. The corresponding value of the overall heat transfer coefficient is U = 100 W/m².K. If the gas and air inlet temperatures are T_h,i = 700 K and T_c,i = 300 K, respectively and both the air and the products of combustion may be assumed to have a specific heat of 1040 J/kg.K. It is required to heat the cold air up to T_c,o = 500 K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 48,
+   "text": "[48] The maximum heat rate this heat exchanger can handle is equal to ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "3050 kW"
+    },
+    {
+     "key": "b",
+     "text": "2350 kW"
+    },
+    {
+     "key": "c",
+     "text": "2704 kW"
+    },
+    {
+     "key": "d",
+     "text": "2579 kW"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. A recuperator is a heat exchanger that heats air used in a combustion process by extracting energy from the products of combustion. It can be used to increase the efficiency of a gas turbine by increasing the temperature of air entering the combustor. Consider a system for which the recuperator is a crossflow heat exchanger with both fluids unmixed and the flow rates associated with the turbine exhaust and the air are ṁ_h = 6.5 kg/s and ṁ_c = 6.2 kg/s, respectively. The corresponding value of the overall heat transfer coefficient is U = 100 W/m².K. If the gas and air inlet temperatures are T_h,i = 700 K and T_c,i = 300 K, respectively and both the air and the products of combustion may be assumed to have a specific heat of 1040 J/kg.K. It is required to heat the cold air up to T_c,o = 500 K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 49,
+   "text": "[49] The heat exchanger effectiveness is ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.6"
+    },
+    {
+     "key": "b",
+     "text": "0.45"
+    },
+    {
+     "key": "c",
+     "text": "0.5"
+    },
+    {
+     "key": "d",
+     "text": "0.7"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. A recuperator is a heat exchanger that heats air used in a combustion process by extracting energy from the products of combustion. It can be used to increase the efficiency of a gas turbine by increasing the temperature of air entering the combustor. Consider a system for which the recuperator is a crossflow heat exchanger with both fluids unmixed and the flow rates associated with the turbine exhaust and the air are ṁ_h = 6.5 kg/s and ṁ_c = 6.2 kg/s, respectively. The corresponding value of the overall heat transfer coefficient is U = 100 W/m².K. If the gas and air inlet temperatures are T_h,i = 700 K and T_c,i = 300 K, respectively and both the air and the products of combustion may be assumed to have a specific heat of 1040 J/kg.K. It is required to heat the cold air up to T_c,o = 500 K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 50,
+   "text": "[50] If the correction factor of for the cross flow heat exchanger equals 0.9, the required surface area is ...",
+   "options": [
+    {
+     "key": "a",
+     "text": "70 m²"
+    },
+    {
+     "key": "b",
+     "text": "63 m²"
+    },
+    {
+     "key": "c",
+     "text": "66 m²"
+    },
+    {
+     "key": "d",
+     "text": "102 m²"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q5. A recuperator is a heat exchanger that heats air used in a combustion process by extracting energy from the products of combustion. It can be used to increase the efficiency of a gas turbine by increasing the temperature of air entering the combustor. Consider a system for which the recuperator is a crossflow heat exchanger with both fluids unmixed and the flow rates associated with the turbine exhaust and the air are ṁ_h = 6.5 kg/s and ṁ_c = 6.2 kg/s, respectively. The corresponding value of the overall heat transfer coefficient is U = 100 W/m².K. If the gas and air inlet temperatures are T_h,i = 700 K and T_c,i = 300 K, respectively and both the air and the products of combustion may be assumed to have a specific heat of 1040 J/kg.K. It is required to heat the cold air up to T_c,o = 500 K."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 51,
+   "text": "[51] The distance from the leading edge of the plate where the flow becomes turbulent: x_cr =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5 m"
+    },
+    {
+     "key": "b",
+     "text": "1.49 m"
+    },
+    {
+     "key": "c",
+     "text": "2.247 m"
+    },
+    {
+     "key": "d",
+     "text": "3 m"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 52,
+   "text": "[52] The thickness of the boundary layer at x_cr: δ_xc =",
+   "options": [
+    {
+     "key": "a",
+     "text": "15.89 mm"
+    },
+    {
+     "key": "b",
+     "text": "7.3 mm"
+    },
+    {
+     "key": "c",
+     "text": "7.5 mm"
+    },
+    {
+     "key": "d",
+     "text": "10.59 mm"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 53,
+   "text": "[53] The thickness of the thermal boundary layer at x_cr: δ_t =",
+   "options": [
+    {
+     "key": "a",
+     "text": "11.8 mm"
+    },
+    {
+     "key": "b",
+     "text": "8.1 mm"
+    },
+    {
+     "key": "c",
+     "text": "14.1 mm"
+    },
+    {
+     "key": "d",
+     "text": "17.7 mm"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 54,
+   "text": "[54] At x = 0.7 m from the leading edge of the plate the local Nusselt number: Nu_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "172.14"
+    },
+    {
+     "key": "b",
+     "text": "112.136"
+    },
+    {
+     "key": "c",
+     "text": "212.136"
+    },
+    {
+     "key": "d",
+     "text": "144.02"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 55,
+   "text": "[55] At x = 0.7 m from the leading edge of the plate the local heat transfer: h_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "15.3 W/m².K"
+    },
+    {
+     "key": "b",
+     "text": "3.14 W/m².K"
+    },
+    {
+     "key": "c",
+     "text": "5.63 W/m².K"
+    },
+    {
+     "key": "d",
+     "text": "4.82 W/m².K"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 56,
+   "text": "[56] At x = 3 m from the leading edge of the plate the local Nusselt number: Nu_x =",
+   "options": [
+    {
+     "key": "a",
+     "text": "172.14"
+    },
+    {
+     "key": "b",
+     "text": "1677.76"
+    },
+    {
+     "key": "c",
+     "text": "144.02"
+    },
+    {
+     "key": "d",
+     "text": "2374.12"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 57,
+   "text": "[57] At trailing edge Re_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2300"
+    },
+    {
+     "key": "b",
+     "text": "13.34816 × 10⁵"
+    },
+    {
+     "key": "c",
+     "text": "16.68521 × 10⁵"
+    },
+    {
+     "key": "d",
+     "text": "5 × 10⁵"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 58,
+   "text": "[58] The average Nusselt number over the plate: Nū_L =",
+   "options": [
+    {
+     "key": "a",
+     "text": "2858.17"
+    },
+    {
+     "key": "b",
+     "text": "1677.76"
+    },
+    {
+     "key": "c",
+     "text": "144.02"
+    },
+    {
+     "key": "d",
+     "text": "2374.12"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 59,
+   "text": "[59] The rate of heat transfer from the laminar region: Q_laminar =",
+   "options": [
+    {
+     "key": "a",
+     "text": "5194.58 W"
+    },
+    {
+     "key": "b",
+     "text": "4272.53 W"
+    },
+    {
+     "key": "c",
+     "text": "922 W"
+    },
+    {
+     "key": "d",
+     "text": "1152.56 W"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
+   ]
+  },
+  {
+   "paper_id": "heat2-final-2019",
+   "number": 60,
+   "text": "[60] The rate of heat transfer from the turbulent region: Q_turbulent =",
+   "options": [
+    {
+     "key": "a",
+     "text": "5194.58 W"
+    },
+    {
+     "key": "b",
+     "text": "4272.53 W"
+    },
+    {
+     "key": "c",
+     "text": "3929.54 W"
+    },
+    {
+     "key": "d",
+     "text": "11526 W"
+    }
+   ],
+   "context": [
+    "Zagazig University, Faculty of Engineering, Mechanical Power Engineering Dept. | Semester: Second | Heat transfer (2) | EMP | 3rd year | Final Term Exam | 3 hr | 25/5/2019 | M 4 | Answer all questions. Choose one answer only.",
+    "Q6. Air at 30°C flows over a 5-m long and 2-m wide surface of a plate whose temperature is 70°C with a velocity of 6 m/s. Determine:",
+    "For air: ν = 1.798 × 10⁻⁵ m²/s, k = 0.02735 W/m.K, Pr = 0.7228, ρ = 1.092 kg/m³, c_p = 1007 J/kg.K.",
+    "Nū_L = [0.037 Re_L^0.8 − 871] Pr^(1/3); Nu_x = 0.0296 Re_x^0.8 Pr^(1/3); Nū_L = 0.664 Re_L^0.5 Pr^(1/3)."
    ]
   }
  ]
