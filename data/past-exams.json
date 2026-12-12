@@ -207,9 +207,10 @@
     {
      "course": "رياضيات واحصاء",
      "term": "الترم الثاني",
-     "slug": "maths",
+     "slug": "maths-q",
      "papers": "data/past-exams-papers/maths.json",
-     "papers_slug": "maths"
+     "papers_slug": "maths",
+     "data": "data/past-exams/maths-q.json"
     },
     {
      "course": "مبادئ علم الفلزات",

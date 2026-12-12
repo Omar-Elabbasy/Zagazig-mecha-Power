@@ -1,0 +1,1457 @@
+{
+ "subject": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+ "generated_at": "2026-12-12",
+ "paper_count": 4,
+ "question_count": 66,
+ "notes": [
+  "امتحانات رياضيات واحصاء (MTH203 / Math 203) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي إجابات أو شخبطة أو علامات بخط اليد مش منقولة، وأي غلطة أو جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "ورق اختيار من متعدد بيظهر باختياراته الأربعة زي ما هي مطبوعة في الأصل.",
+  "الورق كله سكان صور (مفيش نص مطبوع في الـPDF)، فكل الأسئلة اتقرت من صور الصفحات. الصيغ المطبوعة فوق بعضها (كسور وتكاملات) اتكتبت على سطر واحد."
+ ],
+ "papers": [
+  {
+   "id": "maths-final-2026",
+   "title": "فاينل ٣/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/maths/maths-final-2026.pdf",
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٣/٦/٢٠٢٦ — ٤ أسئلة (١٠٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Mathematics & Eng. Statistics — MTH203 — Academic Year 2025/2026 — Program Power Mechanics — Department offering the course Physics & Eng. Maths — Date of Exam 3/6/2026 — Time Allowed 3 Hours — No. of questions 4 — No. of pages 2 — Total Marks 100 — Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq. السؤال الرابع معاه جدول تحويلات فورييه معطى في الورقة (منقول في نص السؤال). الكسور والتكاملات المطبوعة فوق بعضها في الأصل اتكتبت هنا على سطر واحد.",
+   "question_count": 4
+  },
+  {
+   "id": "maths-final-2025",
+   "title": "فاينل ٢٨/٥/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/maths/maths-final-2025.pdf",
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٢٨/٥/٢٠٢٥ — ١٠ أسئلة (١٠٠ درجة: جزء A بـ٤٠ وجزء B بـ٦٠)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Term Exam — Mathematics & Engineering Statistics — MTH203 — Level 2nd year Power Mechanics — Full Mark 100 — Term No. 2nd — Date 28/5/2025 — No. of Pages 2 — No. of Questions 10 — Time 3 hrs. صفحة ٢ فيها جدول التوزيع الطبيعي القياسي وجدول تحويلات فورييه. الكسور المطبوعة فوق بعضها اتكتبت على سطر واحد.",
+   "question_count": 10
+  },
+  {
+   "id": "maths-final-2024",
+   "title": "فاينل ٢/٦/٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 6,
+   "pdf": "exams/papers/maths/maths-final-2024.pdf",
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٢/٦/٢٠٢٤ — الجزء الأول ٥ أسئلة مقالية والجزء الثاني ٣٠ سؤال اختيار من متعدد (إجمالي ١٠٠ درجة)، ٣ ساعات، ٦ صفحات. الهيدر المطبوع: Final mech. 2023/2024 — Mathematics & Engineering statistics — MTH203 — Level 2nd — Power Mechanics — Term No. 2nd — Date 02/06/2024 — Time 3 Hours — No. of pages 6 — No. of Questions 5 + 30 — Total marks 100 — Model No 9002. ترقيم أسئلة الجزء الثاني في الأصل يبدأ من ١ تاني، فهنا متسلسل ٦-٣٥ ومكتوب رقم كل سؤال المطبوع في أول نصه. صفحة ٢ جدول التوزيع الطبيعي، وآخر صفحة جدول تحويلات فورييه. في السؤال (١) من الجزء الثاني الاختيار (a) مطبوع ناقص في الأصل (9(e^30 e^(t−6)) وباقي الصيغة مش موجودة) — سايبينه زي ما هو. الورقة عليها دواير وعلامات بالقلم على الاختيارات — الإجابات مش منقولة.",
+   "question_count": 35
+  },
+  {
+   "id": "maths-mid-2024",
+   "title": "ميد ٣٠/٣/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 3,
+   "pdf": "exams/papers/maths/maths-mid-2024.pdf",
+   "note": "ميد ٣٠/٣/٢٠٢٤ — ١٧ سؤال اختيار من متعدد (٢٥ درجة)، ساعة واحدة، ٣ صفحات. الهيدر المطبوع: Mid term 2023/2024 — Mathematics & Engineering Statistics — Course Code Math 203 — Level 2nd — Department Mechanical Power — Term No. 2nd — Date 30/03/2024 — Time 1 Hour — No. of pages 3 — No. of Questions 17 — Answer all questions. Total marks 25 — Model No 7002. صفحة ٣ فيها جدول التوزيع الطبيعي وجدول تحويلات فورييه. أول اختيار في السؤال (٨) مقطوع في أول السطر في الصورة، والمطبوع منه باين آخر جزء (+ B/(iω+3)) فكتبناه على الشكل ده. الورقة فيها حلول بخط اليد — زي ما هي في الأصل، ومش منقولة ولا من عندنا.",
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "question_count": 17
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "maths-final-2026",
+   "number": 1,
+   "text": "Question 1 [30 Marks] — (i) Solve y′ = (x² + y²)/(2xy), y(1) = 0.5, using Modified Euler method to obtain y(1.15) up to 3 decimal places, take h = 0.15. (10 Marks) (ii) Solve y′ = x(y² − 1)/(y(x² + 1)), y(0) = 2, using Runge-Kutta method to obtain y(0.2). Take h = 0.2. (10 Marks) (iii) Solve y″ = (24y − 50y³)/25, y(0) = 0, y′(0) = 0.04, using Euler method to obtain y(0.3). Take h = 0.1. (10 Marks)",
+   "options": [],
+   "context": [
+    "Final Exam، Mathematics & Eng. Statistics، Course Code MTH203، Academic Year 2025/2026، Program Power Mechanics، Department offering the course Physics & Eng. Maths، Date of Exam 3/6/2026، Time Allowed 3 Hours، No. of questions 4، No. of pages 2، Total Marks 100، Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2026",
+   "number": 2,
+   "text": "Question 2 [20 Marks] — (i) Given that f(x) = (2x − 3)/k, x = 2, 3, 4, 5 as a probability function. Find: a) the value of k? b) the expectation (mean)? c) the variance? (10 Marks) (ii) A quality control engineer inspects a random sample of 4 batteries from each lot of 20 car batteries that is ready to be shipped. If such a lot contains 5 batteries with slight defects. What is the probability that the inspector's sample will contain: a) none of the batteries with defects? b) at least 2 of the batteries with defects? c) how many batteries with slight defects he may expect in his sample? (10 Marks)",
+   "options": [],
+   "context": [
+    "Final Exam، Mathematics & Eng. Statistics، Course Code MTH203، Academic Year 2025/2026، Program Power Mechanics، Department offering the course Physics & Eng. Maths، Date of Exam 3/6/2026، Time Allowed 3 Hours، No. of questions 4، No. of pages 2، Total Marks 100، Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2026",
+   "number": 3,
+   "text": "Question 3 [20 Marks] — (i) If 15% of the shafts produced by a machine are defective. A sample of 10 shafts are selected at random to be tested, what is the probability that at most one defective shaft will be found? (8 Marks) (ii) A certain type of storage battery lasts on the average 3.0 years, with a standard deviation of 0.75 years. Assuming the battery lives are normally distributed, find the probability that a given battery will last: a) less than 2.5 years? b) more than 2.8 years? c) between 3.2 and 3.6 years? d) between 2.5 and 3.6 years? (12 Marks)",
+   "options": [],
+   "context": [
+    "Final Exam، Mathematics & Eng. Statistics، Course Code MTH203، Academic Year 2025/2026، Program Power Mechanics، Department offering the course Physics & Eng. Maths، Date of Exam 3/6/2026، Time Allowed 3 Hours، No. of questions 4، No. of pages 2، Total Marks 100، Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2026",
+   "number": 4,
+   "text": "Question 4 [30 Marks] — (i) Using first principle, find Fourier sine transform of f(t) = sin(t) for |t| ≤ π، و 0 for |t| > π. (ii) Solve the following ODE using F.T.: y″ + 5y′ + 6y = cos(t), t ∈ (−∞, +∞). (iii) Evaluate Fourier sine transform of f(t) = 1 for |t| < 1، و 0 elsewhere. Then evaluate the integral: ∫₀^∞ ((1 − cos x)²/x²) dx. (iv) Derive the convolution of the following two functions: f(t) = 1 − |t|/2, |t| ≤ 2, g(t) = u(t − 1), t ≥ 0. — ومع الورقة جدول تحويلات معطى: e^(−at) ← 1/(iω + a)، u(t − 1) ← e^(−iω)/iω، 1 − |t|/T (0 < t ≤ T) ← sin²(ωT/2)/(ω²T/2)، cos(t) ← ½(δ(ω − 1) + δ(ω + 1))، e^(±iat)f(t) ← F(ω ∓ a).",
+   "options": [],
+   "context": [
+    "Final Exam، Mathematics & Eng. Statistics، Course Code MTH203، Academic Year 2025/2026، Program Power Mechanics، Department offering the course Physics & Eng. Maths، Date of Exam 3/6/2026، Time Allowed 3 Hours، No. of questions 4، No. of pages 2، Total Marks 100، Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 1,
+   "text": "Part (A) (Total marks 40 M) — Question 1 (15 M): For the probability function f(x) = (2x + 1)/25, x = 0, 1, 2, 3, 4: (a) Construct the probability distribution table to verify that f(x) is a probability mass function. (b) Find p(x ≤ 1). (c) Find p(2 ≤ x < 4). (d) Find p(x > −10). (e) Calculate the expectation, variance and standard deviation.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 2,
+   "text": "Question 2 (5 M): A company supplying transistors claims that they produce no more than 2% defectives. A purchaser picks 50 at random from an order of 5000 and tests the 50. If he finds more than 1 defective, he rejects the order. If the supplier's claim is true and 2% of the transistors are defective, what is the probability that the order will be rejected?",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 3,
+   "text": "Question 3 (10 M): The line width for semiconductor manufacturing is assumed to be normally distributed with a mean of 0.5 micrometer and a standard deviation of 0.05 micrometer. (a) What is the probability that a line width is greater than 0.62 micrometer? (b) What is the probability that a line width is between 0.47 and 0.63 micrometer? (c) The line width of 90% of samples is below what value?",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 4,
+   "text": "Question 4 (10 M): Determine the parameters a and b so that y = a e^(bx) fits the following data in the least-squares sense. جدول البيانات: x = 1.2، 2.8، 4.3، 5.4، 6.8، 7.9 — y = 7.5، 16.1، 38.9، 67، 146.6، 266.2.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 5,
+   "text": "Part (B) (Total marks 60 M) — Question 5 (10 M): Solve y′ = x² + y, y(0) = 1, using Modified Euler method to obtain y(0.1) up to 3 decimal places.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 6,
+   "text": "Question 6 (10 M): Solve y′ = y − x², y(0) = 1, using Runge-Kutta method to obtain y(0.1). Take h = 0.1.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 7,
+   "text": "Question 7 (10 M): Find Fourier Transform for the following signals: a) f(t) = e^(ibt) sin²(at)  b) f(t) = [1/(t² − 2t + 2)] u(t − 1).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 8,
+   "text": "Question 8 (10 M): Find the inverse Fourier Transform of: a) F(ω) = 1/(ω² + 4ω + 5)  b) F(ω) = δ(ω − 5) + sin²(ω − 3)/(ω − 3)².",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 9,
+   "text": "Question 9 (10 M): Solve the following differential equation using F.T., t ≥ 0: d²y/dt² + 4 dy/dt + 3y = 2 sin 5t.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2025",
+   "number": 10,
+   "text": "Question 10 (10 M): Evaluate ∫₀^∞ ((x cos x − sin x)²/x⁶) dx using Parseval's Theorem and F.T. of f(t) = 1 − t², |t| ≤ 1.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Mathematics & Engineering Statistics، Course Code MTH203، Level 2nd year Power Mechanics، Full Mark 100، Term No. 2nd، Date 28/5/2025، No. of Pages 2، No. of Questions 10، Time 3 hrs، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 1,
+   "text": "Part 1 — Question 1 (6 M): A particularly long traffic light on your morning commute is green 20% of the time that you approach it. Assume that each morning represents an independent trial. (a) What is the probability that the first morning that the light is green is the fourth morning that you approach it? (2 M) (b) What is the probability that the light is not green for 10 consecutive mornings? (2 M)",
+   "options": [],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 2,
+   "text": "Question 2 (10 M): Traffic flow is traditionally modeled as a Poisson distribution. A traffic engineer monitors the traffic flowing through an intersection with an average of six cars per minute. To set the timing of a traffic signal, the following probabilities are used. (a) What is the probability of no cars through the intersection within 30 seconds? (4 M) (b) What is the probability of three or more cars through the intersection within 30 seconds? (3 M) (c) If the variance of the number of cars through the intersection per minute is 20, is the Poisson distribution appropriate? Explain. (3 M)",
+   "options": [],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 3,
+   "text": "Question 3 (10 M): The probability that your call to a service line is answered in less than 30 seconds is 0.75. Assume that your calls are independent. (a) If you call 10 times, what is the probability that exactly nine of your calls are answered within 30 seconds? (3 M) (b) If you call 20 times, what is the probability that at least 16 calls are answered in less than 30 seconds? (4 M) (c) If you call 20 times, what is the mean number of calls that are answered in less than 30 seconds? (3 M)",
+   "options": [],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 4,
+   "text": "Question 4 (10 M): Suppose that f(x) = 0.5 cos x for −π/2 < x < π/2, determine the following: (a) prove that f(x) is a probability density function. (3 M) (b) Find p(x < 0). (2 M) (c) Find p(x > −π/4). (2 M) (d) Determine x in radian such that p(X < x) = 0.95. (3 M)",
+   "options": [],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 5,
+   "text": "Question 5 (10 M): Without an automated irrigation system, the height of plants two weeks after germination is normally distributed with a mean of 2.5 centimeters and a standard deviation of 0.5 centimeter. (a) What is the probability that a plant's height is greater than 2.25 centimeters? (3 M) (b) What is the probability that a plant's height is between 2.0 and 3.0 centimeters? (4 M) (c) What height is exceeded by 90% of the plants? (3 M)",
+   "options": [],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 6,
+   "text": "Part 2 (MCQ) — (1) For the time signal f(t) = 18 sinh(5t) u(t − 6) [5 M] — (1) The signal can be rewritten as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 9(e^30 e^(t−6))"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (e^(30i) e^(i(t−6)) − e^(−30i) e^(−i(t−6))) u(t − 6)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 9(e^(−30i) e^(−i(t−6))) u(t − 6)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 9(e^30 e^(5(t−6)) − e^(−30) e^(−5(t−6))) u(t − 6)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 7,
+   "text": "(2) Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = 9 · e^30/(iω − 5)²"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = 9 e^(30 − i6ω)/(iω − 5)²"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = −i6ω/(iω + 5)²"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 9 e^(30 − i6ω)/(iω − 5) − 9 e^(−30 − i6ω)/(iω + 5)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 8,
+   "text": "(II) For the time signal f(t) = 42 sin²(3t) U(t), |t| < 8 [5 M] — (3) The signal can be rewritten as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (1 − cos(6t)) U(t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (21 + 21cos(6t)) U(t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (21 − 21cos(6t)) U(t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (21 − 21cos(3t)) U(t)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 9,
+   "text": "(4) Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = 21 sin(8ω)/ω + (sin(8(ω − 6))/(ω − 6) − sin(8(ω + 6))/(ω + 6))"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = −21/2 (sin(8(ω − 6))/(ω − 6) + sin(8(ω + 6))/(ω + 6))"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = 21 sin(8ω)/ω − 21/2 (sin(8(ω − 6))/(ω − 6))"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 21 sin(8ω)/ω − 21/2 (sin(8(ω − 6))/(ω − 6) + sin(8(ω + 6))/(ω + 6))"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 10,
+   "text": "For the time signals and Fourier transform [15 M] — (5) The Fourier Transform of even function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = √(2/π) ∫₀^∞ f(t) cos(ωt) dt"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = √(1/π) ∫₀^∞ f(t) cos(ωt) dt"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = √(2/π) ∫₀^∞ f(t) cos(ωt) dω"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = √(2/π) ∫₀^∞ f(t) sin(ωt) dt"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 11,
+   "text": "(6) The inverse Fourier Transform of odd function is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = √(2/π) ∫₀^∞ F(ω) sin(ωt) dt"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = √(2/π) ∫₋∞^∞ F(ω) sin(ωt) dω"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = √(2/π) ∫₀^∞ F(ω) sin(ωt) dω"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = √(2/π) ∫₀^∞ F(ω) e^(iωt) dω"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 12,
+   "text": "(7) The Fourier Transform of f(t) = e^(−15t) + e^(−6|t|) + cos²(8t) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = 1/(iω + 15) + 6/(ω² + 36) + ½ δ(ω)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = 1/(iω + 15) + 6/(ω² + 36) + ½ δ(ω) + ¼(δ(ω − 16) − δ(ω + 16))"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = 1/(iω + 15) + 6/(ω² + 36) + ½ δ(ω) + ¼(δ(ω − 16) + δ(ω + 16))"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 1/(iω − 15) + 6/(ω + 36) + ½ δ(ω) + ¼(δ(ω − 16) + δ(ω + 16))"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 13,
+   "text": "(8) The Fourier Transform of f(t) = (e^(−15t) + e^(32t))² is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = 1/(iω + 30)² + 1/(iω − 64) + 2/(iω − 17)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = 1/(iω + 30) + 1/(iω − 64) + 2/(iω − 17)"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = 1/(iω + 30) + 1/(iω − 64)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 1/(iω + 30) + 1/(iω + 64) + 2/(iω + 17)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 14,
+   "text": "(9) The Fourier Transform of f(t) = e^(i6t) e^(−t²/2) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = e^(−(ω+6)²/2)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = e^(−(ω−6)/2)"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = e^(−(ω−6)²/2)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = e^(i(ω−6)²/2)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 15,
+   "text": "(10) The Fourier Transform of f(t) = e^(−i15t) U(t), |t| < 6 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = sin(6(ω + 15))/(iω + 15)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = sin²(6(ω + 15))/(ω + 15)"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = sin(6(ω + 15))/(ω + 15)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = sin(6(ω − 15))/(iω − 15)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 16,
+   "text": "(11) The Fourier Transform of f(t) = e^(−i8t)(1 − |t|/32), |t| < 32 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = sin²(16(ω))/(16(ω)²)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = sin²(16(ω + 8))/(16(ω + 8))"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = sin(16(ω + 8))/(16(ω + 8)²)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = sin²(16(ω + 8))/(16(ω + 8)²)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 17,
+   "text": "(IV) For the frequency signal F(ω) = 11 ω² e^(−22|ω|) [1 M] — (12) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = −11 d²/dt² (22/(t² + 484))"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = −11 d/dt (1/(t² + 484))"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = −11 e^(it)(22/(t² + 484))"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = d²/dt² (22/(t² + 484))"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 18,
+   "text": "(V) For the frequency signal F(ω) = (5iω + 23)/((iω)² + 7iω + 12) [4 M] — (13) The signal can be simplified using partial fraction:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = B/(iω + 4)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = A/(iω + 3) + B/(iω + 4)²"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = A/(iω + 3) + B/(iω + 4)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = A/(iω + 3) + B(iω)/(iω + 4)²"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 19,
+   "text": "(14) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (−8/−1) t e^(−3t) + (3/−1) t e^(−4t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (3/−1) e^(−4t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = e^(−i3t) + (3/−1) e^(−i4t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (−8/−1) e^(−3t) + (3/−1) e^(−4t)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 20,
+   "text": "(VI) For the time signal f(t) = 6 U(t), −6 < t < 6 [5 M] — (15) The Fourier Sine Transform for f(t) is defined by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = ∫₋∞^∞ 6 sin(ωt) dt"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = ∫₀^6 6 sin(ωt) dt"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = ∫₀^6 6 sin(t) dt"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = ∫₀^6 6 cos(ωt) dt"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 21,
+   "text": "(16) Now, F(ω) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = (6 + 6cos(ω))/ω"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = (6 − 6cos(6ω))/ω"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = (6 − 6sin(6ω))/ω"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 6cos(6ω)/ω"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 22,
+   "text": "(17) Using Parseval's theorem, the value of ∫₀^∞ ((1 − cos(6x))/x)² dx is evaluated as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "3π²"
+    },
+    {
+     "key": "b",
+     "text": "3"
+    },
+    {
+     "key": "c",
+     "text": "6/π"
+    },
+    {
+     "key": "d",
+     "text": "3π"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 23,
+   "text": "(VII) Solve using Runge-Kutta method to find y(0.4) if dy/dt = 5t + 9y, y(0) = 7 [5 M] — (18) Runge-Kutta formula is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "y(n+1) = y(n) + (1/6)(k1 + 2(k4 + k3) + k2)"
+    },
+    {
+     "key": "b",
+     "text": "y(n+1) = y(n) + (1/6)(k1 + 2(k2 + k3) + k4)"
+    },
+    {
+     "key": "c",
+     "text": "y(n+1) = y(n) + (k1 + 2(k2 + k3) + k4)"
+    },
+    {
+     "key": "d",
+     "text": "y(n+1) = y(n−1) + (1/6)(k1 + 2(k2 + k3) + k4)"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 24,
+   "text": "(19) The value of k1 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0"
+    },
+    {
+     "key": "b",
+     "text": "0.4"
+    },
+    {
+     "key": "c",
+     "text": "25.2"
+    },
+    {
+     "key": "d",
+     "text": "−25.2"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 25,
+   "text": "(20) The value of k2 is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "−70.96"
+    },
+    {
+     "key": "b",
+     "text": "70.96"
+    },
+    {
+     "key": "c",
+     "text": "0"
+    },
+    {
+     "key": "d",
+     "text": "17.74"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 26,
+   "text": "(21) The final value of y(0.4) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "−182.3"
+    },
+    {
+     "key": "b",
+     "text": "1059"
+    },
+    {
+     "key": "c",
+     "text": "175.3"
+    },
+    {
+     "key": "d",
+     "text": "182.3"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 27,
+   "text": "Use Euler Method for the following equation: y″ + 2y′ = 6x, y(0) = 4.5 and y′(0) = 0.5 to find y(0.1) and y(0.125). (Hint: start with h = 0.05 and y′ = z) [10 M] — (22) The value of z′(0) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1"
+    },
+    {
+     "key": "b",
+     "text": "−1"
+    },
+    {
+     "key": "c",
+     "text": "1.5"
+    },
+    {
+     "key": "d",
+     "text": "−1.5"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 28,
+   "text": "(23) The value of z(0.05) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "−0.675"
+    },
+    {
+     "key": "b",
+     "text": "0.675"
+    },
+    {
+     "key": "c",
+     "text": "0.45"
+    },
+    {
+     "key": "d",
+     "text": "−1.013"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 29,
+   "text": "(24) The Solution of y(0.1) equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "7.958"
+    },
+    {
+     "key": "b",
+     "text": "4.548"
+    },
+    {
+     "key": "c",
+     "text": "−7.958"
+    },
+    {
+     "key": "d",
+     "text": "−4.548"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 30,
+   "text": "(25) The value of z′(0.05) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "4.525"
+    },
+    {
+     "key": "b",
+     "text": "−0.6"
+    },
+    {
+     "key": "c",
+     "text": "0.42"
+    },
+    {
+     "key": "d",
+     "text": "0.6"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 31,
+   "text": "(26) The Solution of y(0.125) equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "7.521"
+    },
+    {
+     "key": "b",
+     "text": "−7.521"
+    },
+    {
+     "key": "c",
+     "text": "−4.558"
+    },
+    {
+     "key": "d",
+     "text": "4.558"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 32,
+   "text": "(27) The value of h which is used to get y(0.125) equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.025"
+    },
+    {
+     "key": "b",
+     "text": "0.05"
+    },
+    {
+     "key": "c",
+     "text": "0.25"
+    },
+    {
+     "key": "d",
+     "text": "0.1"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 33,
+   "text": "(VIII) Use Least Square Method to fit the following pairs of data to the given curve equation [6 M] — y = 1/(6a + 4b cos x)، والبيانات: x = 110، 170، 230 — y = −0.774919، −0.2256542، −0.362291. (Hint: the given angles in degree) — (28) The given curve fitting equation can be described as a straight line equation Y = A + BX, where:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Y = y, X = cos x, A = a, B = 1/b"
+    },
+    {
+     "key": "b",
+     "text": "Y = 1/y, X = cos x, A = 6a, B = 4b"
+    },
+    {
+     "key": "c",
+     "text": "Y = 1/y, X = x, A = a, B = b"
+    },
+    {
+     "key": "d",
+     "text": "Y = 1/y, X = sec x, A = 1/a, B = 4b"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 34,
+   "text": "(29) By using the Least Square Method, calculate the following summations: [2 M]",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΣX = −1.97، ΣX² = 1.5، ΣY = −8.482، ΣXY = 6.58"
+    },
+    {
+     "key": "b",
+     "text": "ΣX = −0.9848، ΣX² = 1.5، ΣY = −0.342، ΣXY = −8.482"
+    },
+    {
+     "key": "c",
+     "text": "ΣX = 1.5، ΣX² = −0.342، ΣY = −8.482، ΣXY = −0.9848"
+    },
+    {
+     "key": "d",
+     "text": "ΣX = 6.58، ΣX² = −0.9848، ΣY = 1.5، ΣXY = −0.342"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-final-2024",
+   "number": 35,
+   "text": "(30) Solve the system of equations to get the values of the variables a, b as: [2 M]",
+   "options": [
+    {
+     "key": "a",
+     "text": "a = 0.06348، b = 4.887"
+    },
+    {
+     "key": "b",
+     "text": "a = −1.97، b = 1.5"
+    },
+    {
+     "key": "c",
+     "text": "a = 0.3809، b = 1.222"
+    },
+    {
+     "key": "d",
+     "text": "a = 0.06348، b = 1.222"
+    }
+   ],
+   "context": [
+    "Final mech. 2023/2024، Mathematics & Engineering statistics، Course Code MTH203، Level 2nd، Department Power Mechanics، Term No. 2nd، Date 02/06/2024، Time 3 Hours، No. of pages 6، No. of Questions 5 + 30، Total marks 100، Model No 9002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 1,
+   "text": "Part 1 — (I) For the time signal f(t) = (1 − |t − 8|/12) u(t − 8) — (1) Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = sin²(6(ω − 8))/(6(ω − 8)²)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = e^(−8)(sin²(6ω)/(6ω²))"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = e^(8iω)(sin²(6ω)/(6ω²))"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = e^(−8iω)(sin²(6ω)/(6ω²))"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 2,
+   "text": "(II) For the time signal f(t) = 74 sin²(6t) U(t), |t| < 10 — (2) The signal can be rewritten as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (37 − 37cos(6t)) U(t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (37 − 37cos(12t)) U(t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (1 − cos(12t)) U(t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (37 + 37cos(12t)) U(t)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 3,
+   "text": "(3) Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = 37 sin(10ω)/ω + (sin(10(ω − 12))/(ω − 12) − sin(10(ω + 12))/(ω + 12))"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = 37 sin(10ω)/ω − (37/2)(sin(10(ω − 12))/(ω − 12))"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = −(37/2)(sin(10(ω − 12))/(ω − 12) + sin(10(ω + 12))/(ω + 12))"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = 37 sin(10ω)/ω − (37/2)(sin(10(ω − 12))/(ω − 12) + sin(10(ω + 12))/(ω + 12))"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 4,
+   "text": "(III) For the frequency signal F(ω) = e^(−i9ω)(2(iω)² + 14(iω) + 25)/((iω + 2)((iω)² + 9iω + 14)) — (4) The function can be decomposed using partial fraction to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = e^(−i9ω)(1/(iω + 7) + 1/(iω + 2) + 1/(iω + 2)²)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = e^(−i9ω)(−1/(iω + 7) + 1/(iω + 2) + 1/(iω + 2)²)"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = e^(−i9ω)(1/(iω + 7) + 1/(iω + 2))"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = e^(−i9ω)(1/(iω + 7) + 1/(iω + 2)²)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 5,
+   "text": "(5) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (e^(−7(t−9)) + (t − 9)e^(−2(t−9))) u(t − 9)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (e^(−7(t−9)) + e^(−2(t−9))) u(t − 9)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (e^(−7t) + e^(−2t) + t e^(−2t)) e^(i(t−9))"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = (e^(−7(t−9)) + e^(−2(t−9)) + (t − 9)e^(−2(t−9))) u(t − 9)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 6,
+   "text": "(IV) For the frequency signal F(ω) = 10 ω² e^(−20|ω|) — (6) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = −10 d/dt (1/(t² + 400))"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = −10 d²/dt² (20/(t² + 400))"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = −10 e^(it)(20/(t² + 400))"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = d/dt (20/(t² + 400))"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 7,
+   "text": "(V) For the frequency signal F(ω) = 5 e^(−(iω − 9)²/2) + 7 δ(ω + 7) — (7) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = 5 e^(−i10t) e^(−t²/2) + 7 e^(i7t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = 5 e^(i10t) e^(t²/2) + 7"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = 5 e^(i10t) e^(−t²/2) + 7 e^(−i7t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = 5 e^(t²/2) + 7 e^(i7t)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 8,
+   "text": "(VI) For the frequency signal F(ω) = (2iω + 30)/((iω)² + 9iω + 18) — (8) The signal can be simplified using partial fraction:",
+   "options": [
+    {
+     "key": "a",
+     "text": "F(ω) = A/(iω + 6) + B/(iω + 3)"
+    },
+    {
+     "key": "b",
+     "text": "F(ω) = A/(iω + 6) + B/(iω + 3)²"
+    },
+    {
+     "key": "c",
+     "text": "F(ω) = A/(iω + 6) + B(iω)/((iω + 3)²)"
+    },
+    {
+     "key": "d",
+     "text": "F(ω) = A/(iω + 6) + B/((iω + 3)²)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 9,
+   "text": "(9) Inverse Fourier Transform of the signal is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(t) = (−18/3) t e^(−6t) + (24/3) t e^(−3t)"
+    },
+    {
+     "key": "b",
+     "text": "f(t) = (−18/3) e^(−6t) + (24/3) e^(−3t)"
+    },
+    {
+     "key": "c",
+     "text": "f(t) = (24/3) e^(−3t)"
+    },
+    {
+     "key": "d",
+     "text": "f(t) = e^(−6t) + (24/3) e^(−3t)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 10,
+   "text": "Part 2 — 1- Two fair dice are rolled at once. Let X denote the difference in the number of dots that appear on the top faces of the two dice. (10) Construct the probability distribution for X. (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = 1, 2, 3, 4, 5, 6 / P(x) = 6/36، 10/36، 8/36، 6/36، 4/36، 2/36"
+    },
+    {
+     "key": "b",
+     "text": "x = 0, 1, 2, 3, 4, 5 / P(x) = 6/36، 10/36، 8/36، 6/36، 4/36، 2/36"
+    },
+    {
+     "key": "c",
+     "text": "x = 0, 1, 2, 3, 4, 5 / P(x) = 8/36، 10/36، 8/36، 6/36، 2/36، 2/36"
+    },
+    {
+     "key": "d",
+     "text": "x = 0, 1, 2, 3, 4, 5 / P(x) = 6/36، 10/36، 8/36، 6/36، 4/36، 2/36 (بترتيب مختلف للصورة)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 11,
+   "text": "(11) Compute the expectation of X. (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.423"
+    },
+    {
+     "key": "b",
+     "text": "1"
+    },
+    {
+     "key": "c",
+     "text": "1.9444"
+    },
+    {
+     "key": "d",
+     "text": "2"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 12,
+   "text": "(12) Compute the standard deviation of X. (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.4326"
+    },
+    {
+     "key": "b",
+     "text": "1.1"
+    },
+    {
+     "key": "c",
+     "text": "1.9444"
+    },
+    {
+     "key": "d",
+     "text": "2.05"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 13,
+   "text": "2- The probability distribution of boys and girls in families with 3 children, assuming equal probabilities for boys and girls with random variable X represents the number of boys in the family. — (13) The probability distribution function can be described as (1 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "Binomial probability distribution"
+    },
+    {
+     "key": "b",
+     "text": "geometric probability law"
+    },
+    {
+     "key": "c",
+     "text": "Poisson distribution"
+    },
+    {
+     "key": "d",
+     "text": "The normal distribution"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 14,
+   "text": "(14) The probability distribution function is equal to (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "f(x) = C(4, x)(1/2)^x (1/2)^(4−x)"
+    },
+    {
+     "key": "b",
+     "text": "f(x) = C(3, x)(1/2)^3"
+    },
+    {
+     "key": "c",
+     "text": "f(X) = λ^x e^(−λ)/x!"
+    },
+    {
+     "key": "d",
+     "text": "f(x) = C(3, x)(1/2)^x (2/3)^(3−x)"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 15,
+   "text": "(15) The probability function for X (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "x = 0, 1, 2, 3 / P(x) = 1/8، 3/8، 3/8، 1/8"
+    },
+    {
+     "key": "b",
+     "text": "x = 1, 2, 3 / P(x) = 1/8، 3/8، 3/8"
+    },
+    {
+     "key": "c",
+     "text": "x = 1, 2, 3 / P(x) = 3/8، 3/8، 2/8"
+    },
+    {
+     "key": "d",
+     "text": "x = 0, 1, 2, 3 / P(x) = 1/6، 2/6، 2/6، 1/6"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 16,
+   "text": "3- Suppose the current measurements in a strip of wire are assumed to follow a normal distribution with a mean of 10 milliamperes and a variance of 4 (milliamperes)². — (16) What is the probability that a measurement will exceed 13 milliamperes? (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.45"
+    },
+    {
+     "key": "b",
+     "text": "0.93319"
+    },
+    {
+     "key": "c",
+     "text": "1"
+    },
+    {
+     "key": "d",
+     "text": "0.06681"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  },
+  {
+   "paper_id": "maths-mid-2024",
+   "number": 17,
+   "text": "(17) What is the probability that a current measurement is between 9 and 11 milliamperes? (2 M)",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.06681"
+    },
+    {
+     "key": "b",
+     "text": "0.38292"
+    },
+    {
+     "key": "c",
+     "text": "0.213"
+    },
+    {
+     "key": "d",
+     "text": "0.5"
+    }
+   ],
+   "context": [
+    "Mid term 2023/2024، Mathematics & Engineering Statistics، Course Code Math 203، Level 2nd، Department Mechanical Power، Term No. 2nd، Date 30/03/2024، Time 1 Hour، No. of pages 3، No. of Questions 17، Answer all questions. Total marks 25، Model No 7002، Zagazig University — Faculty of Engineering."
+   ]
+  }
+ ]
+}

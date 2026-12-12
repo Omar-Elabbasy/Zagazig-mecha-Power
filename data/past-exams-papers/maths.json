@@ -1,5 +1,5 @@
 {
- "subject": "رياضيات وإحصاء — Mathematics & Engineering Statistics",
+ "subject": "رياضيات واحصاء — Mathematics & Engineering Statistics",
  "term": "الترم الثاني",
  "year": "second",
  "note": "",
@@ -15,7 +15,10 @@
    "images": [
     "exams/papers/maths/maths-final-2026-p-01.jpg",
     "exams/papers/maths/maths-final-2026-p-02.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٣/٦/٢٠٢٦ — ٤ أسئلة (١٠٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Mathematics & Eng. Statistics — MTH203 — Academic Year 2025/2026 — Program Power Mechanics — Department offering the course Physics & Eng. Maths — Date of Exam 3/6/2026 — Time Allowed 3 Hours — No. of questions 4 — No. of pages 2 — Total Marks 100 — Examiners Dr. Tharwat, Dr. Rahma & Dr. Tareq. السؤال الرابع معاه جدول تحويلات فورييه معطى في الورقة (منقول في نص السؤال). الكسور والتكاملات المطبوعة فوق بعضها في الأصل اتكتبت هنا على سطر واحد.",
+   "question_count": 4
   },
   {
    "id": "maths-final-2025",
@@ -28,7 +31,10 @@
    "images": [
     "exams/papers/maths/maths-final-2025-p-01.jpg",
     "exams/papers/maths/maths-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٢٨/٥/٢٠٢٥ — ١٠ أسئلة (١٠٠ درجة: جزء A بـ٤٠ وجزء B بـ٦٠)، ٣ ساعات، صفحتين. الهيدر المطبوع: Final Term Exam — Mathematics & Engineering Statistics — MTH203 — Level 2nd year Power Mechanics — Full Mark 100 — Term No. 2nd — Date 28/5/2025 — No. of Pages 2 — No. of Questions 10 — Time 3 hrs. صفحة ٢ فيها جدول التوزيع الطبيعي القياسي وجدول تحويلات فورييه. الكسور المطبوعة فوق بعضها اتكتبت على سطر واحد.",
+   "question_count": 10
   },
   {
    "id": "maths-final-2024",
@@ -45,7 +51,10 @@
     "exams/papers/maths/maths-final-2024-p-04.jpg",
     "exams/papers/maths/maths-final-2024-p-05.jpg",
     "exams/papers/maths/maths-final-2024-p-06.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "note": "فاينل ٢/٦/٢٠٢٤ — الجزء الأول ٥ أسئلة مقالية والجزء الثاني ٣٠ سؤال اختيار من متعدد (إجمالي ١٠٠ درجة)، ٣ ساعات، ٦ صفحات. الهيدر المطبوع: Final mech. 2023/2024 — Mathematics & Engineering statistics — MTH203 — Level 2nd — Power Mechanics — Term No. 2nd — Date 02/06/2024 — Time 3 Hours — No. of pages 6 — No. of Questions 5 + 30 — Total marks 100 — Model No 9002. ترقيم أسئلة الجزء الثاني في الأصل يبدأ من ١ تاني، فهنا متسلسل ٦-٣٥ ومكتوب رقم كل سؤال المطبوع في أول نصه. صفحة ٢ جدول التوزيع الطبيعي، وآخر صفحة جدول تحويلات فورييه. في السؤال (١) من الجزء الثاني الاختيار (a) مطبوع ناقص في الأصل (9(e^30 e^(t−6)) وباقي الصيغة مش موجودة) — سايبينه زي ما هو. الورقة عليها دواير وعلامات بالقلم على الاختيارات — الإجابات مش منقولة.",
+   "question_count": 35
   },
   {
    "id": "maths-mid-2024",
@@ -55,12 +64,14 @@
    "date": "٢٠٢٤",
    "pages": 3,
    "pdf": "exams/papers/maths/maths-mid-2024.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد ٣٠/٣/٢٠٢٤ — ١٧ سؤال اختيار من متعدد (٢٥ درجة)، ساعة واحدة، ٣ صفحات. الهيدر المطبوع: Mid term 2023/2024 — Mathematics & Engineering Statistics — Course Code Math 203 — Level 2nd — Department Mechanical Power — Term No. 2nd — Date 30/03/2024 — Time 1 Hour — No. of pages 3 — No. of Questions 17 — Answer all questions. Total marks 25 — Model No 7002. صفحة ٣ فيها جدول التوزيع الطبيعي وجدول تحويلات فورييه. أول اختيار في السؤال (٨) مقطوع في أول السطر في الصورة، والمطبوع منه باين آخر جزء (+ B/(iω+3)) فكتبناه على الشكل ده. الورقة فيها حلول بخط اليد — زي ما هي في الأصل، ومش منقولة ولا من عندنا.",
    "images": [
     "exams/papers/maths/maths-mid-2024-p-01.jpg",
     "exams/papers/maths/maths-mid-2024-p-02.jpg",
     "exams/papers/maths/maths-mid-2024-p-03.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics",
+   "question_count": 17
   },
   {
    "id": "comp-maths-final",
@@ -69,7 +80,7 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 6,
    "pdf": "exams/papers/maths/comp-maths-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة فاينل — الرياضة (MATH) — ZigZag Club — ٦ صفحات. دي مش ورقة امتحان: صفحة الغلاف وعليها «MATH»، وبعدها «نظام الامتحان» — فهرس لينكات لمحاضرات وشيتات وفيديوهات على مواقع خارجية (روابط tinyurl) لمواد الرياضة. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/maths/comp-maths-final-p-01.jpg",
     "exams/papers/maths/comp-maths-final-p-02.jpg",
@@ -77,7 +88,8 @@
     "exams/papers/maths/comp-maths-final-p-04.jpg",
     "exams/papers/maths/comp-maths-final-p-05.jpg",
     "exams/papers/maths/comp-maths-final-p-06.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics"
   },
   {
    "id": "comp-maths-mid",
@@ -86,14 +98,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/maths/comp-maths-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة ميد — الرياضة (MATH) — ZigZag Club — ٥ صفحات. دي مش ورقة امتحان: صفحة الغلاف وعليها «MATH»، وبعدها «نظام الامتحان» — فهرس لينكات لمحاضرات وشيتات وفيديوهات على مواقع خارجية (روابط tinyurl)، وفيها جزء د/ سماح كامل وجزء د/ رحمة لـ Inverse Fourier. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/maths/comp-maths-mid-p-01.jpg",
     "exams/papers/maths/comp-maths-mid-p-02.jpg",
     "exams/papers/maths/comp-maths-mid-p-03.jpg",
     "exams/papers/maths/comp-maths-mid-p-04.jpg",
     "exams/papers/maths/comp-maths-mid-p-05.jpg"
-   ]
+   ],
+   "course": "رياضيات واحصاء — Mathematics & Engineering Statistics"
   }
  ]
 }
