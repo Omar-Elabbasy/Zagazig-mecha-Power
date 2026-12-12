@@ -326,9 +326,10 @@
     {
      "course": "اختياري ٤ — الديناميكا الهوائية (Aerodynamics)",
      "term": "الترم الثاني",
-     "slug": "aerodynamics",
+     "slug": "aerodynamics-q",
      "papers": "data/past-exams-papers/aerodynamics.json",
-     "papers_slug": "aerodynamics"
+     "papers_slug": "aerodynamics",
+     "data": "data/past-exams/aerodynamics-q.json"
     },
     {
      "course": "اختياري ١ — أمان صناعي / معالجات حرارية",
