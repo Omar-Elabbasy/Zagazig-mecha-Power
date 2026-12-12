@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 2,
- "question_count": 12,
+ "paper_count": 3,
+ "question_count": 18,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -30,6 +30,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-final-2025.pdf",
    "note": "فاينل ٤/١/٢٠٢٥ — ٦ أسئلة (12/12/12/13/13/14) على صفحتين، ٣ ساعات، DPE 301&302، ومكتوب عليها «Attempt all questions & assume any missing data». الملف سكان من غير طبقة نص، فاتقرأ من الصور. في هامش صفحة ١ حل مكتوب بالقلم (طريقة نيوتن وقيم التردد الطبيعي) — **متنقلش**، الأسئلة بس هي اللي اتنقلت. رسومات الأسئلة (القرص، Fig. A، Fig. B، Fig. C) في صورة الورقة. الورقة كلها مسائل وتعريفات من غير اختيارات."
+  },
+  {
+   "id": "vib-final-2024",
+   "title": "فاينل ١٣ يناير ٢٠٢٤ — Mechanical Vibration & Noise",
+   "date": "١٣ يناير ٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 6,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-final-2024.pdf",
+   "note": "فاينل ١٣ يناير ٢٠٢٤ — ٦ أسئلة (14/12/14/13/17/14) على صفحتين، ٣ ساعات. الهيدر مطبوع عليه قسم Mechanical Design & Production والكود م.٢٠١، والورقة متحطوطة في مادة الاهتزازات حسب ترتيب فولدراتك. الملف سكان من غير طبقة نص، فاتقرأ من الصور، وفيه شخبطة وحلول مكتوبة بالقلم — **متنقلش**، الأسئلة بس هي اللي اتنقلت. الورقة كلها مسائل وتعريفات من غير اختيارات، ورسوماتها (القرص، الماكينة، البورتين، القضيبين) في صورة الورقة."
   }
  ],
  "questions": [
@@ -147,6 +159,64 @@
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibrations and Noise — Department: Mechanical Power Engineering — Course Codes: DPE 301&302 — Level: 3 — 1st Term: Final Exam — Date: 4-1-2025 — Time: 3 hrs. — No. of Pages: 2 — ومكتوب: «Attempt all questions & assume any missing data».",
     "Fig. C: قضيبين منتظمين m1 و m2، الأول مسنود عند 3L/4 بنابض k1، والتاني على مسند في النص بنوابض k2 و k3 عند L/4 — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 1,
+   "text": "Question (1) — (14 Marks) Use the Newton and the energy methods to find the equation of motion and the natural frequency of the shown figure.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: قرص كتلة m ونصف قطر r معلق بنابض ثابتته k، مع إزاحة y وزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 2,
+   "text": "Question (2) — (12 Marks) A vibrating system consists of a mass of 2.267 kg, spring of stiffness equal 1750 N/m and viscously damped such that the ratio of any two consecutive amplitudes is 1.0 and 0.98. Determine: a) The natural frequency of the damped system, b) The logarithmic decrement, c) The damping factor, d) The damping coefficient.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 3,
+   "text": "Question (3) — (14 Marks) A machine is mounted on a dashpot and spring as shown. This machine has a mass of its own M = 380 kg. The machine is excited by a rotating unbalanced eccentric mass m = 2 kg, with eccentric radius e = 1 cm and rotates with 800 r.p.m. The ratio between the first and fifth amplitude is 20. Find the steady-state amplitude and determine the transmissibility of the forces (TR).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: كتلة M على نابض K ومخمد C، وجواها كتلة غير متزنة m على نصف قطر e — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 4,
+   "text": "Question (4) — (13 Marks) A machine, weighing 2000 N, is supported on a resilient foundation. The static deflection of the foundation due to the weight of the machine is found to be 5 (cm). It is observed that the machine vibrates with an amplitude of 2 (cm) when the base of the foundation is subjected to harmonic oscillation at the undamped natural frequency of the system with an amplitude of 0.5 (cm). Find the damping coefficient of the foundation, the dynamic force amplitude on the base, and the amplitude of the displacement of the machine relative to the base.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 5,
+   "text": "Question (5) — (17 Marks) A building frame is modeled as an undamped single-degree-of-freedom system as shown in the following Fig. (a). Find the response of the frame at t = 10 (s) if it is subjected to a blast loading represented by the two rectangular pulses shown in the following Fig. (b). Assume that: m = 10³ (Kg), k = 45 (MN/m), f1 = 180 (KN), f2 = 100 (KN), t1 = 3 (s), t2 = 5 (s) and t3 = 7 (s).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "Fig. (a): بورتين كتلتهم m مع كمرة أفقية ونوابض K — Fig. (b): نبضتين مستطيلتين، الأولى f1 من 0 لـ t1 = 3 ثانية والتانية f2 من t2 = 5 لـ t3 = 7 ثانية — الرسمين في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2024",
+   "number": 6,
+   "text": "Question (6) — (14 Marks) Consider the two uniform rigid bars shown in following Fig. Determine the equations of motion of the system using Lagrange's method, the natural frequencies, the mode shapes and write down the equations of the system response. Assume the following values: l = 1 (m), m1 = 3 (Kg), m2 = 1 (Kg), k1 = 4000 (N/m) and k2 = 1000 (N/m).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٢٠١ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Examination — Date: 13 Jan. 2023/2024 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: قضيبين منتظمين m1 و m2، الأول مسنود عند 3L/4 بنابض k1، والتاني على مسند بنوابض k2 — الرسم في صورة الورقة."
    ]
   }
  ]
