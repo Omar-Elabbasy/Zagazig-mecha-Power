@@ -1753,6 +1753,7 @@ function buildPastExamQuestions(y, s) {
       </div>
       ${paperDlItems([p]).map((it) => `<a class="q-dl" href="${base}${esc(it.file)}" download type="${esc(it.mime)}">${icon('download')}<span>${esc(it.label)}</span></a>`).join('')}
     </div>
+    ${p.note ? `<p class="q-hint" style="margin:0 0 14px">${esc(p.note)}</p>` : ''}
     ${cards}
   </section>`;
     })
