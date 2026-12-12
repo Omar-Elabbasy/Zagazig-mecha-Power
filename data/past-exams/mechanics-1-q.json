@@ -10,8 +10,8 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 34,
- "paper_count": 8,
+ "question_count": 41,
+ "paper_count": 9,
  "papers": [
   {
    "id": "m1-01",
@@ -116,6 +116,19 @@
    "read_from": "image",
    "note": "سكرين شوتس لنموذج Google Form، والإجابات اللي عليها مش منقولة.",
    "pdf": "exams/papers/mechanics-1/m1-07.pdf"
+  },
+  {
+   "id": "m1-08",
+   "title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "date": "",
+   "kind": "solutions",
+   "kind_ar": "ملزمة حلول",
+   "course": "Mechanics (1)",
+   "pages": 13,
+   "question_count": 7,
+   "read_from": "ملزمة حلول مطبوعة (١٣ صفحة)",
+   "note": "دي ملزمة حلول مطبوعة، مش ورقة امتحان من القسم: مفيش عليها هيدر ولا تاريخ ولا كود مادة، واسم صاحبها متكتب كعلامة مائية على كل صفحة. الأسئلة منقولة زي ما هي، والحلول اللي في الملزمة مش منقولة. اسم الملف بيقول «فاينال ٢٠٢١» بس مفيش حاجة مطبوعة على الورق تأكد السنة أو التاريخ، فالتاريخ سايب فاضي. المسألة ٢ مقسومة ٢-أ و٢-ب زي ما هي في الملزمة.",
+   "pdf": "exams/papers/mechanics-1/m1-08.pdf"
   }
  ],
  "questions": [
@@ -531,6 +544,90 @@
     "الرسم في الورقة: قرص نصف قطره 20 cm على أرض أفقية، وقوة أفقية P مؤثرة عند مركزه."
    ],
    "note": "الاختيار اللي الطالب مختاره في الفورم مش منقول."
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "1",
+   "text": "For the shown mechanism, if the bar AB is rotating with anti-clockwise angular velocity of 5 rad/s and an anti-clockwise angular acceleration of 2 rad/s². Determine the following: 1) Angular velocity of bar BD. 2) Velocity of collar C. 3) Angular acceleration of bar BD. 4) Acceleration of collar C.",
+   "options": [],
+   "context": [
+    "الرسم: بار AB بيدور حول A، وعند B بار BD متوصل بكولار C بيتحرك على دليل أفقي بين E وF. الأبعاد: 300 و200 و150 أفقي، و250 و400 رأسي."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "2-A",
+   "text": "For the shown mechanism, if the rod CD moves to the left with a constant velocity of 4 m/s. Determine the following: 1) The angular velocity and angular acceleration of the link AB as a function of θ. 2) The angular velocity and angular acceleration of the link AB when θ = 30°.",
+   "options": [],
+   "context": [
+    "الرسم: بار AB متوصل عند A بمفصل، وعند B بكولار C على دليل أفقي، والمسافة الرأسية بين A والدليل 200 mm."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "2-B",
+   "text": "For the shown mechanism (AB = 400 mm, BC = 800 mm and CD = 500 mm) if rod AB is rotating with a clockwise angular velocity of 7 rad/sec. Determine the following: 1. The instantaneous center of rotation of rod BC. 2. The angular velocities of bar BC.",
+   "options": [],
+   "context": [
+    "الرسم: AB أفقي عند أعلى التصميم بطول 400 mm، وBC بطول 800 mm مايل 40°، وCD بطول 500 mm بزاوية 60° مع الأفقي."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "3",
+   "text": "The stepped cylinder shown having a mass of 80 kg and a radius of gyration about its center of 20 cm. The cylinder supports a block B of mass 30 kg with an inextensible cord and is restrained by a spring whose constant K is 600 N/m. If the spring is unstretched when the cylinder is at rest, determine the following after the cylinder has released from a state of rest and rotated 20°: a) The angular acceleration of the cylinder. b) The reaction of the pin O. c) The tension of the cord.",
+   "options": [],
+   "context": [
+    "الرسم: أسطوانة مدرجة معلقة في pin عند O، نصف قطرها الخارجي 0.8 m والداخلي 0.4 m، ومتوصلة ببلوك B بحبل، وبسوستة ثابتتها K."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "4",
+   "text": "The homogeneous parabolic-shaped plate ABC shown has a uniform thickness of 3 mm and mass per unit area of 20 kg/m². If b = 4 m and a = 1 m determine: a) The centroid of the curved line AC and the centroid of the area ABC. b) The mass of the plate and the tension in the wire CD. c) Use the Pappus and Guldinus theorem to determine: i. The surface area formed due to a complete revolution of the line AC about the x-axis. ii. The volume of the body produced from a complete revolution of the area ABC about the x-axis.",
+   "options": [],
+   "context": [
+    "الرسم: بلاطة منحنى حدودها y² = 4ax، وقاعدة AB على المحور x بطول b، والارتفاع عند C هو 2√(ab)، ومعلقة بسلك CD رأسي."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "5",
+   "text": "The pendulum shown figure, consists of two uniform and homogenous slender rods OA and BC each having a weight of 49 N. It is required to: a) Locate the center of mass of the pendulum G. b) Determine the pendulum's mass moment of inertia about an axis perpendicular to the page and passing through the point G and the corresponding radius of gyration shaded composite area about its centroidal axes.",
+   "options": [],
+   "context": [
+    "الرسم: بار OA رأسي طوله 0.6 m، وعليه في أسفله بار BC أفقي طوله 0.3 + 0.3 m."
+   ]
+  },
+  {
+   "paper_id": "m1-08",
+   "paper_title": "ملزمة حلول — ميكانيكا ١ (٦ مسائل)",
+   "paper_date": "",
+   "paper_kind": "solutions",
+   "number": "6",
+   "text": "The compound beam shown in figure below is pin connected at B. The cross-sections of the two segments AB and BC of the beam are rectangular, and they are similar. It is required to: a. Determine the components of reaction at the beam supports and the force in the pin at B. b. Draw the internal normal force, shear force and bending moment diagrams in the beam. c. Determine the second moment of the beam's cross-section area about its centroidal axes (z and y axes), Iz and Iy, respectively.",
+   "options": [],
+   "context": [
+    "الرسم: كمرة مركبة ABC متوصلة pin عند B، عليها حمل 30 kN على الجزء AB وحمل 40 kN على الجزء BC، والأبعاد 1 و1.5 و1 و1 m، ومقطعها المستطيل 60 mm × 130 mm."
+   ]
   }
  ],
  "notes": [
@@ -538,5 +635,5 @@
   "الأسئلة متفَرّغة بالحرف من صور الورقتين، والأرقام اللي مكتوبة جنب كل سؤال في الورقة هي إجابات طالب على النموذج، فمسيبتها بره الملف.",
   "كل سؤال محتاج شكل الورقة (الرسم والبيانات) — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 27
+ "all_pages": 40
 }
