@@ -199,9 +199,10 @@
     {
      "course": "ديناميكا حرارية (2)",
      "term": "الترم الأول",
-     "slug": "thermo-2",
+     "slug": "thermo-2-q",
      "papers": "data/past-exams-papers/thermo-2.json",
-     "papers_slug": "thermo-2"
+     "papers_slug": "thermo-2",
+     "data": "data/past-exams/thermo-2-q.json"
     },
     {
      "course": "رياضيات واحصاء",
