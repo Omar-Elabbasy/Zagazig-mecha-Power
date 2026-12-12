@@ -1,0 +1,30 @@
+{
+ "subject": "نظرية الانشاءات — Theory of Structures (STE 108)",
+ "term": "الترم الثاني",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "str-mid-2022",
+   "title": "ميد ١٣/٤/٢٠٢٢ — نموذج ٥٠٤٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 10,
+   "pdf": "exams/papers/structure/str-mid-2022.pdf",
+   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/structure/str-mid-2022-p-01.jpg",
+    "exams/papers/structure/str-mid-2022-p-02.jpg",
+    "exams/papers/structure/str-mid-2022-p-03.jpg",
+    "exams/papers/structure/str-mid-2022-p-04.jpg",
+    "exams/papers/structure/str-mid-2022-p-05.jpg",
+    "exams/papers/structure/str-mid-2022-p-06.jpg",
+    "exams/papers/structure/str-mid-2022-p-07.jpg",
+    "exams/papers/structure/str-mid-2022-p-08.jpg",
+    "exams/papers/structure/str-mid-2022-p-09.jpg",
+    "exams/papers/structure/str-mid-2022-p-10.jpg"
+   ]
+  }
+ ]
+}
