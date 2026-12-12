@@ -298,9 +298,10 @@
     {
      "course": "الوقود والاحتراق (Fuel & Combustion)",
      "term": "الترم الثاني",
-     "slug": "fuel",
+     "slug": "fuel-q",
      "papers": "data/past-exams-papers/fuel.json",
-     "papers_slug": "fuel"
+     "papers_slug": "fuel",
+     "data": "data/past-exams/fuel-q.json"
     },
     {
      "course": "تحلية المياه — Water Desalination",

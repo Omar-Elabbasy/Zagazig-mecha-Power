@@ -17,7 +17,10 @@
     "exams/papers/fuel/fuel-final-2026-p-02.jpg",
     "exams/papers/fuel/fuel-final-2026-p-03.jpg",
     "exams/papers/fuel/fuel-final-2026-p-04.jpg"
-   ]
+   ],
+   "note": "فاينل ١٦/٦/٢٠٢٦ — ٥ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات. الهيدر المطبوع: Fuel and Combustion، MPE 323، Final Exam، Date 16/6/2026، Time 3 hrs، Full Mark 90، No. of Questions 5 — والأسماء المطبوعة على الورقة: Prof. Saad A. Elsayed، Dr. Tarek Khass، Dr. Mohamed Elsayed. الورقة نضيفة.",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "question_count": 5
   },
   {
    "id": "fuel-final-2025",
@@ -34,7 +37,10 @@
     "exams/papers/fuel/fuel-final-2025-p-04.jpg",
     "exams/papers/fuel/fuel-final-2025-p-05.jpg",
     "exams/papers/fuel/fuel-final-2025-p-06.jpg"
-   ]
+   ],
+   "note": "فاينل ١٤/٦/٢٠٢٥ — ٥ أسئلة، الدرجة الكلية ٩٠، والمدة ٣ ساعات، والورقة ٦ صفحات. الهيدر المطبوع: Fuel and Combustion، MPE 323، Final Exam، Date 14/6/2025، Time 3 hrs، Full Mark 90، No. of Questions 5 — Prof. Dr. Saad A. El-Sayed Hamad و Assoc. Prof. Dr. Tarek Khass. الجزء الأول ٢٠ سؤال اختيار من متعدد في ورقة bubble sheet منفصلة (٢٤ بند مرقّم)، والجزء الثاني أسئلة مقالية وحسابية. في تذييل إحدى الصفحات تاريخ «May 2025» مختلف عن تاريخ الهيدر 14/6/2025 — سايبينه زي ما هو.",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "question_count": 5
   },
   {
    "id": "fuel-mid-2025",
@@ -50,23 +56,19 @@
     "exams/papers/fuel/fuel-mid-2025-p-03.jpg",
     "exams/papers/fuel/fuel-mid-2025-p-04.jpg",
     "exams/papers/fuel/fuel-mid-2025-p-05.jpg"
-   ]
-  },
-  {
-   "id": "fuel-mid-2025-ans",
-   "title": "ميد أبريل ٢٠٢٥ — نموذج الإجابة",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٥",
-   "pages": 5,
-   "pdf": "exams/papers/fuel/fuel-mid-2025-ans.pdf",
-   "note": "الورقة دي فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/fuel/fuel-mid-2025-ans-p-01.jpg",
-    "exams/papers/fuel/fuel-mid-2025-ans-p-02.jpg",
-    "exams/papers/fuel/fuel-mid-2025-ans-p-03.jpg",
-    "exams/papers/fuel/fuel-mid-2025-ans-p-04.jpg",
-    "exams/papers/fuel/fuel-mid-2025-ans-p-05.jpg"
+   ],
+   "note": "ميد أبريل ٢٠٢٥ — سؤالين (٢٠ + ٢٠ درجة)، الدرجة الكلية ٤٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Dept.، Fuel and Combustion، MPE 323، Mid Term Exam، Date April 2025، Exam Time 60 min، Full Mark 40 Marks — والهيدر بيقول ٦ صفحات والملف فيه ٥. النسخة دي عليها حلول مكتوبة بالقلم الأحمر على الورقة — سايبينها زي ما هي ومش بننقل أي حلول. في نفس الفولدر نسخة تانية بنفس الورقة عليها نموذج الإجابة، ومربوطة كزر تحميل تاني على نفس الكارت.",
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "question_count": 2,
+   "downloads": [
+    {
+     "label": "ورقة الامتحان",
+     "pdf": "exams/papers/fuel/fuel-mid-2025.pdf"
+    },
+    {
+     "label": "نسخة عليها الحل (Model Answer)",
+     "pdf": "exams/papers/fuel/fuel-mid-2025-ans.pdf"
+    }
    ]
   },
   {
@@ -76,14 +78,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/fuel/comp-fuel-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الفاينل. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/fuel/comp-fuel-final-p-01.jpg",
     "exams/papers/fuel/comp-fuel-final-p-02.jpg",
     "exams/papers/fuel/comp-fuel-final-p-03.jpg",
     "exams/papers/fuel/comp-fuel-final-p-04.jpg",
     "exams/papers/fuel/comp-fuel-final-p-05.jpg"
-   ]
+   ],
+   "course": "الوقود والاحتراق (Fuel & Combustion)"
   },
   {
    "id": "comp-fuel-mid",
@@ -92,13 +95,14 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 4,
    "pdf": "exams/papers/fuel/comp-fuel-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد — زي ما هي في الأصل.",
+   "note": "تجميعة مراجعة من ZigZag — فهرس/ملخص للمراجعة (لينكات محاضرات وفيديوهات وتقسيم الشيت)، مش ورقة امتحان — سايبينها زي ما هي جنب امتحانات الميد. العلامة المائية واللينكات جوه الملف زي ما هي، ومش بنعدّل محتوى الملف.",
    "images": [
     "exams/papers/fuel/comp-fuel-mid-p-01.jpg",
     "exams/papers/fuel/comp-fuel-mid-p-02.jpg",
     "exams/papers/fuel/comp-fuel-mid-p-03.jpg",
     "exams/papers/fuel/comp-fuel-mid-p-04.jpg"
-   ]
+   ],
+   "course": "الوقود والاحتراق (Fuel & Combustion)"
   }
  ]
 }
