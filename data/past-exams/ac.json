@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 142,
- "paper_count": 8,
+ "question_count": 144,
+ "paper_count": 9,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -99,6 +99,17 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-final-2017.pdf",
    "note": "فاينل من ٩ صفحات: أول صفحتين ورقة الامتحان المطبوعة، والباقي (٧ صفحات) حل بخط اليد. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date : 11-6-2017 — Time : 3 hours — No. of Questions : 4. الورقة ٤ أسئلة كل سؤال ٢٥ درجة زي ما الهيدر بيقول، والأجزاء الفرعية (خصوصًا في السؤال الرابع) متجمعة جوه نص السؤال. الصفحة الأولى فيها ملاحظة مطبوعة «Assume any missed data»، والرسم Fig.1 (شبكة دكتات الإمداد والرجوع وجدول أطوالها) في نفس الصفحة. الحل المكتوب بخط اليد على الصفحات ٣–٩ متنقلش."
+  },
+  {
+   "id": "ac-mid-2025",
+   "title": "ميد ٩/١١/٢٠٢٥ — Air Conditioning",
+   "date": "9/11/2025",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "pages": 1,
+   "question_count": 2,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "note": "ميد من صفحة واحدة مصورة (الورقة الأصلية صفحة واحدة بس). الهيدر: Faculty : Engineering — Academic year : 4th Year — Course Name : Air Conditioning — Course Code : MPE — Department : Mechanical Power — Mid-Term Exam — Zagazig University — Date : 9/11/2025 — Exam Time : 1.5 Hours — No. of pages : 1 — No. of Questions : 2 — Full Mark : 30. كود المادة مطبوع «MPE» من غير رقم، زي ما هو في الورقة. الورقة سؤالين: الأول (أ) و(ب) بفروع i–iv، والتاني مسألة انتقال حرارة في حيطة وسقف وشباك زجاجي مزدوج. الصورة الأصلية للورقة منشورة في صفحة الأوراق."
   }
  ],
  "questions": [
@@ -3778,6 +3789,31 @@
     "4) State the three main methods used to control the capacity of absorption systems.",
     "5) The double-effect system is used to enhance the performance of the absorption cycle, so what is the major distinguishing features of the double-effect system compared to the single-effect one?",
     "توقيع الورقة: Good Luck — Prof. Sayed Ahmed & Prof. Emad Zedan & Dr. Abdelrahman H. Hassan."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2025",
+   "number": 1,
+   "text": "Answer the following questions. (a) For a pipe carrying chilled water at 10 °C through a room that has an air temperature of 21 °C. What is the maximum relative humidity in the room to prevent condensation on the pipe, show the process on the psychrometric chart. (b) A room with a sensible load of 5.5 kW is maintained at 24 °C DBT and 50 % RH. Outdoor air at 35 °C DBT and 27 °C WBT was mixed with room return air. The outdoor air which is mixed by 25 % mass of the total flow is going to the conditioner. This air then cooled and dehumidified by coil and leaves the coil saturated at 10 °C which is on the condition line to the room. The air is then mixed with some room return air so that the temperature of the air entering the room is at 15 °C. Show the processes on psychrometric chart. Find: i. Air flow rate — ii. The percent by mass of the room return air mixed with air leaving the cooling coil. — iii. The mass of bypass air and dehumidified air through the coil. — iv. Capacity of cooling coil.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning — MPE — 4th year — Mechanical Power — Mid-Term Exam — Date 9/11/2025 — 1.5 Hours — 1 page — 2 questions — Full Mark 30.",
+    "السؤال (١): Answer the following questions.",
+    "(أ) ماسورة مياه مبردة ١٠ °C في غرفة هواؤها ٢١ °C — أقصى رطوبة نسبية تمنع التكاثف، مع رسم العملية على مخطط السايكرومتري.",
+    "(ب) حمل محسوس 5.5 kW، الغرفة 24 °C DBT و50 % RH، هواء خارجي 35 °C DBT و27 °C WBT، بنسبة خلط ٢٥ % بالكتلة من إجمالي التصرف، والكويل بيخرج هواء مشبع عند 10 °C، ثم خلط تاني مع رجوع الغرفة بحيث تدخل الغرفة عند 15 °C. المطلوب i–iv."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2025",
+   "number": 2,
+   "text": "Solve the following problem. The walls of a house are constructed from low-density bricks that are 20 cm thick and have a thermal conductivity of 8.66 W/m.k. These walls are covered by 10 mm paint with a thermal conductivity of 0.13 W/m.k, on one side. The ceiling is constructed of 30 cm concrete layer with thermal conductivity of 3 W/m.k. The temperature inside the house is maintained at 25 °C DBT. The house dimensions are 15 m long, 10 m wide and 3 m height. The convection heat transfer coefficients are 35 and 11 W/m² k for the outside and inside surfaces respectively. One side wall of 15 m long contains a thermal insulated glass window 70 cm by 70 cm which is made of two 10 mm thick pieces of glass sandwiching 8 mm thick air space. The thermal conductivity for the glass and air are 0.5 and 0.025 W/m.k, respectively. Calculate the total transmission load (i.e. heat gain) from outside in a summer day with 35 °C DBT outside temperature. The walls and ceiling are exposed to the outside environment.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Air Conditioning — MPE — 4th year — Mechanical Power — Mid-Term Exam — Date 9/11/2025 — 1.5 Hours — 1 page — 2 questions — Full Mark 30.",
+    "السؤال (٢): Solve the following problem.",
+    "حيطة طوب خفيف 20 cm (k = 8.66 W/m.K) + طبقة دهان 10 mm (k = 0.13 W/m.K) على وش واحد، وسقف خرسانة 30 cm (k = 3 W/m.K).",
+    "أبعاد المنزل 15 m × 10 m × 3 m، الداخل 25 °C DBT، الخارج 35 °C DBT، معاملات الحمل 35 (خارج) و11 W/m².K (داخل).",
+    "شباك زجاجي معزول 70 cm × 70 cm على الحيطة اللي طولها 15 m: زجاج 10 mm + فراغ هواء 8 mm + زجاج 10 mm، k للزجاج 0.5 وللهواء 0.025 W/m.K."
    ]
   }
  ],
