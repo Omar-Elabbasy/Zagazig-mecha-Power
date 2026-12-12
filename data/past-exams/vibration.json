@@ -67,7 +67,11 @@
    "pdf": "exams/papers/vibration/vib-final-2020.pdf",
    "downloads": [
     {
-     "label": "الحلول الأصلية للورقة (بخط اليد — Eng. Anas Elsamny)",
+     "label": "الورقة الأصلية",
+     "file": "exams/papers/vibration/vib-final-2020.pdf"
+    },
+    {
+     "label": "الحلول الأصلية بخط اليد (Eng. Anas Elsamny)",
      "file": "exams/papers/vibration/vib-final-2020-sol.pdf"
     }
    ],
