@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 144,
- "paper_count": 9,
+ "question_count": 146,
+ "paper_count": 10,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -110,6 +110,18 @@
    "question_count": 2,
    "course": "التكييف والتبريد (AC) — MPE 425",
    "note": "ميد من صفحة واحدة مصورة (الورقة الأصلية صفحة واحدة بس). الهيدر: Faculty : Engineering — Academic year : 4th Year — Course Name : Air Conditioning — Course Code : MPE — Department : Mechanical Power — Mid-Term Exam — Zagazig University — Date : 9/11/2025 — Exam Time : 1.5 Hours — No. of pages : 1 — No. of Questions : 2 — Full Mark : 30. كود المادة مطبوع «MPE» من غير رقم، زي ما هو في الورقة. الورقة سؤالين: الأول (أ) و(ب) بفروع i–iv، والتاني مسألة انتقال حرارة في حيطة وسقف وشباك زجاجي مزدوج. الصورة الأصلية للورقة منشورة في صفحة الأوراق."
+  },
+  {
+   "id": "ac-mid-2016",
+   "title": "ميد ١٦/٤/٢٠١٦ — Refrigeration and A/C (2)",
+   "date": "16/4/2016",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "pages": 9,
+   "question_count": 2,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-mid-2016.pdf",
+   "note": "ميد من ٩ صفحات: أول صفحتين ورقة الامتحان المطبوعة، والصفحة التالتة مخطط سايكرومتري (Carrier) مطبوع مع الورقة، والباقي (٦ صفحات) حل بخط اليد. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا. الهيدر: Faculty of Engineering — Academic Year : 4th — Course Name : Refrigeration and A/C (2) — Course Code : MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Mid-Term Exam — Date : 16-4-2016 — Time : 1.5 hr — No. of Questions : 2، وخانة No. of Pages مطبوعة فاضية. مكتوب على الورقة «Assume any missed data»، وفيها سؤالين كل واحد ٢٠ درجة. الحل بخط اليد على الصفحات ٤–٩ متنقلش."
   }
  ],
  "questions": [
@@ -3814,6 +3826,34 @@
     "حيطة طوب خفيف 20 cm (k = 8.66 W/m.K) + طبقة دهان 10 mm (k = 0.13 W/m.K) على وش واحد، وسقف خرسانة 30 cm (k = 3 W/m.K).",
     "أبعاد المنزل 15 m × 10 m × 3 m، الداخل 25 °C DBT، الخارج 35 °C DBT، معاملات الحمل 35 (خارج) و11 W/m².K (داخل).",
     "شباك زجاجي معزول 70 cm × 70 cm على الحيطة اللي طولها 15 m: زجاج 10 mm + فراغ هواء 8 mm + زجاج 10 mm، k للزجاج 0.5 وللهواء 0.025 W/m.K."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2016",
+   "number": 1,
+   "text": "In a summer air conditioning system, employing evaporative cooling, equal masses of fresh air and return air are mixed. After mixing air is firstly pre-cooled with (CSHF=1) and then adiabatically humidified to 100% relative humidity by passing through a spray water system. Draw a net sketch showing the components of the summer air conditioning used. Represent the cycle on the Psychometric chart and then calculate: 1. The temperature to which the air is pre-cooled. 2. The temperature of sprayed water. 3. The quantity of air supplied in m³/hr. 4. The capacity of pre-cooler in kW and in T.O.R. 5. The make-up water in kg/hr.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Mid-Term Exam — Date 16-4-2016 — 1.5 hr — 2 questions (20 marks each) — Assume any missed data.",
+    "السؤال الأول (٢٠ درجة).",
+    "Outside air conditions: 35 °C DBT and 17 °C WBT.",
+    "Inside air conditions: 27 °C DBT and 21 °C WBT.",
+    "Internal S.H gain: 16 kW.",
+    "Internal L.H gain: 4 kW."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2016",
+   "number": 2,
+   "text": "A small room used for process work has the following data. Amount of fresh air supplied = 20 % by weight of the total air required for the room. The cycle consists of two cooling and dehumidifying coils as shown in the given figure. Equal amounts of fresh and re-circulated air are being mixed before entering the first coil, whose [CSHF=0.75 and C.F=0.8], while the remaining re-circulated air is being bypassed around the two coils by equal amounts. The air from the first coil is then mixed with 30% by weight of the total bypassed air before entering the second coil. The mixture is then passed through the second coil, whose [CSHF=0.75 and C.F=0.8], and then mixed with the remaining part of recirculated bypassed air after leaving the second coil and before entering the room. Calculate: 1. The mass of air entering the two coils if (Room sensible heat gain=15 kW). 2. The amount of heat removed by the two coils.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Mid-Term Exam — Date 16-4-2016 — 1.5 hr — 2 questions (20 marks each) — Assume any missed data.",
+    "السؤال الثاني (٢٠ درجة).",
+    "Room design conditions: 45 °C DBT, 31 °C WBT.",
+    "Outside design conditions: 24 °C DBT, 17 °C WBT.",
+    "الرسم المرفق في صفحة ٢: 20% of total air هواء خارجي → FIRST COIL → SECOND COIL → ROOM، و80% of total air رجوع، منه 60% of total air بيدخل قبل الكويل الأول و30% of total air بيتخطى الكويلين (bypass).",
+    "مخطط سايكرومتري Carrier مطبوع في صفحة ٣ من الورقة."
    ]
   }
  ],
