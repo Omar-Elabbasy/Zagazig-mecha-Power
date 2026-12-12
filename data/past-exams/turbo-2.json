@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 7,
- "question_count": 28,
+ "paper_count": 8,
+ "question_count": 32,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -89,6 +89,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo/turbo-final-2019.pdf",
    "note": "فاينل يناير ٢٠١٩ (مكتوب في الهيدر Autumn 2018/019). خمس أسئلة: الأول اختيار من متعدد ١٥ بند، والباقي مسائل. كل بند اختيار من متعدد متنقل كسؤال لوحده باختياراته، وأرقام البنود زي ما هي في الورقة. في البند ٤ الاختيار الرابع مطبوع «(b) none of the above» — حرف b مكرر في الورقة، واتنقل زي ما هو. السؤال ٣ فيه جدول مطلوب تكميله ورسمين للماب ومثلث السرعات، والسؤال ٥ فيه حالتين برسمتين — الوصف المطبوع متنقل، والرسم نفسه في صور الورقة. البند ٢ و٤ فيهم رموز ومحطوطة كـ O بجانب الدرجات المئوية (زي 15 OC) — اتنقلت زي ما هي."
+  },
+  {
+   "id": "turbo-final-2021",
+   "title": "فاينل يناير ٢٠٢١ — Turbo-machinery II",
+   "date": "يناير ٢٠٢١",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 3,
+   "question_count": 4,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo/turbo-final-2021.pdf",
+   "note": "فاينل يناير ٢٠٢١: ٤ أسئلة على ٣ صفحات (ضاغط طرد مركزي، ضاغط محوري، تربينة محورية، تربينة شعاعية داخلة). الأسئلة ٢ و٣ معطياتهم الأساسية مطبوعة جوه الرسومات (p_t1 = 100 kPa وT_t1 = 278 K في السؤال ٢؛ β2 = +15° وT_t2 = 1900 K وp_t2 = 2.6 MPa وs = 5 cm وC3 = 425 m/s وα3 = 0° وβ3 = −45° في السؤال ٣) — اتنقلوا من الصور لأن طبقة النص في الـPDF بتضيّع الرموز، وكل الرموز اتقريت من الصور. رمز فقدان الضغط الكلي مطبوع ϖ في السؤال ١ وϖr في السؤالين ٢ و٣، ومكتوب زي ما هو."
   }
  ],
  "questions": [
@@ -625,6 +637,48 @@
     "Question 5 — حالتين لمثلثات سرعات مرحلة تربينة محورية، والقوانين مطبوعة في الورقة:",
     "ξ = loss coefficient = 0.04[1 + 1.5*(ε/100)²]",
     "ηtt = [1 + ((ξs C2² + ξr W3²)/(2 U ΔCu))]⁻¹  and  ηts = [(1/ηtt) + (C3²/(2 U ΔCu))]⁻¹"
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2021",
+   "number": 1,
+   "text": "Consider a centrifugal compressor impeller with the following inlet and design parameters: Known/design inlet conditions — Inlet absolute stagnation temperature and pressure are 288 K and 1.01 × 10⁵ Pa, respectively, i.e., our design point operation is at the standard sea level static condition — C1 = Cz1 = 150 m/s, this gives an axial inlet Mach number of ~0.5, no preswirl, which is our design choice — Hub-to-tip radius ratio is rh1/r1 = 0.5, this too is a design choice — Limit the relative Mach number at the eye radius to 1.0, to avoid shock losses in the inducer — Compressor adiabatic efficiency ηc = 0.72 estimated based on similar machines — Compressor mass flow rate is ṁ = 5 kg/s. Known/design exit conditions — Cr2 = Cz1 = 150 m/s, this could be our design choice, which sizes the impeller exit area — Impeller rim speed is U2 = 520 m/s, we chose the maximum rim speed in this example — Impeller exit vane angle β′2 = 20°, i.e., we chose a backsweep design to reduce M2 — Allow for a 10° slip angle, which makes the exit relative flow angle β2 = 30° — Assume equal total pressure loss parameter ϖ in the impeller and the radial diffuser. Calculate: (a) the absolute Mach number entering the radial diffuser, M2, and its components, i.e., radial and tangential Mr2 and Mθ2. (b) the relative Mach number at the impeller exit, M2r. (c) the compressor pressure ratio πc and its polytropic efficiency ec. (d) the inlet flow area and the «eye» radius r1. (e) the shaft angular speed ω. (f) the impeller exit radius r2. (g) the impeller exit width b. (h) the shaft power.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Term Exam- Turbo machinery II, January 2021 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — 4th Year Mechanical Power — Turbo-machinery II — Final Exam, January 2021 — No. of Questions: 4 — No. of pages: 3 — Time: 3 Hours — Professor Dr: M. H. Gobran & Dr. M.S. Emera.",
+    "Question 1 [Centrifugal Compressor] — ٨ مطلوبات (a)–(h)."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2021",
+   "number": 2,
+   "text": "An axial flow compressor stage at r = 0.4 m is shown. The inlet flow is purely axial with Cz1 = 150 m/s, which remains constant across the rotor and stator. The rotor angular speed is ω = 7400 rpm. The stage degree of reaction at this radius is R = 0.75. The rotor total pressure loss parameter (in relative frame) is ϖr = 0.05. The gas properties are: γ = 1.4 and R = 287 J/kgK. Calculate: (a) absolute swirl at rotor exit, Cu2. (b) rotor exit (absolute) total temperature, Tt2 in K. (c) static temperature at the rotor exit, T2 in K. (d) rotor exit absolute Mach number, M2. (e) rotor exit relative Mach number, M2r. (f) relative dynamic pressure at rotor inlet, q1r, in kPa. (g) inlet relative total pressure, Pt1r, in kPa. (h) static pressure at rotor exit, P2, in kPa. (i) rotor exit (absolute) total pressure, Pt2, in kPa.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Term Exam- Turbo machinery II, January 2021 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — 4th Year Mechanical Power — Turbo-machinery II — Final Exam, January 2021 — No. of Questions: 4 — No. of pages: 3 — Time: 3 Hours — Professor Dr: M. H. Gobran & Dr. M.S. Emera.",
+    "Question 2 [Axial Compressor] — ٩ مطلوبات (a)–(i).",
+    "معطيات مطبوعة جوه الرسم: p_t1 = 100 kPa ، T_t1 = 278 K ، Cz1 = 150 m/s ، U ، والمواقع (1) و(2) و(3) بين الـ rotor R والـ stator S."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2021",
+   "number": 3,
+   "text": "An axial flow turbine rotor is designed for constant axial velocity. The velocity triangles are as shown. The rotor total pressure loss coefficient is known to be ϖr = 0.08 with γ = 1.30. Calculate: (a) rotor speed U in m/s. (b) rotor specific work wt in kJ/kg. (c) stage degree of reaction R. (d) inlet absolute Mach number M2. (e) inlet gas static density ρ2 in kg/m³. (f) exit relative Mach number M3r. (g) exit total pressure Pt3 in MPa. (h) exit static density ρ3 in kg/m³.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Term Exam- Turbo machinery II, January 2021 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — 4th Year Mechanical Power — Turbo-machinery II — Final Exam, January 2021 — No. of Questions: 4 — No. of pages: 3 — Time: 3 Hours — Professor Dr: M. H. Gobran & Dr. M.S. Emera.",
+    "Question 3 [Axial Turbine] — ٨ مطلوبات (a)–(h)، آخر تلاتة (f) و(g) و(h) على الصفحة الثالثة.",
+    "معطيات مطبوعة جوه الرسم: β2 = +15° ، W2 ، T_t2 = 1900 K ، p_t2 = 2.6 MPa ، s = 5 cm ، ϖr = 0.08 ، C3 = 425 m/s ، α3 = 0° ، β3 = −45° ، U."
+   ]
+  },
+  {
+   "paper_id": "turbo-final-2021",
+   "number": 4,
+   "text": "A radial inflow turbine has the following operating conditions: Total temperature at inlet T01 = 1400 K — Total pressure at inlet P01 = 3 bar — Rotor tip speed U2 = 500 m/s — Rotational speed N = 40000 rpm — Specific Speed Ωs = 1.31 √(Q3/(N·D2³)) = 0.58 rad — β3avg = 63° , α2 = 74° , ηts = 0.85 — D3tip/D2 = 0.7 , D3hub/D3tip = 0.4 , b/D2 = 0.037. Assuming radial inlet, find the following: a- Geometrical dimensions of the turbine; D2, b2, D3tip, D3hub, D3avg. b- The outlet total and static temperatures as well as outlet static pressure; T03, T3 and P3. c- The mass flow rate. d- Rotor inlet static temperature and pressure; T2 and P2.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Final Term Exam- Turbo machinery II, January 2021 — ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — 4th Year Mechanical Power — Turbo-machinery II — Final Exam, January 2021 — No. of Questions: 4 — No. of pages: 3 — Time: 3 Hours — Professor Dr: M. H. Gobran & Dr. M.S. Emera.",
+    "Question 4 [Radial Inflow Turbine] — ٤ مطلوبات a–d."
    ]
   }
  ],
