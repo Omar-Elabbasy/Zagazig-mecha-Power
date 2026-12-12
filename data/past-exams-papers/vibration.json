@@ -79,16 +79,18 @@
   },
   {
    "id": "vib-final-2023",
-   "title": "فاينل ٢٠٢٣",
-   "kind": "final",
-   "kind_ar": "فاينل",
-   "date": "٢٠٢٣",
+   "title": "ميدترم نوفمبر ٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "date": "نوفمبر ٢٠٢٣",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2023.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2023-p-01.jpg",
     "exams/papers/vibration/vib-final-2023-p-02.jpg"
-   ]
+   ],
+   "question_count": 2,
+   "note": "الهيدر بيقول Midterm Exam — Nov. 2023 مش فاينل، فاتحطت ميدترم: سؤالين (10+10). الصفحة التانية في الملف مش من الورقة (سؤالين 4 و5 بـ20 درجة من غير هيدر ولا تاريخ) ومسيبة بره."
   },
   {
    "id": "vib-final-2022-takh",
