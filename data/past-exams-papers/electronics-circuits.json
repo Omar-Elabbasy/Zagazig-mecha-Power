@@ -1,0 +1,69 @@
+{
+ "subject": "الهندسة الكهربية والإلكترونية — Electrical & Electronic Engineering (ECE 101)",
+ "term": "الترم الأول",
+ "year": "first",
+ "note": "",
+ "papers": [
+  {
+   "id": "elc-final-2023",
+   "title": "فاينل ١١/١/٢٠٢٣",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٣",
+   "pages": 2,
+   "pdf": "exams/papers/electronics-circuits/elc-final-2023.pdf",
+   "images": [
+    "exams/papers/electronics-circuits/elc-final-2023-p-01.jpg",
+    "exams/papers/electronics-circuits/elc-final-2023-p-02.jpg"
+   ]
+  },
+  {
+   "id": "elc-final-takh-2022",
+   "title": "فاينل تخلفات ٢/٦/٢٠٢٢",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٢",
+   "pages": 3,
+   "pdf": "exams/papers/electronics-circuits/elc-final-takh-2022.pdf",
+   "note": "الورقة دي تخلفات — الترم التاني ٢٠٢١/٢٠٢٢، كود ECE 121 — زي ما هي في الأصل. الورقة دي معاها نسخة فيها الحل — زي ما هي في الأصل، ومش من عندنا.",
+   "images": [
+    "exams/papers/electronics-circuits/elc-final-takh-2022-p-01.jpg",
+    "exams/papers/electronics-circuits/elc-final-takh-2022-p-02.jpg",
+    "exams/papers/electronics-circuits/elc-final-takh-2022-p-03.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/electronics-circuits/elc-final-takh-2022.pdf"
+    },
+    {
+     "label": "نسخة محلولة",
+     "file": "exams/papers/electronics-circuits/elc-final-takh-2022-sol.pdf"
+    }
+   ]
+  },
+  {
+   "id": "elc-mid-2022",
+   "title": "ميد ٢٢/١١/٢٠٢٢",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٢",
+   "pages": 1,
+   "pdf": "exams/papers/electronics-circuits/elc-mid-2022.pdf",
+   "images": [
+    "exams/papers/electronics-circuits/elc-mid-2022-p-01.jpg"
+   ],
+   "downloads": [
+    {
+     "label": "تحميل PDF",
+     "file": "exams/papers/electronics-circuits/elc-mid-2022.pdf"
+    },
+    {
+     "label": "نسخة بالحل",
+     "file": "exams/papers/electronics-circuits/elc-mid-2022-sol.pdf"
+    }
+   ],
+   "note": "الورقة دي معاها نسخة فيها الحل — زي ما هي في الأصل، ومش من عندنا."
+  }
+ ]
+}

@@ -44,6 +44,13 @@
      "slug": "programming",
      "papers": "data/past-exams-papers/programming.json",
      "papers_slug": "programming"
+    },
+    {
+     "course": "الهندسة الكهربية والإلكترونية",
+     "term": "الترم الأول",
+     "slug": "electronics-circuits",
+     "papers": "data/past-exams-papers/electronics-circuits.json",
+     "papers_slug": "electronics-circuits"
     }
    ]
   },
