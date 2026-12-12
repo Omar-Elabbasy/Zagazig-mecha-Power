@@ -21,16 +21,18 @@
   },
   {
    "id": "vib-final-2025",
-   "title": "فاينل ٢٠٢٥",
+   "title": "فاينل ٤ يناير ٢٠٢٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
+   "date": "٤ يناير ٢٠٢٥",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2025.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2025-p-01.jpg",
     "exams/papers/vibration/vib-final-2025-p-02.jpg"
-   ]
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة (12/12/12/13/13/14). الورقة مسائل وتعريفات، والحل المكتوب بالقلم في هامش صفحة ١ مش متنقل."
   },
   {
    "id": "vib-mid-2025",
