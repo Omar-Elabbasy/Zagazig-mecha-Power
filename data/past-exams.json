@@ -175,9 +175,10 @@
     {
      "course": "ميكانيكا الموائع (2) — Fluid Mechanics 2",
      "term": "الترم الأول",
-     "slug": "fluid-2",
+     "slug": "fluid-2-q",
      "papers": "data/past-exams-papers/fluid-2.json",
-     "papers_slug": "fluid-2"
+     "papers_slug": "fluid-2",
+     "data": "data/past-exams/fluid-2-q.json"
     },
     {
      "course": "نظرية القياس والمعايرة",
