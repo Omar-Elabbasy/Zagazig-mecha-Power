@@ -158,7 +158,7 @@
    "id": "hyd-final-2018",
    "title": "فاينل ٢٠١٨",
    "kind": "final",
-   "date": "٢٠١٨",
+   "date": "مايو ٢٠١٨",
    "pages": 4,
    "pdf": "exams/papers/hydraulics/hyd-final-2018.pdf",
    "images": [
@@ -166,7 +166,8 @@
     "exams/papers/hydraulics/hyd-final-2018-p-02.jpg",
     "exams/papers/hydraulics/hyd-final-2018-p-03.jpg",
     "exams/papers/hydraulics/hyd-final-2018-p-04.jpg"
-   ]
+   ],
+   "note": "٦ أسئلة: ١٠ بنود اختيار من متعدد + ٥ مسائل. مجموع الدرجات المطبوع ١١٠ والكلية ١٠٠. الأسئلة كلها متنقلة."
   },
   {
    "id": "hyd-final-2017",
