@@ -10,9 +10,22 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 16,
- "paper_count": 1,
+ "question_count": 99,
+ "paper_count": 2,
  "papers": [
+  {
+   "id": "final-2020",
+   "title": "فاينل ٤/١/٢٠٢٠",
+   "date": "4/1/2020",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "MTE 101 — Properties & Strength of Materials",
+   "pages": 12,
+   "question_count": 83,
+   "read_from": "images",
+   "note": "ورقة قسم مدني (1st Year Civil Eng) — نفس كود المقرر MTE 101 — زي ما هي في الأصل. الأسئلة متفرغة من صور الورقة (سكان)، وكل الـ٨٣ سؤال موجودين ومتصلين من ١ لـ٨٣. الورقة نفسها مكتوب فيها ١٣ صفحة والسكان اللي عندنا ١٢ صفحة. جداول المسألتين في سؤال ٤ وسؤال ٥ منقولة في نص السؤال.",
+   "pdf": "exams/papers/material/mat-final-2020.pdf"
+  },
   {
    "id": "mid-2022",
    "title": "ميد ١٩/١١/٢٠٢٢",
@@ -28,6 +41,2413 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Titanium oxide has ........ melting point compared to pure titanium.",
+   "options": [
+    {
+     "key": "a",
+     "text": "the same"
+    },
+    {
+     "key": "b",
+     "text": "half"
+    },
+    {
+     "key": "c",
+     "text": "lower"
+    },
+    {
+     "key": "d",
+     "text": "higher"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "2",
+   "text": "................ materials are easily damaged by impact because of their low or nil ductility.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Metallic"
+    },
+    {
+     "key": "b",
+     "text": "Polymeric"
+    },
+    {
+     "key": "c",
+     "text": "Ceramic"
+    },
+    {
+     "key": "d",
+     "text": "Metallic and ceramic"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "A material that consists of 35 wt% SiC and 65 wt% Al can be considered:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ceramic matrix composite materials"
+    },
+    {
+     "key": "b",
+     "text": "Polymeric matrix composite"
+    },
+    {
+     "key": "c",
+     "text": "Aluminum alloy"
+    },
+    {
+     "key": "d",
+     "text": "Metal matrix composite material"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "4",
+   "text": "The image shown in Figure 1 represents",
+   "options": [
+    {
+     "key": "a",
+     "text": "Ionic bonding."
+    },
+    {
+     "key": "b",
+     "text": "Covalent bonding"
+    },
+    {
+     "key": "c",
+     "text": "Metallic bonding"
+    },
+    {
+     "key": "d",
+     "text": "Van der Waals bonding"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "5",
+   "text": "The sum of the sphere volumes of all atoms within a unit cell to the volume of unit cell is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "atomic packing factor"
+    },
+    {
+     "key": "b",
+     "text": "lattice parameter"
+    },
+    {
+     "key": "c",
+     "text": "planar density"
+    },
+    {
+     "key": "d",
+     "text": "theoretical density"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "6",
+   "text": "........... are relatively inert chemically and unreactive in large number of environments.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Alloys"
+    },
+    {
+     "key": "b",
+     "text": "Semi-conductors"
+    },
+    {
+     "key": "c",
+     "text": "Pure metals"
+    },
+    {
+     "key": "d",
+     "text": "Polymers"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "7",
+   "text": "The miller indices for the following plane in Figure 2 are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "(200)"
+    },
+    {
+     "key": "b",
+     "text": "(202)"
+    },
+    {
+     "key": "c",
+     "text": "(220)"
+    },
+    {
+     "key": "d",
+     "text": "(020)"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "8",
+   "text": "As grain size of metal increases, Ductility of metal ..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "increases"
+    },
+    {
+     "key": "b",
+     "text": "remains constant"
+    },
+    {
+     "key": "c",
+     "text": "decreases"
+    },
+    {
+     "key": "d",
+     "text": "little decreases"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "9",
+   "text": "Imperfections in metallic materials:",
+   "options": [
+    {
+     "key": "a",
+     "text": "increase modulus of elasticity"
+    },
+    {
+     "key": "b",
+     "text": "decrease electrical conductivity"
+    },
+    {
+     "key": "c",
+     "text": "decrease modulus of elasticity"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "10",
+   "text": "The ionic bond is formed by .......... between atoms.",
+   "options": [
+    {
+     "key": "a",
+     "text": "sharing of electrons"
+    },
+    {
+     "key": "b",
+     "text": "transfer of electrons"
+    },
+    {
+     "key": "c",
+     "text": "sharing and transfer of electrons"
+    },
+    {
+     "key": "d",
+     "text": "repulsive"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "11",
+   "text": "In HCP structure, the lattice parameter a and atomic radius R are related through:",
+   "options": [
+    {
+     "key": "a",
+     "text": "a = 4R/√3"
+    },
+    {
+     "key": "b",
+     "text": "a = 1.633 R"
+    },
+    {
+     "key": "c",
+     "text": "a = 4R/√2"
+    },
+    {
+     "key": "d",
+     "text": "None of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "12",
+   "text": "In solid solutions, the element or compound that is present in the greatest amount is called:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solute"
+    },
+    {
+     "key": "b",
+     "text": "Phase"
+    },
+    {
+     "key": "c",
+     "text": "Impurity"
+    },
+    {
+     "key": "d",
+     "text": "Solvent"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "13",
+   "text": "Structures that have an atomic packing factor equals to 0.74 are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "FCC"
+    },
+    {
+     "key": "b",
+     "text": "BCC"
+    },
+    {
+     "key": "c",
+     "text": "HCP"
+    },
+    {
+     "key": "d",
+     "text": "a &c"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "14",
+   "text": "The diagram that shows the (10 1̄) correctly drawn is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "الشكل (a) في الورقة"
+    },
+    {
+     "key": "b",
+     "text": "الشكل (b) في الورقة"
+    },
+    {
+     "key": "c",
+     "text": "الشكل (c) في الورقة"
+    },
+    {
+     "key": "d",
+     "text": "الشكل (d) في الورقة"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "15",
+   "text": "The strength of a material can be enhanced by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "increasing the mean free path"
+    },
+    {
+     "key": "b",
+     "text": "reducing its grain size"
+    },
+    {
+     "key": "c",
+     "text": "reducing % age of interstitial atoms"
+    },
+    {
+     "key": "d",
+     "text": "any of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "16",
+   "text": "When atomic diameters and electronegativities for both atom types are similar and both elements have the same crystal structure and the impurity atoms have a valence that is the same as the host material, the two materials tend to form:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Substitutional solid solution"
+    },
+    {
+     "key": "b",
+     "text": "Interstitial solid solution"
+    },
+    {
+     "key": "c",
+     "text": "Intermetallic compound"
+    },
+    {
+     "key": "d",
+     "text": "Composite material"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "17",
+   "text": "Metals are good electrical conductors because:",
+   "options": [
+    {
+     "key": "a",
+     "text": "the atoms are free to move"
+    },
+    {
+     "key": "b",
+     "text": "the presence of free electrons"
+    },
+    {
+     "key": "c",
+     "text": "they show amorphous structures"
+    },
+    {
+     "key": "d",
+     "text": "the electrons are not free to move"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "18",
+   "text": "Which of the following is considered a line defect?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Interstitial site"
+    },
+    {
+     "key": "b",
+     "text": "Dislocation"
+    },
+    {
+     "key": "c",
+     "text": "Vacancy"
+    },
+    {
+     "key": "d",
+     "text": "Grain boundary"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "19",
+   "text": "Some metals, as well as nonmetals, may have more than one crystal structure at different temperature, this phenomenon is known as:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solidification"
+    },
+    {
+     "key": "b",
+     "text": "Diffusion"
+    },
+    {
+     "key": "c",
+     "text": "Polymorphism"
+    },
+    {
+     "key": "d",
+     "text": "Bonding"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "20",
+   "text": "The number of atoms per unit area that are centered on a particular plane is called:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Linear density"
+    },
+    {
+     "key": "b",
+     "text": "Planar density"
+    },
+    {
+     "key": "c",
+     "text": "Linear defect"
+    },
+    {
+     "key": "d",
+     "text": "Planar defect"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "21",
+   "text": "The basic structural unit or building block of the crystal structure and defines the crystal structure by virtue of its geometry and the atom positions within is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Grain"
+    },
+    {
+     "key": "b",
+     "text": "Crystal"
+    },
+    {
+     "key": "c",
+     "text": "Unit cell"
+    },
+    {
+     "key": "d",
+     "text": "Electron shell"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "22",
+   "text": "Ceramic materials are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Organic solids"
+    },
+    {
+     "key": "b",
+     "text": "Classified as electrical conductors"
+    },
+    {
+     "key": "c",
+     "text": "Brittle and insulating materials"
+    },
+    {
+     "key": "d",
+     "text": "a & b"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "23",
+   "text": "Silicates, oxides and nitrides can be considered types of..........",
+   "options": [
+    {
+     "key": "a",
+     "text": "composites"
+    },
+    {
+     "key": "b",
+     "text": "polymers"
+    },
+    {
+     "key": "c",
+     "text": "metals"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "24",
+   "text": "The melting point of Al2O3 is much higher than that of Al due to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Aluminum oxide is a composite material"
+    },
+    {
+     "key": "b",
+     "text": "The bond in Al2O3 is a strong ionic bond"
+    },
+    {
+     "key": "c",
+     "text": "The bond in aluminum is mild metallic bond"
+    },
+    {
+     "key": "d",
+     "text": "b & c"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "25",
+   "text": "The shear stress acting on a slip system due to a normal stress can be estimated by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "σ= τ cos φ cos λ"
+    },
+    {
+     "key": "b",
+     "text": "τ = σ / cos φ cos λ"
+    },
+    {
+     "key": "c",
+     "text": "τ/σ= cos φ cos λ"
+    },
+    {
+     "key": "d",
+     "text": "CRSS = (τ/σ) cos φ cos λ"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "26",
+   "text": "Dislocations are formed due to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solidification"
+    },
+    {
+     "key": "b",
+     "text": "Plastic deformation"
+    },
+    {
+     "key": "c",
+     "text": "Thermal stresses from rapid cooling"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "27",
+   "text": "Aluminum is more ductile than mild steel because:",
+   "options": [
+    {
+     "key": "a",
+     "text": "the presence of carbon in mild steel decreases its ductility"
+    },
+    {
+     "key": "b",
+     "text": "it is a metallic material"
+    },
+    {
+     "key": "c",
+     "text": "it has an F.C.C. structure"
+    },
+    {
+     "key": "d",
+     "text": "any of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "28",
+   "text": "The miller indices for the following direction in Figure 3 are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "[1̄1̄23]"
+    },
+    {
+     "key": "b",
+     "text": "[112̄3]"
+    },
+    {
+     "key": "c",
+     "text": "[3321]"
+    },
+    {
+     "key": "d",
+     "text": "none of the previous"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "29",
+   "text": "Interstitial defect is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "an atom is placed into the crystal at a site that is normally not a lattice point"
+    },
+    {
+     "key": "b",
+     "text": "an atom is removed from a regular lattice point and replaced with a different atom"
+    },
+    {
+     "key": "c",
+     "text": "an atom missing from its regular crystallographic site"
+    },
+    {
+     "key": "d",
+     "text": "the regions between grains"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "30",
+   "text": "Anisotropic materials having:",
+   "options": [
+    {
+     "key": "a",
+     "text": "same properties in all direction"
+    },
+    {
+     "key": "b",
+     "text": "uniform properties throughout the body"
+    },
+    {
+     "key": "c",
+     "text": "properties differ depending on the direction"
+    },
+    {
+     "key": "d",
+     "text": "different properties in three mutually perpendicular direction"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "31",
+   "text": "Imperfections in a solid material include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Vacancies and interstitial"
+    },
+    {
+     "key": "b",
+     "text": "Dislocations"
+    },
+    {
+     "key": "c",
+     "text": "Grain boundaries"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "32",
+   "text": "................ are group of materials formed from mixtures of metals, ceramics, or polymers in such a manner that unusual combinations of properties are obtained",
+   "options": [
+    {
+     "key": "a",
+     "text": "Solid solutions"
+    },
+    {
+     "key": "b",
+     "text": "Alloys"
+    },
+    {
+     "key": "c",
+     "text": "Composites"
+    },
+    {
+     "key": "d",
+     "text": "Polymorphism"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "33",
+   "text": "Function of the matrix in composite material",
+   "options": [
+    {
+     "key": "a",
+     "text": "Protect phases from environment"
+    },
+    {
+     "key": "b",
+     "text": "Transfer Stresses to phases"
+    },
+    {
+     "key": "c",
+     "text": "Holds the imbeded phase in place"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "34",
+   "text": "The following is considered an insulator material except",
+   "options": [
+    {
+     "key": "a",
+     "text": "Brass"
+    },
+    {
+     "key": "b",
+     "text": "Rubber"
+    },
+    {
+     "key": "c",
+     "text": "Aluminum oxide"
+    },
+    {
+     "key": "d",
+     "text": "Silicon carbide"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "35",
+   "text": "A family of planes is represented by",
+   "options": [
+    {
+     "key": "a",
+     "text": "{hkl}"
+    },
+    {
+     "key": "b",
+     "text": "<hkl>"
+    },
+    {
+     "key": "c",
+     "text": "(hkl)"
+    },
+    {
+     "key": "d",
+     "text": "[hkl]"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "36",
+   "text": "In screw dislocation, the burgers vector is .............. to the dislocation line.",
+   "options": [
+    {
+     "key": "a",
+     "text": "perpendicular"
+    },
+    {
+     "key": "b",
+     "text": "parallel"
+    },
+    {
+     "key": "c",
+     "text": "coincide"
+    },
+    {
+     "key": "d",
+     "text": "overlap"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "37",
+   "text": "In interatomic energy- interatomic spacing curve, materials that display a steep curve with a deep trough have ....... linear coefficients of thermal expansion.",
+   "options": [
+    {
+     "key": "a",
+     "text": "high"
+    },
+    {
+     "key": "b",
+     "text": "low"
+    },
+    {
+     "key": "c",
+     "text": "huge"
+    },
+    {
+     "key": "d",
+     "text": "similar"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "38",
+   "text": "The plastic deformation of metals is mainly the result of the movement of:",
+   "options": [
+    {
+     "key": "a",
+     "text": "vacancies"
+    },
+    {
+     "key": "b",
+     "text": "dislocations"
+    },
+    {
+     "key": "c",
+     "text": "electrons"
+    },
+    {
+     "key": "d",
+     "text": "solute atoms"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "39",
+   "text": "Appreciable quantities of a solute may be accommodated in substitutional solid solution only when the difference in atomic radii between the two atom types is less than about:",
+   "options": [
+    {
+     "key": "a",
+     "text": "± 15 %"
+    },
+    {
+     "key": "b",
+     "text": "± 25 %"
+    },
+    {
+     "key": "c",
+     "text": "± 5 %"
+    },
+    {
+     "key": "d",
+     "text": "± 35 %"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "40",
+   "text": "If a carbon atom occupied an interstitial site in an iron atoms. It introduces ....... ...in the localized region of the crystal in its vicinity",
+   "options": [
+    {
+     "key": "a",
+     "text": "heat"
+    },
+    {
+     "key": "b",
+     "text": "more electrons"
+    },
+    {
+     "key": "c",
+     "text": "stress"
+    },
+    {
+     "key": "d",
+     "text": "galvanizing"
+    }
+   ],
+   "context": [
+    "Q1- Choose the most correct answer:- (20 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "41",
+   "text": "The atomic weight equals to .......... g /mole of an element that has a BCC structure, a lattice constant of 3.31 Å and a density of 16.6 gm/cm³. (A.N = 6.022×10²³)",
+   "options": [
+    {
+     "key": "a",
+     "text": "160.43"
+    },
+    {
+     "key": "b",
+     "text": "90.63"
+    },
+    {
+     "key": "c",
+     "text": "181.26"
+    },
+    {
+     "key": "d",
+     "text": "168.63"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "42",
+   "text": "The total number of atom sites per cubic meter of silver at 750°C is .......... atoms/m³. (The atomic weight and density for silver are 107.87 g/mol and 10.5 g/cm³, respectively)",
+   "options": [
+    {
+     "key": "a",
+     "text": "7.86×10²⁸"
+    },
+    {
+     "key": "b",
+     "text": "6.86×10²⁸"
+    },
+    {
+     "key": "c",
+     "text": "4.86×10²⁸"
+    },
+    {
+     "key": "d",
+     "text": "5.86×10²⁸"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "43",
+   "text": "Based on problem (42), The equilibrium concentration of vacancies per cubic meter in pure silver at 750°C equals to .............. vacancies/m³ (Where, the energy of formation a vacancy in pure silver is 1.10 eV and Boltzmann's constant = 8.62 × 10⁻⁵ ev/atom.K).",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.36×10²³"
+    },
+    {
+     "key": "b",
+     "text": "2.24×10²³"
+    },
+    {
+     "key": "c",
+     "text": "4.24×10²³"
+    },
+    {
+     "key": "d",
+     "text": "5.36×10²³"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "44",
+   "text": "Compute the resolved shear stress along a (110) plane and in a [1̄11] direction when a tensile stress of 52 MPa is applied. Consider a single crystal of BCC iron oriented such that a tensile stress is applied along a [010] direction.",
+   "options": [
+    {
+     "key": "a",
+     "text": "21.23MPa"
+    },
+    {
+     "key": "b",
+     "text": "27.94MPa"
+    },
+    {
+     "key": "c",
+     "text": "11.35MPa"
+    },
+    {
+     "key": "d",
+     "text": "37.35MPa"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "45",
+   "text": "If the atomic radius of aluminum unit cell is 0.143nm Then d₁₁₀ equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.181×10⁻⁷"
+    },
+    {
+     "key": "b",
+     "text": "0.386×10⁻⁷"
+    },
+    {
+     "key": "c",
+     "text": "0.081×10⁻⁷"
+    },
+    {
+     "key": "d",
+     "text": "0.286×10⁻⁷"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "46",
+   "text": "Planar density of face centered cubic in (111) plane is given by:",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/a² sin60"
+    },
+    {
+     "key": "b",
+     "text": "2/a²"
+    },
+    {
+     "key": "c",
+     "text": "2/a² sin60"
+    },
+    {
+     "key": "d",
+     "text": "4/a²"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "47",
+   "text": "The linear density in [110] direction in FCC copper if its lattice parameter is 0.361 nm equals to .......... atom/mm",
+   "options": [
+    {
+     "key": "a",
+     "text": "3.92×10⁶"
+    },
+    {
+     "key": "b",
+     "text": "3.81×10⁶"
+    },
+    {
+     "key": "c",
+     "text": "3.31×10⁶"
+    },
+    {
+     "key": "d",
+     "text": "3.64×10⁶"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "48",
+   "text": "The atomic packing factor of iron at 1100°C is given:",
+   "options": [
+    {
+     "key": "a",
+     "text": "16R/√3a"
+    },
+    {
+     "key": "b",
+     "text": "16πR³/3a³"
+    },
+    {
+     "key": "c",
+     "text": "8R³/a√3"
+    },
+    {
+     "key": "d",
+     "text": "8πR³/3a³"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "49",
+   "text": "The interplanar spacing for the (220) set of planes for BCC iron (the lattice parameter for Fe is 0.2866 nm) equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.101nm"
+    },
+    {
+     "key": "b",
+     "text": "1.321nm"
+    },
+    {
+     "key": "c",
+     "text": "2.015nm"
+    },
+    {
+     "key": "d",
+     "text": "4.311nm"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "50",
+   "text": "A continuous and aligned glass fiber-reinforced composite consists of 40 vol% of glass fibers having a modulus of elasticity of 69 GPa and a polyester matrix having modulus of 3.4 GPa. Compute the modulus of elasticity of this composite in the longitudinal direction.",
+   "options": [
+    {
+     "key": "a",
+     "text": "20GPa"
+    },
+    {
+     "key": "b",
+     "text": "29.64GPa"
+    },
+    {
+     "key": "c",
+     "text": "47.64Gpa"
+    },
+    {
+     "key": "d",
+     "text": "5.49GPa"
+    }
+   ],
+   "context": [
+    "Q2- Choose the most correct answer:- (15 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "51",
+   "text": "Accuracy of a testing machine means that",
+   "options": [
+    {
+     "key": "a",
+     "text": "the machine can measure the load exactly."
+    },
+    {
+     "key": "b",
+     "text": "The machine can measure the very small variation in the load applied."
+    },
+    {
+     "key": "c",
+     "text": "the machine can measure the load within an allowable small percentage of error."
+    },
+    {
+     "key": "d",
+     "text": "None of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "52",
+   "text": "The true stress in a static tension test is equal to",
+   "options": [
+    {
+     "key": "a",
+     "text": "the applied load divided by the original cross-sectional area of the specimen."
+    },
+    {
+     "key": "b",
+     "text": "the applied load divided by the instantaneous cross-sectional area of the specimen."
+    },
+    {
+     "key": "c",
+     "text": "the applied load divided by the instantaneous maximum cross-sectional area of the specimen."
+    },
+    {
+     "key": "d",
+     "text": "the applied load divided by the instantaneous minimum cross-sectional area of the specimen."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "53",
+   "text": "Proof stress is used to express",
+   "options": [
+    {
+     "key": "a",
+     "text": "elastic strength in ductile materials, where there is no yield."
+    },
+    {
+     "key": "b",
+     "text": "elastic strength in brittle materials."
+    },
+    {
+     "key": "c",
+     "text": "ultimate strength in brittle materials."
+    },
+    {
+     "key": "d",
+     "text": "ultimate strength in ductile materials, where there is no yield."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "54",
+   "text": "The barrel shape obtained in mild steel under the static compression test is",
+   "options": [
+    {
+     "key": "a",
+     "text": "due to the lateral buckling of the test specimen under the applied load."
+    },
+    {
+     "key": "b",
+     "text": "due to the effect of the friction between the specimen ends and the machine heads."
+    },
+    {
+     "key": "c",
+     "text": "due to the effect of the applied load and the friction between the specimen ends and the machine heads."
+    },
+    {
+     "key": "d",
+     "text": "none of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "55",
+   "text": "The spherical bearing block is used in the static compression test",
+   "options": [
+    {
+     "key": "a",
+     "text": "to overcome any lack of parallelism between the specimen ends and the machine heads."
+    },
+    {
+     "key": "b",
+     "text": "to insure axial loading on the test specimen."
+    },
+    {
+     "key": "c",
+     "text": "to give a uniform distribution of stresses on the specimen cross-section."
+    },
+    {
+     "key": "d",
+     "text": "all of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "56",
+   "text": "Hardness is the property of the material, which describes",
+   "options": [
+    {
+     "key": "a",
+     "text": "the resistance of the material to deformation when subjected to an applied load."
+    },
+    {
+     "key": "b",
+     "text": "the resistance of its surface to the effect of the applied load."
+    },
+    {
+     "key": "c",
+     "text": "the resistance of the material to the effect of the applied load."
+    },
+    {
+     "key": "d",
+     "text": "none of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "57",
+   "text": "The indenter in the Brinell Hardness test is",
+   "options": [
+    {
+     "key": "a",
+     "text": "a steel ball of 10 cm diameter."
+    },
+    {
+     "key": "b",
+     "text": "a steel ball of 10 mm diameter."
+    },
+    {
+     "key": "c",
+     "text": "a square base diamond pyramid."
+    },
+    {
+     "key": "d",
+     "text": "none of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "58",
+   "text": "In Charpy and Izod impact tests the test specimen is notched so that",
+   "options": [
+    {
+     "key": "a",
+     "text": "it causes a stress concentration at the notch tip."
+    },
+    {
+     "key": "b",
+     "text": "it results in the fracture of the specimen by a single blow."
+    },
+    {
+     "key": "c",
+     "text": "both of the above."
+    },
+    {
+     "key": "d",
+     "text": "none of the above."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "59",
+   "text": "The property of the material that is measured in the impact tests is often referred to as",
+   "options": [
+    {
+     "key": "a",
+     "text": "the impact toughness."
+    },
+    {
+     "key": "b",
+     "text": "the impact resilience."
+    },
+    {
+     "key": "c",
+     "text": "the impact stiffness."
+    },
+    {
+     "key": "d",
+     "text": "the impact strength."
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "60",
+   "text": "Fatigue limit of a material is the ------------- below which the material can withstand an infinite number of cycles without failure.",
+   "options": [
+    {
+     "key": "a",
+     "text": "minimum stress."
+    },
+    {
+     "key": "b",
+     "text": "maximum stress."
+    },
+    {
+     "key": "c",
+     "text": "zero minimum stress."
+    },
+    {
+     "key": "d",
+     "text": "none-zero mean stress"
+    }
+   ],
+   "context": [
+    "Question No. (3) [10 marks] — Marken the circle around the letter of the most correct statement"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "61",
+   "text": "a) A tension test was carried out on a long standard mild steel specimen of 8 mm diameter. The following data was recorded:\nCondition | At proportional limit | At ultimate | At fracture\nLoad, kN | 65 | 95 | 90\nExtension, mm | 0.18 | 7 | 10\nCalculate the following and darken the circle around the letter of the most correct answer in the answer sheet:\n61) Modulus of elasticity =",
+   "options": [
+    {
+     "key": "a",
+     "text": "287337.8 N/mm²"
+    },
+    {
+     "key": "b",
+     "text": "8979.3 N/mm²"
+    },
+    {
+     "key": "c",
+     "text": "361111.1 N/mm²"
+    },
+    {
+     "key": "d",
+     "text": "574675.6 N/mm²"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "62",
+   "text": "62) Ultimate tensile strength =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1790.3 N/mm²"
+    },
+    {
+     "key": "b",
+     "text": "1293.02 N/mm²"
+    },
+    {
+     "key": "c",
+     "text": "1889.8 N/mm²"
+    },
+    {
+     "key": "d",
+     "text": "29.5 N/mm²"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "63",
+   "text": "63) Modulus of Resilience =",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.455 Nmm"
+    },
+    {
+     "key": "b",
+     "text": "1.455 Nmm/mm³"
+    },
+    {
+     "key": "c",
+     "text": "5850 Nmm/mm³"
+    },
+    {
+     "key": "d",
+     "text": "5850 Nmm"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "64",
+   "text": "64) % elongation =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.125"
+    },
+    {
+     "key": "b",
+     "text": "25 %"
+    },
+    {
+     "key": "c",
+     "text": "8.75%"
+    },
+    {
+     "key": "d",
+     "text": "12.5%"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "65",
+   "text": "b) A cast iron beam of a square cross-section of 5 cm x 5 cm was simply supported over a span of 50 cm length and tested in bending under a concentrated load at its midspan. The following data was recorded:\nMeasured data | Load (kN) | Deflection (mm)\nAt proportional limit | 20 | 1.5\nAt fracture | 30 | 8\nDetermine the following and darken the circle around the letter of the most correct answer in the answer sheet:\n65) Modulus of elasticity =",
+   "options": [
+    {
+     "key": "a",
+     "text": "66666.7 N/mm²"
+    },
+    {
+     "key": "b",
+     "text": "66.7 N/mm²"
+    },
+    {
+     "key": "c",
+     "text": "18750 N/mm²"
+    },
+    {
+     "key": "d",
+     "text": "113176.9 N/mm²"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "66",
+   "text": "66) Modulus of resilience =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.012Nmm/mm³"
+    },
+    {
+     "key": "b",
+     "text": "12Nmm/mm³"
+    },
+    {
+     "key": "c",
+     "text": "15000Nmm"
+    },
+    {
+     "key": "d",
+     "text": "15Nmm"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "67",
+   "text": "67) Modulus of rupture =",
+   "options": [
+    {
+     "key": "a",
+     "text": "120 N/mm²"
+    },
+    {
+     "key": "b",
+     "text": "1.8 N/mm²"
+    },
+    {
+     "key": "c",
+     "text": "180.0 N/mm²"
+    },
+    {
+     "key": "d",
+     "text": "1.2 N/mm²"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "68",
+   "text": "68) Modulus of toughness =",
+   "options": [
+    {
+     "key": "a",
+     "text": "160000 Nmm"
+    },
+    {
+     "key": "b",
+     "text": "0.096 Nmm/mm³"
+    },
+    {
+     "key": "c",
+     "text": "106666.7 Nmm"
+    },
+    {
+     "key": "d",
+     "text": "0.128 Nmm/mm³"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "69",
+   "text": "c) (69) For a test specimen made from cast iron under the static torsion test, the fracture characteristics of the test specimen is",
+   "options": [
+    {
+     "key": "a",
+     "text": "a helicoidal shape due to diagonal tensile stresses"
+    },
+    {
+     "key": "b",
+     "text": "a plane right section due to shear stresses"
+    },
+    {
+     "key": "c",
+     "text": "a plane right section due to diagonal tensile stresses"
+    },
+    {
+     "key": "d",
+     "text": "a helicoidal shape due to shear stresses"
+    }
+   ],
+   "context": [
+    "Question No. (4) [27 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "70",
+   "text": "a) A steel bar of 30 mm diameter and 1.5 m long was subjected, within the elastic range, to an axial impact load at its end by a weight of 80 kg falling freely from a height of 0.5 m. Take E = 21000 kg/mm². Find the maximum stress, maximum strain, and the strain energy induced in the bar and Darken the circle around the letter of the most correct answer in your answer sheet:\n(70) Maximum stress =",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.1132 kg/mm²"
+    },
+    {
+     "key": "b",
+     "text": "39.9 kg/mm²"
+    },
+    {
+     "key": "c",
+     "text": "0.2264 kg/mm²"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Question No. (5) [8 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "71",
+   "text": "(71) Maximum strain =",
+   "options": [
+    {
+     "key": "a",
+     "text": "5.39 x 10⁻⁶ mm/mm"
+    },
+    {
+     "key": "b",
+     "text": "1.078 x 10⁻⁵ mm/mm"
+    },
+    {
+     "key": "c",
+     "text": "0.0019 mm/mm"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "Question No. (5) [8 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "72",
+   "text": "(72) Strain energy =",
+   "options": [
+    {
+     "key": "a",
+     "text": "40190.3 kg mm"
+    },
+    {
+     "key": "b",
+     "text": "0.0379 kg mm"
+    },
+    {
+     "key": "c",
+     "text": "0.3235 kg mm"
+    },
+    {
+     "key": "d",
+     "text": "1.294 kg mm"
+    }
+   ],
+   "context": [
+    "Question No. (5) [8 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "73",
+   "text": "b) The number of cycles to failure from the S-N curve for a certain steel are:\nStress, MN/mm² | Number of cycles to failure, cycles\n380 | 1500000\n400 | 750000\n420 | 150000\nIf a component manufactured from this steel is subjected to 500000 cycles at the stress of 380 MN/mm² and 200000 cycles at the stress of 400 MN/mm². Assuming that Miner's cumulative theory applies,\n(73) the number of cycles that the component can be expected to withstand at 420 MN/mm² before fatigue failure occurs is",
+   "options": [
+    {
+     "key": "a",
+     "text": "70000 cycles"
+    },
+    {
+     "key": "b",
+     "text": "60000 cycles"
+    },
+    {
+     "key": "c",
+     "text": "10000 cycles"
+    },
+    {
+     "key": "d",
+     "text": "20000 cycles"
+    }
+   ],
+   "context": [
+    "Question No. (5) [8 marks]"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "74",
+   "text": "74- Linear polymers are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Those in which the repeat units are joined together end to end in single chains"
+    },
+    {
+     "key": "b",
+     "text": "Linear polymers are flexible"
+    },
+    {
+     "key": "c",
+     "text": "May be thought of as a mass of spaghetti"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q6- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "75",
+   "text": "75- The polymers are",
+   "options": [
+    {
+     "key": "a",
+     "text": "Macromolecules composed of one or more chemical units (monomers) that are repeated throughout a chain"
+    },
+    {
+     "key": "b",
+     "text": "Very large molecules made when hundreds of monomers join together to form long chains"
+    },
+    {
+     "key": "c",
+     "text": "Like a thread joins many coins punched through the center, in the end we get a string of coins, the coins would be the monomers"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q6- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "76",
+   "text": "76- Classification of a polymer based on structure (molecular configuration) is:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Linear polymers"
+    },
+    {
+     "key": "b",
+     "text": "Branched chain polymers"
+    },
+    {
+     "key": "c",
+     "text": "Cross linked chain polymers"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q6- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "77",
+   "text": "77- Thermoplastic polymers are:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Easily moulded in desired shapes by heating"
+    },
+    {
+     "key": "b",
+     "text": "Soft in hot and hard on cooling"
+    },
+    {
+     "key": "c",
+     "text": "Linear or branched chain polymers (E.g. PE, PP, PVC, PS)"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q6- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "78",
+   "text": "78- Important characteristics of the materials produced and used as films include:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Low density"
+    },
+    {
+     "key": "b",
+     "text": "A high degree of flexibility"
+    },
+    {
+     "key": "c",
+     "text": "Low permeability to some gases, especially water vapor"
+    },
+    {
+     "key": "d",
+     "text": "All the above"
+    }
+   ],
+   "context": [
+    "Q6- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "79",
+   "text": "٧٩- يستخدم جبس ....... في طبقة الضهارة لبياض الأسقف والحوائط الداخلية",
+   "options": [
+    {
+     "key": "a",
+     "text": "البلدي"
+    },
+    {
+     "key": "b",
+     "text": "المصيص"
+    },
+    {
+     "key": "c",
+     "text": "التشكيل"
+    },
+    {
+     "key": "d",
+     "text": "العادي"
+    }
+   ],
+   "context": [
+    "Q7- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "80",
+   "text": "٨٠- الحجر الجيري والرملي يعتبر من الصخور -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "الرسوبية"
+    },
+    {
+     "key": "b",
+     "text": "النارية"
+    },
+    {
+     "key": "c",
+     "text": "المتحوله"
+    },
+    {
+     "key": "d",
+     "text": "لا شيء"
+    }
+   ],
+   "context": [
+    "Q7- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "81",
+   "text": "٨١- من عيوب الأخشاب كمادة إنشائية -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "التسوس"
+    },
+    {
+     "key": "b",
+     "text": "التآكل والتحلل"
+    },
+    {
+     "key": "c",
+     "text": "القابلية للإنتكاش"
+    },
+    {
+     "key": "d",
+     "text": "كل ما سبق"
+    }
+   ],
+   "context": [
+    "Q7- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "82",
+   "text": "٨٢- من الإحتياطات المتبعة لمنع وإزالة التزهير الخارجي للمباني",
+   "options": [
+    {
+     "key": "a",
+     "text": "منع وجود رطوبة عالية عن طريق ملء الفواصل تماما"
+    },
+    {
+     "key": "b",
+     "text": "إستخدام المياه الجوفية أو الرطوبة الأرضية"
+    },
+    {
+     "key": "c",
+     "text": "إستخدام ركام نظيف يحتوي علي الكبريت"
+    },
+    {
+     "key": "d",
+     "text": "كل ما سبق"
+    }
+   ],
+   "context": [
+    "Q7- Choose the most correct answer:- (5 marks)"
+   ]
+  },
+  {
+   "paper_id": "final-2020",
+   "paper_title": "فاينل ٤/١/٢٠٢٠",
+   "paper_date": "4/1/2020",
+   "paper_kind": "final",
+   "number": "83",
+   "text": "٨٣- هو انفصال الأملاح التي تنتقل مع الرطوبة إلى السطح الخارجي للوحدات البنائية المسامية -----------",
+   "options": [
+    {
+     "key": "a",
+     "text": "التمليح"
+    },
+    {
+     "key": "b",
+     "text": "التزهير"
+    },
+    {
+     "key": "c",
+     "text": "الامتصاص"
+    },
+    {
+     "key": "d",
+     "text": "الترشيح"
+    }
+   ],
+   "context": [
+    "Q7- Choose the most correct answer:- (5 marks)"
+   ]
+  },
   {
    "paper_id": "mid-2022",
    "paper_title": "ميد ١٩/١١/٢٠٢٢",
@@ -190,9 +2610,9 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ورقة واحدة من ورقتين على صفحة المادة: ميد ١٩/١١/٢٠٢٢ (١٦ سؤال). ورقة فاينل ٤/١/٢٠٢٠ لسه متفَرّغتش.",
+  "الملف بيغطي الورقتين اللي على صفحة المادة اللي فيهم أسئلة نصية: ميد ١٩/١١/٢٠٢٢ (١٦ سؤال) وفاينل ٤/١/٢٠٢٠ (٨٣ سؤال). التجميعات اللي على الصفحة مش أوراق امتحان واحدة، فمش داخلة هنا. الرسم والجداول اللي في الورقة لازم تشوفها في الـPDF.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية، من غير تعديل، ومفيش إجابات لأن الورقة الأصلية مش عليها حل.",
   "سؤال 2.c و2.d محتاجين تشوف الرسم في الورقة نفسها — الرسم مش ممكن يتكتب نص."
  ],
- "all_pages": 2
+ "all_pages": 14
 }

@@ -10,9 +10,35 @@
   "source_note": "الأسئلة متفَرّغة بالحرف من صور صفحات الورقة الأصلية على صفحة المادة"
  },
  "generated_at": "2026-12-12",
- "question_count": 46,
- "paper_count": 6,
+ "question_count": 56,
+ "paper_count": 8,
  "papers": [
+  {
+   "id": "final-2024",
+   "title": "فاينل ٢٣/٥/٢٠٢٤",
+   "date": "23/5/2024",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "DPE 102 — Mechanical Drawing",
+   "pages": 2,
+   "question_count": 6,
+   "read_from": "images",
+   "note": "الأسئلة متفرغة من صور الورقة (سكان). سؤال ٢ و٣ فيهم رسومات وجدول تفاوتات مطبوعين في الورقة نفسها — لازم تشوف الورقة.",
+   "pdf": "exams/papers/engineering-drawing/drw-final-2024.pdf"
+  },
+  {
+   "id": "final-2024-mech",
+   "title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "date": "21/5/2024",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "course": "DPE 102 — Mechanical Drawing (Mechatronics)",
+   "pages": 2,
+   "question_count": 4,
+   "read_from": "images",
+   "note": "ورقة قسم الميكاترونكس، نفس كود المقرر DPE 102. الورقة فيها ٢.١ و٢.٢ وبعدها سؤال ٣ على طول — مفيش ٢.٣، زي ما هي في الأصل. الأسئلة متفرغة من صور الورقة (سكان).",
+   "pdf": "exams/papers/engineering-drawing/drw-final-2024-mech.pdf"
+  },
   {
    "id": "mid-2024",
    "title": "ميد ٣٠/٣/٢٠٢٤",
@@ -93,6 +119,126 @@
   }
  ],
  "questions": [
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Q#1: The Machinist jack helps to support work outside the vise or with multiples even without using the vise at all for tool clearance above the table. Detailed of Parts of the mechanism are given below; Draw to a full size the following for the assembly:\n1. Sectional front view   2. Complete plan   3. Sectional LHSV   4. Bill of Material   5. Ballons   6. Main Dimensions\n(جدول القطع في الصفحة التانية: 1 Base، 2 Swivel، 3 BOLT، 4 Nut، 5 Screw، 6 lock Nut — «Ballons» مطبوعة كده في الورقة)",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "2.1",
+   "text": "2.1) For the body shown in opposite fig, draw the welding symbols for:\n1. part A is welded to part B with fillet weld of size 7 mm (other side) , and single J weld of size 6 mm (arrow side), this welding is field one.\n2. Part A is welded to part D with double fillet weld of size 5 mm.\n3. Part B is welded to part C with single fillet weld of size 5 mm.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "2.2",
+   "text": "2.2) Mention the most important information that must be included in the working drawing.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "2.3",
+   "text": "2.3) Mention the steps and commands necessary to draw the screw part 5 (in Q 1) using SolidWorks.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "2.4",
+   "text": "2.4) For Fig.2 Draw geometrical tolerance symbols for: (scale 1:1)\na. Surface A has roughness of 20 µm and should be angled with surface C with tolerance of 0.04.\nb. Surface B should be concentric with surface E with tolerance of 0.01.\nc. Surface D has roughness of 15 µm and should have cylindricity with tolerance of 0.02 and should be parallel to surface A with tolerance of 0.03.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024",
+   "paper_title": "فاينل ٢٣/٥/٢٠٢٤",
+   "paper_date": "23/5/2024",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "Q#3: Sketch and determine the system of fit, the types of fit, the characteristics values (tolerance, max and min allowances) for Φ18 h5/D5 if the tolerance for the 5th grade of accuracy at Φ18 mm is 8 µm.\n(جدول التفاوتات المطبوع في الورقة: H8 +27/0، H7 +18/0، H6 +11/0، K6 +2/-9، d9 -50/-93، d8 -50/-77، R7 -16/-34، S7 -21/-39 لمقاس فوق ١٠ لحد ١٨. الجدول مش فيه h5 ولا D5 — الورقة مديّة تفاوت الدرجة الخامسة ٨ ميكرون بس)",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102، الفرقة الأولى، الترم الثاني ٢٠٢٤"
+   ]
+  },
+  {
+   "paper_id": "final-2024-mech",
+   "paper_title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "paper_date": "21/5/2024",
+   "paper_kind": "final",
+   "number": "1",
+   "text": "Q#1: The Pipe Vise is a screw type vise that may be used for clamping tubing, pipe, fittings and valves. It features a sliding handle for extra leverage. Detailed of Parts of the vise are given below; Draw to a full size the following for the assembly:\n1. Complete front view   2. Sectional C-C (Right side view)   3. Sectional B-B (plan)   4. Bill of Material   5. Ballons   6. Main Dimensions\n(جدول القطع في الصفحة التانية: 1 Base، 2 Movable Jaw، 3 Screw، 4 Handle Screw، 5 Handle — «Ballons» مطبوعة كده في الورقة)",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102 — قسم الميكاترونكس، Spring 2024، Dr Shaimaa Gad"
+   ]
+  },
+  {
+   "paper_id": "final-2024-mech",
+   "paper_title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "paper_date": "21/5/2024",
+   "paper_kind": "final",
+   "number": "2.1",
+   "text": "2.1) For the body shown in opposite fig, draw the welding symbols for: (scale 1:1)\n1. part A is welded to part B with fillet weld of size 7 mm (other side) , and single J weld of size 6 mm (arrow side), this welding is field one.\n2. Part A is welded to part D with double fillet weld of size 5 mm.\n3. Part B is welded to part C with single fillet weld of size 5 mm.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102 — قسم الميكاترونكس، Spring 2024، Dr Shaimaa Gad"
+   ]
+  },
+  {
+   "paper_id": "final-2024-mech",
+   "paper_title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "paper_date": "21/5/2024",
+   "paper_kind": "final",
+   "number": "2.2",
+   "text": "2.2) For Fig.2 Draw geometrical tolerance symbols for: (scale 1:1)\na. Surface C has roughness of 20 µm and should be angled with surface A with tolerance of 0.04.\nb. Surface E should be concentric with surface B with tolerance of 0.01.\nc. Surface D has roughness of 15 µm and should have cylindricity with tolerance of 0.02.",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102 — قسم الميكاترونكس، Spring 2024، Dr Shaimaa Gad"
+   ]
+  },
+  {
+   "paper_id": "final-2024-mech",
+   "paper_title": "فاينل ٢١/٥/٢٠٢٤ — ميكاترونكس",
+   "paper_date": "21/5/2024",
+   "paper_kind": "final",
+   "number": "3",
+   "text": "Q#3: Sketch and determine the system of fit, the types of fits, the characteristics values (tolerance, max and min allowances) for Φ18 h6/C5 if the tolerance for the 5th grade of accuracy at Φ18 mm is 8 µm.\n(جدول التفاوتات المطبوع في الورقة: H8 +27/0، H7 +18/0، H6 +11/0، K6 +2/-9، C8 -95/-122، C9 -95/-138، R7 -16/-34، S7 -21/-39 لمقاس فوق ١٠ لحد ١٨. الجدول مش فيه h6 ولا C5 — الورقة مديّة تفاوت الدرجة الخامسة ٨ ميكرون بس)",
+   "options": [],
+   "context": [
+    "Final term Exam — DPE 102 — قسم الميكاترونكس، Spring 2024، Dr Shaimaa Gad"
+   ]
+  },
   {
    "paper_id": "mid-2024",
    "paper_title": "ميد ٣٠/٣/٢٠٢٤",
@@ -976,9 +1122,9 @@
   }
  ],
  "notes": [
-  "الملف بيغطي ٦ أوراق من ٨ أوراق رسم على صفحة المادة: ميد ٣٠/٣/٢٠٢٤، ميد ٣/٤/٢٠٢٣، ميد أبريل ٢٠٢٢، فاينل ٦/٦/٢٠٢٣، فاينل ٢/٧/٢٠٢٢، وميد ٣٠/٥/٢٠٢١ الترم الثاني. الباقي: فاينل ٢٣/٥/٢٠٢٤ وفاينل ميكاترونكس ٢١/٥/٢٠٢٤. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
+  "الملف بيغطي الـ٨ أوراق رسم اللي على صفحة المادة كلها: ميد ٣٠/٣/٢٠٢٤، ميد ٣/٤/٢٠٢٣، ميد أبريل ٢٠٢٢، فاينل ٦/٦/٢٠٢٣، فاينل ٢/٧/٢٠٢٢، ميد ٣٠/٥/٢٠٢١ (الترم الثاني)، فاينل ٢٣/٥/٢٠٢٤، وفاينل ميكاترونكس ٢١/٥/٢٠٢٤. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
   "الأسئلة متفَرّغة بالحرف من الورقة الأصلية. أسئلة الرسم نفسها محتاجة تشوف الورقة — الرسم مش ممكن يتكتب نص.",
-  "جداول الانحرافات والتفاوتات في سؤال ٢ مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
+  "جداول التفاوتات والانحرافات في أسئلة الـ fits مش منقولة، لأنها جداول قياسية والورقة نفسها فيها."
  ],
- "all_pages": 14
+ "all_pages": 18
 }
