@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 25,
- "paper_count": 3,
+ "question_count": 60,
+ "paper_count": 4,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -39,6 +39,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-final-2019.pdf",
    "note": "فاينل سكان من صفحتين بهيدر: Faculty of Engineering — Academic Year 4th — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Final-Term Exam — Date 29-5-2019 — Time 3 hours — No. of Questions 3 — No. of Pages 2 — Assume any missed data. الورقة ٣ أسئلة كبار: سؤال ١ حمل تبريد غرفة بمخطط (Fig.1)، سؤال ٢ سعة كويل التبريد ومياه التعويض بنظام تبريد تبخيري، سؤال ٣ تصميم شبكة دكتات إمداد ورجوع. الفوتر في صفحة ٢ مكتوب عليه Page 2 of 3 بينما الهيدر بيقول No. of Pages 2 والملف فيه صفحتين بس — مش واضح هل فيه صفحة تالتة ناقصة، والملاحظة دي مسجلة هنا. مخطط الأدوار (Fig.1) والكويل والـ air washer مرسومين في صفحة ٢ من الورقة. مفيش إجابات."
+  },
+  {
+   "id": "ac-mid-2022",
+   "title": "ميدتيرم ٩/٤/٢٠٢٢ — نموذج ٢ (٤ صفحات من ٦)",
+   "date": "9/4/2022",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 4,
+   "question_count": 35,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-mid-2022.pdf",
+   "note": "ميدتيرم سكان. الهيدر: Zagazig University — Faculty of Engineering — Mech. Power Eng. Dept. — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — Time 1 hr — No. of Questions: mixed — No. of Pages: 6 — Model No. 2. الملف فيه ٤ صفحات بس من ٦، وترتيب الصفحات مش زي ترقيم الورقة: صفحة ٣ فيها مسألة نظام تكييف شمسي بامتصاص LiBr مكتوب قبلها رقم 13، وصفحة ٤ فيها Question (2) اختيار من متعدد على ١٢ فقرة. يعني الورقة ناقصة صفحتين (٥ و٦) ومش مؤكد إن الصفحات المتوفرة بالترتيب الأصلي — متنقل اللي متوفر بالنص زي ما هو مع الملاحظة دي. السكان عليه دواير وتحديدات بخط اليد لاختيارات — دي مش إجابات رسمية ومتنقلتش. السؤال ١ فقرة ٨ مطبوع فيها درجة حرارة بوحدة kJ/kg (غلطة طبع في الورقة) ومتنقلة زي ما هي."
   }
  ],
  "questions": [
@@ -340,6 +352,707 @@
    "context": [
     "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Final-Term Exam — Date 29-5-2019 — 3 hours — 3 questions — No. of Pages 2 — Assume any missed data.",
     "السؤال (٣) — 35 درجة:"
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 1,
+   "text": "Enthalpy of out-side air [O], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 2,
+   "text": "Enthalpy of outlet-air from the preheating coil [P], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 3,
+   "text": "Enthalpy of inside air [R], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 4,
+   "text": "Room sensible heat factor (RSHF).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 5,
+   "text": "The air mass flow rate at point [S].",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 6,
+   "text": "Enthalpy of supply air [S], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 7,
+   "text": "The specific humidity of the supply air [S], kg_v/kg_da.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 8,
+   "text": "Temperature of outlet-air from the air washer [N], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 9,
+   "text": "Enthalpy of outlet-air from the air washer [N], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 10,
+   "text": "The specific humidity of outlet-air from the air washer [N], kg_v/kg_da.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 11,
+   "text": "Temperature of mixing air [M], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 12,
+   "text": "Enthalpy of mixing air [M], kJ/kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 13,
+   "text": "The specific humidity of the mixing air [M], kg_v/kg_da.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 14,
+   "text": "The air mass flow rate at point [O].",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 15,
+   "text": "The air mass flow rate at point [R].",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 16,
+   "text": "The percentage exhaust air from the total required air for the room.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 17,
+   "text": "The total capacity of the preheating coil, kW.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 18,
+   "text": "The preheating coil sensible heat factor.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 19,
+   "text": "The mass of water-vapor removed through the preheating coil, g/s.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 20,
+   "text": "The total capacity of the reheating coil, kW.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 21,
+   "text": "The mass of water-vapor removed through the air washer, g/s.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 22,
+   "text": "The air washer effectiveness.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "السؤال (١): البيانات الآتية عن مخطط تصميم نظام تكييف للحفاظ على ظروف الراحة. احسب:",
+    "Outside air: 7 °C DBT and 50% RH.",
+    "Air washer: h = Constant.",
+    "Preheater and/or Reheater: Sensible (Δω = 0).",
+    "Room: 23 °C DBT and 15 °C WBT — q_Sensible = 30 kW loss — q_Latent = 18.7805 kW loss.",
+    "Other properties: T_s = 30 °C DBT، T_p = 12 °C DBT، RH_N = 80%، C_p = 1020 J/kg.K.",
+    "Reference Point: 24 °C DBT and 50% RH.",
+    "مخطط الهواء: Outside air (O) → Preheater → (P) → خلط مع هواء الرجوع (R) → (M) → Air washer → (N) → Reheater → (S) → Room."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 23,
+   "text": "A solar air-conditioning system uses a lithium bromide-water absorption chiller having the configuration shown in the figure below. The solar collectors provide thermal energy at a rate sufficient to maintain the solution in the generator at T_gen = 93.3 °C (states 4 and 7). The temperature of the strong solution entering the generator at state 3 is T3 = 71 °C while the temperature of the solution leaving the absorber (state 1) is T_abs = 37.8 °C. The evaporation temperature (states 9 and 10) is T_evap = 4.44 °C and the temperature of the saturated liquid water at state 8 is T_cond = 37.8 °C. The evaporator provides vapor at point 10 as m_evap = 0.1496 kg/s. Assume that saturated vapor leaves the evaporator and neglect the pressure losses in the piping. The pump power should be small so it is sufficient to assume that it operates isentropically. a) Determine Q_gen, Q_abs, Q_cond and Q_evap. b) Determine the system CO and the ideal COP.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "مسألة مطبوعة في صفحة ٣ من الملف وقبلها رقم 13 — ترتيبها الأصلي في الورقة مش مؤكد (الصفحات ناقصة).",
+    "مخطط النظام (generator, condenser, absorber, evaporator, recuperative heat exchanger, throttle valve, pump) مرسوم في نفس الصفحة."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 24,
+   "text": "In the absorption refrigeration cycle, which of the following is used?",
+   "options": [
+    {
+     "key": "a",
+     "text": "Refrigerant"
+    },
+    {
+     "key": "b",
+     "text": "Absorbent"
+    },
+    {
+     "key": "c",
+     "text": "Both a and b"
+    },
+    {
+     "key": "d",
+     "text": "None"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 25,
+   "text": "In absorption system, the compressor in the vapour compression cycle is replaced by an absorber-generator assembly.",
+   "options": [
+    {
+     "key": "a",
+     "text": "True"
+    },
+    {
+     "key": "b",
+     "text": "False"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 26,
+   "text": "In the water-ammonia absorption system,",
+   "options": [
+    {
+     "key": "a",
+     "text": "The accuracy is high water is the refrigerant and ammonia is the absorbent"
+    },
+    {
+     "key": "b",
+     "text": "ammonia is the refrigerant and water is the absorbent"
+    },
+    {
+     "key": "c",
+     "text": "both ammonia and water can be used as refrigerant or absorbent"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 27,
+   "text": "Which of the following statement is true?",
+   "options": [
+    {
+     "key": "a",
+     "text": "ammonia vapor is absorbed in water"
+    },
+    {
+     "key": "b",
+     "text": "boiling point of ammonia is more than that of water"
+    },
+    {
+     "key": "c",
+     "text": "both of the mentioned"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 28,
+   "text": "Water is used as a ____ in air conditioning units.",
+   "options": [
+    {
+     "key": "a",
+     "text": "absorbent"
+    },
+    {
+     "key": "b",
+     "text": "Refrigerant"
+    },
+    {
+     "key": "c",
+     "text": "absorbent and refrigerant"
+    },
+    {
+     "key": "d",
+     "text": "all of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 29,
+   "text": "What is the process carried out in the generator of vapor absorption refrigeration cycle?",
+   "options": [
+    {
+     "key": "a",
+     "text": "weak solution of LiBr in water is heated"
+    },
+    {
+     "key": "b",
+     "text": "strong solution of LiBr in water is heated"
+    },
+    {
+     "key": "c",
+     "text": "only water is heated"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 30,
+   "text": "Which type of energy is required to expend in vapour absorption refrigeration system?",
+   "options": [
+    {
+     "key": "a",
+     "text": "high-grade energy"
+    },
+    {
+     "key": "b",
+     "text": "low-grade energy"
+    },
+    {
+     "key": "c",
+     "text": "medium-grade energy"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 31,
+   "text": "Cooling water is required for the following equipment in ARS plant",
+   "options": [
+    {
+     "key": "a",
+     "text": "condenser"
+    },
+    {
+     "key": "b",
+     "text": "evaporator"
+    },
+    {
+     "key": "c",
+     "text": "condenser and absorber"
+    },
+    {
+     "key": "d",
+     "text": "none of the mentioned"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 32,
+   "text": "In ARS system using Ammonia – water has cycle operating pressures..... than LiBr-water",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher"
+    },
+    {
+     "key": "b",
+     "text": "Lower"
+    },
+    {
+     "key": "c",
+     "text": "May be higher or lower"
+    },
+    {
+     "key": "d",
+     "text": "higher for sub-zero application and lower for above zero application"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 33,
+   "text": "In ARS system heating in generator is done at 90 °C, condenser and evaporator 40 °C and refrigeration in evaporator at 0 °C. The (COP)max is",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.94"
+    },
+    {
+     "key": "b",
+     "text": "1.4"
+    },
+    {
+     "key": "c",
+     "text": "2.4"
+    },
+    {
+     "key": "d",
+     "text": "0.84"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 34,
+   "text": "Which of the following components has same pressure level",
+   "options": [
+    {
+     "key": "a",
+     "text": "Generator and absorber"
+    },
+    {
+     "key": "b",
+     "text": "Evaporator and absorber"
+    },
+    {
+     "key": "c",
+     "text": "Generator and evaporator"
+    },
+    {
+     "key": "d",
+     "text": "Condenser and evaporator"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2022",
+   "number": 35,
+   "text": "Consider the statements in respect of vapor absorption and vapor compression refrigeration systems. I. The former runs on low-grade energy. II. The pumping work in the former is negligible since the specific volume of the strong liquid solution is small. III. The latter uses an absorber while the former uses a generator. IV. The liquid pump alone replaces the compressor of the latter. Which of these statements are correct?",
+   "options": [
+    {
+     "key": "a",
+     "text": "I and II"
+    },
+    {
+     "key": "b",
+     "text": "I and III"
+    },
+    {
+     "key": "c",
+     "text": "I and IV"
+    },
+    {
+     "key": "d",
+     "text": "II and IV only"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — Mid-term Exam, Spring 2022 — Date 9/4/2022 — Level 400 — 1 hr — No. of Pages 6 — Model No. 2. الملف فيه ٤ صفحات من ٦.",
+    "Question (2) — اختيار من متعدد (صفحة ٤ من الملف)."
    ]
   }
  ],
