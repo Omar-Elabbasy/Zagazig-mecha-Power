@@ -281,7 +281,8 @@
      "term": "الترم الأول",
      "slug": "vibration",
      "papers": "data/past-exams-papers/vibration.json",
-     "papers_slug": "vibration"
+     "papers_slug": "vibration-papers",
+     "data": "data/past-exams/vibration.json"
     },
     {
      "course": "التربومشينري (1) — Turbo Machinery (1)",

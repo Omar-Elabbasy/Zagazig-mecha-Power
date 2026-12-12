@@ -1,0 +1,83 @@
+{
+ "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+ "generated_at": "2026-12-12",
+ "paper_count": 1,
+ "question_count": 6,
+ "notes": [
+  "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
+ ],
+ "papers": [
+  {
+   "id": "vib-final-2026",
+   "title": "فاينل ٣٠ ديسمبر ٢٠٢٥ — Mechanical Vibrations",
+   "date": "٣٠ ديسمبر ٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 6,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-final-2026.pdf",
+   "note": "فاينل ٣٠/١٢/٢٠٢٥ — ٦ أسئلة (13/13/14/13/13/14) على صفحتين، ٣ ساعات، DPE 301. اسم الملف في الفولدر vib-final-2026 بس التاريخ المطبوع في الهيدر 30-12-2025، والتاريخ المطبوع هو اللي اتنقل. الملف سكان من غير طبقة نص، فاتقرأ من الصور. رسومات الأسئلة (البندول، الكتلة اللامركزية، إطار المبنى وحمل الانفجار، والقضيبين) في صورة الورقة. الورقة كلها مسائل من غير اختيارات."
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "vib-final-2026",
+   "number": 1,
+   "text": "Q1: [13 marks] Find the equation of motion for the following system, then find the natural frequency of the system by using a) Newton method, b) Energy method.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة».",
+    "الرسم: بندول كتلة m على ذراع طوله L، ونابض ثابتته k مثبت عند مسافة a من المفصل O، والزاوية θ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2026",
+   "number": 2,
+   "text": "Q2: [13 marks] A vibrating system has the following constants: mass m = 17.5 kg, stiffness K = 70.0 N/cm, and damping coefficient C = 70.0 N. sec/cm. Determine: (a) The damping factor. (b) The natural frequency of the damped oscillation. (c) The logarithmic decrement. (d) The ratio of any two consecutive amplitudes.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2026",
+   "number": 3,
+   "text": "Q3: [14 marks] A machine is mounted on a dashpot and spring as shown. This machine has a mass of its own M = 380 kg. The machine is excited by a rotating unbalanced eccentric mass m = 2 kg, with eccentric radius e = 1 cm and rotates with 800 r.p.m. The ratio between the first and fifth amplitudes is 20. Find the steady-state amplitude and determine the transmissibility of the forces (TR).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة».",
+    "الرسم: كتلة M على نابض K ومخمد c، وعليها كتلة لا تمركزية m نصف قطرها e بتدور بسرعة ω — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2026",
+   "number": 4,
+   "text": "Q4: [13 marks] Consider a motor vehicle that vibrates only in the vertical direction while traveling over a rough road. The vehicle has a mass M kg. The suspension system has a spring stiffness of 400 kN/m and a damping ratio of ζ = 0.5. When the vehicle travels at a speed of 20.4 km/h, its absolute vertical displacement amplitude is 4.5 cm. Determine the vehicle mass and the amplitude of the force transmitted to the ground. The road surface varies sinusoidally with an amplitude of 5.5 cm and a wavelength of 6 m.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2026",
+   "number": 5,
+   "text": "Q5: [13 marks] A building frame is modeled as an undamped single-degree-of-freedom system, as illustrated in Figure (A.a). Determine the response of the frame at time t = 7s, when it is subjected to a blast load represented by the triangular pulse shown in Figure (A.b). Assume the following system parameters: m = 1000 kg, k = 4500 N/m, T = 5 s, f0 = 2000 N.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة».",
+    "Figure A: (a) إطار مبنى كتلة m على عمودين ثابتة كل واحد 2K مع إزاحة x(t) وقوة f(t)، و(b) مثلث حمل انفجار بيزيد خطيًا من 0 لـ f0 عند الزمن T — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2026",
+   "number": 6,
+   "text": "Q6: [14 marks] Consider the two uniform rigid bars shown in Fig. B: (i) Determine the equations of motion of the system using Lagrange's method, (ii) Find the natural frequencies and the modal matrix (iii) Write down the equations of the system response. Assume that: L = 200 cm, m = 2 kg and k = 29.05 N/m.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Course Name: Mechanical Vibrations — Department: Mechanical Power Engineering — Course Code: DPE 301 — Level: 3 — 1st Term: Final Exam — Date: 30-12-2025 — Time: 3 hrs. — No. of Pages: 2. مكتوب على الورقة: «الإجابة بالقلم الجاف الأزرق أو الأسود — لن يعدل بأي إجابات بالقلم الرصاص» و«يجب التعويض في القوانين المستخدمة».",
+    "Figure B: قضيبين منتظمين، الأول طوله L بكتلة m ومسنود عند L/4 و3L/4 بنوابض k، والتاني كتلة 3m على مسند في النص ونوابض k عند L/4 وL/2 وL/4 — الرسم في صورة الورقة."
+   ]
+  }
+ ]
+}
