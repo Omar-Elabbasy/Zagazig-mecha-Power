@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 8,
- "question_count": 44,
+ "paper_count": 9,
+ "question_count": 50,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -112,6 +112,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-final-2017.pdf",
    "note": "فاينل ١٨ ديسمبر ٢٠١٧ — ٦ أسئلة (10/12/12/14/16/16) على صفحتين، ٣ ساعات، وتوقيع «Best Wishes — Dr. Nadim A. Emira». الهيدر مطبوع عليه قسم Mechanical Design & Production والكود م.٣٠٢، وجنب «Final Term Exam.» مكتوب «(سود)» من غير توضيح — سيبتها زي ما هي. الورقة كلها مسائل وتعريفات من غير اختيارات، والرسومات في صورة الورقة، ومفيش حلول في الملف."
+  },
+  {
+   "id": "vib-final-2015",
+   "title": "فاينل يناير ٢٠١٥ — Mechanical Vibration & Noise",
+   "date": "يناير ٢٠١٥",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 6,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-final-2015.pdf",
+   "note": "آخر امتحان الترم الأول يناير ٢٠١٥ — ٦ أسئلة والطالب يحل ٥ منهم بس (مكتوب على الورقة)، وصفحتين، ٣ ساعات، «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department»، وتوقيع Dr. Nadim Ahmed Emira. الورقة دي قريبة جداً من فاينل ١٨ ديسمبر ٢٠١٧ (نفس الست أسئلة تقريباً): الفرق إن سؤال ٣ هنا m = 5 kg وهناك 4.5 kg، وسؤال ١ هنا المسافات a و b، ومكتوب هنا «Solve only 5». في سؤال ٣ الرسم المطبوع جانب السؤال هو رسم البكرة نفسه (شكل ٢) — خطأ مطبعي في الأصل، مسيبه زي ما هو. الورقة فيها علامات صح وشخبطة بالقلم — متنقلتش."
   }
  ],
  "questions": [
@@ -541,6 +553,65 @@
    "options": [],
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Final Term Exam. (سود) — Date: Dec. 18, 2017 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — ومكتوب: «Attempt all questions & assume any missing data».",
+    "الرسم: كتلتين m₁ و m₂ بين تلات نوابض k₁ و k₂ و k₃، مع الإزاحتين x₁ و x₂ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 1,
+   "text": "1. The rigid weightless rod is restrained to oscillate in a vertical plane as shown in Figure (1). Determine the natural frequency of the mass m. (Use the energy method).",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
+    "Figure (1): قضيب أفقي عند مسند، كتلة m على مسافة a من المسند ونابض k على مسافة b — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 2,
+   "text": "2. The cord can be assumed inextensible in spring-mass-pulley system as shown in Figure (2). Find the natural frequency of vibration if the mass m is displaced slightly and released.",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
+    "Figure (2): بكرة كتلتها M ونصف قطرها r معلقة بنابض k وحبل عليها كتلة m، مع الإزاحتين x و y — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 3,
+   "text": "3. The amplitude of vibration mass-spring-damper shown in Figure (3) is observed to decrease to 25% of the initial value after five consecutive cycles. Determine the damping coefficient c of the system if the spring stiffness k is equal to 3500 N/m and the mass m is equal to 5 kg.",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
+    "Figure (3): الرسم المطبوع جانب سؤال ٣ هو نفسه رسم البكرة في Figure (2) — يبدو خطأ مطبعي في الورقة الأصلية، والنص بيقول mass-spring-damper. سيبت السؤال زي ما هو والرسم زي ما هو في الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 4,
+   "text": "Question (4) — (14 Marks) A mass of 10 kg is hanged from spring of stiffness 9800 N/m. The vibration is controlled by a dashpot and it is found that the amplitude of vibration diminishes to one-tenth of its initial value in two complete oscillations. Assume linear damping, and find the damping coefficient at 1 m/sec, also find the ratio of the frequency of the damped vibration to that of the natural vibration. If a periodic force of 150 cos 25t N acts on the mass, find: a) the amplitude of the forced oscillation, b) What is the value of the amplitude at resonance?, c) What is the necessary needed damping coefficient in order to limit the amplitude at resonance to 0.025 m?",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions»."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 5,
+   "text": "Question (5) — (16 Marks) A machine is mounted on a dashpot and spring as shown. This machine having a mass of its own M = 380 kg. The machine is excited by a rotating unbalance eccentric mass m = 2 kg, with eccentric radius e = 1 cm and rotates with 800 r.p.m. The ratio between the first and fifth amplitude is 20. Find the steady-state amplitude and determine the transmissibility of the forces (TR).",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
+    "الرسم: كتلة M على نابض K ومخمد C وجواها كتلة غير متزنة m على نصف قطر e — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-final-2015",
+   "number": 6,
+   "text": "Question (6) — (16 Marks) For the two degrees of freedom system shown, Draw the free body diagram and write down the equation of motion in matrix form. Also find the natural frequency and vibration modes of the system.",
+   "options": [],
+   "context": [
+    "هيدر الورقة (فورم مختلف): Zagazig University — Faculty of Engineering — End of 1st Term Examination — Jan. 2015 — «Mechanical Vibration & Noise for 3rd year students of Mechanical Power Department» — Time: 3 Hours — ومكتوب: «Solve only 5 of the following questions».",
     "الرسم: كتلتين m₁ و m₂ بين تلات نوابض k₁ و k₂ و k₃، مع الإزاحتين x₁ و x₂ — الرسم في صورة الورقة."
    ]
   }

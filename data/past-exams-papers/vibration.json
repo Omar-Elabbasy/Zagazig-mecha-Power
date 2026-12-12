@@ -210,16 +210,18 @@
   },
   {
    "id": "vib-final-2015",
-   "title": "فاينل ٢٠١٥",
+   "title": "فاينل يناير ٢٠١٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٥",
+   "date": "يناير ٢٠١٥",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2015.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2015-p-01.jpg",
     "exams/papers/vibration/vib-final-2015-p-02.jpg"
-   ]
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة والطالب يحل ٥ منهم. قريبة جداً من فاينل ١٨ ديسمبر ٢٠١٧ (نفس الأسئلة تقريباً، بس هنا m = 5 kg في سؤال ٣). رسم سؤال ٣ مطبوع غلط في الأصل (رسم البكرة) ومسيب زي ما هو."
   },
   {
    "id": "comp-vibration-final",
