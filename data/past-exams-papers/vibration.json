@@ -120,31 +120,13 @@
    "note": "٦ أسئلة (10/15/15/15/15/10). مع الورقة ملف الحلول الأصلية بخط اليد (Eng. Anas Elsamny) — نفس الورقة بنفس الهيدر والتاريخ.",
    "downloads": [
     {
-     "label": "الحلول الأصلية للورقة (بخط اليد — Eng. Anas Elsamny)",
+     "label": "الورقة الأصلية",
+     "file": "exams/papers/vibration/vib-final-2020.pdf"
+    },
+    {
+     "label": "الحلول الأصلية بخط اليد (Eng. Anas Elsamny)",
      "file": "exams/papers/vibration/vib-final-2020-sol.pdf"
     }
-   ]
-  },
-  {
-   "id": "vib-final-2020-sol",
-   "title": "حل فاينل ٢٠٢٠",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٠",
-   "pages": 10,
-   "pdf": "exams/papers/vibration/vib-final-2020-sol.pdf",
-   "note": "الورقة دي فيها الحل بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/vibration/vib-final-2020-sol-p-01.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-02.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-03.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-04.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-05.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-06.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-07.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-08.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-09.jpg",
-    "exams/papers/vibration/vib-final-2020-sol-p-10.jpg"
    ]
   },
   {
