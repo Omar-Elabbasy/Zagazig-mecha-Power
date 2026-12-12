@@ -1,8 +1,8 @@
 {
  "subject": "هيدروليك (Hydraulics)",
  "generated_at": "2026-12-12",
- "paper_count": 1,
- "question_count": 5,
+ "paper_count": 2,
+ "question_count": 10,
  "papers": [
   {
    "id": "hyd-final-2014",
@@ -15,6 +15,18 @@
    "course": "هيدروليك (Hydraulics)",
    "pdf": "exams/papers/hydraulics/hyd-final-2014.pdf",
    "note": "فاينل ٢٠١٤، ٥ أسئلة، كل سؤال فيه جزء نظري وجزء مسألة. الورقة مش من الفرقة الرابعة بالاسم: الهيدر مكتوب فيه Academic year: Third وCourse Name: Hydraulic circuits — حطيناها هنا لأنها في فولدر الهيدروليك، ومصدرها مذكور. التاريخ: سطر الامتحان مطبوع «Final Exam, May, 2014» وخانة التاريخ مطبوع فيها 7/6/2014 — الاتنين متسجلين هنا. درجات كل سؤال مطبوعة في الورقة واتنقلت زي ما هي (22 / 22 / 18 / 20 / 22). الأسئلة ٢ و٣ و٤ و٥ فيهم دوائر هيدروليكية ورسومات مرسومة في الورقة، والقيم المطبوعة جواها اتنقلت في وصف كل سؤال."
+  },
+  {
+   "id": "hyd-final-2017",
+   "title": "فاينل ٢٠١٦/٢٠١٧ — Hydraulic circuits",
+   "date": "يونيو ٢٠١٧",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 4,
+   "question_count": 5,
+   "course": "هيدروليك (Hydraulics)",
+   "pdf": "exams/papers/hydraulics/hyd-final-2017.pdf",
+   "note": "فاينل، ٥ أسئلة بدرجات (20 / 20 / 24 / 24 / 22). الورقة من الفرقة التالتة بالاسم (Academic year: Third، Course Name: Hydraulic circuits) — مكانها في الموقع على صفحة الرابعة لأنها في فولدر الهيدروليك في الدرايف، والهيدر مسجل هنا زي ما هو. تناقض في الورقة: سطر الامتحان مطبوع «Final Exam, May, 2016» وخانة التاريخ مطبوع فيها 17/6/2017 — الاتنين متسجلين. السؤال ٣ فيه جدول قيم مطلوب تكميله ومعادلات تحمّل الانبعاج، والسؤال ٥ فيه رسم شحن وتفريغ الـaccumulator، وجدول مقاسات الأسطوانات القياسية مطبوع في آخر صفحة — المعطيات والقيم المطبوعة اتنقلت، والرسومات نفسها في صور الورقة."
   }
  ],
  "questions": [
@@ -67,6 +79,56 @@
    "context": [
     "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2014 — Date: 7/6/2014 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Moustafa M. Ibrahim.",
     "Question (5) — جزء (a) نظري، وجزء (b) عربية على ميل بمحركين، والرسم المطبوع فيه 260 bar و250 bar وΔP = 5 bar وAnti-cavitations valve."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2017",
+   "number": 1,
+   "text": "(a) Answer the following: (1) What is the difference between corrosion and rust? (2) Using net sketches, compare between Counter Balance and Overcenter Valve. (3) Explain the main functions of 2/2 DCV. (4) Sketch a simple hydraulic circuit containing an unloader valve. (b) A pump delivers oil at a rate of 1.15 L/s into the blank end of the 76.2 mm diameter hydraulic cylinder shown in Figure below. The pistons decelerate over a distance of 19.05 mm the end of its extension stroke. The cylinder drives a 6672 N weight which slides on a flat horizontal surface having a coefficient of friction equal to 0.12. The pressure relief valve setting equals 51.7125 bar. Therefore, the maximum pressure (P1) at the blank end of the cylinder equals 51.7125 bar while the cushion decelerates the piston. Find the maximum pressure (P2) developed by the cushion if the rod diameter is 25.4 mm. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (1)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2017",
+   "number": 2,
+   "text": "(a) Answer the following: (1) What is the main function of hydraulic oils. (2) What are the hydraulic oil tank design considerations? (3) What are the benefits of hydraulic oil tank? (b) A hydraulic system contains a pump that discharges oil at 150 bar to a hydraulic motor. The pressure at the motor inlet is 140 bar due to pressure drop in the line. The hydraulic motor rotates load (L) at N1 = 100 rpm through a gearbox of 1:5 gear ratio (G). The load driving torque T1 = 1000 N·m. The pump is driven by an electric motor at 1450 rpm. Assuming the same torque and volumetric efficiencies for both the pump and the hydraulic motor (ηT = 0.9 and ηv = 0.95), if gear efficiency is 0.8. Determine: (1) The hydraulic motor displacement. (2) The actual oil volume flow rate. (3) The pump displacement. (4) The power required driving the pump. (5) The system overall efficiency. [20 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (2)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2017",
+   "number": 3,
+   "text": "For the system shown in figure: (a) Prove that the effective buckling length LK and the force acting on the cylinder FC are expressed respectively as: (i) LK = 2L·cos(45° − θ/2) (ii) FC = (4cosθ/sin(45° − θ/2))·P (b) If the two extreme positions of θ are 60° and −60°, complete the following table: θ (0, −60, −30, 0, 30, 60) مع الصفوف FC/P وLK/L. (c) Find the maximum cylinder force and the cylinder stroke S if L = 1 m. (d) Size the cylinder (D, d) if the maximum pressure is 250 bar and the limiting for buckling for steel is given by: Fb = 2.9 × 10⁷ · d⁴/LK² KN , Where both d and LK in meter, and using the cylinder standard table. (e) Calculate the pump discharge if the extend speed is 5 m/min. (f) The power required to drive the pump if its overall efficiency is 0.92. [24 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (3)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2017",
+   "number": 4,
+   "text": "The Circuit shows three identical parallel cylinders driving a force of 1500 kN. Fluid from the pump is delivered to the blank of cylinders (1) and (2), and the fluid from the rod end of each cylinder is delivered to the directional control valve, returning to the tank. Each cylinder has a piston diameter of 20 cm and rod diameter of 10 cm. Determine: (1) The pressure P1. (2) The pressure at the pump exit. (3) The pump flow rate if the extend velocity is 3 m/min. (4) The pump displacement if the speed of motor is 1750 rpm. (5) The retract speed assuming fixed displacement pump. (6) The power required to drive the pump (during the extension) assuming the volumetric and overall pump efficiencies are 0.93 and 0.9, respectively. (7) The system efficiency during the extension. (8) If the system is designed such that the hydraulic system capable to drive the force using two cylinders only when one of the cylinders is failed. Determine the relief valve setting. [24 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (4)."
+   ]
+  },
+  {
+   "paper_id": "hyd-final-2017",
+   "number": 5,
+   "text": "(a) For isothermal charging and discharging, prove that the accumulator volume (V1) is given by: V1 = ΔV / (P1/P3 − P1/P2) , Where: ΔV = The volume of the oil stored, P1 = The pre-charge pressure, P2 = The accumulator maximum pressure, P3 = The system working pressure. (b) A pump/accumulator power pack is to supply the fluid flow demand by the system as shown in figure. The system working pressure is 125 bar, the maximum pressure at accumulator is 200 bar and the accumulator pre-charge pressure is 90% of the working pressure. The charging and discharging processes are considered isothermal. Calculate: (a) The actual pump delivers. (b) The maximum volume of fluid to be stored in the accumulator. (c) The accumulator volume. [22 Mark]",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Department: Mechanical Power — Academic year: Third — Course Name: Hydraulic circuits — Exam: Final Exam, May, 2016 — Date: 17/6/2017 — Time: 3 hours — No. of Pages: 4 — No. of Questions: 5 — Full Mark: 100 degree — Dr. Mohamed H. Gobran & Dr. Mostafa M. Ibrahim.",
+    "Question (5)."
    ]
   }
  ],
