@@ -101,43 +101,31 @@
   },
   {
    "id": "heat2-final-2023-takh",
-   "title": "فاينل ٢٠٢٣ — تخلفات",
+   "title": "فاينل ٢٨ مايو ٢٠٢٣ — دور ثانٍ (تخلفات)",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٣",
+   "date": "٢٨ مايو ٢٠٢٣",
    "pages": 6,
    "pdf": "exams/papers/heat-2/heat2-final-2023-takh.pdf",
    "images": [
-    "exams/papers/heat-2/heat2-final-2023-takh-p-01.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-p-02.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-p-03.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-06.jpg",
     "exams/papers/heat-2/heat2-final-2023-takh-p-05.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-p-06.jpg"
-   ]
-  },
-  {
-   "id": "heat2-final-2023-takh-sol",
-   "title": "حل فاينل ٢٠٢٣ — تخلفات",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٣",
-   "pages": 12,
-   "pdf": "exams/papers/heat-2/heat2-final-2023-takh-sol.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-01.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-02.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-03.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-04.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-05.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-06.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-07.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-08.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-09.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-10.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-11.jpg",
-    "exams/papers/heat-2/heat2-final-2023-takh-sol-p-12.jpg"
+    "exams/papers/heat-2/heat2-final-2023-takh-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2023-takh-p-01.jpg"
+   ],
+   "question_count": 60,
+   "note": "٦٠ بند على ٦ صفحات، ٣ ساعات، Heat transfer (2) كود EMP، Mechanical Power Engineering، دورة ثانٍ (تخلفات) — كلمة «دور ثانٍ» مكتوبة بخط اليد جنب العنوان — والتاريخ المطبوع ٢٨/٥/٢٠٢٣. الملف الأصلي ممسوح بالعكس — الهيدر وصفحة ١ في آخر الملف — فالصور هنا معروضة بترتيب القراءة من صفحة ١ لصفحة ٦. الورقة الأصلية عليها شخبطة طالب بالقلم — الأسئلة بس هي المتنقلة، والشخبطة والإجابات مش متنقلة. الأرقام المطبوعة فيها أخطاء أصلية سيبتها زي ما هي: Q5 مكتوب فيه «Air Properties» و«Air mass Flow Rate» وهو ماء، ووحدة μ مطبوعة m²/s، وفي Q3-B وحدة تركيز البخار مطبوعة kmol/kg. صف A_s في جدول Q1 فاضي في الأصل من غير اختيارات. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد، ١٢ صفحة) — زي ما هي في الأصل، ومش من عندنا.",
+   "downloads": [
+    {
+     "label": "الورقة (PDF)",
+     "file": "exams/papers/heat-2/heat2-final-2023-takh.pdf"
+    },
+    {
+     "label": "الحلول الأصلية (بخط اليد)",
+     "file": "exams/papers/heat-2/heat2-final-2023-takh-sol.pdf"
+    }
    ]
   },
   {
