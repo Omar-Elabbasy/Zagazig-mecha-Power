@@ -130,6 +130,24 @@
     "exams/papers/fluid-1/fl1-mid-2021-p-02.jpg",
     "exams/papers/fluid-1/fl1-mid-2021-p-03.jpg"
    ]
+  },
+  {
+   "id": "comp-fl1-mid",
+   "title": "تجميعة ميد — فلويد",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 7,
+   "pdf": "exams/papers/fluid-1/comp-fl1-mid.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/fluid-1/comp-fl1-mid-p-01.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-02.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-03.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-04.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-05.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-06.jpg",
+    "exams/papers/fluid-1/comp-fl1-mid-p-07.jpg"
+   ]
   }
  ]
 }

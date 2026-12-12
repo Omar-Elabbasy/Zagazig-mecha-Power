@@ -18,6 +18,41 @@
     "exams/papers/control-1/ctrl-final-2023-p-03.jpg",
     "exams/papers/control-1/ctrl-final-2023-p-04.jpg"
    ]
+  },
+  {
+   "id": "comp-ctrl1-mid-1",
+   "title": "تجميعة ميد — كنترول ١",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 6,
+   "pdf": "exams/papers/control-1/comp-ctrl1-mid-1.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-01.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-02.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-03.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-04.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-05.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-1-p-06.jpg"
+   ]
+  },
+  {
+   "id": "comp-ctrl1-mid-2",
+   "title": "تجميعة ميد — كنترول ٢",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 7,
+   "pdf": "exams/papers/control-1/comp-ctrl1-mid-2.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-01.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-02.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-03.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-04.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-05.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-06.jpg",
+    "exams/papers/control-1/comp-ctrl1-mid-2-p-07.jpg"
+   ]
   }
  ]
 }

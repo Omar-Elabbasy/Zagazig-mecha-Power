@@ -104,6 +104,25 @@
     "exams/papers/thermo-1/thermo1-mid-2020-p-06.jpg",
     "exams/papers/thermo-1/thermo1-mid-2020-p-07.jpg"
    ]
+  },
+  {
+   "id": "comp-th1-1",
+   "title": "تجميعة — ثيرمو",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 8,
+   "pdf": "exams/papers/thermo-1/comp-th1-1.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/thermo-1/comp-th1-1-p-01.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-02.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-03.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-04.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-05.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-06.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-07.jpg",
+    "exams/papers/thermo-1/comp-th1-1-p-08.jpg"
+   ]
   }
  ]
 }

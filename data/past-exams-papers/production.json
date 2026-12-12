@@ -92,6 +92,30 @@
     "exams/papers/production/prod-mid-2019-p-03.jpg",
     "exams/papers/production/prod-mid-2019-p-04.jpg"
    ]
+  },
+  {
+   "id": "comp-prod-1",
+   "title": "تجميعة — انتاج",
+   "kind": "compilation",
+   "kind_ar": "تجميعة مراجعة",
+   "pages": 13,
+   "pdf": "exams/papers/production/comp-prod-1.pdf",
+   "note": "تجميعة مراجعة — فيها أكتر من ورقة في ملف واحد، ومش من عندنا.",
+   "images": [
+    "exams/papers/production/comp-prod-1-p-01.jpg",
+    "exams/papers/production/comp-prod-1-p-02.jpg",
+    "exams/papers/production/comp-prod-1-p-03.jpg",
+    "exams/papers/production/comp-prod-1-p-04.jpg",
+    "exams/papers/production/comp-prod-1-p-05.jpg",
+    "exams/papers/production/comp-prod-1-p-06.jpg",
+    "exams/papers/production/comp-prod-1-p-07.jpg",
+    "exams/papers/production/comp-prod-1-p-08.jpg",
+    "exams/papers/production/comp-prod-1-p-09.jpg",
+    "exams/papers/production/comp-prod-1-p-10.jpg",
+    "exams/papers/production/comp-prod-1-p-11.jpg",
+    "exams/papers/production/comp-prod-1-p-12.jpg",
+    "exams/papers/production/comp-prod-1-p-13.jpg"
+   ]
   }
  ]
 }
