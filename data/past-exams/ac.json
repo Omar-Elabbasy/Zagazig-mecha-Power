@@ -1,8 +1,8 @@
 {
  "subject": "التكييف والتبريد (AC) — MPE 425",
  "generated_at": "2026-12-12",
- "question_count": 61,
- "paper_count": 5,
+ "question_count": 62,
+ "paper_count": 6,
  "papers": [
   {
    "id": "ac-mid-2025-nov",
@@ -63,6 +63,18 @@
    "course": "التكييف والتبريد (AC) — MPE 425",
    "pdf": "exams/papers/ac/ac-quiz2.pdf",
    "note": "كويز سكان من صفحة واحدة بهيدر: QUIZ 2 — Instructor Ahmed Mustafa Barakat — Period 30 min — Date 24/4/2019. الورقة مش مطبوع فيها اسم المادة ولا كودها، لكن محتواها حساب حمل تبريد غرفة (تكييف) وهي في فولدر المادة. الورقة سؤال واحد كبير: حمل تبريد غرفة 3m×3m×6m بحساب الحمل الحساس والكامن والكلي وRSHF وسعة التبريد المطلوبة. البيانات كلها متنقلة في الورقة. مفيش إجابات."
+  },
+  {
+   "id": "ac-mid-2015",
+   "title": "ميدتيرم ١٨/٤/٢٠١٥ — Refrigeration and A/C (2)",
+   "date": "18/4/2015",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 6,
+   "question_count": 1,
+   "course": "التكييف والتبريد (AC) — MPE 425",
+   "pdf": "exams/papers/ac/ac-mid-2015.pdf",
+   "note": "ميدتيرم بهيدر: Faculty of Engineering — Academic Year 4th — Course Name Refrigeration and A/C (2) — Course Code MPE 425 — Mech. Power Eng. Dept. — Zagazig University — Mid-Term Exam — Date 18-4-2015 — Time 1.5 hr — No. of Questions 1 — Assume any missed data. الورقة سؤال واحد (35 درجة): حساب حمل التبريد وسعة كويل التبريد وكويل التسخين لقاعة بالبيانات المطبوعة، ومخطط القاعة ومخطط الكويلين في صفحة ٢. بعد الورقة المطبوعة في نفس الملف صفحات حل بخط اليد (حل طالب) — مش إجابات رسمية ومتنقلتش في الأسئلة. الورقة دي فيها حلول بخط اليد — زي ما هي في الأصل، ومش من عندنا."
   }
  ],
  "questions": [
@@ -1087,6 +1099,27 @@
     "Lighting load: 33 W/m² of floor area",
     "Appliance load: 600 W (Sensible) + 300 W (Latent)",
     "Infiltration: 0.5 Air Changes per Hour"
+   ]
+  },
+  {
+   "paper_id": "ac-mid-2015",
+   "number": 1,
+   "text": "Calculate the cooling load and the capacity of the cooling and heating coils for a hall with the following data:",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Refrigeration and A/C (2) — MPE 425 — 4th year — Mid-Term Exam — Date 18-4-2015 — 1.5 hr — No. of Questions 1 — Assume any missed data.",
+    "السؤال (١) — 35 درجة:",
+    "Indoor conditions are at 24 °C DBT & 50 % RH.",
+    "Outdoor conditions are at 35 °C DBT & 26 °C WBT.",
+    "Occupancy 22 persons each emits 132 W sensible and 80 W latent.",
+    "The rate of ventilation is 5 (L/s)/person.",
+    "Lighting is 3000 W.",
+    "The spaces above ceiling and below floor are at 29 °C.",
+    "The U value for walls, floor, ceiling, glass, and doors are 1.4, 1.84, 1.84, 6 and 3.2 W/m²K respectively.",
+    "The shading coefficient SC = 0.53 and solar intensity for glass q_glass = 500 W/m².",
+    "Take 8 °C temperature difference due to the sun rays for walls.",
+    "Supply temperature = 15 °C.",
+    "مخطط القاعة (9 m × 10 m مع جزء 5 m × 3 m، باب 1m×2m، شبابيك 1.5 m) ومخطط Cooling Coil وHeating Coil (ΔT = 12 K sensible) في صفحة ٢ من الورقة."
    ]
   }
  ],
