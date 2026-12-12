@@ -6,16 +6,19 @@
  "papers": [
   {
    "id": "gd-final-2026",
-   "title": "فاينل يونيو ٢٠٢٦",
+   "title": "فاينل ١٤/٦/٢٠٢٦",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٦",
+   "date": "١٤/٦/٢٠٢٦",
    "pages": 2,
    "pdf": "exams/papers/gas-dynamics/gd-final-2026.pdf",
    "images": [
     "exams/papers/gas-dynamics/gd-final-2026-p-01.jpg",
     "exams/papers/gas-dynamics/gd-final-2026-p-02.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "فاينل ١٤/٦/٢٠٢٦ — ٥ أسئلة (٥٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power — MPE 228 — Total Mark 50 — Time 3 hours — No. of Questions 5 — No. of Pages 2 — Date 14/6/2026. مكتوب في الورقة إن الطلبة مسموح لهم يدخلوا الجداول والخرائط. الورقة عليها علامات صح بالقلم على أرقام الأسئلة — مش منقولة. الأسئلة اللي فيها رسومات (الزاوية المائلة، النوزل، الاحتراق) مذكورة في النص، والرسم نفسه موجود في الـPDF.",
+   "question_count": 5
   },
   {
    "id": "gd-mid-2026",
@@ -30,20 +33,26 @@
     "exams/papers/gas-dynamics/gd-mid-2026-p-02.jpg",
     "exams/papers/gas-dynamics/gd-mid-2026-p-03.jpg",
     "exams/papers/gas-dynamics/gd-mid-2026-p-04.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "ميد ٨/٤/٢٠٢٦ — ٣ أسئلة (٣٠ درجة)، ٩٠ دقيقة، صفحتين. الهيدر المطبوع: Midterm Exam — Gas Dynamics — MPE 228 — Second Year (Mech. Power Engineering Dept.) — Total Mark 30 — Time 90 Mint. — No. of Questions 3 — No. of Pages 2 — Date 8/4/2026 — Dr. Salem Anous.",
+   "question_count": 3
   },
   {
    "id": "gd-final-2025",
-   "title": "فاينل مايو ٢٠٢٥",
+   "title": "فاينل ١٥/٦/٢٠٢٥",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٥",
+   "date": "١٥/٦/٢٠٢٥",
    "pages": 2,
    "pdf": "exams/papers/gas-dynamics/gd-final-2025.pdf",
    "images": [
     "exams/papers/gas-dynamics/gd-final-2025-p-01.jpg",
     "exams/papers/gas-dynamics/gd-final-2025-p-02.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "فاينل ١٥/٦/٢٠٢٥ — ٦ أسئلة (٥٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power — MPE 228 — Total mark 50 — Time 3 hours — No. of Questions 6 — No. of Pages 2 — Date 15/6/2025. مكتوب في الورقة إن الطلبة مسموح لهم يدخلوا الجداول والخرائط. ترتيب صفحات الـPDF معكوس (صفحة ٢ الأول)، والأسئلة متجمعة هنا بترتيبها الصح.",
+   "question_count": 6
   },
   {
    "id": "gd-mid-2025-sol",
@@ -53,7 +62,7 @@
    "date": "٢٠٢٥",
    "pages": 6,
    "pdf": "exams/papers/gas-dynamics/gd-mid-2025-sol.pdf",
-   "note": "الورقة دي فيها حلول — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "ميد ٩/٤/٢٠٢٥ — نموذج الحل. الملف ده هو ورقة الامتحان نفسها (٣ أسئلة، ٣٠ درجة، ٩٠ دقيقة، ٤ صفحات مطبوعة) ومعاها الحلول الأصلية بخط اليد على نفس الورق. الأسئلة منقولة زي ما هي مطبوعة، والحلول بخط اليد مش منقولة — سيبنها في الـPDF زي ما هي. مفيش نسخة تانية من الورقة من غير حلول.",
    "images": [
     "exams/papers/gas-dynamics/gd-mid-2025-sol-p-01.jpg",
     "exams/papers/gas-dynamics/gd-mid-2025-sol-p-02.jpg",
@@ -61,7 +70,9 @@
     "exams/papers/gas-dynamics/gd-mid-2025-sol-p-04.jpg",
     "exams/papers/gas-dynamics/gd-mid-2025-sol-p-05.jpg",
     "exams/papers/gas-dynamics/gd-mid-2025-sol-p-06.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "question_count": 3
   },
   {
    "id": "gd-mid-2024",
@@ -76,7 +87,10 @@
     "exams/papers/gas-dynamics/gd-mid-2024-p-02.jpg",
     "exams/papers/gas-dynamics/gd-mid-2024-p-03.jpg",
     "exams/papers/gas-dynamics/gd-mid-2024-p-04.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "ميد ٢/٤/٢٠٢٤ — ٣ أسئلة (٣٥ درجة)، ٩٠ دقيقة، ٤ صفحات. الهيدر المطبوع: Mid Term Exam — Gas Dynamics — MPE 228 — Second Year (Mech. Power Engineering Dept.) — Total mark 35 — Time 90 Mint. — No. of Questions 3 — No. of Pages 4 — Date 2/4/2024. آخر صفحة في الـPDF هي جدول التدفق الأيزونتروبي للهوا (Isentropic table for air) اللي كان مرفق بالامتحان.",
+   "question_count": 3
   },
   {
    "id": "comp-gd-final",
@@ -85,7 +99,7 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 10,
    "pdf": "exams/papers/gas-dynamics/comp-gd-final.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة فاينل — ديناميكا الغازات — ١٠ صفحات. دي مش ورقة امتحان: فهرس لينكات (tinyurl) لمحاضرات و PDFs وشيتات وحلول شيتات وفيديوهات على مواقع خارجية، مرتّبة على الشابترز (Principles of gas dynamic، Introduction to compressible flow، Varying area adiabatic flow) وجداول. سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/gas-dynamics/comp-gd-final-p-01.jpg",
     "exams/papers/gas-dynamics/comp-gd-final-p-02.jpg",
@@ -97,7 +111,8 @@
     "exams/papers/gas-dynamics/comp-gd-final-p-08.jpg",
     "exams/papers/gas-dynamics/comp-gd-final-p-09.jpg",
     "exams/papers/gas-dynamics/comp-gd-final-p-10.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)"
   },
   {
    "id": "comp-gd-mid",
@@ -106,14 +121,15 @@
    "kind_ar": "تجميعة مراجعة",
    "pages": 5,
    "pdf": "exams/papers/gas-dynamics/comp-gd-mid.pdf",
-   "note": "تجميعة مراجعة — مراجعة ZigZag، فيها أكتر من ورقة في ملف واحد.",
+   "note": "تجميعة ميد — ديناميكا الغازات — ٥ صفحات. دي مش ورقة امتحان: فهرس لينكات (tinyurl) لمحاضرات ومذكرات وشيتات وحلول شيتات وفيديوهات، ومكتوب فيها إن الميد على شابتر ١ لحد شابتر ٥ (جزء د أحمد عبدالرازق كامل وجزء د سالم). سايبينها زي ما هي جوه الـPDF، واللينكات نفسها مش منقولة على الموقع.",
    "images": [
     "exams/papers/gas-dynamics/comp-gd-mid-p-01.jpg",
     "exams/papers/gas-dynamics/comp-gd-mid-p-02.jpg",
     "exams/papers/gas-dynamics/comp-gd-mid-p-03.jpg",
     "exams/papers/gas-dynamics/comp-gd-mid-p-04.jpg",
     "exams/papers/gas-dynamics/comp-gd-mid-p-05.jpg"
-   ]
+   ],
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)"
   }
  ]
 }

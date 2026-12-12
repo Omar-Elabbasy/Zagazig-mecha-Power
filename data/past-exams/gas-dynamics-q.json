@@ -1,0 +1,255 @@
+{
+ "subject": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+ "generated_at": "2026-12-12",
+ "paper_count": 5,
+ "question_count": 20,
+ "notes": [
+  "امتحانات ديناميكا الغازات (MPE 228) — الفرقة التانية ميكانيكا باور، زي ما هي مرتّبة في فولدر المادة على درايف.",
+  "الأسئلة منقولة من الورق المطبوع بالإنجليزي زي ما هو؛ أي حلول أو شخبطة أو علامات بخط اليد مش منقولة، وأي جزء ناقص في الأصل مذكور في نوت الورقة وسايبينه زي ما هو.",
+  "الصيغ الرياضية (المعادلات والنسب) منقولة على سطر واحد زي باقي مواد القسم. الرسومات والجداول المرفقة بالأسئلة موجودة زي ما هي في ملفات الـPDF."
+ ],
+ "papers": [
+  {
+   "id": "gd-final-2026",
+   "title": "فاينل ١٤/٦/٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "١٤/٦/٢٠٢٦",
+   "pages": 2,
+   "pdf": "exams/papers/gas-dynamics/gd-final-2026.pdf",
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "فاينل ١٤/٦/٢٠٢٦ — ٥ أسئلة (٥٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power — MPE 228 — Total Mark 50 — Time 3 hours — No. of Questions 5 — No. of Pages 2 — Date 14/6/2026. مكتوب في الورقة إن الطلبة مسموح لهم يدخلوا الجداول والخرائط. الورقة عليها علامات صح بالقلم على أرقام الأسئلة — مش منقولة. الأسئلة اللي فيها رسومات (الزاوية المائلة، النوزل، الاحتراق) مذكورة في النص، والرسم نفسه موجود في الـPDF.",
+   "question_count": 5
+  },
+  {
+   "id": "gd-mid-2026",
+   "title": "ميد ٨/٤/٢٠٢٦",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٦",
+   "pages": 4,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2026.pdf",
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "ميد ٨/٤/٢٠٢٦ — ٣ أسئلة (٣٠ درجة)، ٩٠ دقيقة، صفحتين. الهيدر المطبوع: Midterm Exam — Gas Dynamics — MPE 228 — Second Year (Mech. Power Engineering Dept.) — Total Mark 30 — Time 90 Mint. — No. of Questions 3 — No. of Pages 2 — Date 8/4/2026 — Dr. Salem Anous.",
+   "question_count": 3
+  },
+  {
+   "id": "gd-final-2025",
+   "title": "فاينل ١٥/٦/٢٠٢٥",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "١٥/٦/٢٠٢٥",
+   "pages": 2,
+   "pdf": "exams/papers/gas-dynamics/gd-final-2025.pdf",
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "فاينل ١٥/٦/٢٠٢٥ — ٦ أسئلة (٥٠ درجة)، ٣ ساعات، صفحتين. الهيدر المطبوع: Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power — MPE 228 — Total mark 50 — Time 3 hours — No. of Questions 6 — No. of Pages 2 — Date 15/6/2025. مكتوب في الورقة إن الطلبة مسموح لهم يدخلوا الجداول والخرائط. ترتيب صفحات الـPDF معكوس (صفحة ٢ الأول)، والأسئلة متجمعة هنا بترتيبها الصح.",
+   "question_count": 6
+  },
+  {
+   "id": "gd-mid-2025-sol",
+   "title": "ميد ٩/٤/٢٠٢٥ — نموذج الحل",
+   "kind": "solved",
+   "kind_ar": "حل",
+   "date": "٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2025-sol.pdf",
+   "note": "ميد ٩/٤/٢٠٢٥ — نموذج الحل. الملف ده هو ورقة الامتحان نفسها (٣ أسئلة، ٣٠ درجة، ٩٠ دقيقة، ٤ صفحات مطبوعة) ومعاها الحلول الأصلية بخط اليد على نفس الورق. الأسئلة منقولة زي ما هي مطبوعة، والحلول بخط اليد مش منقولة — سيبنها في الـPDF زي ما هي. مفيش نسخة تانية من الورقة من غير حلول.",
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "question_count": 3
+  },
+  {
+   "id": "gd-mid-2024",
+   "title": "ميد ٢/٤/٢٠٢٤",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٠٢٤",
+   "pages": 4,
+   "pdf": "exams/papers/gas-dynamics/gd-mid-2024.pdf",
+   "course": "ديناميكا الغازات — Gas Dynamics (MPE 228)",
+   "note": "ميد ٢/٤/٢٠٢٤ — ٣ أسئلة (٣٥ درجة)، ٩٠ دقيقة، ٤ صفحات. الهيدر المطبوع: Mid Term Exam — Gas Dynamics — MPE 228 — Second Year (Mech. Power Engineering Dept.) — Total mark 35 — Time 90 Mint. — No. of Questions 3 — No. of Pages 4 — Date 2/4/2024. آخر صفحة في الـPDF هي جدول التدفق الأيزونتروبي للهوا (Isentropic table for air) اللي كان مرفق بالامتحان.",
+   "question_count": 3
+  }
+ ],
+ "questions": [
+  {
+   "paper_id": "gd-final-2026",
+   "number": 1,
+   "text": "Question (1) — [10 Marks] — Q(1-A) (3 Marks): Show with sketch the distribution of sound wave around an object moving at Mach number, M = 0 (stationary), M = 0.5 (subsonic), M = 1.0 (sonic) and M = 2.0 (supersonic) through a compressible medium at time t = 3 seconds. — Q(1-B) (3 Marks): Air is allowed to flow from a large reservoir (p₀ = 500 kPa and T₀ = 400 K) through a converging nozzle with an exit area of 50 cm². Assume isentropic, steady flow in the nozzle. Determine the mass flow through the nozzle for back pressures of 125 kPa and 250 kPa. — Q(1-C) (4 Marks): A converging-diverging nozzle with an exit area of 0.12 m² is designed to operate isentropically with air at an exit Mach number of 1.75. For a constant chamber pressure and temperature (i.e. total conditions) of 5000 kPa and 473 K, respectively, calculate the following: a) Maximum back pressure to choke the nozzle. b) Mass flow rate in (kg/s) for a back pressure of 1000 kPa and 101 kPa.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 50، Time: 3 hours، No. of Questions: 5، No. of Pages: 2، Date: 14/6/2026. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/أحمد عبدالباري، أ.م/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2026",
+   "number": 2,
+   "text": "Question (2) — [10 Marks] — Q(2-A) (3 Marks): Variation of fluid velocity dV and flow area, dA may be given by the relation: dA/A = (M² − 1) dV/V. With the help of the above relation, compare in table (increase or decrease) flow properties (Velocity, Pressure, Temperature, and Density) in subsonic (M < 1) and supersonic (M > 1) nozzles and diffusers. — Q(2-B) (7 Marks): A jet plane uses a diverging passage with inlet area, Aᵢ = 250 cm² and exit area, Aₑ = 500 cm², as shown in the Figure. Ambient pressure and temperature are 25 kPa and 220 K. Assume isentropic air flow except for across the normal shocks. For a flight Mach number of 1.8, determine: a) The range of back pressures over which a normal shock will appear in the passage. b) The mass flow rates handled by the passage for the determined back pressure ranges.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 50، Time: 3 hours، No. of Questions: 5، No. of Pages: 2، Date: 14/6/2026. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/أحمد عبدالباري، أ.م/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2026",
+   "number": 3,
+   "text": "Question (3) — [10 Marks] — Air flows in a two-dimensional channel and exhausts to the atmosphere as shown in Figure. Note that the oblique shock just touches the upper corner. a) Find the deflection angle. b) Determine M₂ and p₂ (in terms of p_amb). c) What is the nature of the wave form emanating from the upper corner and dividing regions 2 and 3? d) Compute M₃, p₃, and T₃ (in terms of T₁). Show the flow direction in region 3.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 50، Time: 3 hours، No. of Questions: 5، No. of Pages: 2، Date: 14/6/2026. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/أحمد عبدالباري، أ.م/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2026",
+   "number": 4,
+   "text": "Question (4) — [10 Marks] — Air enters a nozzle-duct system similar to that shown in figure. The nozzle has area ratio A₁/Aₜ = 2 and the isentropic flow is considered through it. Sketch a T-s diagram for the shown system and calculate: a) The total duct length, (L₁ + L₂). b) The mass flow rate through the pipe. c) The loss in total pressure through the system. d) The change in entropy through the system.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 50، Time: 3 hours، No. of Questions: 5، No. of Pages: 2، Date: 14/6/2026. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/أحمد عبدالباري، أ.م/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2026",
+   "number": 5,
+   "text": "Question (5) — [10 Marks] — Q(5-A) (5 Marks): For one-dimensional flow with heat addition, i. Draw Rayleigh-line for flow in a pipe with heating and ii. Complete the following table drawn for subsonic and supersonic flows (Velocity, Mach number, Enthalpy, Pressure, Entropy — Decrease or Increase) for Subsonic M < 1 and Supersonic M > 1. — Q(5-B) (5 Marks): A fuel-air mixture, approximated as air with γ = 1.4, enters a duct combustion chamber at V₁ = 75 m/s, p₁ = 150 kPa, and T₁ = 300 K. The heat addition by combustion is 900 kJ/kg of mixture. Compute: a) The exit properties; V₂, p₂, T₂, and b) The total heat addition which would have caused a sonic exit flow.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Final Exam — June 2026 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 50، Time: 3 hours، No. of Questions: 5، No. of Pages: 2، Date: 14/6/2026. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/أحمد عبدالباري، أ.م/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2026",
+   "number": 1,
+   "text": "Question (1) (10 Marks) — Carbon dioxide (γ = 1.29, R = 189 J/kg.K) flows steadily in a horizontal adiabatic duct and no shaft work is involved. The temperature and pressure at section (1) are T₁ = 600 K, and p₁ = 700 kPa. The conditions at the downstream section (2) are T₂ = 550 K, p₂ = 400 kPa. The stagnation (or total) temperature for the system is Tt = 615 K. a) Determine Mach number, velocity, and total pressure at sections (1) and (2). b) Calculate the area ratio of the duct (A₂/A₁). c) Is the duct a nozzle or diffuser, and why? d) Is the flow in the duct isentropic, and why? e) Draw a T-s diagram with all details for the system.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 2، Date: 8/4/2026. المصحح: Dr. Salem Anous."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2026",
+   "number": 2,
+   "text": "Question (2) (8 Marks) — Air (γ = 1.4, and R = 287 J/kg.K) at 103 kPa and 850 K enters a converging nozzle with a velocity of 164 m/s, as shown in Figure. The throat area of the nozzle is 55 cm². Assume steady, one-dimensional, isentropic flow in the nozzle. a) Determine the total conditions, pt and Tt. b) If the back pressure is 700 kPa, find: i. Mach number, temperature and pressure at the nozzle exit. ii. Mass flow rate (ṁ) through the nozzle. c) If the nozzle is chocked, calculate the mass flow rate.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 2، Date: 8/4/2026. المصحح: Dr. Salem Anous."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2026",
+   "number": 3,
+   "text": "Question (3) (12 Marks) — A converging-diverging nozzle is designed to operate with an exit Mach number of 2.5. The nozzle is supplied from an air reservoir (γ = 1.4, and R = 287 J/kg.K) at p₀ = 5 MPa and T₀ = 500 K. Assuming one-dimensional flow and nozzle exit area is 300 cm², calculate: a) The back pressure for the nozzle to be operated at the design conditions. b) The maximum back pressure to choke the nozzle. c) The range of back pressures over which a normal shock will appear in the nozzle. d) The range of back pressures for the nozzle to be over-expanded. e) The range of back pressures for the nozzle to be under-expanded. f) The maximum flow rate in the nozzle. g) The total entropy changes across the normal shock at the nozzle exit.",
+   "options": [],
+   "context": [
+    "Midterm Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total Mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 2، Date: 8/4/2026. المصحح: Dr. Salem Anous."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 1,
+   "text": "Question (1) [7 Marks] — (A) Sketch the distribution of sound wave around an object moving at M = 2 (V = 2a) through a compressible medium at time t = 3 seconds. Include the Mach cone, Mach angle μ, zone of action, and zone of silence. — (B) The velocity change dV, and area change dA for isentropic flow is given by the relation: dV/V = −(1/(1 − M²)) dA/A. Plot the velocity (V), area (A) and density (ρ) with Mach number (M) for subsonic (M < 1), sonic (M = 1), and supersonic (M > 1) nozzles on a single graph. — (C) Draw a detailed (T–s) diagram for the C-D nozzle with normal shock in diverging section as shown in Figure. In your diagram, indicate the static and total temperatures, static and total pressures, and velocities at stations 1, 2, 3, 4, and 5. You may assume isentropic flow in the nozzle except for the normal shock (3–4).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 2,
+   "text": "Question (2) [9 Marks] — A converging-diverging nozzle is designed to operate with an exit Mach number of 1.75. The nozzle is supplied from an air reservoir (γ = 1.4, and R = 287 J/kg.K) at 5 MPa and 500 K. Assuming one-dimensional flow and nozzle exit area is 280 cm², calculate: (a) The maximum back pressure to choke the nozzle (First critical). (b) The range of back pressures over which a normal shock will appear in the nozzle. (c) The range of back pressures for the nozzle to be over expanded. (d) The back pressure for the nozzle to be operated at the design conditions (Third critical). (e) The range of back pressures for the nozzle to be under expanded. (f) Find the maximum flow rate in the nozzle.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 3,
+   "text": "Question (3) [9 Marks] — A uniform flow of air has M₁ = 3, pressure p₁ = 50 kPa and T₁ = 200 K. The bottom of the duct is bent upward at a 20° angle. At the point where the shock intersects the upper wall, the boundary is bent 5° upward as shown in Figure. Assume that the flow is supersonic throughout the system (All oblique shocks are weak). (a) Determine the conditions M₂, T₂, and p₂ in region (2) behind the incident shock. (b) Calculate M₃, T₃, p₃ in region (3) behind the reflected shock. (c) Find the angle β behind the reflected shock. (d) Find the change in entropy (s₃ − s₁).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 4,
+   "text": "Question (4) [8 Marks] — An experimental drone aircraft in the shape of a flat-plate wing flies at an angle of attack α. It operates at a Mach number of 3.0. (a) Find the maximum α consistent with both an attached oblique shock on the airfoil and a Mach number over the airfoil not exceeding 5. (b) Find the ratio of lift to (wave) drag forces on this airfoil at the α of part (a). You may assume an arbitrary chord length c.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 5,
+   "text": "Question (5) [8 Marks] — A constant-area duct is fed by a converging-only nozzle as shown in Figure. The nozzle receives oxygen from a large chamber at Pt₁ = 100 psia and Tt₁ = 1000°R. The duct has a friction length of 5.3 and it is choked at the exit (M₄ = 1). The receiver pressure is exactly the same as the pressure at the duct exit. (a) What is the pressure at the end of the duct? (b) Four-fifths of the duct is removed. (The duct end becomes 3.) The chamber pressure, receiver pressure, and friction factor remain unchanged. Now what is the pressure at the exit of the duct? (c) Sketch both of the cases above on the same T–s diagram.",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-final-2025",
+   "number": 6,
+   "text": "Question (6) [9 Marks] — Air enters a duct with a Mach number M₁ = 2.0, and the temperature and pressure are T₁ = 170 K and P₁ = 0.7 bar, respectively. Heat transfer takes place while the flow proceeds down the duct. An isentropic converging section (A₂/A₁ = 1.45) is attached to the outlet as shown in Figure, and the exit Mach number M₃ = 1.0. Assume that the inlet conditions and exit Mach number remain fixed. Find the amount and direction of heat transfer: (a) If there are no shocks in the system. (b) If there is a normal shock some place in the duct. (c) For part (b), does it make any difference where the shock occurs? (d) Sketch the two cases (a) and (b) in T-S diagram (two plot).",
+   "options": [],
+   "context": [
+    "Final Term Exam، Gas Dynamics (MPE 228)، Gas Dynamics' Exam — May 2025 — Second Year Mechanical Power، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 50، Time: 3 hours، No. of Questions: 6، No. of Pages: 2، Date: 15/6/2025. ملاحظة مطبوعة: يسمح للطلاب بدخول الجداول والخرائط في الامتحان. المصححون: أ.د/محمد جبران، أ.م/سالم عانوس."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2025-sol",
+   "number": 1,
+   "text": "Question (1) (10 Marks) — Argon gas (γ = 1.67, R = 208 J/kg. K, and Cp = 519 J/kg. K) flows steadily in a horizontal adiabatic duct and no shaft work is involved. The temperature and pressure at section (1) are T₁ = 310 K, and p₁ = 195 kPa. The conditions at section (2) are T₂ = 295 K, p₂ = 125 kPa. The stagnation temperature for the system is Tt = 320 K. a) Determine M₁, V₁, and total pressure, pt₁. b) Find M₂, V₂, and total pressure, pt₂. c) Compute the area ratio for the duct, A₂/A₁. d) Is this device a nozzle or diffuser and why? e) What is the entropy change between these two sections, Δs₁₋₂ in [J/kg]. f) Draw a (T-s) diagram for the system.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 9/4/2025. المصحح: Dr. Salem Anous. الورقة دي فيها الأسئلة مطبوعة وجنبها الحل بخط اليد."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2025-sol",
+   "number": 2,
+   "text": "Question (2) (10 Marks) — Air (γ = 1.4, and R = 287 J/kg. K) at 1 MPa and 600°C enters a converging nozzle with a velocity of 150 m/s, as shown in the figure. The throat area of the nozzle is 50 cm². If the back pressure is 700 kPa and 400 kPa, calculate: a) Mach number, temperature and pressure at the nozzle exit. b) Mass flow rate (ṁ) through the nozzle. Assume steady, one-dimensional, isentropic flow in the nozzle.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 9/4/2025. المصحح: Dr. Salem Anous. الورقة دي فيها الأسئلة مطبوعة وجنبها الحل بخط اليد."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2025-sol",
+   "number": 3,
+   "text": "Question (3) (10 Marks) — A jet plane uses a diverging channel as shown in the figure. The channel has an inlet area, Aᵢ = 100 cm² and exit area, Aₑ = 200 cm². If a flight Mach number, Mᵢ = 3 at ambient conditions, pᵢ = 60 kPa and Tᵢ = 270 K and a normal shock occurs at the mid of the channel (A_N.S = 150 cm²), determine the following: a) Mass flow rate through the channel in [kg/s]. b) Aᵢ* for flow from inlet to normal shock. c) Pressure ratio across the normal shock, p₂/p₁. d) Loss in stagnation pressure, (ptᵢ − pte). e) Aₑ* for flow from normal shock to exit. f) Mach number, velocity and pressure at the channel exit. Assume isentropic air flow (γ = 1.4, R = 287 J/kg. K) except for the shock wave.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 30، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 9/4/2025. المصحح: Dr. Salem Anous. الورقة دي فيها الأسئلة مطبوعة وجنبها الحل بخط اليد."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2024",
+   "number": 1,
+   "text": "Question (1) (15 Marks) — A gas flows through a tube with an inlet pressure of 1.7 MPa and a density of 22 kg/m³, and an outlet pressure of 2.48 bar and a temperature of 127 °C. The inlet velocity is 50 m/s. For this gas, use γ = 1.7 and Molecular weight = 40 kg/kmol. Assume the flow is adiabatically through the tube. Estimate the following: a) The gas constant and specific heat at constant pressure. b) Temperature at inlet. c) Density at the outlet. d) Change in enthalpy. e) Change in entropy of the gas. f) Total enthalpy at inlet and outlet of the tube. g) The outlet velocity. h) The Mach number at inlet and outlet of the tube. i) The stagnation temperature at inlet of the tube.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 35، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 2/4/2024. ملاحظة مطبوعة: Units of each result must be added clearly (if any). آخر صفحة فيها جدول التدفق الأيزونتروبي للهوا."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2024",
+   "number": 2,
+   "text": "Question (2) (10 Marks) — Compressed air (γ = 1.4 and R = 287 J/kg. K) in a reservoir is discharged through the converging nozzle to an ambient pressure of 101 kPa, as shown in Figure. The reservoir pressure and temperature are 500 kPa and 300 K, respectively. The exit area of the nozzle is 0.0034 m². Assume steady, one-dimensional, isentropic flow in the nozzle. a) Is the nozzle choked or not, and why? b) Determine the mass flow rate (kg/s) from the nozzle.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 35، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 2/4/2024. ملاحظة مطبوعة: Units of each result must be added clearly (if any). آخر صفحة فيها جدول التدفق الأيزونتروبي للهوا."
+   ]
+  },
+  {
+   "paper_id": "gd-mid-2024",
+   "number": 3,
+   "text": "Question (3) (10 Marks) — A converging-diverging nozzle has an area ratio of 4 (Aexit/Athroat = 4). The nozzle is supplied from a large tank containing compressed air at 1000 kPa (abs) and 500 K, as shown in Figure. The throat area of the nozzle is 20 cm². Assume isentropic air flow in the nozzle. If the nozzle is operating at design condition (Third Critical), calculate: a) The mass flow possible through the nozzle (kg/s), and b) The pressure (kPa), Temperature (K), and velocity (m/s) at the nozzle exit.",
+   "options": [],
+   "context": [
+    "Mid Term Exam، Gas Dynamics (MPE 228)، Zagazig University — Faculty of Engineering، Second Year (Mech. Power Engineering Dept.)، Total mark: 35، Time: 90 Mint.، No. of Questions: 3، No. of Pages: 4، Date: 2/4/2024. ملاحظة مطبوعة: Units of each result must be added clearly (if any). آخر صفحة فيها جدول التدفق الأيزونتروبي للهوا."
+   ]
+  }
+ ]
+}
