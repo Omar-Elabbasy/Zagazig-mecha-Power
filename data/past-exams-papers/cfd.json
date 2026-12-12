@@ -28,27 +28,14 @@
   },
   {
    "id": "cfd-mid-2025",
-   "title": "ميد خريف ٢٠٢٦/٢٠٢٧",
+   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ (الورقة + الحل)",
    "kind": "mid",
    "kind_ar": "ميد",
    "date": "٢٠٢٦",
-   "pages": 1,
+   "pages": 10,
    "pdf": "exams/papers/cfd/cfd-mid-2025.pdf",
    "images": [
-    "exams/papers/cfd/cfd-mid-2025-p-01.jpg"
-   ],
-   "note": "الورقة دي هي نفس ورقة ميد ٢٠٢٦/٢٠٢٧ الرسمية (مطبوعة)."
-  },
-  {
-   "id": "cfd-mid-2025-sol",
-   "title": "ميد خريف ٢٠٢٦/٢٠٢٧ — الحل بخط اليد",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٦",
-   "pages": 9,
-   "pdf": "exams/papers/cfd/cfd-mid-2025-sol.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
-   "images": [
+    "exams/papers/cfd/cfd-mid-2025-p-01.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-01.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-02.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-03.jpg",
@@ -58,39 +45,17 @@
     "exams/papers/cfd/cfd-mid-2025-sol-p-07.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-08.jpg",
     "exams/papers/cfd/cfd-mid-2025-sol-p-09.jpg"
-   ]
-  },
-  {
-   "id": "cfd-mid-2026-model2",
-   "title": "ميد — نموذج تاني (من تجميعة ميد ٢٠٢٦)",
-   "kind": "mid",
-   "kind_ar": "ميد",
-   "date": "٢٠٢٦",
-   "pages": 1,
-   "note": "الورقة دي ملهاش هيدر بتاريخ، جاية من فولدر «تجميعة ميد ٢٠٢٦». نفس أسئلة ميد ٢٠٢٦/٢٠٢٧ بس بأرقام مختلفة (حيط ١ متر بدل ٠.١ متر).",
-   "images": [
-    "exams/papers/cfd/cfd-mid-2026-model2-p-01.jpg"
-   ]
-  },
-  {
-   "id": "cfd-mid-2026-model2-sol",
-   "title": "ميد — نموذج تاني: الحل بخط اليد",
-   "kind": "solved",
-   "kind_ar": "حل",
-   "date": "٢٠٢٦",
-   "pages": 9,
-   "pdf": "exams/papers/cfd/cfd-mid-2026-model2-sol.pdf",
-   "note": "حل النموذج التاني بخط اليد — زي ما هو في الأصل، مش من عندنا.",
-   "images": [
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-01.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-02.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-03.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-04.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-05.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-06.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-07.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-08.jpg",
-    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-09.jpg"
+   ],
+   "note": "أول صورة هي ورقة الامتحان (صفحة واحدة)، والباقي (٩ صفحات) ملف الحل. الملف فيه الحلول الأصلية للورقة (حلول بخط اليد) — زي ما هي في الأصل، ومش من عندنا. الورقة نفسها مفيهاش هيدر مطبوع: أعلى الصفحة مغطى بعلامة برتقالية في سكان الحل، فمفيش تاريخ ولا كود مادة ولا درجات مطبوعة. التاريخ ٢٠٢٦ اللي في خانة التاريخ جاي من اسم الفولدر مش من الورقة، وعشان كده الورقة مش متنزّلة على صفحة الأسئلة. الورقة كانت متنزّلة كذا مرة في الصفحة دي (نسختين من نفس صفحة الورقة ونسختين من نفس ملف الحل — ملف الحل كان مرفوع مرتين بنفس البايتات)، فبقيت ورقة واحدة والملفات في سطر التحميل تحت.",
+   "downloads": [
+    {
+     "label": "الورقة",
+     "file": "exams/papers/cfd/cfd-mid-2025.pdf"
+    },
+    {
+     "label": "الورقة + الحل بخط اليد (٩ صفحات)",
+     "file": "exams/papers/cfd/cfd-mid-2025-sol.pdf"
+    }
    ]
   },
   {
