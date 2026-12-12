@@ -106,15 +106,23 @@
   },
   {
    "id": "vib-final-2020",
-   "title": "فاينل ٢٠٢٠",
+   "title": "فاينل ١٨ يناير ٢٠٢٠",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠٢٠",
+   "date": "١٨ يناير ٢٠٢٠",
    "pages": 2,
    "pdf": "exams/papers/vibration/vib-final-2020.pdf",
    "images": [
     "exams/papers/vibration/vib-final-2020-p-01.jpg",
     "exams/papers/vibration/vib-final-2020-p-02.jpg"
+   ],
+   "question_count": 6,
+   "note": "٦ أسئلة (10/15/15/15/15/10). مع الورقة ملف الحلول الأصلية بخط اليد (Eng. Anas Elsamny) — نفس الورقة بنفس الهيدر والتاريخ.",
+   "downloads": [
+    {
+     "label": "الحلول الأصلية للورقة (بخط اليد — Eng. Anas Elsamny)",
+     "file": "exams/papers/vibration/vib-final-2020-sol.pdf"
+    }
    ]
   },
   {
