@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 8,
- "question_count": 235,
+ "paper_count": 9,
+ "question_count": 242,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -99,6 +99,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-final-2024.pdf",
    "note": "فاينل من صفحتين، Total Score: 100 مقسومة: السؤال (١) ٢٠ + السؤال (٢) ٢٠ + السؤال (٣) ١٢ + السؤال (٤) ٢٨ + السؤال (٥) ٢٠. الورقة سكان صور بالكامل، فاتقرت من صور الصفحتين واتنقلت زي ما هي، والمخططات التلاتة في السؤال (٤) مطبوعة في الورقة واتنقلت بالحرف. المخطط (٢) مطبوع في الورقة بشكل غير معتاد (u_i^(n+1) وu_i^(n−1) جوه البسط مع u_i+1^n وu_i−1^n ومعامل −μ) واتنقل زي ما هو مطبوع بالظبط. شكل حزمة الأنابيب في السؤال (٥) مطبوع في صفحة ٢ ومش متنقل (عليه CV وW وL وH وS_T وS_L وD وT_w وT_s وṁ_out وh_out وP_out وs_out وFluid I/Fluid II). على الورقة شخبطة ومعادلات بخط اليد من الطالب (جنب السؤال ٤ وعلى نص السؤال ٥) — دي مش من الورقة ومتنقلش."
+  },
+  {
+   "id": "cfd-final-2025",
+   "title": "فاينل العام الدراسي ٢٠٢٥/٢٠٢٦ — Computational Fluid Dynamics",
+   "date": "العام الدراسي ٢٠٢٥-٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينال",
+   "pages": 2,
+   "question_count": 7,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-final-2025.pdf",
+   "note": "فاينل من صفحتين، Full Mark: 100 موزعة على ٧ أسئلة (٢٠ + ١٤ + ١٦ + ١٦ + ١٠ + ١٠ + ١٤ = ١٠٠). الهيدر مش مطبوع فيه تاريخ يوم، مطبوع فيه Academic year: 2025-2026 بس، فالتاريخ اتكتب زي ما هو مطبوع. اسم المادة في الهيدر مطبوع Computational Fluid Dynamics. الورقة سكان صور بالكامل، فاتقرت من صور الصفحتين واتنقلت زي ما هي، وشكل توزيع الحرارة على اللوح في السؤال ٣ وشكل نصف الموجة الجيبية في السؤال ٤ مطبوعين في الورقة ومش متنقلين. على الورقة شخبطة ومعادلات بخط اليد من الطالب (فوق صفحة ١ وجنب السؤالين ٣ و٤ وتحت صفحة ٢) — متنقلش."
   }
  ],
  "questions": [
@@ -5934,6 +5946,78 @@
     "السؤال (٥) — الجزء II (١٠ درجات).",
     "شكل حزمة الأنابيب مطبوع في صفحة ٢: CV وW وL وH وS_T وS_L وD وT_w وT_s وṁ_out وh_out وP_out وs_out وFluid I وFluid II.",
     "آخر الورقة: End of Exam — Best Wishes!"
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 1,
+   "text": "(A) Start with the 2nd order polynomial f(x) = Ax² + Bx + C with the spacing of points is identical, find the 1st and 2nd derivatives. (B) Define the following: Linear and Non Linear Partial Differential Equations - Boundary and Initial Conditions. (C) Write down the general form of the second order partial differential equation and then classify it in details.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q1 (20 marks)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 2,
+   "text": "Find the following in details: ∆³x f_i , ∇²x f_i , (∆x∇x)² f_i",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q2 (14 marks)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 3,
+   "text": "Solve the following equation using iterative method to find the steady state temperature for the shown plate: ∂²T/∂x² + ∂²T/∂y² = 0 — Boundary Conditions are: X=0, T=100 C — X=L= 2m, T=50 C — Y=0, T=30 C — Y=W= 1m, T=20 C. Use ∆x = ∆y = 0.2. The following method is to be used: 1- Point Gauss-Siedel 2- Line Gauss-Siedel. (5 substitutions for each method is sufficient)",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q3 (16 marks).",
+    "شكل اللوح مطبوع: المحور x لحد 2m والمحور y لحد 1m، والقيم 100 (شمال) و50 (يمين) و30 (تحت) و20 (فوق)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 4,
+   "text": "Solve the following governing equation: ∂u/∂t = −a ∂u/∂x where a > 0, where a is the sound speed which equals 250 m/s. Assume that at t=0, a disturbance of half sinusoidal shape has been generated. The initial condition is described as in the figure: u(x,0) = 0.0 for 0 ≤ x ≤ 50 — u(x,0) = 100 sin[π((x − 50)/60)] for 50 ≤ x ≤ 110 — u(x,0) = 0.0 for 110 ≤ x ≤ 400. Assume that the disturbance is introduced in a one dimensional long tube with both ends closed [ u(0,t) = u(L,t) = 0 ]. First upwind differencing method would be applied to solve the problem. Use Courant Number = 1, ∆x = 5 m.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q4 (16 marks).",
+    "شكل نصف الموجة الجيبية مطبوع في صفحة ٢: قمة عند u = 100 بين x = 50 وx = 110 على محور من 0 لـ 400."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 5,
+   "text": "Check the consistency of the FTCS (Forward-Time, Central-Space) scheme applied to the following 1-D transient heat conduction equation: ∂u/∂t = α ∂²u/∂x²",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q5 (10 marks)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 6,
+   "text": "Check the stability of the FTCS (Forward-Time Central-Space) scheme applied to the following 1-D linear wave equation: ∂u/∂t + c ∂u/∂x = 0",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q6 (10 marks)."
+   ]
+  },
+  {
+   "paper_id": "cfd-final-2025",
+   "number": 7,
+   "text": "A cylindrical rod has a cross-sectional area of 0.01 m² and a length of 0.5 m. The rod material has a thermal conductivity of 1000 W/m.K. The left side has a temperature of 100° C and the right side has a temperature of 500° C. Derive the system of equations to calculate the steady-state temperature distribution in the rod and write them in a matrix form if the problem can be modeled as 1-D steady-state heat conduction. Use the finite volume method with five equal control volumes to represent the rod. Clearly illustrate your solution with the proper sketches and equations. (Do NOT solve the system of equations).",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering, Mechanical Power Dept. — Year: 4th year — Academic year: 2025-2026 — Course Name: Computational Fluid Dynamics — Time: 3 hours — No. of pages: 2 — No. of Questions: 7 — Full Mark: 100.",
+    "Q7 (14 marks)."
    ]
   }
  ],
