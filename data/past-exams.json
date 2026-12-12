@@ -395,7 +395,8 @@
      "term": "الترم الثاني",
      "slug": "eia",
      "papers": "data/past-exams-papers/eia.json",
-     "papers_slug": "eia"
+     "papers_slug": "eia-papers",
+     "data": "data/past-exams/eia.json"
     },
     {
      "course": "الطلمبات والمواسير (Pumps & Pipes)",
