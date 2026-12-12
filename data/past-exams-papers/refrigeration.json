@@ -217,13 +217,13 @@
   },
   {
    "id": "refrig-final-2017",
-   "title": "فاينل ٢٠١٧",
+   "title": "فاينل ٤ يناير ٢٠١٧",
    "kind": "final",
    "kind_ar": "فاينل",
-   "date": "٢٠١٧",
+   "date": "٤ يناير ٢٠١٧",
    "pages": 19,
    "pdf": "exams/papers/refrigeration/refrig-final-2017.pdf",
-   "note": "الورقة دي فيها حلول بخط اليد في آخرها — زي ما هي في الأصل، ومش من عندنا.",
+   "note": "٥ أسئلة (15/15/20/10/20). الملف ١٩ صفحة: أول ٣ صفحات الورقة المطبوعة والباقي حل بخط اليد — مش متنقل.",
    "images": [
     "exams/papers/refrigeration/refrig-final-2017-p-01.jpg",
     "exams/papers/refrigeration/refrig-final-2017-p-02.jpg",
@@ -244,7 +244,8 @@
     "exams/papers/refrigeration/refrig-final-2017-p-17.jpg",
     "exams/papers/refrigeration/refrig-final-2017-p-18.jpg",
     "exams/papers/refrigeration/refrig-final-2017-p-19.jpg"
-   ]
+   ],
+   "question_count": 5
   },
   {
    "id": "refrig-final-2016-2017",
