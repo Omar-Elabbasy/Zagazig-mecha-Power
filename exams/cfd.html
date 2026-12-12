@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أسئلة السنين — ديناميكا الموائع الحسابية (CFD) — مرجع ميكانيكا باور الزقازيق</title>
-<meta name="description" content="21 سؤال من أسئلة سنين ديناميكا الموائع الحسابية (CFD) — الفرقة الرابعة — هندسة القوى الميكانيكية جامعة الزقازيق.">
+<meta name="description" content="27 سؤال من أسئلة سنين ديناميكا الموائع الحسابية (CFD) — الفرقة الرابعة — هندسة القوى الميكانيكية جامعة الزقازيق.">
 <meta property="og:title" content="أسئلة السنين — ديناميكا الموائع الحسابية (CFD) — مرجع ميكانيكا باور الزقازيق">
-<meta property="og:description" content="21 سؤال من أسئلة سنين ديناميكا الموائع الحسابية (CFD) — الفرقة الرابعة — هندسة القوى الميكانيكية جامعة الزقازيق.">
+<meta property="og:description" content="27 سؤال من أسئلة سنين ديناميكا الموائع الحسابية (CFD) — الفرقة الرابعة — هندسة القوى الميكانيكية جامعة الزقازيق.">
 <meta property="og:type" content="website">
 <script>(function(){try{var t=localStorage.getItem('zmp:theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);document.documentElement.style.backgroundColor=t==='dark'?'#0C161C':'#F5F7F9'}catch(e){}})()</script>
 <meta name="color-scheme" content="light dark">
@@ -56,15 +56,16 @@
       <span class="current">ديناميكا الموائع الحسابية (CFD)</span>
     </nav>
     <h1>أسئلة السنين — ديناميكا الموائع الحسابية (CFD)</h1>
-    <p class="lede">21 سؤال من ورقة واحدة، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
+    <p class="lede">27 سؤال من ورقتين، منقولين بالحرف من أوراق الامتحانات. مفيش إجابات، لأن الأوراق الأصلية مفيهاش مفتاح.</p>
   </div>
 </section>
 
 <div class="term-nav q-filter">
   <div class="wrap">
     <span class="label">الورقة:</span>
-    <button type="button" class="pill active" data-paper="all">كل الأوراق <span class="count">21</span></button>
+    <button type="button" class="pill active" data-paper="all">كل الأوراق <span class="count">27</span></button>
       <button type="button" class="pill" data-paper="cfd-mid-2021">ميد ٢/١٢/٢٠٢١ — MPE 424 Computational Methods <span class="count">21</span></button>
+      <button type="button" class="pill" data-paper="cfd-final-2016">فاينل ١٣/١/٢٠١٦ — MPE 424 Computational Methods <span class="count">6</span></button>
   </div>
 </div>
 
@@ -74,7 +75,7 @@
     <input id="qSearch" type="search" placeholder="دوّر في نص السؤال أو الخيارات" autocomplete="off" aria-label="بحث في الأسئلة">
     <button type="button" class="cs-clear" id="qClear" hidden>مسح</button>
   </div>
-  <div class="cs-bar"><span id="qCount">21 سؤال</span></div>
+  <div class="cs-bar"><span id="qCount">27 سؤال</span></div>
   <p class="q-hint">المادة دي اسمها في اللائحة القديمة: تطبيقات الحاسب في هندسة القوى الميكانيكية — كود MPE 424، ونفس المادة، وكود الأوراق المطبوعة هو MPE 424.</p>
   <p class="cs-empty" id="qEmpty" hidden>مفيش سؤال فيه الكلمة دي. جرّب كلمة أقصر.</p>
 
@@ -234,6 +235,60 @@
         <div class="q-head"><span class="q-num">21</span><span class="q-tag">ميد</span></div>
         <div class="q-ctx">هيدر الورقة: Computational Methods for Mechanical Power Eng. (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Mid-Term Exam — Date: 2 Dec. 2021 — Time: 1.0 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 2, Model (1). السؤال (٢): Solve the following problem in the answer booklet (١٠ درجات). A wall 1.0 meter thick and infinite in other directions (as shown in figure) has an initial uniform temperature (Ti) of 25 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 100 °C and 50 °C at the left and right side, respectively. The wall diffusivity coefficient is α = 0.1 m²/s. It is required to compute the temperature distribution within the wall as a function of time. (a) Write down the mathematical formulation of the problem. (b) Construct a 5-points grid that covers the length of the wall and use the FTCS technique to find the temperature distribution within the wall after two time steps [Use the maximum possible time step]. (c) Repeat what you did at (b) using the Laasonen method. Can you increase your time step above the value obtained at (b)? Why? You may need some of these formulas (قائمة المعادلات مطبوعة في صفحة ٢ من الورقة).</div>
         <p class="q-text">Solve the following problem in the answer booklet: A wall 1.0 meter thick and infinite in other directions has an initial uniform temperature (Ti) of 25 °C. The surface temperatures (Ts) at the two sides are suddenly increased and maintained at 100 °C and 50 °C at the left and right side, respectively. The wall diffusivity coefficient is α = 0.1 m²/s. It is required to compute the temperature distribution within the wall as a function of time. (a) Write down the mathematical formulation of the problem. (b) Construct a 5-points grid that covers the length of the wall and use the FTCS technique to find the temperature distribution within the wall after two time steps [Use the maximum possible time step]. (c) Repeat what you did at (b) using the Laasonen method. Can you increase your time step above the value obtained at (b)? Why?</p>
+        
+        
+      </article>
+  </section>
+
+  <section class="q-paper" id="p-cfd-final-2016">
+    <div class="section-head">
+      <div>
+        <h2>فاينل ١٣/١/٢٠١٦ — MPE 424 Computational Methods</h2>
+        <p>6 سؤال · 2 صفحة · 13/1/2016</p>
+      </div>
+      <a class="q-dl" href="../exams/papers/cfd/cfd-final-2016.pdf" download type="application/pdf"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v10.5"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg><span>تحميل PDF</span></a>
+    </div>
+    <p class="q-hint" style="margin:0 0 14px">فاينل من صفحتين، ورق مطبوع فيه طبقة نص فاتنقل بالحرف. الهيدر مش مطبوع فيه عدد أسئلة ولا كود مادة؛ الورقة ٦ أسئلة بدرجاتها: Q1 (17) وQ2 (17) وQ3 (17) وQ4 (16) وQ5 (17) وQ6 (16). فيه أسئلة بتشاور على أشكال مرسومة (شبكة مجال سريان، مجال بتوزيع حرارة وحدود Dirichlet، أنبوبة مقفولة، شبكة نقط، وثلاث صيغ شبكية) — الأشكال دي في صور الورقة على صفحة الأوراق. توقيع الورقة: Prof. Dr. Ahmed Farouk Abdel Gawad &amp; Assoc. Prof. Mofreh Melad &amp; Dr. Mohammed Boraey. مفيش إجابات متنقلة.</p>
+    
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">1</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال الأول [17 marks]. المعادلات المعطاة مع السؤال: y_i+1 = y_i + (1/6)[K1 + 2K2 + 2K3 + K4] h؛ K1 = f(x_i, y_i)، K2 = f(x_k2, y_k2)، K3 = f(x_k3, y_k3)، K4 = f(x_k4, y_k4)؛ x_k2 = x_i + (h/2)، y_k2 = y_i + (h/2)K1؛ x_k3 = x_i + (h/2)، y_k3 = y_i + (h/2)K2؛ x_k4 = x_i + h، y_k4 = y_i + h K3. شكل مجال السريان ثنائي الأبعاد مطبوع مع السؤال في صفحة ١.</div>
+        <p class="q-text">(a) For the shown two-dimensional flow domain: (i) Discretize the domain with a suitable mesh and determine the number of cells. (ii) Determine the space step-size in x- and y-direction (Δx, Δy). (iii) Impose suitable boundary conditions on the surfaces of the domain. (b) A motorcycle moves in a muddy road such that its velocity (y) is changing with position (x) according to the relation: y' = 4 e^0.6x – 0.6 y. Find the motorcycle velocity (y) after it travels 0.5 m from the beginning of its motion, knowing that y(0) = 1.5 m/s using the fourth-order Runge-Kutta method.</p>
+        
+        
+      </article>
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">2</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال الثاني [17 marks]. شكل المجال وحدوده مطبوع مع السؤال في صفحة ١.</div>
+        <p class="q-text">(a) Use the &quot;five-point formula&quot; [ (u_i+1,j − 2u_i,j + u_i−1,j)/(Δx)² + (u_i,j+1 − 2u_i,j + u_i,j−1)/(Δy)² = 0 ] of Laplace's equation to find the values of the temperature &quot;u&quot; inside the shown domain with Dirichlet boundary conditions as: x = 0: u = u2 = 200 °C — y = 0: u = u1 = 80 °C — x = L: u = u4 = 50 °C — y = H: u = u3 = 150 °C. (b) Write a Matlab program to solve the problem of (a).</p>
+        
+        
+      </article>
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">3</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال الثالث [17 marks].</div>
+        <p class="q-text">(a) Find a forward difference approximation of (Δx) for ∂⁴f/∂x⁴. (b) Start with the 2nd order polynomial f(x) = Ax² + Bx + C with the spacing of points is not identical, find the 1st and 2nd derivatives.</p>
+        
+        
+      </article>
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">4</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال الرابع [16 marks]. شكل الأنبوبة المقفولة ونصف الموجة الجيبية (شرط ابتدائي) مطبوع مع السؤال في صفحة ١.</div>
+        <p class="q-text">(a) Start with the linear hyperbolic wave equation and use the Lax-Wendroff Method and Taylor series expansion to drive the formulation of the central difference of the 2nd order derivative. (b) A wave is propagating in a closed-end tube. Compute the wave propagation up to t = 0.45 sec. and x = 190 m by solving the first-order wave equation. Assume the speed of sound (a = 300 m/s) and the wave has a half sinusoidal shape as shown in figure which is to be used as the initial condition at t = 0. Solve the problem and write the solution at intervals of t = 0.1, 0.28 and 0.45 sec and the corresponding intervals of x = 85, 140 and 190 m respectively by using first upwind differencing with the following conditions: (a) Δx = 5 m, Δt = 0.01666 sec. (b) Δx = 5 m, Δt = 0.015 sec. (c) Δx = 5 m, Δt = 0.0075 sec.</p>
+        
+        
+      </article>
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">5</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال الخامس [17 marks]. شكل شبكة النقط (T1..T4) وحدودها (TE, TE, TN, TS) مطبوع مع السؤال في صفحة ٢. في الورقة المطبوعة الحدود مكتوبة «TE, TE, TN and TS» — التكرار ده زي ما هو في الأصل.</div>
+        <p class="q-text">Using the formulation given below for the two dimensional unsteady heat conduction equation: (T_i,j^(n+1) − T_i,j^n)/Δt = ∝[ (T_i+1,j^(n+1) − 2T_i,j^(n+1) + T_i−1,j^(n+1))/(Δx)² + (T_i,j+1^(n+1) − 2T_i,j^(n+1) + T_i,j−1^(n+1))/(Δy)² ]. (a) Write the system of equations that needs to be solved at each time step in a matrix form [A]{T} = {b} to find the temperature at the grid points indicated (i.e. T1, T2, T3 and T4) at the time step (n+1) if the solution is known at time step (n). The boundary conditions for all the boundaries are given in the figure (i.e. TE, TE, TN and TS). Assume that Δx = Δy = h. (b) Is this an implicit or explicit scheme and why?</p>
+        
+        
+      </article>
+      <article class="q-card" data-p="cfd-final-2016">
+        <div class="q-head"><span class="q-num">6</span><span class="q-tag">فاينال</span></div>
+        <div class="q-ctx">هيدر الورقة: Faculty of Engineering, Zagazig University — Mechanical Power Engineering Department — Final exam — First semester 2015-2016 — Computational Methods for Mechanical Power Engineering — Time allowed: 3 hours — 4th year Mechanical Power Engineering Students — Date: Jan. 13, 2016. السؤال السادس [16 marks]. شكل النقط الشبكية للثلاث صيغ مطبوع مع السؤال في صفحة ٢. توقيع الورقة: With our best wishes — Prof. Dr. Ahmed Farouk Abdel Gawad &amp; Assoc. Prof. Mofreh Melad &amp; Dr. Mohammed Boraey.</div>
+        <p class="q-text">(a) Is it possible to have an elliptic unsteady partial differential equation and why? (b) The given figure shows the grid points involved in three different formulations for the solution of an unsteady problem. For each of them state whether the formulation is implicit or explicit and why? (c) For implicit formulations, state two methods to solve the resulting system of equations.</p>
         
         
       </article>
