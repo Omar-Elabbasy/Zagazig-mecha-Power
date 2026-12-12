@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 4,
- "question_count": 6,
+ "paper_count": 5,
+ "question_count": 7,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -51,6 +51,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo-2/turbo-mid-2027.pdf",
    "note": "ميد من صفحة واحدة فيها سؤالين: الأول مرحلة ضاغط محوري بثلاث أجزاء (A عند نصف القطر، B توازن شعاعي free vortex، C تفاعل صفر عند hub)، والتاني أول مرحلة تربينة غاز (٤ أجزاء). اسم الملف والورقة في صفحة الورق كانوا ٢٠٢٧، لكن الورقة نفسها مطبوع فيها (Mid Term Exam- Nov, 2026) — فالتاريخ والاسم هنا من الهيدر زي القاعدة. المعادلة مطبوعة في الورقة كده: R = 1 − K/(r U_m²) where K is constant، واتنقلت زي ما هي. الورقة سكان واضح من غير شخبطة."
+  },
+  {
+   "id": "turbo-mid-2021",
+   "title": "ميد نوفمبر ٢٠٢١ — Turbo-machinery II",
+   "date": "نوفمبر ٢٠٢١",
+   "kind": "mid",
+   "kind_ar": "ميدتيرم",
+   "pages": 5,
+   "question_count": 1,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo-2/turbo-mid-2021.pdf",
+   "note": "الورقة مطبوع فيها «No. of Question 1» بس فيها جزئين A و B، فاتفرغوا كسؤال واحد بأجزائه زي ما الورقة سامّياه. معادلة درجة التفاعل في الجزء A محطوطة كصورة في الورقة، واتنقلت: Λ = 1 − 0.5/(r/r_m)². الملف ٥ صفحات: أول صفحة ورقة الأسئلة، والباقي حلول مطبوعة على الكمبيوتر — الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. أرقام الحل وخطواته مش متنقلة هنا، الأسئلة بس."
   }
  ],
  "questions": [
@@ -115,6 +127,16 @@
    "context": [
     "هيدر الورقة: ZAGAZIG UNIVERSITY — FACULTY OF ENGINEERING — Mechanical Power Dept. — Fourth year — Turbo-machinery II — TIME: 90 minutes — (Mid Term Exam- Nov, 2026) — Prof. Mohamed Hassan Gobran — Page 1.",
     "Question 2."
+   ]
+  },
+  {
+   "paper_id": "turbo-mid-2021",
+   "number": 1,
+   "text": "A) The degree of reaction of an axial compressor stage is expressed as:  Λ = 1 − 0.5/(r/r_m)² . Determine: i. The reaction at mean radius. ii. The hub to tip ratio ξ, assuming hub zero reaction. iii. The degree of reaction at tip radius. iv. The flow coefficient at tip and hub, assuming the flow coefficient at mean radius is 0.6 and no IGV. v. The stage loading coefficient at hub, mean and tip section.\nB) A high-pressure axial compressor for a jet engine is designed with repeating stages without inlet guide vane. The axial velocity is constant throughout the compressor and it has the following data: Rotational Speed, N = 10000 rpm — Overall total pressure ratio, πc = 8 — Polytropic efficiency = 0.91 — Mean blade radius, Rm = 0.24 m — Stage loading Coefficient ψ = 0.4 — Stagnation inlet pressure, Po1 = 1 bar — Stagnation inlet Temperature, To1 = 300 K — The inlet axial Mach Number, M1 = 0.5 — The mass flow rate ṁ = 50 kg/s — Equal work/stage is assumed. Determine: i. The total-to-total isentropic efficiency of the compressor. ii. The number of stages. iii. The pressure ratio of each stage. iv. The mean flow coefficient and degree of reaction. v. The blade height at the inlet and exit of the compressor. vi. The hub-to-tip ratio, ζ, at the inlet and exit of the compressor. vii. Sketch the velocity triangles for one stage.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Mid Term Exam- Turbo machinery II, Nov. 2021 — Mechanical Power Engineering Dept., Fourth Year — Fluid Machinery II — Time: 1 Hour — No. of papers: 1 — No. of Question 1 — Professor Dr. M. H. Gobran.",
+    "السؤال الوحيد في الورقة — الجزء A (نصف القطر والتفاعل)، والجزء B (ضاغط محوري متعدد المراحل)."
    ]
   }
  ],

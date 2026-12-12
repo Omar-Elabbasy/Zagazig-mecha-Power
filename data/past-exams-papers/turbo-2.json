@@ -195,7 +195,7 @@
    "title": "ميد نوفمبر ٢٠٢١",
    "kind": "mid",
    "kind_ar": "ميد",
-   "date": "٢٠٢١",
+   "date": "نوفمبر ٢٠٢١",
    "pages": 5,
    "pdf": "exams/papers/turbo-2/turbo-mid-2021.pdf",
    "images": [
@@ -204,7 +204,8 @@
     "exams/papers/turbo-2/turbo-mid-2021-p-03.jpg",
     "exams/papers/turbo-2/turbo-mid-2021-p-04.jpg",
     "exams/papers/turbo-2/turbo-mid-2021-p-05.jpg"
-   ]
+   ],
+   "note": "الملف ٥ صفحات: ورقة الأسئلة + حلول مطبوعة. صفحة الأسئلة فيها السؤال الوحيد بأجزائه A و B متنقل."
   },
   {
    "id": "turbo-final-2020",
