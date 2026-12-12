@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 12,
- "question_count": 59,
+ "paper_count": 13,
+ "question_count": 62,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -160,6 +160,18 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-mid-2025-b.pdf",
    "note": "ميدترم نوفمبر ٢٠٢٥ — ٣ أسئلة (12/6/12) على صفحتين، ساعة واحدة، 301-302، قسم Mech. Design & Production. **الملف ٤ صفحات: أول صفحتين الورقة، والصفحتين التاليتين حلول مطبوعة** بنفس ترقيم الأسئلة والدرجات. الملف فيه الحلول الأصلية للورقة (حلول مطبوعة على الكمبيوتر) — زي ما هي في الأصل، ومش من عندنا. الملف ده فيه طبقة نص مطبوعة فاتقرأ منها، والرسمين في صورة الورقة. ملحوظة: سؤال ٣ هنا هو نفسه سؤال ٣ في ميد ١٩ نوفمبر ٢٠٢٤، والباقي مختلف."
+  },
+  {
+   "id": "vib-mid-2017",
+   "title": "ميد ١٥ نوفمبر ٢٠١٧ — Mechanical Vibration (DPE 302)",
+   "date": "١٥ نوفمبر ٢٠١٧",
+   "kind": "mid",
+   "kind_ar": "ميدترم",
+   "pages": 1,
+   "question_count": 3,
+   "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
+   "pdf": "exams/papers/vibration/vib-mid-2017.pdf",
+   "note": "ميدترم ١٥ نوفمبر ٢٠١٧ — ٣ أسئلة على صفحة واحدة، ساعة واحدة، الدرجة الكاملة 100، كود DPE 302، قسم Mech. Design & Production. الأسئلة كلها اشتقاقات ومسألة تخميد، والرسومات (Figure-1 و Figure-2) في صورة الورقة. الملف سكان من غير طبقة نص، ومفيش حلول معاه."
   }
  ],
  "questions": [
@@ -736,6 +748,35 @@
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration — Course Code: 301-302 هتج — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2025 — Time: 1 hour — No. of pages: 2 — No. of Questions: 3.",
     "الرسم: كتلة m معلقة على نابض k ومخمد، مع إزاحة x — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2017",
+   "number": 1,
+   "text": "Question (1) Use the energy method and Newton's method to develop the equation of motion of the vibratory system shown in fig.1 in terms of θ₁. Assume small oscillation, no slipping between the roller and the plate. Write the expression for the resonance frequency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Mech. Design & Production Eng. Dept — Mechanical Vibration — 3rd year Mech Design & Production — Code DPE 302 — Mid: 15-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1.",
+    "Figure-1: بكرتين وقرص M₁ بعزم قصور J₀₁ ونابض K، مع الزوايا θ₁ و θ₂ والكتلة M₂ — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2017",
+   "number": 2,
+   "text": "Question (2) Use the Newton's method to develop the equation of motion of the vibratory system shown in fig.2. Write the expression for the resonance frequency.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Mech. Design & Production Eng. Dept — Mechanical Vibration — 3rd year Mech Design & Production — Code DPE 302 — Mid: 15-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1.",
+    "Figure-2: كمرة عليها كتلة M، مسنودة، ونابض K ومخمد C على مسافة b، ومسافة a للنهاية — الرسم في صورة الورقة."
+   ]
+  },
+  {
+   "paper_id": "vib-mid-2017",
+   "number": 3,
+   "text": "Question (3) A. For the case of under damping system where the response is given by y(t) = Y e^(−ζω_n t) cos(ω_d t + φ), Define the logarithmic decrement (α). Then prove that α = ln(Y_i / Y_i+1) = 2πζ / √(1−ζ²) where Y_i, Y_i+1 are two successive amplitudes. B. A vibrating mechanical system consists of a mass of 2.267 Kg and a spring of stiffness is 17.5 N/cm viscously damped such that the ratio of the amplitudes of oscillation of two consecutive cycles is 0.85. Determine: The logarithmic decrement, the damping ratio, the natural and damped frequencies, and the damping coefficient.",
+   "options": [],
+   "context": [
+    "هيدر الورقة: Mech. Design & Production Eng. Dept — Mechanical Vibration — 3rd year Mech Design & Production — Code DPE 302 — Mid: 15-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1."
    ]
   }
  ]
