@@ -423,7 +423,7 @@ function tabbar(base, active = '') {
 </nav>`;
 }
 
-function layout({ base = '', title, desc, active, body, bg = '', ctx = null }) {
+function layout({ base = '', title, desc, active, body, bg = '', ctx = null, headExtra = '' }) {
   return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -445,7 +445,7 @@ function layout({ base = '', title, desc, active, body, bg = '', ctx = null }) {
 <link rel="stylesheet" href="${base}assets/css/style.css?v=${CSS_V}">
 ${bg}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B3C4D'/><text x='50' y='72' font-size='58' font-family='sans-serif' font-weight='bold' fill='%23E79A2E' text-anchor='middle'>ق</text></svg>">
-</head>
+${headExtra}</head>
 <body>
 ${header(base, active)}
 ${body}
@@ -798,6 +798,41 @@ function buildYear(y) {
   const yd = yearDrive(y);
   const yearFiles = ((yd && yd.shared) || []).filter((f) => !HIDDEN.has(f.url) && !(f.kind === 'file' && isTimetable(f.name)) && !HIDDEN_SHARED_NAMES.has(String(f.name || '').trim()));
 
+  const NM_CSS = y.id === 'fourth' ? `<style>
+
+/* ===== بلوك «المنهج الجديد 2027» — معاينة ===== */
+.nm { padding: 24px 0 4px; }
+.nm-box { position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.nm-box::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--brand-2)); }
+.nm-head { display: flex; align-items: center; gap: 12px; padding: 16px 18px 12px; border-bottom: 1px solid var(--line-2); }
+.nm-head > div { flex: 1 1 auto; min-width: 0; }
+.nm-badge { flex: none; font-size: 11px; font-weight: 800; color: #3B2503; background: var(--accent); border-radius: 999px; padding: 3px 10px; letter-spacing: .02em; }
+.nm-head h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -.2px; color: var(--ink); }
+.nm-legend { margin-inline-start: auto; flex: none; font-size: 11.5px; color: var(--muted); border: 1px dashed var(--bd); border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
+.nm-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 12px; padding: 14px 18px 16px; }
+.nm-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.nm-card { background: var(--tint-2); border: 1px solid var(--line-2); border-radius: 14px; padding: 12px 12px 13px; }
+.nm-card h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 9px; font-size: 14.5px; font-weight: 800; color: var(--brand); }
+.nm-card h3 .n { flex: none; width: 21px; height: 21px; border-radius: 7px; display: grid; place-items: center; background: var(--tint); border: 1px solid var(--bd); color: var(--brand-2); font-size: 11.5px; font-weight: 800; }
+.nm-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.nm-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 7px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 7px 9px 8px; }
+.nm-chap { flex: 1 1 auto; min-width: 0; font-size: 12.8px; line-height: 1.7; font-weight: 600; color: var(--ink); }
+.nm-by { flex: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: 12.2px; color: var(--ink-2); }
+.nm-arrow { color: var(--muted); font-weight: 700; }
+.nm-doc { font-weight: 700; color: var(--brand-2); }
+.nm-file { font-size: 10.8px; font-weight: 700; color: var(--brand-2); background: var(--tint); border: 1px solid var(--bd); border-radius: 999px; padding: 0 7px; line-height: 1.65; }
+.nm-tag { font-size: 10.5px; font-weight: 800; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-bd); border-radius: 999px; padding: 0 7px; line-height: 1.65; }
+.nm-miss { font-size: 11.2px; font-weight: 600; color: var(--muted); border: 1px dashed var(--bd); border-radius: 6px; padding: 0 6px; line-height: 1.6; }
+.nm-note { flex: 1 1 100%; font-size: 11.6px; line-height: 1.7; color: var(--muted); }
+@media (max-width: 760px) {
+  .nm-grid { grid-template-columns: 1fr; padding: 12px 12px 14px; }
+  .nm-col { display: contents; }
+  .nm-head { padding: 14px 13px 11px; }
+  .nm-legend { display: none; }
+}
+
+</style>\n` : '';
+  const NM_BLOCK = y.id === 'fourth' ? `\n<section class="nm" id="newmap"><div class="wrap"><div class="nm-box"><div class="nm-head"><span class="nm-badge">جديد</span><div><h2>المنهج الجديد 2027</h2></div><span class="nm-legend">الشابتر ← الدكتور اللي شرحه</span></div><div class="nm-grid"><div class="nm-col"><article class="nm-card"><h3><span class="n">1</span>محطات القوى</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرة في الكلية، وبعدها ملف، وبعدها فيديوهات على التليجرام فيها مسائل</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد خيري</span><span class="nm-file">ملف</span><span class="nm-file">فيديوهات</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">بويلرات ومحطات</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور عبد السلام زقلط</span></div><span class="nm-note">مسألة بتتكرر بقالها حوالي 10 سنين بتغيير أرقام بسيطة، بتيجي في الميد والفاينل، ونظري 5 أسئلة ثابتة</span></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">3 سلايدات على الدرايف</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور الشحات</span><span class="nm-file">السلايدات</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">الجاز تربن — 6 إلى 7 سلايدات من أول الملف التاني</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور هشام</span><span class="nm-file">السلايدات</span><span class="nm-tag">لسه بيتضاف</span></div></li></ul></article><article class="nm-card"><h3><span class="n">2</span>تبريد وتكييف 2</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">العمليات — محاضرتين</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد السيد</span></div><span class="nm-note">قال في الآخر إنها اتلغت ومش هتيجي في الميدتيرم</span></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرتين قبل الميد، والعمليات بعد الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور عماد زيدان</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرة</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد عبدالعزيز</span></div></li></ul></article></div><div class="nm-col"><article class="nm-card"><h3><span class="n">3</span>CFD</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">الشابتر الأول</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور مفرح</span></div><span class="nm-note">4 محاضرات للشابترين</span></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">الشابتر الثاني</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور مفرح</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">بارابوليك (قبل الميد)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">إليبتك (قبل الميد)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">هايبربوليك (بعد الميد)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div><span class="nm-note">الميد كان فيه بارابوليك بس، والفاينل المتوقع فيه إليبتك وهايبربوليك</span></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">3 محاضرات</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد برعي</span><span class="nm-file">فولدر شرح طلبة 2027</span></div><span class="nm-note">مراجعة وتكملة نواقص</span></li></ul></article><article class="nm-card"><h3><span class="n">4</span>تربو</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">واكسيال — الجزء اللي قبل الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور جبران</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">بعد الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">السيرنتيفوجال كومبريسور</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد عماره</span></div></li></ul></article></div></div></div></div></section>\n` : '';
   const body = `
 <section class="page-hero">
   <div class="wrap">
@@ -811,7 +846,7 @@ function buildYear(y) {
     <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a><a class="btn btn-outline" href="${base}exams/${y.id}.html">${icon('file')}امتحانات سابقة</a></div>
   </div>
 </section>
-
+${NM_BLOCK}
 <div class="term-nav">
   <div class="wrap">
     <span class="label">الترم:</span>
@@ -834,6 +869,7 @@ function buildYear(y) {
     desc: `${y.name} هندسة القوى الميكانيكية — كلية الهندسة جامعة الزقازيق: ${totalFor(y)} مادة على ترمين.`,
     active: 'years',
     body,
+    headExtra: NM_CSS,
   });
 }
 
