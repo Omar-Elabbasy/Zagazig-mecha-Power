@@ -32235,7 +32235,14 @@
      "kind": "folder"
     }
    ],
-   "files": []
+   "files": [
+    {
+     "id": "1FNVfSQxYyZrtbceN3ExBCbhGB5LyKN-w/view",
+     "name": "ملخص نظري الاربع دكاترة.pdf",
+     "url": "https://drive.google.com/file/d/1FNVfSQxYyZrtbceN3ExBCbhGB5LyKN-w/view",
+     "kind": "file"
+    }
+   ]
   },
   "1b43Iya_h8vXut2993mezAa6xS-NrtI5j": {
    "id": "1b43Iya_h8vXut2993mezAa6xS-NrtI5j",
@@ -52865,7 +52872,14 @@
    "url": "https://drive.google.com/drive/folders/1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
    "parent": "1pDfzseCd9BwxqKHwn2VaaDU7Lnn2aAhJ",
    "depth": 4,
-   "folders": [],
+   "folders": [
+    {
+     "id": "1g9a0QSzqewdrrmKJ3BoFIgLiqHDbfpgC",
+     "name": "زتونة نظري وقوانين",
+     "url": "https://drive.google.com/drive/folders/1g9a0QSzqewdrrmKJ3BoFIgLiqHDbfpgC",
+     "kind": "folder"
+    }
+   ],
    "files": [
     {
      "id": "1BU3x-QiIxWGYhVGo4M8wigvD0wuBho60/view",
@@ -53120,6 +53134,12 @@
      "id": "1G7c6Mwk0cM0x8WybBaLAPb0UqX0ZUrK4/view",
      "name": "توزيع درجات (لائحة حديثة)",
      "url": "https://drive.google.com/file/d/1G7c6Mwk0cM0x8WybBaLAPb0UqX0ZUrK4/view",
+     "kind": "file"
+    },
+    {
+     "id": "12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
+     "name": "زززززززززززززززززتونه .pdf",
+     "url": "https://drive.google.com/file/d/12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
      "kind": "file"
     },
     {
@@ -55092,6 +55112,28 @@
      "id": "1POyP86BTTg5BiLwRBekWW91ZzDyed90E/view",
      "name": "Psychrometric chart.mp4",
      "url": "https://drive.google.com/file/d/1POyP86BTTg5BiLwRBekWW91ZzDyed90E/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1g9a0QSzqewdrrmKJ3BoFIgLiqHDbfpgC": {
+   "id": "1g9a0QSzqewdrrmKJ3BoFIgLiqHDbfpgC",
+   "name": "زتونة نظري وقوانين",
+   "url": "https://drive.google.com/drive/folders/1g9a0QSzqewdrrmKJ3BoFIgLiqHDbfpgC",
+   "parent": "1LbJVvq4gQ8KyHjY-GIY3sCbKiYYCch10",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1MRCQbxEdDEAboUHFeJN9zKik_caz_M_q/view",
+     "name": "1.jpg",
+     "url": "https://drive.google.com/file/d/1MRCQbxEdDEAboUHFeJN9zKik_caz_M_q/view",
+     "kind": "file"
+    },
+    {
+     "id": "1zsf3ubxYesU6YGKNfG9x_uL6_4OIuXWG/view",
+     "name": "2.jpg",
+     "url": "https://drive.google.com/file/d/1zsf3ubxYesU6YGKNfG9x_uL6_4OIuXWG/view",
      "kind": "file"
     }
    ]
