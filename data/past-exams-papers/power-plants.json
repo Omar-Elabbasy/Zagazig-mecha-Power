@@ -25,27 +25,47 @@
   },
   {
    "id": "pp-final-2026-img1",
-   "title": "فاينل ٢٠٢٦ — صفحة ١ من ٣",
+   "title": "فاينل ٢٠٢٦ — صفحة ١ من ٤",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٦",
    "pages": 1,
    "images": [
     "exams/papers/power-plants/pp-final-2026-img1-p-01.jpg"
-   ],
-   "note": "الأصل ٣ صفحات؛ الصفحة ٣ مش موجودة في الدرايف."
+   ]
   },
   {
    "id": "pp-final-2026-img2",
-   "title": "فاينل ٢٠٢٦ — صفحة ٢ من ٣",
+   "title": "فاينل ٢٠٢٦ — صفحة ٢ من ٤",
    "kind": "final",
    "kind_ar": "فاينل",
    "date": "٢٠٢٦",
    "pages": 1,
    "images": [
     "exams/papers/power-plants/pp-final-2026-img2-p-01.jpg"
-   ],
-   "note": "الأصل ٣ صفحات؛ الصفحة ٣ مش موجودة في الدرايف."
+   ]
+  },
+  {
+   "id": "pp-final-2026-img3",
+   "title": "فاينل ٢٠٢٦ — صفحة ٣ من ٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-final-2026-img3-p-01.jpg"
+   ]
+  },
+  {
+   "id": "pp-final-2026-img4",
+   "title": "فاينل ٢٠٢٦ — صفحة ٤ من ٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٦",
+   "pages": 1,
+   "images": [
+    "exams/papers/power-plants/pp-final-2026-img4-p-01.jpg"
+   ]
   },
   {
    "id": "pp-mid-2027",
