@@ -1388,10 +1388,10 @@ body, .site-header, .card, .link-row { transition: background-color .2s, color .
 .q-opts b { flex: 0 0 auto; font-size: 11.5px; font-weight: 800; color: var(--brand-2); }
 .q-note { margin: 10px 0 0; font-size: 12.5px; color: var(--warn-ink); background: var(--warn-bg); border: 1px solid var(--warn-bd); border-radius: 9px; padding: 7px 11px; }
 .q-hint { font-size: 12.5px; color: var(--muted); }
-@media (max-width: 640px) {
-  .q-filter .wrap { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
-  .q-filter .pill { flex: 0 0 auto; }
-}
+/* شريط الفلاتر: سطر واحد رفيع بيتسحب أفقيًا على كل المقاسات (نفس شكل الموبايل على اللابتوب).
+   كان على الديسكتوب بيلف في ٤ سطور ويفضل لازق فيغطي نص الصورة. */
+.q-filter .wrap { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
+.q-filter .pill { flex: 0 0 auto; }
 
 /* ---------- أزرار تحميل الـPDF (صفحة الأسئلة) ---------- */
 .q-dl {
