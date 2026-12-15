@@ -26748,12 +26748,6 @@
    "depth": 5,
    "folders": [
     {
-     "id": "1VGaOdXIZ2s6C_8ozyxaWj3UutMK9HuLa",
-     "name": "حل المسائل",
-     "url": "https://drive.google.com/drive/folders/1VGaOdXIZ2s6C_8ozyxaWj3UutMK9HuLa",
-     "kind": "folder"
-    },
-    {
      "id": "1O8DqfiHd0aVjWYXXwON1eNrQAJdNhlHJ",
      "name": "شرح المحاضرة",
      "url": "https://drive.google.com/drive/folders/1O8DqfiHd0aVjWYXXwON1eNrQAJdNhlHJ",
@@ -33231,6 +33225,12 @@
      "id": "1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
      "name": "Section8_SelectedTopics",
      "url": "https://drive.google.com/drive/folders/1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
+     "kind": "folder"
+    },
+    {
+     "id": "19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-",
+     "name": "Section9_selectedTopics",
+     "url": "https://drive.google.com/drive/folders/19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-",
      "kind": "folder"
     }
    ],
@@ -41977,32 +41977,26 @@
    "folders": [
     {
      "id": "1bAuJdl0ypvStAGnmbLhFv5dyz4gpMMGw",
-     "name": "Definitions",
+     "name": "02 Definitions",
      "url": "https://drive.google.com/drive/folders/1bAuJdl0ypvStAGnmbLhFv5dyz4gpMMGw",
      "kind": "folder"
     },
     {
-     "id": "1mEi2AI2SNnMuc0XUBenhZOp60QU6ogyi",
-     "name": "Egypt Energy prices",
-     "url": "https://drive.google.com/drive/folders/1mEi2AI2SNnMuc0XUBenhZOp60QU6ogyi",
-     "kind": "folder"
-    },
-    {
-     "id": "1Bc_imPmTshE22Dg7ToOI5Y4AR0BkGS8J",
-     "name": "Tarrif 1",
-     "url": "https://drive.google.com/drive/folders/1Bc_imPmTshE22Dg7ToOI5Y4AR0BkGS8J",
-     "kind": "folder"
-    },
-    {
      "id": "1Ek5ZIQcfLOKjeMTqTUXqp1dldnH3l0ti",
-     "name": "Tarrif 2",
+     "name": "03 Tarrif",
      "url": "https://drive.google.com/drive/folders/1Ek5ZIQcfLOKjeMTqTUXqp1dldnH3l0ti",
      "kind": "folder"
     },
     {
-     "id": "1k0kjLvVcjNNa-o6biaaT0wG-vhTZkWDU",
-     "name": "Tarrif 3",
-     "url": "https://drive.google.com/drive/folders/1k0kjLvVcjNNa-o6biaaT0wG-vhTZkWDU",
+     "id": "1mEi2AI2SNnMuc0XUBenhZOp60QU6ogyi",
+     "name": "04 Egypt Energy prices",
+     "url": "https://drive.google.com/drive/folders/1mEi2AI2SNnMuc0XUBenhZOp60QU6ogyi",
+     "kind": "folder"
+    },
+    {
+     "id": "1ko6Ev_XJx8ikdIGBkLsRxjniMsVFazef",
+     "name": "05 EE in electrical systems",
+     "url": "https://drive.google.com/drive/folders/1ko6Ev_XJx8ikdIGBkLsRxjniMsVFazef",
      "kind": "folder"
     }
    ],
@@ -46569,75 +46563,33 @@
    "url": "https://drive.google.com/drive/folders/1xWffj1kYnHvhSktlG34PmKQnbPNeKCSQ",
    "parent": "1EJLZEN8OJ0kXWX483fJDzfDz1Ct7Xwvt",
    "depth": 5,
-   "folders": [],
-   "files": [
+   "folders": [
     {
-     "id": "154hxD5-UkkeYY76dZLscdn4oDviJlUfZ/view",
-     "name": "Air distribution.pdf",
-     "url": "https://drive.google.com/file/d/154hxD5-UkkeYY76dZLscdn4oDviJlUfZ/view",
-     "kind": "file"
+     "id": "1riY6m3GRYeV0t3aammSV_wr4ekmApyC7",
+     "name": "Air cycles",
+     "url": "https://drive.google.com/drive/folders/1riY6m3GRYeV0t3aammSV_wr4ekmApyC7",
+     "kind": "folder"
     },
     {
-     "id": "1bFr892YIfHDXYZbBi9g4ZIHHsKo8oYxI/view",
-     "name": "colling loads.pdf",
-     "url": "https://drive.google.com/file/d/1bFr892YIfHDXYZbBi9g4ZIHHsKo8oYxI/view",
-     "kind": "file"
+     "id": "1GCsb7L8ZqKZqZXrk2K34Cmug0H4ENhxg",
+     "name": "Cooling load",
+     "url": "https://drive.google.com/drive/folders/1GCsb7L8ZqKZqZXrk2K34Cmug0H4ENhxg",
+     "kind": "folder"
     },
     {
-     "id": "1Xa_8JoKJx9ToxolD8Y_lBn3DKDN_GWtf/view",
-     "name": "DESIGN DUCTS.pdf",
-     "url": "https://drive.google.com/file/d/1Xa_8JoKJx9ToxolD8Y_lBn3DKDN_GWtf/view",
-     "kind": "file"
+     "id": "15QTyYhKJRNweHZ9aq4MbM1PvmdQ2G0mg",
+     "name": "Duct design",
+     "url": "https://drive.google.com/drive/folders/15QTyYhKJRNweHZ9aq4MbM1PvmdQ2G0mg",
+     "kind": "folder"
     },
     {
-     "id": "1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
-     "name": "İmportant problem",
-     "url": "https://drive.google.com/file/d/1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
-     "kind": "file"
-    },
-    {
-     "id": "1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
-     "name": "تكييف الهواء.pdf",
-     "url": "https://drive.google.com/file/d/1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
-     "kind": "file"
-    },
-    {
-     "id": "19CuK8jboj-xR2rEXtWhNr9WOpf5G956-/view",
-     "name": "دوائر تكييف الهواء.pdf",
-     "url": "https://drive.google.com/file/d/19CuK8jboj-xR2rEXtWhNr9WOpf5G956-/view",
-     "kind": "file"
-    },
-    {
-     "id": "1tzjWGR9_pQ29YWbcAHXBDQcUX1x590uR/view",
-     "name": "عمليات تكييف الهواء.pdf",
-     "url": "https://drive.google.com/file/d/1tzjWGR9_pQ29YWbcAHXBDQcUX1x590uR/view",
-     "kind": "file"
-    },
-    {
-     "id": "1bAy6OXRxv7ki9hO0sb1wVhhoFCMc5qA-/view",
-     "name": "مذكره دوائر  تكييف الهواء دعماد زيدان .pdf",
-     "url": "https://drive.google.com/file/d/1bAy6OXRxv7ki9hO0sb1wVhhoFCMc5qA-/view",
-     "kind": "file"
-    },
-    {
-     "id": "1jgL-G53oGQk7juMm2rMGQb2edcvPV3CF/view",
-     "name": "مذكره دوائر  تكييف الهواء دعماد زيدان.pdf",
-     "url": "https://drive.google.com/file/d/1jgL-G53oGQk7juMm2rMGQb2edcvPV3CF/view",
-     "kind": "file"
-    },
-    {
-     "id": "13vRFTNBOv9ZpOvb1wh8hnsrCivmq-X06/view",
-     "name": "مذكره دوائر التكيف  2 دعماد زيدان .pdf",
-     "url": "https://drive.google.com/file/d/13vRFTNBOv9ZpOvb1wh8hnsrCivmq-X06/view",
-     "kind": "file"
-    },
-    {
-     "id": "1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
-     "name": "مذكره دوائر التكيف  2 دعماد زيدان.pdf",
-     "url": "https://drive.google.com/file/d/1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
-     "kind": "file"
+     "id": "1u5LGaIljt8o3b09OW0I9EDPBFHcAIA1y",
+     "name": "Psychrometric chart",
+     "url": "https://drive.google.com/drive/folders/1u5LGaIljt8o3b09OW0I9EDPBFHcAIA1y",
+     "kind": "folder"
     }
-   ]
+   ],
+   "files": []
   },
   "1RhqYZ0LBGJZc95JhYRky7l55qovmeFTj": {
    "id": "1RhqYZ0LBGJZc95JhYRky7l55qovmeFTj",
@@ -47140,6 +47092,18 @@
      "id": "12hqmDOtUrLxLZGoG6Tl4OltM4vTcCW4-/view",
      "name": "05.2.Ch_8.pdf",
      "url": "https://drive.google.com/file/d/12hqmDOtUrLxLZGoG6Tl4OltM4vTcCW4-/view",
+     "kind": "file"
+    },
+    {
+     "id": "17RlO7sH68xbEupR78SwYsqvAjIDoq3dm/view",
+     "name": "06.1.Ch_9.pdf",
+     "url": "https://drive.google.com/file/d/17RlO7sH68xbEupR78SwYsqvAjIDoq3dm/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Ry3x9IQh2FMOKn4WrvCCMA0fjI4spqNU/view",
+     "name": "06.2.elliptic_grid_generation.pdf",
+     "url": "https://drive.google.com/file/d/1Ry3x9IQh2FMOKn4WrvCCMA0fjI4spqNU/view",
      "kind": "file"
     },
     {
@@ -51087,21 +51051,21 @@
    "folders": [],
    "files": [
     {
-     "id": "1QeVuPJYC__tkjw1gIyur_PweFBfagjem/view",
-     "name": "Definitions 2.mp4",
-     "url": "https://drive.google.com/file/d/1QeVuPJYC__tkjw1gIyur_PweFBfagjem/view",
+     "id": "1oWA5_TR1s2mNaB1TZXs4dD3WXDM4gHLB/view",
+     "name": "1.mp4",
+     "url": "https://drive.google.com/file/d/1oWA5_TR1s2mNaB1TZXs4dD3WXDM4gHLB/view",
      "kind": "file"
     },
     {
      "id": "1YzsIt-o-p1rjILcOJ2rhUMekXtjw-2bH/view",
-     "name": "video1590918094.mp4",
+     "name": "2.mp4",
      "url": "https://drive.google.com/file/d/1YzsIt-o-p1rjILcOJ2rhUMekXtjw-2bH/view",
      "kind": "file"
     },
     {
-     "id": "1oWA5_TR1s2mNaB1TZXs4dD3WXDM4gHLB/view",
-     "name": "video1624536895.mp4",
-     "url": "https://drive.google.com/file/d/1oWA5_TR1s2mNaB1TZXs4dD3WXDM4gHLB/view",
+     "id": "1QeVuPJYC__tkjw1gIyur_PweFBfagjem/view",
+     "name": "3.mp4",
+     "url": "https://drive.google.com/file/d/1QeVuPJYC__tkjw1gIyur_PweFBfagjem/view",
      "kind": "file"
     }
    ]
@@ -51180,15 +51144,27 @@
      "kind": "file"
     },
     {
+     "id": "1oQxrT0IlO656aX9gePctkQeecWCPpxUQ/view",
+     "name": "Tariff A.mp4",
+     "url": "https://drive.google.com/file/d/1oQxrT0IlO656aX9gePctkQeecWCPpxUQ/view",
+     "kind": "file"
+    },
+    {
      "id": "1XCPTt9NXGCgQ5SbUAYqHY58EddIc-BWH/view",
-     "name": "Tariff -B.mp4",
+     "name": "Tariff B.mp4",
      "url": "https://drive.google.com/file/d/1XCPTt9NXGCgQ5SbUAYqHY58EddIc-BWH/view",
      "kind": "file"
     },
     {
-     "id": "1oQxrT0IlO656aX9gePctkQeecWCPpxUQ/view",
-     "name": "Tariff A.mp4",
-     "url": "https://drive.google.com/file/d/1oQxrT0IlO656aX9gePctkQeecWCPpxUQ/view",
+     "id": "1B2ZhGIYuy4iUhQQJkR_a7LkDSrXZcUOz/view",
+     "name": "Tariff C.mp4",
+     "url": "https://drive.google.com/file/d/1B2ZhGIYuy4iUhQQJkR_a7LkDSrXZcUOz/view",
+     "kind": "file"
+    },
+    {
+     "id": "1SnN9YpSUm0OwW0FoeABdJgaE4siLDHuk/view",
+     "name": "Tariff D.mp4",
+     "url": "https://drive.google.com/file/d/1SnN9YpSUm0OwW0FoeABdJgaE4siLDHuk/view",
      "kind": "file"
     }
    ]
@@ -55103,15 +55079,15 @@
    "folders": [],
    "files": [
     {
-     "id": "1PNL5U9FbfzkXvz5t4-27dsaXKRiQJUVj/view",
+     "id": "14zJ9JV1qe5mAb3Norl7riiOd88xqm_s_/view",
      "name": "Problem 1.mp4",
-     "url": "https://drive.google.com/file/d/1PNL5U9FbfzkXvz5t4-27dsaXKRiQJUVj/view",
+     "url": "https://drive.google.com/file/d/14zJ9JV1qe5mAb3Norl7riiOd88xqm_s_/view",
      "kind": "file"
     },
     {
-     "id": "1POyP86BTTg5BiLwRBekWW91ZzDyed90E/view",
+     "id": "1BPG0WJ_BAGH2LI4dM9p7Rcr7K4TwM3sO/view",
      "name": "Psychrometric chart.mp4",
-     "url": "https://drive.google.com/file/d/1POyP86BTTg5BiLwRBekWW91ZzDyed90E/view",
+     "url": "https://drive.google.com/file/d/1BPG0WJ_BAGH2LI4dM9p7Rcr7K4TwM3sO/view",
      "kind": "file"
     }
    ]
@@ -55134,6 +55110,146 @@
      "id": "1zsf3ubxYesU6YGKNfG9x_uL6_4OIuXWG/view",
      "name": "2.jpg",
      "url": "https://drive.google.com/file/d/1zsf3ubxYesU6YGKNfG9x_uL6_4OIuXWG/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1u5LGaIljt8o3b09OW0I9EDPBFHcAIA1y": {
+   "id": "1u5LGaIljt8o3b09OW0I9EDPBFHcAIA1y",
+   "name": "Psychrometric chart",
+   "url": "https://drive.google.com/drive/folders/1u5LGaIljt8o3b09OW0I9EDPBFHcAIA1y",
+   "parent": "1xWffj1kYnHvhSktlG34PmKQnbPNeKCSQ",
+   "depth": 6,
+   "folders": [],
+   "files": [
+    {
+     "id": "1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
+     "name": "تكييف الهواء.pdf",
+     "url": "https://drive.google.com/file/d/1mUZvZjE3bAWC_2v73JoCY80QvnhNbG9Q/view",
+     "kind": "file"
+    },
+    {
+     "id": "1tzjWGR9_pQ29YWbcAHXBDQcUX1x590uR/view",
+     "name": "عمليات تكييف الهواء.pdf",
+     "url": "https://drive.google.com/file/d/1tzjWGR9_pQ29YWbcAHXBDQcUX1x590uR/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1GCsb7L8ZqKZqZXrk2K34Cmug0H4ENhxg": {
+   "id": "1GCsb7L8ZqKZqZXrk2K34Cmug0H4ENhxg",
+   "name": "Cooling load",
+   "url": "https://drive.google.com/drive/folders/1GCsb7L8ZqKZqZXrk2K34Cmug0H4ENhxg",
+   "parent": "1xWffj1kYnHvhSktlG34PmKQnbPNeKCSQ",
+   "depth": 6,
+   "folders": [],
+   "files": [
+    {
+     "id": "154hxD5-UkkeYY76dZLscdn4oDviJlUfZ/view",
+     "name": "Air distribution.pdf",
+     "url": "https://drive.google.com/file/d/154hxD5-UkkeYY76dZLscdn4oDviJlUfZ/view",
+     "kind": "file"
+    },
+    {
+     "id": "1bFr892YIfHDXYZbBi9g4ZIHHsKo8oYxI/view",
+     "name": "colling loads.pdf",
+     "url": "https://drive.google.com/file/d/1bFr892YIfHDXYZbBi9g4ZIHHsKo8oYxI/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
+     "name": "İmportant problem",
+     "url": "https://drive.google.com/file/d/1Z0DuwQ7j6f1cW6vScxJwKcEpNHzzWwQg/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "15QTyYhKJRNweHZ9aq4MbM1PvmdQ2G0mg": {
+   "id": "15QTyYhKJRNweHZ9aq4MbM1PvmdQ2G0mg",
+   "name": "Duct design",
+   "url": "https://drive.google.com/drive/folders/15QTyYhKJRNweHZ9aq4MbM1PvmdQ2G0mg",
+   "parent": "1xWffj1kYnHvhSktlG34PmKQnbPNeKCSQ",
+   "depth": 6,
+   "folders": [],
+   "files": [
+    {
+     "id": "1Xa_8JoKJx9ToxolD8Y_lBn3DKDN_GWtf/view",
+     "name": "DESIGN DUCTS.pdf",
+     "url": "https://drive.google.com/file/d/1Xa_8JoKJx9ToxolD8Y_lBn3DKDN_GWtf/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1riY6m3GRYeV0t3aammSV_wr4ekmApyC7": {
+   "id": "1riY6m3GRYeV0t3aammSV_wr4ekmApyC7",
+   "name": "Air cycles",
+   "url": "https://drive.google.com/drive/folders/1riY6m3GRYeV0t3aammSV_wr4ekmApyC7",
+   "parent": "1xWffj1kYnHvhSktlG34PmKQnbPNeKCSQ",
+   "depth": 6,
+   "folders": [],
+   "files": [
+    {
+     "id": "19CuK8jboj-xR2rEXtWhNr9WOpf5G956-/view",
+     "name": "دوائر تكييف الهواء.pdf",
+     "url": "https://drive.google.com/file/d/19CuK8jboj-xR2rEXtWhNr9WOpf5G956-/view",
+     "kind": "file"
+    },
+    {
+     "id": "1bAy6OXRxv7ki9hO0sb1wVhhoFCMc5qA-/view",
+     "name": "مذكره دوائر  تكييف الهواء دعماد زيدان .pdf",
+     "url": "https://drive.google.com/file/d/1bAy6OXRxv7ki9hO0sb1wVhhoFCMc5qA-/view",
+     "kind": "file"
+    },
+    {
+     "id": "1jgL-G53oGQk7juMm2rMGQb2edcvPV3CF/view",
+     "name": "مذكره دوائر  تكييف الهواء دعماد زيدان.pdf",
+     "url": "https://drive.google.com/file/d/1jgL-G53oGQk7juMm2rMGQb2edcvPV3CF/view",
+     "kind": "file"
+    },
+    {
+     "id": "13vRFTNBOv9ZpOvb1wh8hnsrCivmq-X06/view",
+     "name": "مذكره دوائر التكيف  2 دعماد زيدان .pdf",
+     "url": "https://drive.google.com/file/d/13vRFTNBOv9ZpOvb1wh8hnsrCivmq-X06/view",
+     "kind": "file"
+    },
+    {
+     "id": "1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
+     "name": "مذكره دوائر التكيف  2 دعماد زيدان.pdf",
+     "url": "https://drive.google.com/file/d/1YKLKf2KxXvZ6IODLWOGlJAIn273xDIHx/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-": {
+   "id": "19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-",
+   "name": "Section9_selectedTopics",
+   "url": "https://drive.google.com/drive/folders/19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-",
+   "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1F3VJCC-x6aHatE-of-3bAwT6B8uc8bK7/view",
+     "name": "1.mp4",
+     "url": "https://drive.google.com/file/d/1F3VJCC-x6aHatE-of-3bAwT6B8uc8bK7/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Xmcifv4fODBS993nOOiFK6OE0LqDGqkB/view",
+     "name": "2.mp4",
+     "url": "https://drive.google.com/file/d/1Xmcifv4fODBS993nOOiFK6OE0LqDGqkB/view",
+     "kind": "file"
+    },
+    {
+     "id": "18AllRi5i9a3byNg73eXj0yVWpY3t8tob/view",
+     "name": "3.mp4",
+     "url": "https://drive.google.com/file/d/18AllRi5i9a3byNg73eXj0yVWpY3t8tob/view",
+     "kind": "file"
+    },
+    {
+     "id": "1Ics4xEh_-BwxpaL6Dux8GcpqqB9b5Fm7/view",
+     "name": "4.mp4",
+     "url": "https://drive.google.com/file/d/1Ics4xEh_-BwxpaL6Dux8GcpqqB9b5Fm7/view",
      "kind": "file"
     }
    ]
