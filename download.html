@@ -29,6 +29,7 @@
 .dl-meta{color:var(--muted);font-size:13px;margin:6px 0 0}
 .dl-lead{font-size:15px;line-height:1.85;margin:18px 0 0;color:var(--ink)}
 .dl-btn{margin-top:18px;width:100%;justify-content:center;font-size:15.5px;padding:14px 20px}
+.dl-soon{margin-top:18px;display:flex;align-items:center;justify-content:center;border-radius:12px;padding:13px 20px;font-size:14.5px;font-weight:700;border:1px dashed var(--line);color:var(--muted);background:var(--tint);text-align:center}
 .dl-steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0;display:grid;gap:12px}
 .dl-steps li{counter-increment:s;display:flex;gap:11px;align-items:flex-start;font-size:14px;line-height:1.75;color:var(--ink)}
 .dl-steps li::before{content:counter(s);flex:0 0 25px;height:25px;border-radius:50%;background:var(--tint);color:var(--brand-2);display:grid;place-items:center;font-weight:800;font-size:12.5px;margin-top:2px}
@@ -77,24 +78,21 @@
         <img class="dl-icon" src="assets/icons/icon-192.png" width="64" height="64" alt="أيقونة التطبيق">
         <div>
           <h1 class="dl-name">ميكانيكا باور الزقازيق</h1>
-          <p class="dl-meta">الإصدار 1.0.0 · 4 ميجا · أندرويد 7 وأحدث</p>
+          <p class="dl-meta">يشتغل على أندرويد وآيفون · من غير تحميل</p>
         </div>
       </div>
       <p class="dl-lead">نفس الموقع، بس في تطبيق على تليفونك يفتح على طول من غير شريط المتصفح.</p>
-      <a class="btn btn-primary dl-btn" href="https://github.com/Omar-Elabbasy/Zagazig-mecha-Power/releases/download/v1.0.0/mpe-zagazig-1.0.0.apk" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:19px;height:19px"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4.5 20h15"/></svg>
-        <span>تحميل التطبيق</span>
-      </a>
+      <div class="dl-soon">النسخة الجديدة بتتجهز — التحميل هيفتح قريب</div>
       <ol class="dl-steps">
-        <li>اضغط «تحميل التطبيق» وافتح الملف اللي نزل.</li>
-        <li>لو ظهر تحذير إن التثبيت من مصدر غير معروف، اسمح بيه (الملف مش من جوجل بلاي).</li>
-        <li>اضغط «تثبيت» وافتح التطبيق.</li>
+        <li>افتح الموقع من كروم على تليفونك.</li>
+        <li>من القائمة (⋮) اختار «إضافة إلى الشاشة الرئيسية».</li>
+        <li>هتلاقي أيقونة الموقع على شاشتك زي أي تطبيق.</li>
       </ol>
-      <p class="dl-note">التطبيق بيفتح الموقع مباشرة، فأي مواد جديدة تنزل على الموقع تظهر فيه على طول من غير ما تنزّله تاني.</p>
+      <p class="dl-note">الموقع بيفتح من غير شريط عنوان وبيشتغل زي التطبيق، وأي مواد جديدة تنزل بتظهر على طول من غير تحديث.</p>
     </div>
     <div class="dl-qr">
-      <img src="assets/img/app-qr.png" alt="كود QR لتحميل التطبيق" width="170" height="170">
-      <span>أو امسح الكود بالموبايل</span>
+      <img src="assets/img/app-qr.png" alt="كود QR لفتح الموقع" width="170" height="170">
+      <span>امسح الكود وافتح الموقع على تليفونك</span>
     </div>
   </div>
 </main>
