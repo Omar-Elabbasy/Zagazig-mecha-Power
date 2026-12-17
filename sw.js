@@ -1,8 +1,8 @@
-/* مولّد من build.mjs. النسخة: 3e35353b539083e8 */
-const VER = '3e35353b539083e8';
+/* مولّد من build.mjs. النسخة: 3e35353b539083e8-mxrhjgm3 */
+const VER = '3e35353b539083e8-mxrhjgm3';
 const CORE = 'zmp-core-' + VER;
 const RUNTIME = 'zmp-runtime';
-const SHELL = ['./', 'index.html', 'search.html', 'search-index.json', 'assets/css/style.css?v=3e35353b', 'assets/js/site.js?v=539083e8', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'manifest.webmanifest'];
+const SHELL = ['./', 'index.html', 'offline.html', 'search.html', 'search-index.json', 'courses/index.html', 'exams/index.html', 'years/first.html', 'years/second.html', 'years/third.html', 'years/fourth.html', 'videos/index.html', 'favorites.html', 'assets/css/style.css?v=3e35353b', 'assets/js/site.js?v=539083e8', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'assets/icons/icon-maskable-192.png', 'assets/icons/icon-maskable-512.png', 'assets/icons/apple-touch-icon.png', 'manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CORE).then((c) => Promise.all(SHELL.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => null)))));
@@ -34,7 +34,11 @@ const cacheFirst = async (req) => {
   const hit = await caches.match(req);
   if (hit) return hit;
   const res = await fetch(req);
-  if (res && res.ok) { const c = await caches.open(RUNTIME); c.put(req, res.clone()); }
+  if (res && res.ok) {
+    // الملفات الكبيرة (PDF) مش بنخزنها في الكاش عشان ما ناكلش مساحة الجهاز
+    const len = parseInt(res.headers.get('content-length') || '0', 10);
+    if (!len || len < 20 * 1024 * 1024) { const c = await caches.open(RUNTIME); c.put(req, res.clone()); }
+  }
   return res;
 };
 
@@ -70,7 +74,7 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.includes('/assets/audio/')) { e.respondWith(audioResp(req)); return; }
   const isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
   if (isHTML) {
-    e.respondWith(networkFirst(req, RUNTIME).catch(() => caches.match('index.html')));
+    e.respondWith(networkFirst(req, RUNTIME).catch(async () => (await caches.match('offline.html')) || caches.match('index.html')));
   } else if (url.pathname.endsWith('.json')) {
     e.respondWith(networkFirst(req, RUNTIME));
   } else {
