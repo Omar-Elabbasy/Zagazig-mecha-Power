@@ -7627,6 +7627,12 @@
      "kind": "file"
     },
     {
+     "id": "1nVxu80ZT3oCJxrYTfU5DA8nh7wzsiIr4/view",
+     "name": "Oral .pdf",
+     "url": "https://drive.google.com/file/d/1nVxu80ZT3oCJxrYTfU5DA8nh7wzsiIr4/view",
+     "kind": "file"
+    },
+    {
      "id": "1qAo8p3tfwqZs_jNiVK4_fNsmVDXUWb6L/view",
      "name": "نظري الهيت.pdf",
      "url": "https://drive.google.com/file/d/1qAo8p3tfwqZs_jNiVK4_fNsmVDXUWb6L/view",
@@ -53103,6 +53109,12 @@
      "name": "تجميعه الميد ترم",
      "url": "https://drive.google.com/drive/folders/1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
      "kind": "folder"
+    },
+    {
+     "id": "1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt",
+     "name": "شفوي",
+     "url": "https://drive.google.com/drive/folders/1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt",
+     "kind": "folder"
     }
    ],
    "files": [
@@ -55250,6 +55262,28 @@
      "id": "1Ics4xEh_-BwxpaL6Dux8GcpqqB9b5Fm7/view",
      "name": "4.mp4",
      "url": "https://drive.google.com/file/d/1Ics4xEh_-BwxpaL6Dux8GcpqqB9b5Fm7/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt": {
+   "id": "1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt",
+   "name": "شفوي",
+   "url": "https://drive.google.com/drive/folders/1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt",
+   "parent": "1n9kpXbXSeMQN6Frh8oeJT4C7iNV5RJ9o",
+   "depth": 2,
+   "folders": [],
+   "files": [
+    {
+     "id": "1Vt4tSNgj7_5-kTgbjWHKs7B0DhddGpxY/view",
+     "name": "oral turbo 2026.pdf",
+     "url": "https://drive.google.com/file/d/1Vt4tSNgj7_5-kTgbjWHKs7B0DhddGpxY/view",
+     "kind": "file"
+    },
+    {
+     "id": "1G1O_f_xGzaWapLM_Hhs8q3-xuvuIvNDH/view",
+     "name": "Oral turbo 2027.pdf",
+     "url": "https://drive.google.com/file/d/1G1O_f_xGzaWapLM_Hhs8q3-xuvuIvNDH/view",
      "kind": "file"
     }
    ]
