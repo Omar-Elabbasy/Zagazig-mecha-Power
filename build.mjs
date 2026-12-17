@@ -2569,7 +2569,13 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.includes('/assets/audio/')) { e.respondWith(audioResp(req)); return; }
   const isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
   if (isHTML) {
-    e.respondWith(networkFirst(req, RUNTIME).catch(async () => (await caches.match('offline.html')) || caches.match('index.html')));
+    e.respondWith(networkFirst(req, RUNTIME).catch(async () => {
+      const hit = await caches.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      // صفحة الأوفلاين بتتحوّل لمسارها في الجذر عشان مسارات الـCSS والخطوط النسبية تشتغل صح
+      if (await caches.match('offline.html')) return Response.redirect(new URL('offline.html', self.registration.scope).href, 302);
+      return caches.match('index.html');
+    }));
   } else if (url.pathname.endsWith('.json')) {
     e.respondWith(networkFirst(req, RUNTIME));
   } else {
