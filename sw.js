@@ -1,5 +1,5 @@
-/* مولّد من build.mjs. النسخة: 3e35353b539083e8-mxrhjgm3 */
-const VER = '3e35353b539083e8-mxrhjgm3';
+/* مولّد من build.mjs. النسخة: 3e35353b539083e8-mxrhovgn */
+const VER = '3e35353b539083e8-mxrhovgn';
 const CORE = 'zmp-core-' + VER;
 const RUNTIME = 'zmp-runtime';
 const SHELL = ['./', 'index.html', 'offline.html', 'search.html', 'search-index.json', 'courses/index.html', 'exams/index.html', 'years/first.html', 'years/second.html', 'years/third.html', 'years/fourth.html', 'videos/index.html', 'favorites.html', 'assets/css/style.css?v=3e35353b', 'assets/js/site.js?v=539083e8', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'assets/icons/icon-maskable-192.png', 'assets/icons/icon-maskable-512.png', 'assets/icons/apple-touch-icon.png', 'manifest.webmanifest'];
@@ -74,7 +74,13 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.includes('/assets/audio/')) { e.respondWith(audioResp(req)); return; }
   const isHTML = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html');
   if (isHTML) {
-    e.respondWith(networkFirst(req, RUNTIME).catch(async () => (await caches.match('offline.html')) || caches.match('index.html')));
+    e.respondWith(networkFirst(req, RUNTIME).catch(async () => {
+      const hit = await caches.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      // صفحة الأوفلاين بتتحوّل لمسارها في الجذر عشان مسارات الـCSS والخطوط النسبية تشتغل صح
+      if (await caches.match('offline.html')) return Response.redirect(new URL('offline.html', self.registration.scope).href, 302);
+      return caches.match('index.html');
+    }));
   } else if (url.pathname.endsWith('.json')) {
     e.respondWith(networkFirst(req, RUNTIME));
   } else {
