@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.omarelabbasy.zmp",
+      "sha256_cert_fingerprints": [
+        "E1:A1:2B:D1:14:B3:58:05:B4:FD:37:74:B4:75:73:69:AD:83:90:AC:98:19:65:91:A6:2F:58:52:33:C4:91:8D"
+      ]
+    }
+  }
+]
