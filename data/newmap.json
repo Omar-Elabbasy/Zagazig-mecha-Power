@@ -1,0 +1,168 @@
+{
+ "title": "المنهج الجديد 2027",
+ "year": "fourth",
+ "subjects": [
+  {
+   "n": 1,
+   "name": "محطات القوى",
+   "items": [
+    {
+     "chapter": "",
+     "doctor": "دكتور محمد خيري",
+     "files": [
+      "ملف",
+      "فيديوهات"
+     ],
+     "note": "",
+     "checks": [
+      {
+       "done": false,
+       "text": "Combustion — شرح محاضرة في الكلية، وملف المحاضرة اتبعت"
+      }
+     ]
+    },
+    {
+     "chapter": "بويلرات ومحطات",
+     "doctor": "دكتور عبد السلام زقلط",
+     "files": [],
+     "note": "مسألة بتتكرر بقالها حوالي 10 سنين بتغيير أرقام بسيطة، بتيجي في الميد والفاينل، ونظري 5 أسئلة ثابتة",
+     "checks": []
+    },
+    {
+     "chapter": "3 سلايدات على الدرايف",
+     "doctor": "دكتور الشحات",
+     "files": [
+      "السلايدات"
+     ],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "السلايد الأول — Gas Turbine (كامل)",
+     "doctor": "دكتور هشام",
+     "files": [
+      "السلايدات"
+     ],
+     "note": "السلايد التاني Modification: مقرر لحد صفحة 22 بس — من 23 لآخر السلايد مش مقرر",
+     "checks": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "تبريد وتكييف 2",
+   "items": [
+    {
+     "chapter": "محاضرة العمليات — اتلغت",
+     "doctor": "دكتور محمد السيد",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "محاضرة واحدة بعد الميد، شرح فيها العمليات (Cooling Load و Duct Sizing)",
+     "doctor": "دكتور عماد زيدان",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "محاضرة في الكلية، ومحاضرة تانية يوم التلات ١٥/١٢ (هتتعدل أو هتتضاف)",
+     "doctor": "دكتور محمد عبدالعزيز",
+     "files": [],
+     "note": "",
+     "checks": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "CFD",
+   "items": [
+    {
+     "chapter": "Chapter 1",
+     "doctor": "دكتور مفرح",
+     "files": [],
+     "note": "4 محاضرات للشابترين",
+     "checks": [
+      {
+       "done": true,
+       "text": "Classification of PDEs"
+      }
+     ]
+    },
+    {
+     "chapter": "Chapter 2",
+     "doctor": "دكتور مفرح",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Parabolic — قبل الميد",
+     "doctor": "دكتور إسلام سيف",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Elliptic — بعد الميد",
+     "doctor": "دكتور إسلام سيف",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Hyperbolic — بعد الميد",
+     "doctor": "دكتور إسلام سيف",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "4 محاضرات — التالتة شرح، والرابعة شرح شابتر",
+     "doctor": "دكتور محمد برعي",
+     "files": [
+      "فولدر شرح طلبة 2027"
+     ],
+     "note": "",
+     "checks": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "تربو",
+   "items": [
+    {
+     "chapter": "Axial Compressor — أول شابتر",
+     "doctor": "دكتور جبران",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Axial Turbine",
+     "doctor": "دكتور جبران",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Radial Turbine — بعد الميد",
+     "doctor": "دكتور إسلام سيف",
+     "files": [],
+     "note": "",
+     "checks": []
+    },
+    {
+     "chapter": "Centrifugal Compressor",
+     "doctor": "دكتور محمد عميرة",
+     "files": [],
+     "note": "",
+     "checks": []
+    }
+   ]
+  }
+ ]
+}

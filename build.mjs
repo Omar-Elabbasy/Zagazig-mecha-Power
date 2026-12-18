@@ -838,6 +838,19 @@ function buildYear(y) {
 }
 
 </style>\n` : '';
+  const NM_DOCS_BLOCK = y.id === 'fourth' ? (() => {
+    const cards = NEWMAP.subjects.map((sub) => {
+      const docs = NMDOCS.filter((d) => d.subjects.has(sub.name));
+      return `<article class="nm-card"><h3><span class="n">${sub.n}</span>${esc(sub.name)}</h3>
+        <p class="hint" style="margin:0 0 8px">دكاترة المادة على الموقع:</p>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">${docs.map((d) => `<a class="chip" href="${base}doctors/${d.pageSlug}.html">${icon('file')}د. ${esc(d.label)}</a>`).join('')}</div>
+      </article>`;
+    });
+    const col = (arr) => `<div class="nm-col">${arr.join('')}</div>`;
+    const left = cards.filter((_, i) => i % 2 === 0);
+    const right = cards.filter((_, i) => i % 2 === 1);
+    return `\n<section class="nm" id="nm-doctors"><div class="wrap"><div class="nm-box"><div class="nm-head"><span class="nm-badge">جديد</span><div><h2>صفحة لكل دكتور</h2></div><span class="nm-legend">اضغط على اسم الدكتور</span></div><div class="nm-grid">${col(left)}${col(right)}</div></div></div></section>\n`;
+  })() : '';
   const NM_BLOCK = y.id === 'fourth' ? `\n<section class="nm" id="newmap"><div class="wrap"><div class="nm-box"><div class="nm-head"><span class="nm-badge">جديد</span><div><h2>المنهج الجديد 2027</h2></div><span class="nm-legend">الشابتر ← الدكتور اللي شرحه</span></div><div class="nm-grid"><div class="nm-col"><article class="nm-card"><h3><span class="n">1</span>محطات القوى</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد خيري</span><span class="nm-file">ملف</span><span class="nm-file">فيديوهات</span></div><ul class="nm-check"><li><span class="mk">☐</span><span class="tx"><b>Combustion</b> — شرح محاضرة في الكلية، وملف المحاضرة اتبعت</span></li><li><span class="mk">☐</span><span class="tx"><b>Telegram</b> — وبعدها ٣ فيديوهات اتبعتوا على التليجرام</span></li></ul></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">بويلرات ومحطات</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور عبد السلام زقلط</span></div><span class="nm-note">مسألة بتتكرر بقالها حوالي 10 سنين بتغيير أرقام بسيطة، بتيجي في الميد والفاينل، ونظري 5 أسئلة ثابتة</span></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">3 سلايدات على الدرايف</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور الشحات</span><span class="nm-file">السلايدات</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">السلايد الأول — Gas Turbine (كامل)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور هشام</span><span class="nm-file">السلايدات</span></div><span class="nm-note">السلايد التاني Modification: مقرر لحد صفحة 22 بس — من 23 لآخر السلايد مش مقرر</span></li></ul></article><article class="nm-card"><h3><span class="n">2</span>تبريد وتكييف 2</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرة العمليات — اتلغت</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد السيد</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرة واحدة بعد الميد، شرح فيها العمليات (Cooling Load و Duct Sizing)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور عماد زيدان</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">محاضرة في الكلية، ومحاضرة تانية يوم التلات ١٥/١٢ (هتتعدل أو هتتضاف)</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد عبدالعزيز</span></div></li></ul></article></div><div class="nm-col"><article class="nm-card"><h3><span class="n">3</span>CFD</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Chapter 1</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور مفرح</span></div><span class="nm-note">4 محاضرات للشابترين</span><ul class="nm-check"><li><span class="mk on">✓</span><span class="tx">Classification of PDEs</span></li><li><span class="mk on">✓</span><span class="tx">Finite Difference Approximation</span></li></ul></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Chapter 2</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور مفرح</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Parabolic — قبل الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Elliptic — بعد الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Hyperbolic — بعد الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">4 محاضرات — التالتة شرح، والرابعة شرح شابتر</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد برعي</span><span class="nm-file">فولدر شرح طلبة 2027</span></div><ul class="nm-check"><li><span class="tx"><b>Chapter 3</b> — Navier Stokes Solution</span></li><li><span class="tx"><b>Chapter 4</b> — Grid Generation</span></li></ul></li></ul></article><article class="nm-card"><h3><span class="n">4</span>تربو</h3><ul class="nm-lines"><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Axial Compressor — أول شابتر</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور جبران</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Axial Turbine</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور جبران</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Radial Turbine — بعد الميد</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور إسلام سيف</span></div></li><li class="nm-line"><div class="nm-chap"><span class="nm-chap">Centrifugal Compressor</span></div><div class="nm-by"><span class="nm-arrow">←</span><span class="nm-doc">دكتور محمد عميرة</span></div></li></ul></article></div></div></div></div></section>\n` : '';
   const body = `
 <section class="page-hero">
@@ -852,7 +865,7 @@ function buildYear(y) {
     <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a><a class="btn btn-outline" href="${base}exams/${y.id}.html">${icon('file')}امتحانات سابقة</a></div>
   </div>
 </section>
-${NM_BLOCK}
+${NM_BLOCK}${NM_DOCS_BLOCK}
 <div class="term-nav">
   <div class="wrap">
     <span class="label">الترم:</span>
@@ -899,6 +912,8 @@ function buildCoursePage(c, o) {
   const t = c.term;
   const entry = o.entry || null;
   const nf = courseNewFiles(c);
+  const nmDocs = (typeof NM_BY_COURSE !== 'undefined' ? NM_BY_COURSE.get(courseSlug(c)) : null) || [];
+  const nmDocsBlock = nmDocs.length ? `<div class="wrap"><section class="block"><div class="block-head"><h2><span class="ic">${icon('file')}</span>الدكاترة</h2><span class="hint">من خريطة المنهج الجديد 2027</span></div><div class="links">${nmDocs.map((d) => `<a class="link-row" href="${base}doctors/${d.slug}.html"><span class="ic">${icon('file')}</span><span class="txt"><b>د. ${esc(d.name)}</b><span>شابتراته وملفاته في المادة دي</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>`).join('')}</div></section></div>` : '';
   const nfShow = nf.slice(0, 8);
   const newBlock = nf.length ? `<div class="wrap"><section class="new-in-course">
     <h2>${icon('file')}الجديد في المادة<span class="cnt">${nf.length} ملف</span></h2>
@@ -1190,6 +1205,8 @@ ${SALAH}
     <nav class="crumbs">${crumbs}</nav>
   </div>
 </section>
+
+${nmDocsBlock}
 
 <div class="wrap">
   <div class="course-head">
@@ -2399,24 +2416,88 @@ DOCTORS.forEach((d) => {
   d.items.forEach((it) => { const r = rawDocName(it.name, d.key.split(' ').length); if (r) c.set(r, (c.get(r) || 0) + 1); });
   d.display = [...c.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] || d.key;
 });
-function buildDoctorPage(d) {
+
+// ===== خريطة «المنهج الجديد 2027»: تجميع لكل دكتور =====
+const NEWMAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'newmap.json'), 'utf8'));
+const NM_COURSE = { 'محطات القوى': 'mhtat-altaqh', 'تبريد وتكييف 2': 'altbryd-wtkyyf-alhwa-2', 'CFD': 'dynamyka-almwaea-alhsabyh', 'تربو': null };
+const docLabel = (v) => String(v || '').replace(/^دكتور\s*/, '').replace(/^د\.?\s*/, '').replace(/\s+/g, ' ').trim();
+const normDoc = (v) => docLabel(v).replace(/[إأآ]/g, 'ا').replace(/ى/g, 'ي');
+const nmDocSlug = (name) => 'nm-' + createHash('md5').update('nm:' + name).digest('hex').slice(0, 6);
+const NMDOCS = (() => {
+  const m = new Map();
+  NEWMAP.subjects.forEach((sub) => (sub.items || []).forEach((it) => {
+    const name = normDoc(it.doctor); if (!name) return;
+    if (!m.has(name)) m.set(name, { name, label: docLabel(it.doctor), subjects: new Map() });
+    const d = m.get(name);
+    if (!d.subjects.has(sub.name)) d.subjects.set(sub.name, { name: sub.name, n: sub.n, course: NM_COURSE[sub.name] || null, items: [] });
+    d.subjects.get(sub.name).items.push(it);
+  }));
+  return [...m.values()];
+})();
+const DOC_BY_NAME = new Map(DOCTORS.map((d) => [normDoc(d.display), d]));
+NMDOCS.forEach((d) => {
+  const hit = DOC_BY_NAME.get(d.name) || null;
+  d.drive = hit;
+  d.pageSlug = hit ? docSlug(hit.key) : nmDocSlug(d.name);
+});
+const NM_BY_SLUG = new Map(NMDOCS.map((d) => [d.pageSlug, d]));
+const NM_BY_COURSE = new Map();
+NMDOCS.forEach((d) => d.subjects.forEach((sub) => {
+  if (!sub.course) return;
+  if (!NM_BY_COURSE.has(sub.course)) NM_BY_COURSE.set(sub.course, []);
+  NM_BY_COURSE.get(sub.course).push({ name: d.name, slug: d.pageSlug });
+}));
+
+function nmDoctorSection(d, base) {
+  const subs = [...d.subjects.values()].sort((a, b) => a.n - b.n);
+  const totalCh = subs.reduce((n, s) => n + s.items.length, 0);
+  const rows = subs.map((sub) => `<a class="link-row" href="${sub.course ? `${base}courses/${sub.course}.html` : `${base}years/fourth.html#newmap`}">
+      <span class="ic">${icon('folder')}</span>
+      <span class="txt"><b>${esc(sub.name)}</b><span>${sub.items.length} شابتر${sub.course ? ' · صفحة المادة' : ''}</span></span>
+      <span class="go">افتح${icon('arrowLeft')}</span></a>`).join('');
+  const cards = subs.map((sub) => `<div class="card" style="margin-top:12px">
+      <h3 style="margin:0 0 10px;font-size:16px">${esc(sub.name)}</h3>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;gap:8px">
+        ${sub.items.map((it) => `<li>
+          ${it.chapter ? `<p style="margin:0 0 4px;font-weight:600">${esc(it.chapter)}</p>` : ''}
+          ${(it.files || []).length ? `<p style="margin:0 0 4px;display:flex;gap:6px;flex-wrap:wrap">${it.files.map((f) => `<span class="chip">${esc(f)}</span>`).join('')}</p>` : ''}
+          ${(it.checks || []).length ? `<ul style="margin:0 0 4px;padding-inline-start:18px">${it.checks.map((c) => `<li>${esc(c.text)}</li>`).join('')}</ul>` : ''}
+          ${it.note ? `<p class="q-note">${esc(it.note)}</p>` : ''}
+        </li>`).join('')}
+      </ul>
+    </div>`).join('');
+  return `<section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('file')}</span>من خريطة المنهج الجديد 2027</h2><span class="hint">${subs.length} مادة · ${totalCh} شابتر</span></div>
+    <div class="links">${rows}</div>
+    ${cards}
+  </section>`;
+}
+
+function buildDoctorPage(d, nm) {
   const base = '../';
   CUR_BASE = base;
   const byCourse = new Map();
-  d.items.forEach((it) => { const k = it.owner.slug; if (!byCourse.has(k)) byCourse.set(k, { owner: it.owner, items: [] }); byCourse.get(k).items.push(it); });
+  (d ? d.items : []).forEach((it) => { const k = it.owner.slug; if (!byCourse.has(k)) byCourse.set(k, { owner: it.owner, items: [] }); byCourse.get(k).items.push(it); });
   const groups = [...byCourse.values()].sort((a, b) => years.findIndex((y) => y.id === a.owner.yearId) - years.findIndex((y) => y.id === b.owner.yearId));
-  const totalFiles = d.items.reduce((n, it) => n + it.n, 0);
-  const display = 'د. ' + d.display;
+  const display = 'د. ' + (d ? d.display : nm.label);
+  const nmChapters = nm ? [...nm.subjects.values()].reduce((n, sub) => n + sub.items.length, 0) : 0;
+  const chips = [];
+  if (nm) chips.push(`<span class="chip">${icon('file')}${nm.subjects.size} مادة · ${nmChapters} شابتر في المنهج الجديد</span>`);
+  if (d) chips.push(`<span class="chip">${icon('folder')}${groups.length} مادة · ${d.items.length} فولدر على الدرايف</span>`);
+  const subs = [];
+  if (nm) subs.push('شابتراته وملفاته من خريطة «المنهج الجديد 2027» للفرقة الرابعة.');
+  if (d) subs.push('وكل الفولدرات اللي اسمه مكتوب عليها في الدرايف، متجمعة حسب المادة — التجميع بالاسم المكتوب على الفولدر، فممكن يكون ناقص.');
   const body = `
-<section class="page-hero" style="padding-bottom:56px"><div class="wrap"><nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><span class="current">${esc(display)}</span></nav></div></section>
+<section class="page-hero" style="padding-bottom:56px"><div class="wrap"><nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><a href="${base}years/fourth.html">الفرقة الرابعة</a><span class="sep">/</span><span class="current">${esc(display)}</span></nav></div></section>
 <div class="wrap">
   <div class="course-head"><div class="main">
-    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="chip">${icon('folder')}${groups.length} مادة · ${d.items.length} فولدر</span></div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${chips.join('')}</div>
     <h1>${esc(display)}</h1>
-    <p class="sub">كل الفولدرات اللي اسم الدكتور مكتوب عليها في الدرايف، متجمعة حسب المادة. التجميع بالاسم المكتوب على الفولدر، فممكن يكون ناقص.</p>
+    <p class="sub">${subs.join(' ')}</p>
   </div></div>
 </div>
 <div class="wrap">
+  ${nm ? nmDoctorSection(nm, base) : ''}
   ${groups.map((g) => `<section class="block">
     <div class="block-head"><h2><span class="ic">${icon('folder')}</span>${esc(g.owner.name)}</h2><span class="hint">${esc(g.owner.yearName)}</span></div>
     <div class="links">${g.items.map((it) => `<a class="link-row" href="${base}folders/${it.id}.html">
@@ -2428,7 +2509,8 @@ function buildDoctorPage(d) {
 </div>`;
   return layout({ base, title: `${display} — ${site.title}`, active: '', body });
 }
-DOCTORS.forEach((d) => write(`doctors/${docSlug(d.key)}.html`, buildDoctorPage(d)));
+DOCTORS.forEach((d) => write(`doctors/${docSlug(d.key)}.html`, buildDoctorPage(d, NM_BY_SLUG.get(docSlug(d.key)) || null)));
+NMDOCS.filter((d) => !d.drive).forEach((d) => write(`doctors/${d.pageSlug}.html`, buildDoctorPage(null, d)));
 
 // ===== امتحن نفسك (المادة التجريبية: الديناميكا الحرارية 1، اتوافق على نشرها) =====
 const QUIZ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'quizzes.json'), 'utf8'));
