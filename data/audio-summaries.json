@@ -7,6 +7,23 @@
    "source": "PDF د. محمد السيد — AC Lecture (1)",
    "duration": "٤:٤٥",
    "bytes": 3428459
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — محاضرة ٢: العمليات السيكرومترية",
+   "src": "audio/ac2-mohamed-elsayed-lec2.mp3",
+   "source": "PDF د. محمد السيد — AC Lecture (2)",
+   "duration": "٤:٣٨",
+   "bytes": 3337867
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — تقدير حمل التبريد (Cooling Load Estimation)",
+   "src": "audio/ac2-cooling-load.mp3",
+   "source": "Air Conditioning copy — د. محمد السيد",
+   "duration": "٣:١٨",
+   "bytes": 2377396,
+   "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع."
   }
  ]
 }

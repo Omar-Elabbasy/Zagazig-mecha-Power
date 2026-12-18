@@ -919,6 +919,7 @@ function buildCoursePage(c, o) {
     ${audioSum.map((it) => `<div class="card" style="margin-top:12px">
       <h3 style="margin:0 0 6px;font-size:16px">${esc(it.title)}</h3>
       <p class="hint" style="margin:0 0 10px">المصدر: ${esc(it.source)} · المدة ${esc(it.duration)}</p>
+      ${it.note ? `<p class="hint" style="margin:0 0 10px;font-size:12px">${esc(it.note)}</p>` : ''}
       <audio controls preload="metadata" src="${base}${esc(it.src)}" style="width:100%"></audio>
     </div>`).join('')}
   </section></div>` : '';
