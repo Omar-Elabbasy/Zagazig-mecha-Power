@@ -2368,6 +2368,61 @@ const fmtDate = (d) => {
   return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || '');
 };
 
+// ===== آخر الإضافات + RSS (ستاتيك بالكامل) =====
+const SITE_URL = process.env.SITE_URL || 'https://omar-elabbasy.github.io/Zagazig-mecha-Power/';
+const AR_DATE = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || '')); return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || ''); };
+function buildNewPage() {
+  const base = '';
+  const groups = new Map();
+  NEWITEMS.forEach((it) => { if (!groups.has(it.date)) groups.set(it.date, []); groups.get(it.date).push(it); });
+  const dates = [...groups.keys()].sort((a, b) => (a < b ? 1 : -1));
+  const sections = dates.map((d) => `<section class="block">
+    <div class="block-head"><h2><span class="ic">${icon('file')}</span>${AR_DATE(d)}</h2><span class="hint">${groups.get(d).length} ملف</span></div>
+    <div class="links">${groups.get(d).map((it) => `<a class="link-row" href="folders/${it.folder}.html#f-${esc(it.fid)}">
+      <span class="ic">${icon('file')}</span>
+      <span class="txt"><b>${esc(it.name.replace(/(\.(pdf|pptx?|ppsx|docx?|xlsx?|csv|mp4|mov|m4v|webm|mkv|avi|mp3|m4a|zip|rar|7z|png|jpe?g|gif|txt|rtf))+$/i, ''))}</b><span>${esc(it.owner.name)}</span></span>
+      <span class="go">افتح${icon('arrowLeft')}</span></a>`).join('')}</div>
+  </section>`).join('');
+  const body = `
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs"><a href="index.html">الرئيسية</a><span class="sep">/</span><span class="current">آخر الإضافات</span></nav>
+    <h1>آخر الإضافات</h1>
+    <p class="lede">كل ملف جديد نزل على الموقع في آخر ${NEW_DAYS} يوم، مرتب بالأحدث. تقدر تشترك في التحديثات من خلال RSS: <a href="feed.xml">feed.xml</a></p>
+  </div>
+</section>
+<div class="wrap">${NEWITEMS.length ? sections : '<section class="block"><p class="hint">مفيش إضافات جديدة في الفترة الأخيرة.</p></section>'}</div>`;
+  return layout({ base, title: `آخر الإضافات — ${site.title}`, desc: `أحدث الملفات اللي اتضافت على موقع ميكانيكا باور الزقازيق في آخر ${NEW_DAYS} يوم.`, active: '', body });
+}
+function buildFeed() {
+  const items = NEWITEMS.slice(0, 60);
+  const updated = items.length ? `${items[0].date}T12:00:00Z` : new Date().toISOString();
+  const entries = items.map((it) => {
+    const link = `${SITE_URL}folders/${it.folder}.html#f-${it.fid}`;
+    return `  <entry>
+    <title>${esc(it.name)} — ${esc(it.owner.name)}</title>
+    <link href="${esc(link)}"/>
+    <id>${esc(link)}</id>
+    <updated>${it.date}T12:00:00Z</updated>
+    <summary>${esc(it.owner.name)} — ${esc(it.name)}</summary>
+  </entry>`;
+  }).join('\n');
+  return `<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
+  <title>${esc(site.title)} — آخر الإضافات</title>
+  <subtitle>${esc(site.description || '')}</subtitle>
+  <link href="${esc(SITE_URL)}feed.xml" rel="self"/>
+  <link href="${esc(SITE_URL)}new.html"/>
+  <id>${esc(SITE_URL)}</id>
+  <updated>${updated}</updated>
+  <author><name>Omar Elabbasy</name></author>
+${entries}
+</feed>
+`;
+}
+write('new.html', buildNewPage());
+write('feed.xml', buildFeed());
+
 // ===== صفحات الدكاترة (تجريبي: دكتور واحد بس لحد ما نراجع التجميع) =====
 const DOCTOR_MIN_FOLDERS = 4; // الدكاترة اللي ليهم 4 فولدرات أو أكتر (موافقة صاحب الموقع)
 const DOC_HOLD_YEARS = new Set(['fourth']); // الفرقة الرابعة مستنية توجيهات صاحب الموقع
