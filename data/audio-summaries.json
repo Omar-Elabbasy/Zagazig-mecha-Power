@@ -1,96 +1,144 @@
 {
-  "altbryd-wtkyyf-alhwa-2": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — محاضرة ١: سيكرومتري",
-      "src": "audio/ac2-mohamed-elsayed-lec1.mp3",
-      "source": "PDF د. محمد السيد — AC Lecture (1)",
-      "duration": "٤:٤٥",
-      "bytes": 3428459
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — محاضرة ٢: العمليات السيكرومترية",
-      "src": "audio/ac2-mohamed-elsayed-lec2.mp3",
-      "source": "PDF د. محمد السيد — AC Lecture (2)",
-      "duration": "٤:٣٨",
-      "bytes": 3337867
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — تقدير حمل التبريد (Cooling Load Estimation)",
-      "src": "audio/ac2-cooling-load.mp3",
-      "source": "Air Conditioning copy — د. محمد السيد",
-      "duration": "٣:١٨",
-      "bytes": 2377396,
-      "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع."
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — مسائل تصميم الدكتات (Duct Design Problems)",
-      "src": "audio/ac2-duct-problems.mp3",
-      "source": "Duct Design Problems — د. محمد السيد",
-      "duration": "٣:٤٢",
-      "bytes": 2666415
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — أسايمنت حمل التبريد (١)",
-      "src": "audio/ac2-assignment1.mp3",
-      "source": "Assignment (1) Cooling Load — د. محمد السيد",
-      "duration": "٤:٢٤",
-      "bytes": 3168907
-    }
-  ],
-  "dynamyka-almwaea-alhsabyh": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — الفصل ٤: تحليل الاستقرار (von Neumann)",
-      "src": "audio/cfd-ch4-stability.mp3",
-      "source": "Ch_04 — د. محمد برعي",
-      "duration": "٤:٠٢",
-      "bytes": 2904965
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — تصنيف المعادلات ونوع السريان",
-      "src": "audio/cfd-flow-classification.mp3",
-      "source": "Intro (المرجع) — د. برعي",
-      "duration": "٣:٠٩",
-      "bytes": 2267996
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — رتبة الدقة (Order of Accuracy)",
-      "src": "audio/cfd-order-of-accuracy.mp3",
-      "source": "Order_of_accuracy — د. برعي",
-      "duration": "٢:١٦",
-      "bytes": 1635101
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — اللي بيتكرر في الفاينل (من ورقة ٢٠٢٢)",
-      "src": "audio/cfd-final2022-patterns.mp3",
-      "source": "Final-2022",
-      "duration": "٣:٣٢",
-      "bytes": 2546356
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — الفصل ١: تصنيف المعادلات",
-      "src": "audio/cfd-ch1-classification.mp3",
-      "source": "محاضرات د. مفرح ch1",
-      "duration": "٥:٠٩",
-      "bytes": 3712776,
-      "note": "فيه تفصيلة واحدة في تركيب المقدار R (ص ١٠–١١) محتاجة تتأكد من المحاضرة نفسها"
-    },
-    {
-      "n": 6,
-      "title": "ملخص صوتي — الفصل ٢: الفروق المحدودة",
-      "src": "audio/cfd-ch2-finite-difference.mp3",
-      "source": "محاضرات د. مفرح ch2",
-      "duration": "٣:٥١",
-      "bytes": 2769860
-    }
-  ]
+ "altbryd-wtkyyf-alhwa-2": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — محاضرة ١: سيكرومتري",
+   "src": "audio/ac2-mohamed-elsayed-lec1.mp3",
+   "source": "PDF د. محمد السيد — AC Lecture (1)",
+   "duration": "٤:٤٥",
+   "bytes": 3428459
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — محاضرة ٢: العمليات السيكرومترية",
+   "src": "audio/ac2-mohamed-elsayed-lec2.mp3",
+   "source": "PDF د. محمد السيد — AC Lecture (2)",
+   "duration": "٤:٣٨",
+   "bytes": 3337867
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — تقدير حمل التبريد (Cooling Load Estimation)",
+   "src": "audio/ac2-cooling-load.mp3",
+   "source": "Air Conditioning copy — د. محمد السيد",
+   "duration": "٣:١٨",
+   "bytes": 2377396,
+   "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع."
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — مسائل تصميم الدكتات (Duct Design Problems)",
+   "src": "audio/ac2-duct-problems.mp3",
+   "source": "Duct Design Problems — د. محمد السيد",
+   "duration": "٣:٤٢",
+   "bytes": 2666415
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — أسايمنت حمل التبريد (١)",
+   "src": "audio/ac2-assignment1.mp3",
+   "source": "Assignment (1) Cooling Load — د. محمد السيد",
+   "duration": "٤:٢٤",
+   "bytes": 3168907
+  }
+ ],
+ "dynamyka-almwaea-alhsabyh": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — الفصل ٤: تحليل الاستقرار (von Neumann)",
+   "src": "audio/cfd-ch4-stability.mp3",
+   "source": "Ch_04 — د. محمد برعي",
+   "duration": "٤:٠٢",
+   "bytes": 2904965
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — تصنيف المعادلات ونوع السريان",
+   "src": "audio/cfd-flow-classification.mp3",
+   "source": "Intro (المرجع) — د. برعي",
+   "duration": "٣:٠٩",
+   "bytes": 2267996
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — رتبة الدقة (Order of Accuracy)",
+   "src": "audio/cfd-order-of-accuracy.mp3",
+   "source": "Order_of_accuracy — د. برعي",
+   "duration": "٢:١٦",
+   "bytes": 1635101
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — اللي بيتكرر في الفاينل (من ورقة ٢٠٢٢)",
+   "src": "audio/cfd-final2022-patterns.mp3",
+   "source": "Final-2022",
+   "duration": "٣:٣٢",
+   "bytes": 2546356
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — الفصل ١: تصنيف المعادلات",
+   "src": "audio/cfd-ch1-classification.mp3",
+   "source": "محاضرات د. مفرح ch1",
+   "duration": "٥:٠٩",
+   "bytes": 3712776,
+   "note": "فيه تفصيلة واحدة في تركيب المقدار R (ص ١٠–١١) محتاجة تتأكد من المحاضرة نفسها"
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — الفصل ٢: الفروق المحدودة",
+   "src": "audio/cfd-ch2-finite-difference.mp3",
+   "source": "محاضرات د. مفرح ch2",
+   "duration": "٣:٥١",
+   "bytes": 2769860
+  },
+  {
+   "n": 7,
+   "title": "ملخص صوتي — الفصل ٣: المعادلات المكافئة",
+   "src": "audio/cfd-ch3-parabolic-schemes.mp3",
+   "source": "سلايدات CH3 CFD",
+   "duration": "٤:٢٧",
+   "bytes": 3209658
+  },
+  {
+   "n": 8,
+   "title": "ملخص صوتي — الشيت ١: تصنيف المعادلات",
+   "src": "audio/cfd-sheet1-classification.mp3",
+   "source": "الشيت ١ (ص ٤٣–٤٧)",
+   "duration": "٣:٥٠",
+   "bytes": 2761396
+  },
+  {
+   "n": 9,
+   "title": "ملخص صوتي — الشيت ٢: الفروق المحدودة",
+   "src": "audio/cfd-sheet2-finite-differences.mp3",
+   "source": "الشيت ٢ (ص ٨٣–٨٦)",
+   "duration": "٤:٤٤",
+   "bytes": 3413726
+  },
+  {
+   "n": 10,
+   "title": "ملخص صوتي — الشيت ٣: الحل العددي للمكافئة",
+   "src": "audio/cfd-sheet3-parabolic-numerical.mp3",
+   "source": "الشيت ٣ (ص ١٢٣–١٢٧)",
+   "duration": "٤:٠٩",
+   "bytes": 2993677
+  },
+  {
+   "n": 11,
+   "title": "ملخص صوتي — الشيت ٤: استقرار فون نويمان",
+   "src": "audio/cfd-sheet4-von-neumann.mp3",
+   "source": "الشيت ٤ (ص ١٧٥–١٧٧)",
+   "duration": "٤:١١",
+   "bytes": 3013739
+  },
+  {
+   "n": 12,
+   "title": "ملخص صوتي — الشيت ٥: الحالة المستقرة ودالة التيار",
+   "src": "audio/cfd-sheet5-elliptic-streamfunction.mp3",
+   "source": "الشيت ٥ (ص ٢٠٦–٢٠٩)",
+   "duration": "٤:٠٨",
+   "bytes": 2978317
+  }
+ ]
 }
