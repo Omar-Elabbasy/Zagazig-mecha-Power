@@ -2369,7 +2369,7 @@ const fmtDate = (d) => {
 };
 
 // ===== آخر الإضافات + RSS (ستاتيك بالكامل) =====
-const SITE_URL = process.env.SITE_URL || 'https://omar-elabbasy.github.io/Zagazig-mecha-Power/';
+const SITE_URL = process.env.SITE_URL || decodeURIComponent(FB_SHARE.split('u=')[1]); // نفس الهوست بتاع المشاركة، مفيش كتابة بالإيد
 const AR_DATE = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || '')); return m ? `${m[3]}/${m[2]}/${m[1]}` : String(d || ''); };
 function buildNewPage() {
   const base = '';

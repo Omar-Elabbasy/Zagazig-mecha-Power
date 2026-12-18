@@ -67,16 +67,17 @@
     <p>تطبيق «ميكانيكا باور الزقازيق» بيعرض موقع مواد قسم هندسة القوى الميكانيكية، كلية الهندسة، جامعة الزقازيق. التطبيق مش بيجمع أي بيانات شخصية عن المستخدم، ومفيش فيه حسابات ولا تسجيل ولا إعلانات ولا أدوات تحليل.</p>
 
     <h2>١. البيانات اللي بتتجمع</h2>
-    <p>مفيش. التطبيق مش بيطلب أي بيانات شخصية، ومش بيبعت أي حاجة عنك لأي سيرفر.</p>
+    <p>التطبيق مش بيطلب منك أي بيانات شخصية: مفيش حسابات، مفيش تسجيل، مفيش إعلانات، ومفيش أدوات تحليل زيارات زي Google Analytics. الحاجة الوحيدة اللي بتتبعت لخدمة خارجية هي <b>عدّاد الزيارات</b>: كل صفحة مادة فيها رقم زيارات (زي اللي ظاهر في الهيدر)، والرقم ده بيتجاب من خدمة عدّ حرة اسمها abacus.jasoncameron.dev. الموقع بيبعت لها طلب واحد فيه كود الصفحة بس (اسم المادة مثلًا)، مفيش فيه أي حاجة عنك: لا اسم، ولا بيانات جهاز، ولا موقع. الخدمة بترجّع الرقم وبيتعرض في الصفحة، ولو الخدمة وقعت الرقم بيختفي والصفحة بتشتغل عادي.</p>
 
     <h2>٢. اللي بيتخزن على جهازك</h2>
-    <p>اختياراتك في الموقع (الفرقة الدراسية، الوضع الليلي، المواد والملفات اللي في المفضلة) بتتخزن على جهازك نفسه باستخدام تخزين المتصفح داخل التطبيق، وبتفضل على جهازك بس. مش بتتبعت لأي مكان، ومحدش غيرك يقدر يشوفها.</p>
+    <p>اختياراتك في الموقع (الفرقة الدراسية، الوضع الليلي، المواد والملفات اللي في المفضلة، وآخر ملفات فتحتها) بتتخزن على جهازك نفسه في تخزين المتصفح (localStorage) جوه التطبيق، وبتفضل على جهازك بس، ومش بتتبعت لأي سيرفر. الموقع نفسه مش بيحط كوكيز (cookies) من عنده.</p>
 
     <h2>٣. الأذونات</h2>
     <p>التطبيق مش بيطلب أي إذن: لا كاميرا، لا موقع، لا إشعارات، لا تخزين خارجي.</p>
 
     <h2>٤. المحتوى والخدمات الخارجية</h2>
-    <p>صفحات الموقع بتتحمّل من استضافة الموقع، والفيديوهات بتتفتح من يوتيوب. الخدمات دي بتسجل زياراتها زي أي موقع على الإنترنت، وده بره نطاق التطبيق وليست ليه سيطرة عليه. لينكات فيسبوك ويوتيوب وواتساب بتفتح في المتصفح أو في تطبيقها.</p>
+    <p>صفحات الموقع بتتحمّل من استضافة GitHub Pages. الفيديوهات بتتفتح من يوتيوب جوه الصفحة (youtube-nocookie.com)، والصور المصغرة من i.ytimg.com. يوتيوب ممكن يحط كوكيز طرف تالت أو يسجّل المشاهدة حسب إعدادات متصفحك، وده بره نطاق التطبيق. لينكات فيسبوك وواتساب ودرايف بتفتح في المتصفح أو في تطبيقها هي، وكل خدمة بتطبّق سياستها هي.</p>
+    <p><b>عن الكوكيز:</b> التطبيق نفسه مش بيحط كوكيز، لكن المتصفح أو الـWebView اللي بيفتح التطبيق ممكن يسمح بكوكيز الطرف التالت بتاعة يوتيوب. تقدر تمنعها من إعدادات المتصفح أو من إعدادات النظام، والموقع هيشتغل عادي.</p>
 
     <h2>٥. الأطفال</h2>
     <p>التطبيق محتوى تعليمي لطلاب الجامعة، ومش موجّه للأطفال، ومش بيجمع بيانات من أي حد في أي سن.</p>
@@ -89,7 +90,7 @@
 
     <div class="pp-en">
       <h2>Privacy Policy (English summary)</h2>
-      <p>The «Mechanical Power Zagazig» app shows the department's study-materials website. The app collects no personal data, has no accounts, no ads, no analytics and requests no permissions. Your choices (study year, dark mode, favourites) are stored only on your device. Content is loaded from the website's host and videos from YouTube, which log requests as any website does. No server-side data exists, so there is nothing to delete remotely; clearing the app's data or uninstalling removes local settings. Contact: omarelabbasy626@gmail.com</p>
+      <p>The «Mechanical Power Zagazig» app shows the department's study-materials website. No accounts, no ads, no analytics tools, no personal data collected, no permissions requested. A free visit counter (abacus.jasoncameron.dev) receives one request per page containing only the page key — no name, device or location data. Your choices (study year, dark mode, favourites, recently opened files) are stored only on your device in localStorage; the app sets no cookies of its own. Pages are served by GitHub Pages; videos are embedded from YouTube (youtube-nocookie.com), which may set third-party cookies depending on your browser or WebView settings — you can block them in browser or system settings and the site keeps working. Facebook, WhatsApp and Drive links open in the browser or their own apps. Nothing is stored on a server, so there is nothing to delete remotely; clearing app data or uninstalling removes local settings. Contact: omarelabbasy626@gmail.com</p>
     </div>
   </div>
 </main>
