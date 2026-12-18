@@ -41,5 +41,39 @@
    "duration": "٤:٢٤",
    "bytes": 3168907
   }
+ ],
+ "dynamyka-almwaea-alhsabyh": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — الفصل ٤: تحليل الاستقرار (von Neumann)",
+   "src": "audio/cfd-ch4-stability.mp3",
+   "source": "Ch_04 — د. محمد برعي",
+   "duration": "٤:٠٢",
+   "bytes": 2904965
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — تصنيف المعادلات ونوع السريان",
+   "src": "audio/cfd-flow-classification.mp3",
+   "source": "Intro (المرجع) — د. برعي",
+   "duration": "٣:٠٩",
+   "bytes": 2267996
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — رتبة الدقة (Order of Accuracy)",
+   "src": "audio/cfd-order-of-accuracy.mp3",
+   "source": "Order_of_accuracy — د. برعي",
+   "duration": "٢:١٦",
+   "bytes": 1635101
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — اللي بيتكرر في الفاينل (من ورقة ٢٠٢٢)",
+   "src": "audio/cfd-final2022-patterns.mp3",
+   "source": "Final-2022",
+   "duration": "٣:٣٢",
+   "bytes": 2546356
+  }
  ]
 }
