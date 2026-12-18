@@ -913,6 +913,15 @@ function buildCoursePage(c, o) {
   const entry = o.entry || null;
   const nf = courseNewFiles(c);
   const nmDocs = (typeof NM_BY_COURSE !== 'undefined' ? NM_BY_COURSE.get(courseSlug(c)) : null) || [];
+  const audioSum = AUDIO_SUM[courseSlug(c)] || [];
+  const audioSumBlock = audioSum.length ? `<div class="wrap"><section class="block" id="audio">
+    <div class="block-head"><h2><span class="ic">${icon('play')}</span>ملخصات صوتية</h2><span class="hint">${audioSum.length} محاضرة</span></div>
+    ${audioSum.map((it) => `<div class="card" style="margin-top:12px">
+      <h3 style="margin:0 0 6px;font-size:16px">${esc(it.title)}</h3>
+      <p class="hint" style="margin:0 0 10px">المصدر: ${esc(it.source)} · المدة ${esc(it.duration)}</p>
+      <audio controls preload="metadata" src="${base}${esc(it.src)}" style="width:100%"></audio>
+    </div>`).join('')}
+  </section></div>` : '';
   const nmDocsBlock = nmDocs.length ? `<div class="wrap"><section class="block"><div class="block-head"><h2><span class="ic">${icon('file')}</span>الدكاترة</h2><span class="hint">من خريطة المنهج الجديد 2027</span></div><div class="links">${nmDocs.map((d) => `<a class="link-row" href="${base}doctors/${d.slug}.html"><span class="ic">${icon('file')}</span><span class="txt"><b>د. ${esc(d.name)}</b><span>شابتراته وملفاته في المادة دي</span></span><span class="go">افتح${icon('arrowLeft')}</span></a>`).join('')}</div></section></div>` : '';
   const nfShow = nf.slice(0, 8);
   const newBlock = nf.length ? `<div class="wrap"><section class="new-in-course">
@@ -1206,7 +1215,6 @@ ${SALAH}
   </div>
 </section>
 
-${nmDocsBlock}
 
 <div class="wrap">
   <div class="course-head">
@@ -1238,6 +1246,8 @@ ${nmDocsBlock}
   </div>
   ${gradesLine(gradeData)}
 </div>
+${nmDocsBlock}
+${audioSumBlock}
 
 <div class="wrap">
   <div class="course-search">
@@ -2473,6 +2483,7 @@ DOCTORS.forEach((d) => {
 });
 
 // ===== خريطة «المنهج الجديد 2027»: تجميع لكل دكتور =====
+const AUDIO_SUM = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'audio-summaries.json'), 'utf8')); } catch { return {}; } })();
 const NEWMAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'newmap.json'), 'utf8'));
 const NM_COURSE = { 'محطات القوى': 'mhtat-altaqh', 'تبريد وتكييف 2': 'altbryd-wtkyyf-alhwa-2', 'CFD': 'dynamyka-almwaea-alhsabyh', 'تربو': null };
 const docLabel = (v) => String(v || '').replace(/^دكتور\s*/, '').replace(/^د\.?\s*/, '').replace(/\s+/g, ' ').trim();
