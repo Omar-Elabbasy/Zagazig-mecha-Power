@@ -158,6 +158,98 @@
    "duration": "٥:٠٧",
    "bytes": 3684250,
    "note": "المعادلات هنا بالوصف مش بالصيغة — راجع صيغة الطلمبة من الملاحظة نفسها"
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — إعادة التسخين (Reheat)",
+   "src": "audio/pp-reheat.mp3",
+   "source": "د. زقلط + Rankin Cycle",
+   "duration": "٣:٤٥",
+   "bytes": 2705599
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — التسخين المتجدد (Regeneration)",
+   "src": "audio/pp-regeneration.mp3",
+   "source": "د. زقلط + م. أكمل",
+   "duration": "٣:٥٥",
+   "bytes": 2820329,
+   "note": "ترتيب الضغوط في تشكيل مفتوح+مغلق+إعادة تسخين موصوف بالكلام مش بالرقم"
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — الغلاية: نظري",
+   "src": "audio/pp-steam-boiler-theory.mp3",
+   "source": "ملخص د. زقلط (خط يد)",
+   "duration": "٥:٤٣",
+   "bytes": 4112136,
+   "note": "حد الضغط في مقارنة أنابيب النار/الماء غير مقروء بيقين في الأصل — الشرح على الاتجاه العام"
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — دورة الغاز (Brayton)",
+   "src": "audio/pp-gas-turbine-brayton.mp3",
+   "source": "د. محمد خيري",
+   "duration": "٣:٠٦",
+   "bytes": 2238216
+  },
+  {
+   "n": 7,
+   "title": "ملخص صوتي — الدورة المركبة",
+   "src": "audio/pp-combined-cycle.mp3",
+   "source": "مقدمة + مسألة A combined gas turbine",
+   "duration": "٢:٥٠",
+   "bytes": 2036028
+  }
+ ],
+ "aalat-almwaea-2": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — مقدمة وتصنيف الآلات التوربينية",
+   "src": "audio/turbo2-intro-turbomachinery.mp3",
+   "source": "lec1 — د. جبران",
+   "duration": "٣:٢٠",
+   "bytes": 2403101
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — الضاغط الطارد المركزي",
+   "src": "audio/turbo2-centrifugal-compressor.mp3",
+   "source": "Lect 2 — د. جبران",
+   "duration": "٣:٤٦",
+   "bytes": 2707480
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — الضاغط المحوري",
+   "src": "audio/turbo2-axial-compressor.mp3",
+   "source": "Lect 3 — د. جبران",
+   "duration": "٣:٤٧",
+   "bytes": 2728796
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — التربينة المحورية",
+   "src": "audio/turbo2-axial-turbine.mp3",
+   "source": "Lect 4 — د. جبران",
+   "duration": "٣:٣٧",
+   "bytes": 2599019
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — التربينة القطرية",
+   "src": "audio/turbo2-radial-turbine.mp3",
+   "source": "Lect 6 — د. جبران",
+   "duration": "٢:٣٠",
+   "bytes": 1802180
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — المطابقة (Matching)",
+   "src": "audio/turbo2-matching.mp3",
+   "source": "Lect 7 — د. جبران",
+   "duration": "٣:٠٩",
+   "bytes": 2268309
   }
  ]
 }
