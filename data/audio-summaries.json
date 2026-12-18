@@ -24,6 +24,22 @@
    "duration": "٣:١٨",
    "bytes": 2377396,
    "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع."
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — مسائل تصميم الدكتات (Duct Design Problems)",
+   "src": "audio/ac2-duct-problems.mp3",
+   "source": "Duct Design Problems — د. محمد السيد",
+   "duration": "٣:٤٢",
+   "bytes": 2666415
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — أسايمنت حمل التبريد (١)",
+   "src": "audio/ac2-assignment1.mp3",
+   "source": "Assignment (1) Cooling Load — د. محمد السيد",
+   "duration": "٤:٢٤",
+   "bytes": 3168907
   }
  ]
 }
