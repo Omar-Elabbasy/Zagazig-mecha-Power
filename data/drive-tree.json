@@ -8538,6 +8538,12 @@
      "kind": "folder"
     },
     {
+     "id": "1QqAmKJGh51R88XqdS0rfW0R6PIGKL4e3",
+     "name": "Recordings",
+     "url": "https://drive.google.com/drive/folders/1QqAmKJGh51R88XqdS0rfW0R6PIGKL4e3",
+     "kind": "folder"
+    },
+    {
      "id": "1H01KiBJQ2AoAwX3yDzgdtlyH1n0nyXPA",
      "name": "Sec 1",
      "url": "https://drive.google.com/drive/folders/1H01KiBJQ2AoAwX3yDzgdtlyH1n0nyXPA",
@@ -11055,6 +11061,12 @@
      "kind": "file"
     },
     {
+     "id": "12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
+     "name": "زززززززززززززززززتونه .pdf",
+     "url": "https://drive.google.com/file/d/12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
+     "kind": "file"
+    },
+    {
      "id": "1q42eSe2ceocYMbSAVWl1eQKwkqjAw0Hw/view",
      "name": "محطات طاقة.pdf",
      "url": "https://drive.google.com/file/d/1q42eSe2ceocYMbSAVWl1eQKwkqjAw0Hw/view",
@@ -11679,7 +11691,20 @@
      "kind": "folder"
     }
    ],
-   "files": []
+   "files": [
+    {
+     "id": "15tr99a7j-T0slXmu4tudwSTMdVHWGTGh/view",
+     "name": "CFD final Yahia Hany.pdf",
+     "url": "https://drive.google.com/file/d/15tr99a7j-T0slXmu4tudwSTMdVHWGTGh/view",
+     "kind": "file"
+    },
+    {
+     "id": "1IwfqtExo4AhlsEowsRhusCfpKyFUGlIX/view",
+     "name": "مراجعة cfd.pdf",
+     "url": "https://drive.google.com/file/d/1IwfqtExo4AhlsEowsRhusCfpKyFUGlIX/view",
+     "kind": "file"
+    }
+   ]
   },
   "1lWj30X_azmM9y2LJ8dMtV-HQaBwa1bt9": {
    "id": "1lWj30X_azmM9y2LJ8dMtV-HQaBwa1bt9",
@@ -11757,6 +11782,12 @@
    "depth": 3,
    "folders": [
     {
+     "id": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
+     "name": "درايف (م ضياء) 2027",
+     "url": "https://drive.google.com/drive/folders/1z0xflvae716gK-zFXewWWmHxE8gui7pF",
+     "kind": "folder"
+    },
+    {
      "id": "1-CmUszzGnuWjyQqWZGTngQUD_wnIbLMD",
      "name": "م. محمد هشام",
      "url": "https://drive.google.com/drive/folders/1-CmUszzGnuWjyQqWZGTngQUD_wnIbLMD",
@@ -11809,12 +11840,6 @@
      "kind": "folder"
     },
     {
-     "id": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-     "name": "درايف المعيد (م ضياء) 2027",
-     "url": "https://drive.google.com/drive/folders/1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-     "kind": "folder"
-    },
-    {
      "id": "1X0qvmAeHGCU2sREnqfnTQTxsa3JiiKNL",
      "name": "سكشن",
      "url": "https://drive.google.com/drive/folders/1X0qvmAeHGCU2sREnqfnTQTxsa3JiiKNL",
@@ -11827,21 +11852,9 @@
      "kind": "folder"
     },
     {
-     "id": "1rJRrugSsK0bmgIvLUtIIM2x1UhJrDsAN",
-     "name": "فيديوهات دكتور اسلام الجزء بتاعه",
-     "url": "https://drive.google.com/drive/folders/1rJRrugSsK0bmgIvLUtIIM2x1UhJrDsAN",
-     "kind": "folder"
-    },
-    {
      "id": "1W6pMMJpVteOE2deltAYZu5It0p9ubbZH",
      "name": "محاضرات",
      "url": "https://drive.google.com/drive/folders/1W6pMMJpVteOE2deltAYZu5It0p9ubbZH",
-     "kind": "folder"
-    },
-    {
-     "id": "1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
-     "name": "مرجع",
-     "url": "https://drive.google.com/drive/folders/1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
      "kind": "folder"
     }
    ],
@@ -11851,8 +11864,8 @@
    "id": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
    "name": "درايف المعيد (م ضياء) 2027",
    "url": "https://drive.google.com/drive/folders/1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "parent": "14OvaCkmr2jMYBdGQcR7BWe7EL0W6OQ-7",
-   "depth": 3,
+   "parent": "1X0qvmAeHGCU2sREnqfnTQTxsa3JiiKNL",
+   "depth": 4,
    "folders": [
     {
      "id": "1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
@@ -12043,6 +12056,12 @@
      "name": "د.رضا",
      "url": "https://drive.google.com/drive/folders/15zZQapNfk3e_hhSCEkHRvBiUExq4byuQ",
      "kind": "folder"
+    },
+    {
+     "id": "1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
+     "name": "مرجع",
+     "url": "https://drive.google.com/drive/folders/1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
+     "kind": "folder"
     }
    ],
    "files": []
@@ -12051,8 +12070,8 @@
    "id": "1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
    "name": "مرجع",
    "url": "https://drive.google.com/drive/folders/1bSYvuk47Gm6RcbByfyeuy4fXwZ9-HMOZ",
-   "parent": "14OvaCkmr2jMYBdGQcR7BWe7EL0W6OQ-7",
-   "depth": 3,
+   "parent": "1W6pMMJpVteOE2deltAYZu5It0p9ubbZH",
+   "depth": 4,
    "folders": [],
    "files": [
     {
@@ -31780,7 +31799,14 @@
      "kind": "folder"
     }
    ],
-   "files": []
+   "files": [
+    {
+     "id": "1z8aK0dTLbAXjy0NjTw_GY_KZbDfGnTEV/view",
+     "name": "CFD_MPE424_Chapters_1_2_3_5_6.pdf",
+     "url": "https://drive.google.com/file/d/1z8aK0dTLbAXjy0NjTw_GY_KZbDfGnTEV/view",
+     "kind": "file"
+    }
+   ]
   },
   "1UCoMH6Gw13pAa4ZbHz64_Pw-WOjuBNXi": {
    "id": "1UCoMH6Gw13pAa4ZbHz64_Pw-WOjuBNXi",
@@ -32580,15 +32606,27 @@
      "kind": "file"
     },
     {
-     "id": "1yxBp3i0jsmofdYPHH4KCuexhjVoIqsZD/view",
-     "name": "Final 2020.pdf",
-     "url": "https://drive.google.com/file/d/1yxBp3i0jsmofdYPHH4KCuexhjVoIqsZD/view",
+     "id": "1AqUrs1rhzvm49zknszCrBA0urCaH04wI/view",
+     "name": "Final 2019_2020.pdf",
+     "url": "https://drive.google.com/file/d/1AqUrs1rhzvm49zknszCrBA0urCaH04wI/view",
      "kind": "file"
     },
     {
-     "id": "1HhYVQt0Z64sKXfEd7-kqlyTpAf5H280G/view",
-     "name": "final 2024.mp4",
-     "url": "https://drive.google.com/file/d/1HhYVQt0Z64sKXfEd7-kqlyTpAf5H280G/view",
+     "id": "1BkxUvkR_n-59_qm15yhykAINc7Oq8N5K/view",
+     "name": "Final 2021_2022.pdf",
+     "url": "https://drive.google.com/file/d/1BkxUvkR_n-59_qm15yhykAINc7Oq8N5K/view",
+     "kind": "file"
+    },
+    {
+     "id": "1iCHiSJ3yuM19XNbY4xzFriXv2dCuPbRw/view",
+     "name": "Final 2024_2025.pdf",
+     "url": "https://drive.google.com/file/d/1iCHiSJ3yuM19XNbY4xzFriXv2dCuPbRw/view",
+     "kind": "file"
+    },
+    {
+     "id": "1aSV9a3ix5LbH-dqbsHUwzo1BAuN9WpPU/view",
+     "name": "Final 2025_2026.pdf",
+     "url": "https://drive.google.com/file/d/1aSV9a3ix5LbH-dqbsHUwzo1BAuN9WpPU/view",
      "kind": "file"
     },
     {
@@ -32624,21 +32662,9 @@
    "folders": [],
    "files": [
     {
-     "id": "1CnS7kaJxIyvGhaM11MJtZ8XUOEjdIlbL/view",
-     "name": "CFD Mid 2027.pdf",
-     "url": "https://drive.google.com/file/d/1CnS7kaJxIyvGhaM11MJtZ8XUOEjdIlbL/view",
-     "kind": "file"
-    },
-    {
      "id": "13HjC_Sm_OT-5FSBeVDzCjT9aVOzLs390/view",
      "name": "mid 2018.pdf",
      "url": "https://drive.google.com/file/d/13HjC_Sm_OT-5FSBeVDzCjT9aVOzLs390/view",
-     "kind": "file"
-    },
-    {
-     "id": "1tDbNDDVHWW372o5zIsU2Nsg5f4poM3JB/view",
-     "name": "mid 2019-2020.pdf",
-     "url": "https://drive.google.com/file/d/1tDbNDDVHWW372o5zIsU2Nsg5f4poM3JB/view",
      "kind": "file"
     },
     {
@@ -32648,21 +32674,33 @@
      "kind": "file"
     },
     {
+     "id": "1tDbNDDVHWW372o5zIsU2Nsg5f4poM3JB/view",
+     "name": "mid 2020.pdf",
+     "url": "https://drive.google.com/file/d/1tDbNDDVHWW372o5zIsU2Nsg5f4poM3JB/view",
+     "kind": "file"
+    },
+    {
+     "id": "1yeaWIpTMj2TN7A6pbjWpy15RKzrQWG7e/view",
+     "name": "mid 2022.pdf",
+     "url": "https://drive.google.com/file/d/1yeaWIpTMj2TN7A6pbjWpy15RKzrQWG7e/view",
+     "kind": "file"
+    },
+    {
      "id": "16HWxHXxUR5-Y4sgkekz92c3GWDfub6Ti/view",
      "name": "mid 2023.pdf",
      "url": "https://drive.google.com/file/d/16HWxHXxUR5-Y4sgkekz92c3GWDfub6Ti/view",
      "kind": "file"
     },
     {
-     "id": "1yeaWIpTMj2TN7A6pbjWpy15RKzrQWG7e/view",
-     "name": "mid-2022.pdf",
-     "url": "https://drive.google.com/file/d/1yeaWIpTMj2TN7A6pbjWpy15RKzrQWG7e/view",
+     "id": "18nEuV36cX3u1_0ZG-BKfo3Rqk9JQtrkv/view",
+     "name": "Mid 2026 solution.pdf",
+     "url": "https://drive.google.com/file/d/18nEuV36cX3u1_0ZG-BKfo3Rqk9JQtrkv/view",
      "kind": "file"
     },
     {
-     "id": "1QttmzFvctqM4KE7AS-9yPp465KeURc87/view",
-     "name": "مراجعة cfd.pdf",
-     "url": "https://drive.google.com/file/d/1QttmzFvctqM4KE7AS-9yPp465KeURc87/view",
+     "id": "1CnS7kaJxIyvGhaM11MJtZ8XUOEjdIlbL/view",
+     "name": "Mid 2027.pdf",
+     "url": "https://drive.google.com/file/d/1CnS7kaJxIyvGhaM11MJtZ8XUOEjdIlbL/view",
      "kind": "file"
     }
    ]
@@ -32896,7 +32934,7 @@
    "name": "03.Exams",
    "url": "https://drive.google.com/drive/folders/1x8uCck1bEpqhzQV2emd4E22VPPjQLp6B",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [
     {
      "id": "1x3Xx4L-qDE_95XSziQdMzc6f8QYdDDkj",
@@ -32918,7 +32956,7 @@
    "name": "02.References",
    "url": "https://drive.google.com/drive/folders/1CntGfguVepvA7qWMDlFWGpEo-Ln-nWXP",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -32940,7 +32978,7 @@
    "name": "Eng Ahmed Abdelsalam work",
    "url": "https://drive.google.com/drive/folders/1rdtL5sp6_Ym_94H-9DlNMsQZHwlRjfA-",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -32986,7 +33024,7 @@
    "name": "01.Lecs",
    "url": "https://drive.google.com/drive/folders/1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [
     {
      "id": "1XBwUkBIzJYCOfw2gANiTaG79jl-IJMgQ",
@@ -33093,6 +33131,24 @@
    "folders": [],
    "files": [
     {
+     "id": "1xTMYaoKLDeZkbGpfidP1GWMgdkzFQT1j/view",
+     "name": "lec1.pdf",
+     "url": "https://drive.google.com/file/d/1xTMYaoKLDeZkbGpfidP1GWMgdkzFQT1j/view",
+     "kind": "file"
+    },
+    {
+     "id": "1-hFyuLO2PLaMje02lqdjLyqENDPPiO6f/view",
+     "name": "lec2.pdf",
+     "url": "https://drive.google.com/file/d/1-hFyuLO2PLaMje02lqdjLyqENDPPiO6f/view",
+     "kind": "file"
+    },
+    {
+     "id": "1LVVZkkn0LNRuOR3qZMmrJ4hkihtb1zuC/view",
+     "name": "lec3.pdf",
+     "url": "https://drive.google.com/file/d/1LVVZkkn0LNRuOR3qZMmrJ4hkihtb1zuC/view",
+     "kind": "file"
+    },
+    {
      "id": "1DkZPTp0cEeWA8ia959KvZKAVZCaWXy31/view",
      "name": "د محمد برعي ٢ .pdf",
      "url": "https://drive.google.com/file/d/1DkZPTp0cEeWA8ia959KvZKAVZCaWXy31/view",
@@ -33112,7 +33168,14 @@
    "url": "https://drive.google.com/drive/folders/1ZrA4WBg-UUPRWovQ27NGVKoHsjyJlfh3",
    "parent": "122QVW-WkF-Ot9FXdd5WPUR6dH64xUpZw",
    "depth": 4,
-   "folders": [],
+   "folders": [
+    {
+     "id": "1QR9wGC2JjUv1HdVFfzKrWntXs2Z8_Drl",
+     "name": "د إسلام سيف كاملة منظمة",
+     "url": "https://drive.google.com/drive/folders/1QR9wGC2JjUv1HdVFfzKrWntXs2Z8_Drl",
+     "kind": "folder"
+    }
+   ],
    "files": [
     {
      "id": "11kg4gcKXJ9WxZSltrSyDNoV-EoJaOh7L/view",
@@ -33207,7 +33270,7 @@
    "name": "Sections",
    "url": "https://drive.google.com/drive/folders/10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [
     {
      "id": "15QOE354FSHqZorGis9TKKwgvApKv-Z_f",
@@ -33259,7 +33322,7 @@
    "name": "Eng Omar Adel work",
    "url": "https://drive.google.com/drive/folders/1YHaE9phOZHNYHSYbevZpuccchr8Boo06",
    "parent": "1z0xflvae716gK-zFXewWWmHxE8gui7pF",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -33669,6 +33732,12 @@
      "id": "1OZeAaYsF-xPQTSW7sKlpmNBZplrBkS0X/view",
      "name": "6cfd(parabolic).pdf",
      "url": "https://drive.google.com/file/d/1OZeAaYsF-xPQTSW7sKlpmNBZplrBkS0X/view",
+     "kind": "file"
+    },
+    {
+     "id": "1fmvp2b6bhloZHYbCKZifbaqx9aoBInp8/view",
+     "name": "بلايليست دكتور اسلام .pdf",
+     "url": "https://drive.google.com/file/d/1fmvp2b6bhloZHYbCKZifbaqx9aoBInp8/view",
      "kind": "file"
     }
    ]
@@ -46896,7 +46965,7 @@
    "name": "Midterm",
    "url": "https://drive.google.com/drive/folders/1BEHkD1lktmN4uNilwQZJw_3GxyjNFGF3",
    "parent": "1x8uCck1bEpqhzQV2emd4E22VPPjQLp6B",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -46942,7 +47011,7 @@
    "name": "Final",
    "url": "https://drive.google.com/drive/folders/1x3Xx4L-qDE_95XSziQdMzc6f8QYdDDkj",
    "parent": "1x8uCck1bEpqhzQV2emd4E22VPPjQLp6B",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -46998,7 +47067,7 @@
    "name": "02.Dr Islam",
    "url": "https://drive.google.com/drive/folders/1oWVrIMCyv4GDTv4oaoOqky1pocWWACIi",
    "parent": "1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -47054,7 +47123,7 @@
    "name": "03.Dr Boraie",
    "url": "https://drive.google.com/drive/folders/1mb0RFhqQfSKidIH1K_bvYYMJgZGqHyQh",
    "parent": "1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
-   "depth": 5,
+   "depth": 6,
    "folders": [
     {
      "id": "1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
@@ -47137,7 +47206,7 @@
    "name": "01.Dr Mofreh",
    "url": "https://drive.google.com/drive/folders/1XBwUkBIzJYCOfw2gANiTaG79jl-IJMgQ",
    "parent": "1ueGTtLmfuiN8IVqd0FMiNWaD-uPg-O5O",
-   "depth": 5,
+   "depth": 6,
    "folders": [
     {
      "id": "1bNP7cp_paErotAmWr2nz2HudtBDuI-wT",
@@ -47172,7 +47241,7 @@
    "name": "Section3_Ch2_FDA",
    "url": "https://drive.google.com/drive/folders/15QOE354FSHqZorGis9TKKwgvApKv-Z_f",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -47216,7 +47285,7 @@
    "name": "Section6_Ch5_EllipticPDEs",
    "url": "https://drive.google.com/drive/folders/1RlxpkeGrEZ0i1YV1yU2Uqb74bFnYQPIo",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -47238,7 +47307,7 @@
    "name": "Section7_23-11-2026",
    "url": "https://drive.google.com/drive/folders/1pTFN7bJQjRwcXlLYzQZ1cIeW2Cc3GAgw",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -47288,7 +47357,7 @@
    "name": "Section4_ch3_ParabolicPDEs",
    "url": "https://drive.google.com/drive/folders/1j3Bxn5ZUe0UGfdiN_T-x7UqVeAOv7uJd",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -47322,7 +47391,7 @@
    "name": "Section5_ch3_ParabolicPDEs",
    "url": "https://drive.google.com/drive/folders/1JR3DDIqzY1fXqUu6lbIJakxZWZ_9ipYo",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -52105,7 +52174,7 @@
    "name": "On Campus lecs",
    "url": "https://drive.google.com/drive/folders/1bNP7cp_paErotAmWr2nz2HudtBDuI-wT",
    "parent": "1XBwUkBIzJYCOfw2gANiTaG79jl-IJMgQ",
-   "depth": 6,
+   "depth": 7,
    "folders": [],
    "files": [
     {
@@ -53134,12 +53203,6 @@
      "id": "1G7c6Mwk0cM0x8WybBaLAPb0UqX0ZUrK4/view",
      "name": "توزيع درجات (لائحة حديثة)",
      "url": "https://drive.google.com/file/d/1G7c6Mwk0cM0x8WybBaLAPb0UqX0ZUrK4/view",
-     "kind": "file"
-    },
-    {
-     "id": "12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
-     "name": "زززززززززززززززززتونه .pdf",
-     "url": "https://drive.google.com/file/d/12Eb3eJZ5FZw7w4U0Otd9qF5EnAXWs3L-/view",
      "kind": "file"
     },
     {
@@ -54849,7 +54912,7 @@
    "name": "Section8_SelectedTopics",
    "url": "https://drive.google.com/drive/folders/1h1FqfQASFbr53xyCdGz3CA3Y2RsnhXxM",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -54883,7 +54946,7 @@
    "name": "On campus",
    "url": "https://drive.google.com/drive/folders/1v1pSQXw0WtGXnM7YuGFrdlQJSXFTkm4N",
    "parent": "1mb0RFhqQfSKidIH1K_bvYYMJgZGqHyQh",
-   "depth": 6,
+   "depth": 7,
    "folders": [],
    "files": [
     {
@@ -55249,7 +55312,7 @@
    "name": "Section9_selectedTopics",
    "url": "https://drive.google.com/drive/folders/19SIGlLSaDf6kXVuHsIxkAZP2NlhblCJ-",
    "parent": "10E0NE416nhIsr2-ef6FyWDB3oILpxH4q",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -55330,6 +55393,68 @@
      "id": "1A76ApNL62QPBhAXnV2csmheDXr-x7tme/view",
      "name": "AC2-oral-models (1).pdf",
      "url": "https://drive.google.com/file/d/1A76ApNL62QPBhAXnV2csmheDXr-x7tme/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1QR9wGC2JjUv1HdVFfzKrWntXs2Z8_Drl": {
+   "id": "1QR9wGC2JjUv1HdVFfzKrWntXs2Z8_Drl",
+   "name": "د إسلام سيف كاملة منظمة",
+   "url": "https://drive.google.com/drive/folders/1QR9wGC2JjUv1HdVFfzKrWntXs2Z8_Drl",
+   "parent": "1ZrA4WBg-UUPRWovQ27NGVKoHsjyJlfh3",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1CyX4INSFvVOuRNHIOvxiK1KYYXiRoUMx/view",
+     "name": "CFD-محاضرة-١-د-إسلام-سيف.pdf",
+     "url": "https://drive.google.com/file/d/1CyX4INSFvVOuRNHIOvxiK1KYYXiRoUMx/view",
+     "kind": "file"
+    },
+    {
+     "id": "1vaQypmWycKHTarL70XXKWyq-02ITjpfw/view",
+     "name": "CFD-محاضرة-٢-د-إسلام-سيف.pdf",
+     "url": "https://drive.google.com/file/d/1vaQypmWycKHTarL70XXKWyq-02ITjpfw/view",
+     "kind": "file"
+    },
+    {
+     "id": "1wBZ6JvkVoaUsBs4OBbSfl50t3HDx3-yH/view",
+     "name": "CFD-محاضرة-٣-د-إسلام-سيف.pdf",
+     "url": "https://drive.google.com/file/d/1wBZ6JvkVoaUsBs4OBbSfl50t3HDx3-yH/view",
+     "kind": "file"
+    },
+    {
+     "id": "1YoTa2mj7jENVXfel1cuKG2Hl2HsUIEPv/view",
+     "name": "CFD-محاضرة-٤-د-إسلام-سيف.pdf",
+     "url": "https://drive.google.com/file/d/1YoTa2mj7jENVXfel1cuKG2Hl2HsUIEPv/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1QqAmKJGh51R88XqdS0rfW0R6PIGKL4e3": {
+   "id": "1QqAmKJGh51R88XqdS0rfW0R6PIGKL4e3",
+   "name": "Recordings",
+   "url": "https://drive.google.com/drive/folders/1QqAmKJGh51R88XqdS0rfW0R6PIGKL4e3",
+   "parent": "13k8kukiXE0rwao0rcZwXTnqyE1n9gJ2r",
+   "depth": 4,
+   "folders": [],
+   "files": [
+    {
+     "id": "1E9bExc1MLlY1t-0f7Lkyujo4eEh2qNiB/view",
+     "name": "Solar Distillatio-Multiple effect solar stills, .pdf",
+     "url": "https://drive.google.com/file/d/1E9bExc1MLlY1t-0f7Lkyujo4eEh2qNiB/view",
+     "kind": "file"
+    },
+    {
+     "id": "1reUaQIuy5DnsJu9V9BeuhhvSyKFVDnEV/view",
+     "name": "Solar Distillation – Nocturnal Production, tubular single basin solar still.pdf",
+     "url": "https://drive.google.com/file/d/1reUaQIuy5DnsJu9V9BeuhhvSyKFVDnEV/view",
+     "kind": "file"
+    },
+    {
+     "id": "1uf_6zjiCZyuGZhoKucenHCEtmVk14y_m/view",
+     "name": "Solar-Distillation.mp4",
+     "url": "https://drive.google.com/file/d/1uf_6zjiCZyuGZhoKucenHCEtmVk14y_m/view",
      "kind": "file"
     }
    ]
