@@ -1,5 +1,5 @@
-/* مولّد من build.mjs. النسخة: 3e35353b539083e8-mxy0mjzh */
-const VER = '3e35353b539083e8-mxy0mjzh';
+/* مولّد من build.mjs. النسخة: 3e35353b539083e8-mxy5b8ei */
+const VER = '3e35353b539083e8-mxy5b8ei';
 const CORE = 'zmp-core-' + VER;
 const RUNTIME = 'zmp-runtime';
 const SHELL = ['./', 'index.html', 'offline.html', 'search.html', 'search-index.json', 'courses/index.html', 'exams/index.html', 'years/first.html', 'years/second.html', 'years/third.html', 'years/fourth.html', 'videos/index.html', 'favorites.html', 'assets/css/style.css?v=3e35353b', 'assets/js/site.js?v=539083e8', 'assets/css/fonts.css', 'assets/fonts/cairo-400-arabic.woff2', 'assets/fonts/cairo-700-arabic.woff2', 'assets/fonts/cairo-400-latin.woff2', 'assets/fonts/cairo-700-latin.woff2', 'assets/img/badge.png', 'assets/icons/icon-192.png', 'assets/icons/icon-maskable-192.png', 'assets/icons/icon-maskable-512.png', 'assets/icons/apple-touch-icon.png', 'manifest.webmanifest'];
