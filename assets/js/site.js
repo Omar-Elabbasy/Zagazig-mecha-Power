@@ -656,7 +656,7 @@
     '<div class="pm-box" role="dialog" aria-modal="true">' +
     '<div class="pm-head">' +
     '<span class="pm-title"></span>' +
-    '<span class="pm-actions"><a class="pm-drive" target="_blank" rel="noopener">افتح في درايف</a>' +
+    '<span class="pm-actions"><a class="pm-dl" target="_blank" rel="noopener" download>تحميل</a><a class="pm-drive" target="_blank" rel="noopener">افتح في درايف</a>' +
     '<button class="pm-close" type="button" aria-label="إغلاق">&times;</button></span>' +
     '</div>' +
     '<div class="pm-body"></div>' +
@@ -666,11 +666,16 @@
   var box = modal.querySelector('.pm-body');
   var title = modal.querySelector('.pm-title');
   var drive = modal.querySelector('.pm-drive');
+  var dl = modal.querySelector('.pm-dl');
 
-  function open(src, label, driveUrl) {
+  function open(src, label, driveUrl, dlId) {
     box.innerHTML = '<iframe src="' + src + '" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="eager" title="' + label + '"></iframe>';
     title.textContent = label || '';
     if (drive) { drive.href = '#'; drive.style.display = 'none'; }
+    if (dl) {
+      if (dlId) { dl.href = 'https://drive.google.com/uc?export=download&id=' + dlId; dl.style.display = ''; }
+      else { dl.removeAttribute('href'); dl.style.display = 'none'; }
+    }
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -691,7 +696,7 @@
       var label = el.getAttribute('data-title') || '';
       var href = el.getAttribute('href') || '';
       if (val.indexOf('drive:') === 0) {
-        open('https://drive.google.com/file/d/' + val.slice(6) + '/preview', label, href);
+        open('https://drive.google.com/file/d/' + val.slice(6) + '/preview', label, href, val.slice(6));
       } else if (val.indexOf('yt:') === 0) {
         open('https://www.youtube-nocookie.com/embed/' + val.slice(3) + '?autoplay=1', label, href);
       }

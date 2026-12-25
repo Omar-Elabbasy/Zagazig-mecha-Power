@@ -1,8 +1,8 @@
 {
  "subject": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
  "generated_at": "2026-12-12",
- "paper_count": 12,
- "question_count": 36,
+ "paper_count": 8,
+ "question_count": 45,
  "notes": [
   "امتحانات مقرر اختياري ٢ (كفاءة الطاقة / تخزين الطاقة) — الفرقة التالتة، الترم الأول. المادة فرعين: Energy Conservation (MPE 331) وEnergy Storage (MPE 332).",
   "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو علامات أو حلول مكتوبة على الأوراق مش منقولة."
@@ -91,6 +91,18 @@
    "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
    "note": "فاينل ١٦/٧/٢٠٢٠ — ٨ أسئلة، والمدة ٣ ساعات، على ٨ صفحات + ورقة إجابة، Model (1). الهيدر المطبوع: «Zagazig University، Faculty of Engineering، Course Name: Energy Conservation، Course Code: MPE 433، Level: B.Sc.، Department: Mechanical Power Engineering، Term No.: Four، Final Exam، Date: 16/07/2020، Time: 3 hrs، No. of Pages: (8) + Answer Sheet، No. of Questions: Model (1)». الورقة نضيفة.",
    "question_count": 8
+  },
+  {
+   "id": "el2-mid-2025-ans",
+   "title": "ميد ١٢ نوفمبر ٢٠٢٥ — أسئلة + حل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "١٢ نوفمبر ٢٠٢٥",
+   "pages": 6,
+   "question_count": 9,
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "pdf": "exams/papers/elective-2/el2-mid-2025-ans.pdf",
+   "note": "MPE 331 Elective (2) Energy Conservation — ترقيم الورقة الأصلية غير منتظم: ٦ بنود اختيار من متعدد، وبند ٧ مسألة، وبعدها بنود مطبوعة «3.» و«II.». الأسئلة متفَرّغة زي ما هي، والحل المكتوب بخط الإيد في آخر الورقة موجود في صور الصفحات."
   }
  ],
  "questions": [
@@ -417,6 +429,190 @@
    "context": [
     "Final Exam، MPE 433 Energy Conservation، Date 16/07/2020، Time 3 hrs، No. of Questions 8، Model (1)."
    ]
+  },
+  {
+   "number": 1,
+   "text": "[1] — Plant capacity factor, as a value, is usually:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Higher than the plant load factor"
+    },
+    {
+     "key": "b",
+     "text": "Equals to the plant load factor"
+    },
+    {
+     "key": "c",
+     "text": "Lower than the plant load factor"
+    },
+    {
+     "key": "d",
+     "text": "Has no relation"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.».",
+    "بند اختيار من متعدد — ٦ درجات لكل بنود الاختيار (١–٦)."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 2,
+   "text": "[2] — Increase in the power factor leads to:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Increase in electric resistance"
+    },
+    {
+     "key": "b",
+     "text": "Increase in electric voltage"
+    },
+    {
+     "key": "c",
+     "text": "Decrease in electric current"
+    },
+    {
+     "key": "d",
+     "text": "Increase in power consumption"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.»."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 3,
+   "text": "[3] — A fuel has a lower heating value of 40,000 kJ/kg. The hydrogen content of the fuel is 15% by weight. What is the higher heating value of the fuel (take hfg = 2200 kJ/kg of water):",
+   "options": [
+    {
+     "key": "a",
+     "text": "42,170 kJ/kg"
+    },
+    {
+     "key": "b",
+     "text": "43,970 kJ/kg"
+    },
+    {
+     "key": "c",
+     "text": "43,270 kJ/kg"
+    },
+    {
+     "key": "d",
+     "text": "42,970 kJ/kg"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.»."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 4,
+   "text": "[4] — If a combined cycle power plant has a thermal efficiency of 55% and the supplied gas has a cost of 3 US$/MMBTU. What will be the fuel cost per kWh generated?",
+   "options": [
+    {
+     "key": "a",
+     "text": "1.65 US¢/kWh"
+    },
+    {
+     "key": "b",
+     "text": "1.96 US¢/kWh"
+    },
+    {
+     "key": "c",
+     "text": "1.86 US¢/kWh"
+    },
+    {
+     "key": "d",
+     "text": "2.07 US¢/kWh"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.»."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 5,
+   "text": "[5] — An air conditioner has a motor capacity of 1.5 hp and its coefficient of performance for cooling is 3.5. What will be the cooling effect in Ton of Refrigeration (ToR)?",
+   "options": [
+    {
+     "key": "a",
+     "text": "0.5 ToR"
+    },
+    {
+     "key": "b",
+     "text": "1 ToR"
+    },
+    {
+     "key": "c",
+     "text": "1.5 ToR"
+    },
+    {
+     "key": "d",
+     "text": "2 ToR"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.»."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 6,
+   "text": "[6] — The power factor equals:",
+   "options": [
+    {
+     "key": "a",
+     "text": "Active Power/Re active Power"
+    },
+    {
+     "key": "b",
+     "text": "Reactive Energy/ Active Energy"
+    },
+    {
+     "key": "c",
+     "text": "Active Power/Apparent Power"
+    },
+    {
+     "key": "d",
+     "text": "Reactive Energy/ Apparent Energy"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.»."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 7,
+   "text": "[7] — An industrial furnace for billets reheating is shown in the following figure. If the furnace is used to reheat 2 ton of steel billets per hour, calculate: a. the specific energy consumption of the reheat furnace, b. what is the furnace thermal efficiency?, c. the specific fuel consumption for the furnace in m³ of N.Gas, if the fuel used is a natural gas, which has a heating value of 37000 kJ/m³, d. if the cost of NG to the furnace is 5.5 US$ per MMBTU, what would be the fuel cost for annual production of 16,000 ton? (10 degrees)",
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.».",
+    "جدول Furnace Energy Balance Before Improvement والرسم في صورة الصفحة."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 8,
+   "text": "[3.] — A plant has two departments; department A has a demand of 200 kW and an annual consumption of 1,226,400 kWh and department B has a demand 500 kW and consumption of 2,190,000 kWh. The plant has a diversity factor of 60%. Calculate the cost of electricity, if different types of tariffs are applied. a. Flat rate tariff with cost 1.94 EGP/kWh, b. Two parts Tariff for 720 EGP/kW year and 1.85 EGP/kWh, c. ToU tariff with cost per kW.h of 3.4 EGP/kWh for the peak consumption, where the plant has 25% of its annual consumption during peak time and 1.45 EGP for consumption for the rest of the day. (9 degrees)",
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.».",
+    "مطبوع في الورقة بترقيم «3.» — نقل زي ما هو."
+   ],
+   "paper_id": "el2-mid-2025-ans"
+  },
+  {
+   "number": 9,
+   "text": "[II.] — Boiler produces 10 ton/hour at 10 barg. The enthalpy of the produced steam is 2,939 kJ/kg and the enthalpy of the feed water is 781 kJ/kg. The heat gets with the exhaust gases equal to 15% of the heat added to the steam and the radiation and heat transfer losses is 3% of the heat added to the steam and the blow down losses is 2% of the heat added to the stream. If the boiler is burning natural gas with a heating value of 36,500 kJ/m3. Calculate: a. Total heat losses from the boiler per hour, b. Annual fuel consumption in m3 of gas, c. The boiler efficiency. (9 degrees)",
+   "context": [
+    "هيدر الورقة: Elective (2) Energy conservation — Course Code MPE 331 — Level 3rd year — Mech. Power Eng. Dept. — Zagazig University — Mid Exam — Date 12/11/2025 — Time 1.5 hours — No. of Pages: 2 — No. of Questions: 3 — Term No. First. ترقيم الورقة الأصلية غير منتظم: بنود الاختيار من متعدد مرقّمة ١–٦، وبعدها بند ٧ مسألة (١٠ درجات)، وفي الصفحة التانية البنود مطبوعة «3.» و«II.».",
+    "مطبوع في الورقة بترقيم «II.» — نقل زي ما هو، و«stream» مكتوبة كده في الورقة."
+   ],
+   "paper_id": "el2-mid-2025-ans"
   }
  ]
 }

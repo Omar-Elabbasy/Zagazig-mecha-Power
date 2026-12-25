@@ -986,6 +986,10 @@ body > .site-footer { margin-top: auto; }
 .pm-title { font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pm-actions { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
 .pm-drive { color: var(--accent-ink); text-decoration: none; border-bottom: 1px solid var(--sand); font-size: 12.5px; }
+.pm-dl { display: inline-flex; align-items: center; gap: 4px; color: var(--accent-ink); text-decoration: none; border: 1px solid var(--sand); border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 700; }
+.pm-dl:hover { background: var(--sand); }
+.dl-link { display: inline-flex; align-items: center; gap: 6px; }
+.dl-link svg { width: 13px; height: 13px; flex: none; color: var(--accent-ink); }
 .pm-close {
   border: 0; background: var(--bg); width: 30px; height: 30px; border-radius: 9px;
   font-size: 18px; line-height: 1; cursor: pointer; color: var(--ink);

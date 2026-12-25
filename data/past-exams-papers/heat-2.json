@@ -251,6 +251,67 @@
     "exams/papers/heat-2/comp-heat-2-mid-p-04.jpg",
     "exams/papers/heat-2/comp-heat-2-mid-p-05.jpg"
    ]
+  },
+  {
+   "id": "heat2-final-2021",
+   "title": "فاينل ٢٠٢١ — أسئلة محلولة",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 5,
+   "pdf": "exams/papers/heat-2/heat2-final-2021.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2021-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2021-p-05.jpg"
+   ],
+   "note": "اختيار من متعدد، والإجابات مكتوبة بالأحمر جوه الورقة. السكان مقطوع من فوق — مفيش هيدر ولا تاريخ مطبوع، والسنة من اسم الملف."
+  },
+  {
+   "id": "heat2-final-2021-sol",
+   "title": "فاينل ٢٠٢١ — حل مكتوب بخط الإيد",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢١",
+   "pages": 13,
+   "pdf": "exams/papers/heat-2/heat2-final-2021-sol.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2021-sol-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-07.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-08.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-09.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-10.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-11.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-12.jpg",
+    "exams/papers/heat-2/heat2-final-2021-sol-p-13.jpg"
+   ],
+   "note": "١٣ صفحة حل مكتوب بخط الإيد لنفس أسئلة فاينل ٢٠٢١ اللي جنبها في نفس الصفحة (heat2-final-2021) — صور بس من غير تفريغ أسئلة مكررة. الصفحة الأولى فيها علامة CamScanner بس، والحل بيبدأ من الصفحة التانية."
+  },
+  {
+   "id": "heat2-final-2024",
+   "title": "فاينل ٢٠٢٤",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "٢٠٢٤",
+   "pages": 7,
+   "pdf": "exams/papers/heat-2/heat2-final-2024.pdf",
+   "images": [
+    "exams/papers/heat-2/heat2-final-2024-p-01.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-02.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-03.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-04.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-05.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-06.jpg",
+    "exams/papers/heat-2/heat2-final-2024-p-07.jpg"
+   ],
+   "note": "٧ صفحات اختيار من متعدد. السكان مقطوع من فوق — مفيش هيدر ولا تاريخ مطبوع، والسنة من اسم الملف. ترقيم الصفحات في السكان بيبدأ من 2|Page."
   }
  ]
 }

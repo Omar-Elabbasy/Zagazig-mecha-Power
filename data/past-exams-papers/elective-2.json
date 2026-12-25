@@ -215,6 +215,25 @@
     "exams/papers/elective-2/comp-elective-2-mid-p-04.jpg"
    ],
    "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة"
+  },
+  {
+   "id": "el2-mid-2025-ans",
+   "title": "ميد ١٢ نوفمبر ٢٠٢٥ — أسئلة + حل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "١٢ نوفمبر ٢٠٢٥",
+   "pages": 6,
+   "pdf": "exams/papers/elective-2/el2-mid-2025-ans.pdf",
+   "images": [
+    "exams/papers/elective-2/el2-mid-2025-ans-p-01.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-02.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-03.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-04.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-05.jpg",
+    "exams/papers/elective-2/el2-mid-2025-ans-p-06.jpg"
+   ],
+   "course": "اختياري ٢ — كفاءة الطاقة / تخزين الطاقة",
+   "note": "MPE 331 Elective (2) Energy Conservation — ترقيم الورقة الأصلية غير منتظم: ٦ بنود اختيار من متعدد، وبعدها بند ٧ مسألة، ثم بنود مطبوعة «3.» و«II.». الأسئلة مطبوعة والحل مكتوب بخط الإيد في آخر الورقة بإمضاء د. سعد السيد حماد ود. طارق خميس."
   }
  ]
 }

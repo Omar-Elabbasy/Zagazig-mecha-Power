@@ -1,8 +1,8 @@
 {
  "subject": "الوقود والاحتراق (Fuel & Combustion)",
  "generated_at": "2026-12-12",
- "paper_count": 3,
- "question_count": 12,
+ "paper_count": 4,
+ "question_count": 23,
  "notes": [
   "امتحانات الوقود والاحتراق — الفرقة التالتة، الترم الثاني (MPE 323) — زي ما هي مرتّبة في فولدر المادة على درايف.",
   "الأسئلة منقولة من الورق المطبوع زي ما هو؛ أي إجابات أو حلول أو علامات مكتوبة على الأوراق مش منقولة."
@@ -43,6 +43,18 @@
    "course": "الوقود والاحتراق (Fuel & Combustion)",
    "note": "ميد أبريل ٢٠٢٥ — سؤالين (٢٠ + ٢٠ درجة)، الدرجة الكلية ٤٠، والمدة ٦٠ دقيقة. الهيدر المطبوع: Zagazig University، Faculty of Engineering، Mechanical Power Dept.، Fuel and Combustion، MPE 323، Mid Term Exam، Date April 2025، Exam Time 60 min، Full Mark 40 Marks — والهيدر بيقول ٦ صفحات والملف فيه ٥. النسخة دي عليها حلول مكتوبة بالقلم الأحمر على الورقة — سايبينها زي ما هي ومش بننقل أي حلول. في نفس الفولدر نسخة تانية بنفس الورقة عليها نموذج الإجابة، ومربوطة كزر تحميل تاني على نفس الكارت.",
    "question_count": 2
+  },
+  {
+   "id": "fuel-mid-2025-ans",
+   "title": "ميد أبريل ٢٠٢٥ — أسئلة + حل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "أبريل ٢٠٢٥",
+   "pages": 5,
+   "question_count": 11,
+   "course": "الوقود والاحتراق (Fuel & Combustion)",
+   "pdf": "exams/papers/fuel/fuel-mid-2025-ans.pdf",
+   "note": "MPE 323 Fuel and Combustion — سؤالين كل واحد ٢٠ درجة. الأسئلة متفَرّغة من غير الإجابات، والإجابات بخط الإيد موجودة في صور الصفحات. الصفحة ٣ من ٦ ناقصة من السكان."
   }
  ],
  "questions": [
@@ -153,6 +165,218 @@
    "context": [
     "Mid Term Exam، Fuel and Combustion MPE 323، Date April 2025، Exam Time 60 min، Full Mark 40 Marks، No. of Questions 1 + Question 2."
    ]
+  },
+  {
+   "number": 1,
+   "text": "Question [1] (A) (20 Marks) — Discuss the structure / appearance of a Bunsen-burner flame where the air-fuel mixture in the tube is rich.",
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة.",
+    "إجابة مكتوبة بخط الإيد جوه الورقة، والرسم في صورة الصفحة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 2,
+   "text": "Question [1] (B) — What are the basic criteria for ignition and quenching?",
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة.",
+    "إجابة مكتوبة بخط الإيد جوه الورقة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 3,
+   "text": "Question [2] (A) 1 — Which of the following fuel is suitable for both SI and CI engines: A) Naphthene — B) Paraffins — C) olefins — D) aromatics.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Naphthene"
+    },
+    {
+     "key": "b",
+     "text": "Paraffins"
+    },
+    {
+     "key": "c",
+     "text": "olefins"
+    },
+    {
+     "key": "d",
+     "text": "aromatics"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 4,
+   "text": "Question [2] (A) 2 — Phenol is formed by attaching -------- group to benzene: A) OH — B) CH₃ — C) C₂H₅ — D) O.",
+   "options": [
+    {
+     "key": "a",
+     "text": "OH"
+    },
+    {
+     "key": "b",
+     "text": "CH₃"
+    },
+    {
+     "key": "c",
+     "text": "C₂H₅"
+    },
+    {
+     "key": "d",
+     "text": "O"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 5,
+   "text": "Question [2] (A) 3 — Which of the following fuels have the chemical formula CₙH₂ₙ₋₂: A) Acetylene and olefins — B) Acetylene and naphthene — C) naphthene and diolefins — D) Acetylene and diolefins.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Acetylene and olefins"
+    },
+    {
+     "key": "b",
+     "text": "Acetylene and naphthene"
+    },
+    {
+     "key": "c",
+     "text": "naphthene and diolefins"
+    },
+    {
+     "key": "d",
+     "text": "Acetylene and diolefins"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 6,
+   "text": "Question [2] (A) 4 — Which of the following fuels have the chemical formula CₙH₂ₙ: A) naphthene and diolefins — B) Olefins and acetylene — C) Olefins and naphthene — D) Acetylene and diolefins.",
+   "options": [
+    {
+     "key": "a",
+     "text": "naphthene and diolefins"
+    },
+    {
+     "key": "b",
+     "text": "Olefins and acetylene"
+    },
+    {
+     "key": "c",
+     "text": "Olefins and naphthene"
+    },
+    {
+     "key": "d",
+     "text": "Acetylene and diolefins"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 7,
+   "text": "Question [2] (A) 5 — Which of the following fuels have minimum induction lag and more suitable for CIE: A) iso-paraffin — B) n-paraffins — C) aromatics — D) alcohols.",
+   "options": [
+    {
+     "key": "a",
+     "text": "iso-paraffin"
+    },
+    {
+     "key": "b",
+     "text": "n-paraffins"
+    },
+    {
+     "key": "c",
+     "text": "aromatics"
+    },
+    {
+     "key": "d",
+     "text": "alcohols"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 8,
+   "text": "Question [2] (A) 6 — Hydrocarbons with the following formula contains triple bond: A) C₄H₆ — B) C₅H₁₂ — C) C₃H₈ — D) C₇H₁₂.",
+   "options": [
+    {
+     "key": "a",
+     "text": "C₄H₆"
+    },
+    {
+     "key": "b",
+     "text": "C₅H₁₂"
+    },
+    {
+     "key": "c",
+     "text": "C₃H₈"
+    },
+    {
+     "key": "d",
+     "text": "C₇H₁₂"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة.",
+    "الصيغ الكيميائية في الاختيارات متفَرّغة من صورة الورقة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 9,
+   "text": "Question [2] (B) — Draw the following structure of the following fuels and write chemical formula for each: Toluene — 2-methyl-3-ethylhexane — Ethyl-acetylene — Heptamethylenonane.",
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة.",
+    "الرسم المطلوب في الورقة متعمول بخط الإيد (الاسم الإنجليزي زي ما هو مطبوع، وفيه أخطاء إملائية في الورقة نفسها)."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 10,
+   "text": "Question [2] (C) — What is meant by enthalpy of formation — octane number 92?",
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
+  },
+  {
+   "number": 11,
+   "text": "Question [2] (D) — Ethanol (C₂H₅OH) burned with air at 25 °C. If the product temperature was 1800 K and the volumetric dry flue gas analysis was: 11.32% CO₂, 1.26% CO, 3.96% O₂ and 83.46% N₂. Compute the following: i. Theoretical air fuel ratio, ii. Actual air fuel ratio, iii. Equivalence ratio, iv. HHV and LHV in [kJ/kg], and v. Combustion efficiency.",
+   "context": [
+    "هيدر الورقة: Faculty of Engineering — 3rd Year — Course Name: Fuel and combustion — Course Code MPE 323 — Mechanical Power — Zagazig University — Mid Term Exam — Date: April 2025 — Exam Time: 60 min — No. of pages: 6 — No. of Questions: 1 (مكتوب 1 في الهيدر) — Full Mark: 40 Marks.",
+    "الصفحة ٣ من ٦ ناقصة من السكان، فالأسئلة اللي كانت فيها مش موجودة.",
+    "جدول إنثالبي المواد عند درجات حرارة مختلفة موجود في صورة آخر صفحة."
+   ],
+   "paper_id": "fuel-mid-2025-ans"
   }
  ]
 }

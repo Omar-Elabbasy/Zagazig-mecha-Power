@@ -303,6 +303,23 @@
     "exams/papers/vibration/vib-mids-2019-2022-p-07.jpg",
     "exams/papers/vibration/vib-mids-2019-2022-p-08.jpg"
    ]
+  },
+  {
+   "id": "vib-mids-misc",
+   "title": "تجميعة امتحانات — الاهتزازات الميكانيكية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة",
+   "date": "٢٠١٧ — ٢٠١٩",
+   "pages": 5,
+   "pdf": "exams/papers/vibration/vib-mids-misc.pdf",
+   "images": [
+    "exams/papers/vibration/vib-mids-misc-p-01.jpg",
+    "exams/papers/vibration/vib-mids-misc-p-02.jpg",
+    "exams/papers/vibration/vib-mids-misc-p-03.jpg",
+    "exams/papers/vibration/vib-mids-misc-p-04.jpg",
+    "exams/papers/vibration/vib-mids-misc-p-05.jpg"
+   ],
+   "note": "٥ صفحات فيها ٣ امتحانات: ميد ١٤ نوفمبر ٢٠١٩ (٣ أسئلة، ١.٥ ساعة)، ميد ١٣ نوفمبر ٢٠١٧ (٣ أسئلة، ساعة، ١٠٠ درجة)، وفاينل يناير ٢٠١٨ (٦ أسئلة، ٣ ساعات، إعداد د. نديم أحمد عميرة)."
   }
  ]
 }

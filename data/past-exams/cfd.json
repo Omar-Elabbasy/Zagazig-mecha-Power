@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 9,
- "question_count": 242,
+ "paper_count": 10,
+ "question_count": 244,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -121,6 +121,18 @@
      "file": "exams/papers/cfd/cfd-final-2025.pdf"
     }
    ]
+  },
+  {
+   "id": "cfd-mid-2026-model2-sol",
+   "title": "موديل ٢ — محلول",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "",
+   "pages": 9,
+   "question_count": 2,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/cfd/cfd-mid-2026-model2-sol.pdf",
+   "note": "٩ صفحات: سؤال ١ نظري وسؤال ٢ مسألة توصيل حراري غير مستقر، والأسئلة مطبوعة واللي تحتها حل بخط الإيد. الورقة من غير هيدر مطبوع (مفيش تاريخ ولا درجة)، فالعنوان «موديل ٢» جا من اسم الملف."
   }
  ],
  "questions": [
@@ -6030,6 +6042,24 @@
     "Q7 (14 marks).",
     "تحت السؤال في النسخة الواضحة رسم لقضيب مقسوم 5x / 5x / 5x مع 1.5x و8x عند الطرفين."
    ]
+  },
+  {
+   "number": 1,
+   "text": "Question 1: a) Start by the general form of the 2nd order partial differential equation and classify it in details. b) Write down in details the types of Boundary conditions. c) Find the value of the following (Δ²x fᵢ , (Δx∇x)² fᵢ). d) Find a forward difference approximation of (Δx) for (∂³f/∂x³)ᵢ.",
+   "context": [
+    "الورقة من غير هيدر مطبوع: مفيش تاريخ ولا درجة ولا اسم مادة في الصفحة الأولى (فيه شريط أبيض فوق الأسئلة)، والعنوان «موديل ٢» جا من اسم الملف.",
+    "الرموز الرياضية متفَرّغة زي ما هي مطبوعة في صورة الصفحة، والحل بخط الإيد تحت كل بند."
+   ],
+   "paper_id": "cfd-mid-2026-model2-sol"
+  },
+  {
+   "number": 2,
+   "text": "Question 2: A wall 1 m thick and infinite in other directions has an initial uniform temperature of 100 C. The surface temperature at the two sides are suddenly increased and maintained at 300 C. The wall material has a diffusivity of α = 0.1 m²/hr. Find temperature distribution after 30 minutes. The governing equation is the unsteady one dimensional heat conduction equation. Use the following techniques to solve the problem: 1- FTCS. 2- DuFort-Frankel (use Δx=0.1 m, Δt=0.01 s).",
+   "context": [
+    "الورقة من غير هيدر مطبوع: مفيش تاريخ ولا درجة ولا اسم مادة في الصفحة الأولى (فيه شريط أبيض فوق الأسئلة)، والعنوان «موديل ٢» جا من اسم الملف.",
+    "رسم الحيطة والمحاور (Tₛ عند x=0 و x=L) في صورة الصفحة، والحل بخط الإيد تحتها."
+   ],
+   "paper_id": "cfd-mid-2026-model2-sol"
   }
  ],
  "notes": [

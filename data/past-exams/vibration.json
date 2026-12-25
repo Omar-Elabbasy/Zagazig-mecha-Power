@@ -1,8 +1,8 @@
 {
  "subject": "الاهتزازات الميكانيكية (Mechanical Vibration)",
  "generated_at": "2026-12-12",
- "paper_count": 17,
- "question_count": 74,
+ "paper_count": 18,
+ "question_count": 86,
  "notes": [
   "أوراق الاهتزازات الميكانيكية — الترم الأول، الفرقة التالتة."
  ],
@@ -220,6 +220,17 @@
    "course": "الاهتزازات الميكانيكية (Mechanical Vibration)",
    "pdf": "exams/papers/vibration/vib-mid-2022.pdf",
    "note": "ميدترم نوفمبر ٢٠٢٢ — ٣ أسئلة، ساعة ونص، م.٣٠٢، قسم Mech. Design & Production. التاريخ مطبوع «Nov. 2022» من غير يوم، والدرجات مش مطبوعة على الأسئلة. الورقة كانت جوه ملف تجميعة ميدز ٢٠١٩–٢٠٢٢ (٨ صفحات) واتفصلت في ملف لوحدها (صفحتين). سؤال ٣ هو نفسه سؤال ٣ في ميد ٢٠٢١ حرفيًا، وسؤال ١ هو نفس فكرة سؤال ١ في فاينل يناير ٢٠١٨ (قرص بيتدحرج من غير انزلاق). مفيش حلول معاها."
+  },
+  {
+   "id": "vib-mids-misc",
+   "title": "تجميعة امتحانات — الاهتزازات الميكانيكية",
+   "kind": "compilation",
+   "kind_ar": "تجميعة",
+   "date": "٢٠١٧ — ٢٠١٩",
+   "pages": 5,
+   "question_count": 12,
+   "pdf": "exams/papers/vibration/vib-mids-misc.pdf",
+   "note": "٥ صفحات فيها ٣ امتحانات: ميد ١٤ نوفمبر ٢٠١٩ (٣ أسئلة × ١٠ درجات)، ميد ١٣ نوفمبر ٢٠١٧ (٣ أسئلة، ١٠٠ درجة)، وفاينل يناير ٢٠١٨ (٦ أسئلة، ٣ ساعات، إعداد د. نديم أحمد عميرة). الرسومات في صور الصفحات."
   }
  ],
  "questions": [
@@ -940,6 +951,120 @@
    "context": [
     "هيدر الورقة: Course Name: Mechanical Vibration & Noise — Course Code: م.٣٠٢ — Year/Level: Third — Department: Mechanical Design & Production — Term No.: 1 — Mid Term Examination — Date: Nov. 2022 (من غير يوم) — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3."
    ]
+  },
+  {
+   "number": 1,
+   "text": "Question (1) (10 Marks) — Find the equation of motion for the system shown, and then find its natural frequency by using two methods (Newton method and Energy method).",
+   "context": [
+    "امتحان ميد — Mechanical Vibration & Noise — Course Code 302 — Third year / Mechanical Design & Production — Zagazig University — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "نظام عبارة عن كتلة m معلّقة في نهاية عمود طوله L بزاوية θ، وفيه سوستة K على مسافة a من المحور — الرسم في صورة الصفحة."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 2,
+   "text": "Question (2) (10 Marks) — A mass of 12 kg hangs from a spring and the mass makes damped oscillations. The time for 60 oscillations is 45 second, and the ratio of first and seventh displacement is found to be 3.25. Find: a) The stiffness of the spring, b) The damping resistance in N/(m/s), c) If the oscillations were critically damped, what is the damping resistance required in N/(m/s).",
+   "context": [
+    "امتحان ميد — Mechanical Vibration & Noise — Course Code 302 — Third year / Mechanical Design & Production — Zagazig University — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 3,
+   "text": "Question (3) (10 Marks) — Deduce the equation of motion for a single degree of freedom system consists of mass m and spring with stiffness k.",
+   "context": [
+    "امتحان ميد — Mechanical Vibration & Noise — Course Code 302 — Third year / Mechanical Design & Production — Zagazig University — Mid Term Examination — Date: Nov. 14, 2019 — Time: 1.5 hours — No. of pages: 2 — No. of Questions: 3.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 4,
+   "text": "Question (1) — Use the energy method and Newton's method to develop the equation of motion of the vibratory system shown in fig.1 in terms of θ₁. Assume small oscillation, no slipping between the roller and the plate. Write the expression for the resonance frequency.",
+   "context": [
+    "امتحان ميد — Mech. Design & Production Eng. Dept. — Mechanical Vibration — 3rd year — Code DPI 302 — Zagazig University — Mid 13-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "الرسم (fig.1) في صورة الصفحة."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 5,
+   "text": "Question (2) — Use the Newton's method to develop the equation of motion of the vibratory system shown in fig.2. Write the expression for the resonance frequency.",
+   "context": [
+    "امتحان ميد — Mech. Design & Production Eng. Dept. — Mechanical Vibration — 3rd year — Code DPI 302 — Zagazig University — Mid 13-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "الرسم (fig.2) في صورة الصفحة."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 6,
+   "text": "Question (3) — A. For the case of under damping system where the response is given by y(t) = Y e^(−ζωn t) cos(ωd t + φ), define the logarithmic decrement (α), then prove that α = ln(Yi / Yi+1) = 2πζ / √(1 − ζ²), where Yi, Yi+1 are two successive amplitudes. B. A vibrating mechanical system consists of a mass of 2.267 Kg and a spring of stiffness 17.5 N/cm viscously damped such that the ratio of the amplitudes of oscillation of two consecutive cycles is 0.85. Determine: the logarithmic decrement, the damping ratio, the natural and damped frequencies, and the damping coefficient.",
+   "context": [
+    "امتحان ميد — Mech. Design & Production Eng. Dept. — Mechanical Vibration — 3rd year — Code DPI 302 — Zagazig University — Mid 13-Nov-2017 — Time: 60 min. — Full mark: 100 — No. of pages: 1.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "المعادلة مطبوعة في الورقة بالشكل: y(t)=Ye^(−ζωn t) cos(ωd t + φ) — التفريغ ده نقل لنفس الشكل المطبوع."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 7,
+   "text": "Question (1) (12 Marks) — The disk which is shown in the figure has a mass m, radius r, and moment of inertia I about the mass center. The disk rolls translation and rotation motion without sliding. Find the equation of motion and the natural frequency of the system by using a) Newton method, b) Energy method.",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 8,
+   "text": "Question (2) (12 Marks) — Define the following vibration parameters: Transmissibility, Vibrations meter, Logarithmic decrement, and Critical damping.",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 9,
+   "text": "Question (3) (12 Marks) — A mass of 7.5 kg hangs from a spring and makes damped oscillations. The time for 60 oscillations is 35 second, and the ratio of first and seventh displacement is found to be 2.5. Find: a) The stiffness of the spring, b) The damping resistance in N/(m/s), c) If the oscillations were critically damped, what is the damping resistance required in N/(m/s).",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 10,
+   "text": "Question (4) (12 Marks) — As shown in the following figure a wheel is rolling on a corrugated road at a constant speed of 25 m/sec. Determine the amplitude of undamped forced vibrations of a load m which is elastically supported on the axle, if the static deflection of the elastic support under the load is 12 cm, and the geometric equation of the road is y = a sin(πx/L), where a = 2 cm and L = 5 m. Also determine the critical speed of the load (Vcr) corresponding to the maximum amplitude of vibration.",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "معادلة الطريق مطبوعة y = a sin (πx/L) — الرسم في صورة الصفحة."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 11,
+   "text": "Question (5) (16 Marks) — A machine is mounted on a dashpot and spring as shown. This machine having a mass of its own M = 380 kg. The machine is excited by a rotating unbalance eccentric mass m = 2 kg, with eccentric radius e = 1 cm and rotates with 800 r.p.m. The ratio between the first and fifth amplitude is 20. Find the steady-state amplitude and determine the transmissibility of the forces (TR).",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨."
+   ],
+   "paper_id": "vib-mids-misc"
+  },
+  {
+   "number": 12,
+   "text": "Question (6) (16 Marks) — For the two degrees of freedom system shown, determine the stiffness matrix and the mass matrix by using the energy method theory then write down the equation of motion in matrix form.",
+   "context": [
+    "امتحان فاينل — Mechanical Vibration & Noise — Course Code 302 — Third year — Mechanical Design & Production — Zagazig University — Final Term Examination — Date: Jan. 2018 — Time: 3 hours — No. of pages: 2 — No. of Questions: 6 — Attempt all questions & assume any missing data — إعداد د. نديم أحمد عميرة.",
+    "الورقة دي تجميعة: الصفحات ١–٢ ميد ٢٠١٩، الصفحة ٣ ميد ٢٠١٧، الصفحات ٤–٥ فاينل يناير ٢٠١٨.",
+    "الرسم في صورة الصفحة."
+   ],
+   "paper_id": "vib-mids-misc"
   }
  ]
 }

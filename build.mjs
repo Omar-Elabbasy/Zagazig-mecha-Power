@@ -1630,7 +1630,7 @@ ${
 ${
   paperDlItems(papers).length
     ? `<div class="wrap"><details class="q-hint" style="margin-top:16px"><summary>تحميل PDF — ${papers.filter((p) => p.pdf).length} ورقة</summary><ul style="margin:8px 0 0;padding-inline-start:18px">${paperDlItems(papers)
-        .map((it) => `<li><a href="${base}${esc(it.file)}" download type="${esc(it.mime)}">${esc(it.title)}</a></li>`)
+        .map((it) => `<li><a class="dl-link" href="${base}${esc(it.file)}" download type="${esc(it.mime)}">${icon('download')}<span>${esc(it.title)}</span></a></li>`)
         .join('')}</ul></details></div>`
     : ''
 }
@@ -2539,6 +2539,7 @@ const ar2lat = (s) => String(s || '').replace(/[٠-٩]/g, (d) => String('٠١٢�
 const durSecs = (s) => { const p = ar2lat(s).split(':').map(Number); return p.length === 2 && p.every((x) => isFinite(x)) ? p[0] * 60 + p[1] : 0; };
 const ausMmss = (t) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
 const ausTitle = (it) => String(it.title).replace(/^ملخص صوتي — /, '');
+const ausFile = (it) => (String(it.src).split('/').pop() || 'summary.mp3');
 
 const TEASER_CSS = `<style>
 .aus { padding: 24px 0 4px; }
@@ -2588,6 +2589,9 @@ const AUDIO_PAGE_CSS = `<style>
 .apl-track { flex: 1 1 auto; height: 6px; border-radius: 999px; background: var(--line-2); position: relative; cursor: pointer; }
 .apl-fill { position: absolute; inset: 0; border-radius: 999px; background: var(--brand-2); transform: scaleX(0); transform-origin: right center; }
 .apl-time { flex: none; font-size: 11.5px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; direction: ltr; }
+.apl-dl { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--bd); background: var(--card); color: var(--brand-2); display: grid; place-items: center; }
+.apl-dl svg { width: 14px; height: 14px; }
+.apl-track { touch-action: none; }
 @media (max-width: 760px) {
   .atabs { flex-wrap: nowrap; overflow-x: auto; }
   .atab { padding: 5px 9px; font-size: 11px; }
@@ -2604,6 +2608,7 @@ const audioPlayer = (base, it) => {
           <button class="apl-btn" type="button" aria-label="تشغيل: ${esc(ausTitle(it))}"><span class="i-play">${icon('play')}</span><span class="i-pause">${icon('pause')}</span></button>
           <div class="apl-track" role="slider" tabindex="0" aria-label="شريط التقدم"><div class="apl-fill"></div></div>
           <span class="apl-time">0:00 / ${ausMmss(s)}</span>
+          <a class="apl-dl" href="${base}${esc(it.src)}" download="${esc(ausFile(it))}" aria-label="تحميل ${esc(ausTitle(it))}">${icon('download')}</a>
         </div>`;
 };
 
@@ -2645,7 +2650,16 @@ var stops=[];
     audio.addEventListener('ended',function(){btn.classList.remove('is-playing');try{audio.currentTime=0;}catch(e){}paint();});
     return audio;}
   btn.addEventListener('click',function(){var a=make();if(a.paused){stops.forEach(function(f){if(f!==stop)f();});var r=a.play();if(r&&r.catch)r.catch(function(){});}else{a.pause();}});
-  track.addEventListener('click',function(e){var a=make();var r=track.getBoundingClientRect();if(!r.width)return;var ratio=(r.right-e.clientX)/r.width;ratio=Math.max(0,Math.min(1,ratio));var d=(isFinite(a.duration)&&a.duration>0)?a.duration:secs;if(d){try{a.currentTime=ratio*d;}catch(err){}paint();}});
+  var dragging=false;
+  function seekAt(x){var a=make();var r=track.getBoundingClientRect();if(!r.width)return;var ratio=(r.right-x)/r.width;ratio=Math.max(0,Math.min(1,ratio));var d=(isFinite(a.duration)&&a.duration>0)?a.duration:secs;fill.style.transform='scaleX('+ratio+')';if(d){try{a.currentTime=ratio*d;}catch(err){}paint();}}
+  function down(e){dragging=true;try{track.setPointerCapture(e.pointerId);}catch(err){}seekAt(e.clientX);e.preventDefault();}
+  function move(e){if(!dragging)return;seekAt(e.clientX);e.preventDefault();}
+  function up(e){if(!dragging)return;dragging=false;try{track.releasePointerCapture(e.pointerId);}catch(err){}seekAt(e.clientX);}
+  track.addEventListener('pointerdown',down);
+  track.addEventListener('pointermove',move);
+  track.addEventListener('pointerup',up);
+  track.addEventListener('pointercancel',function(){dragging=false;});
+  track.addEventListener('click',function(e){if(e.detail===0)seekAt(e.clientX);});
   track.addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;var a=make();var d=(isFinite(a.duration)&&a.duration>0)?a.duration:secs;if(!d)return;e.preventDefault();var step=e.key==='ArrowRight'?-5:5;a.currentTime=Math.max(0,Math.min(d,(a.currentTime||0)+step));paint();});
   stops.push(stop);
   paint();

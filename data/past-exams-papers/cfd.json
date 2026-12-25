@@ -211,6 +211,27 @@
     "exams/papers/cfd/cfd-final-2016-p-01.jpg",
     "exams/papers/cfd/cfd-final-2016-p-02.jpg"
    ]
+  },
+  {
+   "id": "cfd-mid-2026-model2-sol",
+   "title": "موديل ٢ — محلول",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "",
+   "pages": 9,
+   "pdf": "exams/papers/cfd/cfd-mid-2026-model2-sol.pdf",
+   "images": [
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-01.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-02.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-03.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-04.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-05.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-06.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-07.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-08.jpg",
+    "exams/papers/cfd/cfd-mid-2026-model2-sol-p-09.jpg"
+   ],
+   "note": "٩ صفحات: سؤال ١ نظري (تصنيف المعادلات التفاضلية من الدرجة التانية + أنواع الشروط الحدية + فروق منتهية) وسؤال ٢ مسألة توصيل حراري غير مستقر في حيطة ١ م، والأسئلة مطبوعة واللي تحتها حل بخط الإيد. الورقة من غير هيدر مطبوع (مفيش تاريخ ولا درجة)، فالعنوان «موديل ٢» جا من اسم الملف."
   }
  ]
 }

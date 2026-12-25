@@ -1,8 +1,8 @@
 {
  "subject": "آلات الموائع (2) — تربو 2",
  "generated_at": "2026-12-12",
- "paper_count": 12,
- "question_count": 50,
+ "paper_count": 13,
+ "question_count": 57,
  "papers": [
   {
    "id": "turbo-mid-2022",
@@ -149,6 +149,18 @@
    "course": "آلات الموائع (2) — تربو 2",
    "pdf": "exams/papers/turbo/turbo-final-2020.pdf",
    "note": "فاينل ٢٠٢٠ (الكود MPE 401، والتاريخ المطبوع 1/1/2020). ٤ أسئلة بدرجات (20 / 25 / 25 / 20) على ٣ صفحات. السؤال ٢ فيه جزئين [A] و[B] مطبوعين تحت رقم واحد، فاتفرغوا كسؤال واحد بجزئيه زي ما الورقة رقمتهم. الأسئلة كلها سكان صور، مفيش طبقة نص، فالتفريغ من الصور. في آخر صفحة أرقام بخط إيد الطالب (326.15 و108.89 و108.72 و3) — دي شخبطة مش من الورقة ومش متنقلة."
+  },
+  {
+   "id": "turbo-final-2026",
+   "title": "فاينل ١٤ يناير ٢٠٢٦",
+   "kind": "final",
+   "kind_ar": "فاينل",
+   "date": "١٤ يناير ٢٠٢٦",
+   "pages": 3,
+   "question_count": 7,
+   "course": "آلات الموائع (2) — تربو 2",
+   "pdf": "exams/papers/turbo/turbo-final-2026.pdf",
+   "note": "MPE 423 Turbomachinery II — ٣ ساعات، إعداد أ.د. محمد حسن جبران. ترتيب الصفحات في الملف مش ترتيب الورقة الأصلية، وسؤال ١ مش موجود في السكان، ورقم «Question 3» مطبوع مرتين. الأسئلة متفَرّغة زي ما هي مطبوعة، والرسومات وجدول خواص الهوا في صور الصفحات."
   }
  ],
  "questions": [
@@ -910,6 +922,73 @@
     "هيدر الورقة: University: Zagazig University — Faculty: Faculty of Engineering — Department: Mechanical Power — Course Name: Fluid Machinery II — Year: Fourth Mechanical Power — Exam: Final Exam, 2020 — Code: MPE 401 — Date: 1/1/2020 — Time: 3 hours — No. of Pages: 3 — No. of Questions: 4 — Full Mark: 80 Mark — Professor Dr: M. H. Gobran.",
     "Question [4] [20 Marks] [Inward Flow Radial Turbine] — ٥ مطلوبات (a)–(e)، وآخرها على الصفحة الثالثة مع رسم Turbine بيوضح Volute وStator vane وRotor blade والأنصاف r1 وr2s وr2 وr3s وr3h وr3."
    ]
+  },
+  {
+   "number": 1,
+   "text": "Question 2 (A) — For free vortex design of an axial compressor stage, the degree of reaction (R) varies radially with r according to the relation printed on the paper: R = 1 − (1 − Rm) ÷ (r/rm)², where “n” refers to the mean radius, and (1 − Rm) ÷ rm² = 1. i) Find the minimum hub-to-tip ratio for avoiding negative reaction at the hub radius. ii) For the pre-calculated hub-to-tip ratio in (i), determine the degree of reaction at the tip radius.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان.",
+    "المعادلة مكتوبة في صورة الورقة على شكل كسر، والتفريغ ده نقل حرفي لشكلها المطبوع."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 2,
+   "text": "Question 2 (B) — Air enters an axial flow compressor stage in the axial direction (no IGV). The air enters the rotor and leaves the stator with no change in velocity or radius. Stage data (as printed in the table on the paper): flow coefficient at mean radius φm = 0.6 — hub-to-tip ratio ζ = 0.5 — loading coefficient at mean radius ψm = 0.42 — work done factor λ = 0.88 — stage pressure ratio πs = 1.26 — inlet total temperature T₁₁ = 288 K — rotational speed N = 12000 rpm — inlet total pressure P₁₁ = 1 bar. Determine: i. the mean blade speed Um — ii. the mean blade diameter Dm — iii. hub and tip diameters Dh & Dt — iv. the air mass flow rate — v. the degree of reaction at mean, tip and hub radii (for free vortex design).",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 3,
+   "text": "Question 3 (A) — Axial velocity Ca through an axial flow gas turbine is held constant by design. The entry and the exit velocities are also axial by design. If the flow coefficient φ = 0.6 and the nozzle exit angle α₂ = 70° (at mean diameter): A) Draw the velocity diagram in terms of U and compute: i. stage loading coefficient ψ — ii. relative flow angles on rotor at mean diameter β₂, β₃ — iii. the degree of reaction R.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان.",
+    "السؤال ده متقسم على صفحتين في السكان: البند i في صفحة ١ والبندين ii و iii في الصفحة المرقّمة Page 2."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 4,
+   "text": "Question 3 (B) — If the gases enter the turbine at 1300 K, the stage pressure ratio πs = 2.2, the specific heat ratio γ = 1.33 and polytropic efficiency ηp = 0.9, calculate: a) the mean blade speed Um — b) the relative Mach number at rotor inlet Mr1 — c) the stage total-to-total efficiency — d) the total-static efficiency.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 5,
+   "text": "Question 3 (مكرر في الورقة بنفس الرقم) — A centrifugal compressor rotor is operated at 10,000 rpm on a test stand where the atmospheric conditions are those of a standard sea level day. The compressor has an axial inlet with a hub diameter of 13.35 cm and an eye diameter of 25.40 cm. The compressor has a radial exhaust, and the rotor tip diameter is 50.80 cm. If the average inlet relative Mach number is 0.7, determine the (a) mass flow through the compressor, (b) power required to drive the compressor, (c) total temperature at the compressor exit, (d) portion of the required power due to the centrifugal effect, and (e) overall pressure ratio, if the adiabatic efficiency of compression ηc = 85%.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان.",
+    "رقم السؤال ده مطبوع «Question 3» زي السؤال اللي قبله بالظبط — مش ترقيم غلط مني."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 6,
+   "text": "Question 4 (22 degrees) (A) — A single-row impulse turbine has a mean blade speed of 300 m/s. The nozzle entry angle is 30° to the plane of rotation of the blades. The steam velocity from the nozzle is 600 m/s. There is a 90% loss of relative velocity due to friction across the blades. The absolute velocity at exit is along the axis of the turbine. The steam flow rate through the turbine is 500 kg/h. Determine: (i) the inlet and exit angles of the blades, (ii) the absolute velocity of the steam at exit, (iii) the power output of the turbine and blade efficiency, (iv) the maximum power and maximum blade efficiency.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان.",
+    "السؤال ده في الصفحة المرقّمة 3/3، ومعاه جدول خواص الهوا (Table A-22) — الجدول موجود في صورة الصفحة."
+   ],
+   "paper_id": "turbo-final-2026"
+  },
+  {
+   "number": 7,
+   "text": "Question 4 (B) — In a reaction stage of a steam turbine, the nozzle angle is 20° and the absolute velocity of the steam at inlet to the moving blades is 250 m/s. The blade velocity is 200 m/s. If the blading is designed for 50% reaction and the turbine has similar fixed and moving blades, determine: (i) the blade inlet angle and the blade exit angle, (ii) the enthalpy drop per unit mass of steam in the moving blades, (iii) the enthalpy drop per unit mass of steam in the complete stage, (iv) the power for a steam flow of 1 kg/s and the rotor efficiency.",
+   "context": [
+    "هيدر الورقة: Zagazig University — Faculty of Engineering — Mechanical Power Dept. — Turbomachinery II — Fourth year — TIME: Three hours — Turbomachinery Final Exam (January, 2026) — Code: MPE423 — Level: 4th Year — Date: 14/1/2026 — No. of pages: 3.",
+    "الورقة في الملف مش بترتيبها: ص١ فيها سؤال ٢ وبداية سؤال ٣، والصفحة المرقّمة Page 2 فيها تكملة سؤال ٣ وسؤال ٣ تاني (ضاغط طرد مركزي)، والصفحة المرقّمة 3/3 فيها سؤال ٤ وجدول خواص الهوا. سؤال ١ مش موجود في السكان."
+   ],
+   "paper_id": "turbo-final-2026"
   }
  ],
  "notes": [

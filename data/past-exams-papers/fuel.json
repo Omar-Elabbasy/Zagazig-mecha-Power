@@ -103,6 +103,23 @@
     "exams/papers/fuel/comp-fuel-mid-p-04.jpg"
    ],
    "course": "الوقود والاحتراق (Fuel & Combustion)"
+  },
+  {
+   "id": "fuel-mid-2025-ans",
+   "title": "ميد أبريل ٢٠٢٥ — أسئلة + حل",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "أبريل ٢٠٢٥",
+   "pages": 5,
+   "pdf": "exams/papers/fuel/fuel-mid-2025-ans.pdf",
+   "images": [
+    "exams/papers/fuel/fuel-mid-2025-ans-p-01.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-02.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-03.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-04.jpg",
+    "exams/papers/fuel/fuel-mid-2025-ans-p-05.jpg"
+   ],
+   "note": "MPE 323 Fuel and Combustion — سؤالين كل واحد ٢٠ درجة، الأسئلة مطبوعة وعليها إجابات مكتوبة بخط الإيد. الصفحة ٣ من ٦ ناقصة من السكان: اللي في الملف مرقّم ١، ٢، ٤، ٥."
   }
  ]
 }
