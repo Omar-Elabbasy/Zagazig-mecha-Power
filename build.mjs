@@ -167,6 +167,8 @@ const icon = (name, cls = '') => {
     search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/>',
     arrowLeft: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
     play: '<path d="M7 4.5v15l13-7.5-13-7.5Z" fill="currentColor" stroke="none"/>',
+    pause: '<rect x="8" y="5" width="2.8" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="13.2" y="5" width="2.8" height="14" rx="1" fill="currentColor" stroke="none"/>',
+    chevronDown: '<path d="m6 9 6 6 6-6"/>',
     video: '<rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 11 5-3v8l-5-3"/>',
     folder: '<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h3.2l2 2.5h7.8A2.5 2.5 0 0 1 21 10v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7.5Z"/>',
     file: '<path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/>',
@@ -865,7 +867,7 @@ function buildYear(y) {
     <div class="drv-open"><a class="btn btn-outline" href="${base}drive/${y.id}.html">${icon('cloud')}الدرايف كامل</a><a class="btn btn-outline" href="${base}exams/${y.id}.html">${icon('file')}امتحانات سابقة</a></div>
   </div>
 </section>
-${NM_BLOCK}${NM_DOCS_BLOCK}
+${NM_BLOCK}${NM_DOCS_BLOCK}${y.id === 'fourth' ? audioTeaserBlock(base) : ''}
 <div class="term-nav">
   <div class="wrap">
     <span class="label">الترم:</span>
@@ -888,7 +890,7 @@ ${NM_BLOCK}${NM_DOCS_BLOCK}
     desc: `${y.name} هندسة القوى الميكانيكية — كلية الهندسة جامعة الزقازيق: ${totalFor(y)} مادة على ترمين.`,
     active: 'years',
     body,
-    headExtra: NM_CSS,
+    headExtra: NM_CSS + (y.id === 'fourth' ? TEASER_CSS : ''),
   });
 }
 
@@ -2485,6 +2487,218 @@ DOCTORS.forEach((d) => {
 
 // ===== خريطة «المنهج الجديد 2027»: تجميع لكل دكتور =====
 const AUDIO_SUM = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'audio-summaries.json'), 'utf8')); } catch { return {}; } })();
+
+/* ---------- خانة «ملخصات صوتية» في صفحة الفرقة الرابعة (٤ مواد) ---------- */
+const AUDIO_Y4_ORDER = ['dynamyka-almwaea-alhsabyh', 'altbryd-wtkyyf-alhwa-2', 'mhtat-altaqh', 'aalat-almwaea-2'];
+const AUDIO_Y4_NAMES = {
+  'dynamyka-almwaea-alhsabyh': ['CFD', 'تطبيقات الحاسب في هندسة القوى الميكانيكية'],
+  'altbryd-wtkyyf-alhwa-2': ['تبريد وتكييف ٢', 'التبريد وتكييف الهواء (٢)'],
+  'mhtat-altaqh': ['محطات القوى', 'محطات الطاقة'],
+  'aalat-almwaea-2': ['آلات الموائع ٢', 'التربوماكينات'],
+};
+const AUDIO_Y4_GROUPS = {
+  'dynamyka-almwaea-alhsabyh': [
+    ['د. مفرح', [
+      ['الفصل ١ — تصنيف المعادلات', [5]],
+      ['الفصل ٢ — الفروق المحدودة', [6]],
+    ]],
+    ['د. إسلام سيف', [
+      ['Parabolic', [7]],
+      ['Elliptic', [20]],
+      ['Hyperbolic', [21]],
+    ]],
+    ['د. محمد برعي', [
+      ['Introduction · Order of Accuracy', [2, 3]],
+      ['الفصل ٣ — Consistency · Linearization · Irregular Boundaries', [13, 14, 15]],
+      ['الفصل ٤ — الاستقرار · Error Analysis · Numerical Viscosity', [1, 16, 17]],
+      ['الفصل ٨ — Navier–Stokes', [18]],
+      ['الفصل ٩ — Grid Generation', [19]],
+    ]],
+  ],
+  'altbryd-wtkyyf-alhwa-2': [
+    ['محاضرة ١ — سيكرومتري', [1]],
+    ['محاضرة ٢ — العمليات السيكرومترية', [2]],
+    ['حمل التبريد', [3, 5]],
+    ['تصميم الدكتات', [4]],
+  ],
+  'mhtat-altaqh': [
+    ['مقدمة وتصنيف', [1]],
+    ['دورة البخار', [2, 3, 4]],
+    ['الغلاية — نظري', [5]],
+    ['دورة الغاز والدورة المركبة', [6, 7]],
+  ],
+  'aalat-almwaea-2': [
+    ['مقدمة', [1]],
+    ['الضواغط', [2, 3]],
+    ['التربينات', [4, 5]],
+    ['المطابقة', [6]],
+  ],
+};
+/* ---------- «ملخصات صوتية»: صفحة مستقلة + خانة تعريفية في صفحة رابعة ---------- */
+const ar2lat = (s) => String(s || '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+const durSecs = (s) => { const p = ar2lat(s).split(':').map(Number); return p.length === 2 && p.every((x) => isFinite(x)) ? p[0] * 60 + p[1] : 0; };
+const ausMmss = (t) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
+const ausTitle = (it) => String(it.title).replace(/^ملخص صوتي — /, '');
+
+const TEASER_CSS = `<style>
+.aus { padding: 24px 0 4px; }
+.ateaser { display: flex; align-items: center; gap: 13px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 15px 16px; text-decoration: none; color: inherit; }
+.ateaser-ic { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; }
+.ateaser-ic svg { width: 16px; height: 16px; }
+.ateaser-tx { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; text-align: right; }
+.ateaser-tx b { font-size: 15.5px; font-weight: 800; color: var(--brand); }
+.ateaser-tx span { font-size: 12.2px; line-height: 1.8; color: var(--muted); }
+.ateaser-go { flex: none; font-size: 12.5px; font-weight: 800; color: var(--brand-2); display: flex; align-items: center; gap: 4px; }
+.ateaser-go svg { width: 14px; height: 14px; }
+@media (max-width: 760px) {
+  .ateaser { padding: 13px 14px; gap: 11px; }
+  .ateaser-tx b { font-size: 14.5px; }
+}
+</style>`;
+
+const AUDIO_PAGE_CSS = `<style>
+.apage { padding-top: 18px; padding-bottom: 46px; }
+.atabs { display: flex; gap: 8px; overflow-x: auto; margin: 0 0 16px; padding: 2px 0 6px; scrollbar-width: none; }
+.atabs::-webkit-scrollbar { display: none; }
+.atab { flex: none; border: 1px solid var(--bd); background: var(--card); color: var(--ink-2); border-radius: 999px; padding: 7px 15px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.atab[aria-selected="true"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+.apanel[hidden] { display: none; }
+.apanel-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line-2); }
+.apanel-h h2 { margin: 0; font-size: 17px; font-weight: 800; color: var(--brand); }
+.apanel-h .an { font-size: 11px; font-weight: 800; color: var(--brand-2); background: var(--tint); border: 1px solid var(--bd); border-radius: 999px; padding: 1px 8px; }
+.apanel-h .as { flex: 1 1 100%; font-size: 11.5px; color: var(--muted); }
+.adoc { margin: 0 0 9px; font-size: 13px; font-weight: 800; color: var(--brand); background: var(--tint); border: 1px solid var(--bd); border-radius: 9px; padding: 5px 11px; }
+.adoc-b { margin: 0 0 16px; }
+.ach { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 8px; box-shadow: var(--shadow-sm); overflow: hidden; }
+.ach-h { width: 100%; display: flex; align-items: center; gap: 9px; background: none; border: 0; padding: 12px 13px; font: inherit; font-size: 13.5px; font-weight: 800; color: var(--ink); text-align: right; cursor: pointer; line-height: 1.6; }
+.ach-h .ach-n { flex: none; font-size: 11px; font-weight: 800; color: var(--brand-2); background: var(--tint); border: 1px solid var(--bd); border-radius: 999px; padding: 1px 8px; }
+.ach-h .ach-ar { flex: none; margin-inline-start: auto; color: var(--muted); transition: transform .18s; display: flex; }
+.ach-h .ach-ar svg { width: 15px; height: 15px; }
+.ach.open .ach-ar { transform: rotate(180deg); }
+.ach-b { border-top: 1px solid var(--line-2); padding: 11px 13px 13px; display: grid; gap: 14px; }
+.ach-b[hidden] { display: none; }
+.ai-t { margin: 0 0 3px; font-size: 13.2px; font-weight: 700; line-height: 1.65; color: var(--ink); }
+.ai-d { margin: 0; font-size: 12.2px; line-height: 1.85; color: var(--muted); }
+.apl { display: flex; align-items: center; gap: 10px; margin-top: 9px; max-width: 560px; }
+.apl-btn { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--brand); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
+.apl-btn svg { width: 13px; height: 13px; }
+.apl-btn .i-pause { display: none; }
+.apl-btn.is-playing .i-play { display: none; }
+.apl-btn.is-playing .i-pause { display: block; }
+.apl-track { flex: 1 1 auto; height: 6px; border-radius: 999px; background: var(--line-2); position: relative; cursor: pointer; }
+.apl-fill { position: absolute; inset: 0; border-radius: 999px; background: var(--brand-2); transform: scaleX(0); transform-origin: right center; }
+.apl-time { flex: none; font-size: 11.5px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; direction: ltr; }
+@media (max-width: 760px) {
+  .atabs { flex-wrap: nowrap; overflow-x: auto; }
+  .atab { padding: 5px 9px; font-size: 11px; }
+  .atabs { gap: 5px; }
+  .ach-h { font-size: 13px; padding: 11px 12px; }
+  .ach-b { padding: 10px 12px 12px; }
+  .apl-btn { width: 32px; height: 32px; }
+}
+</style>`;
+
+const audioPlayer = (base, it) => {
+  const s = durSecs(it.duration);
+  return `<div class="apl" data-src="${base}${esc(it.src)}" data-secs="${s}">
+          <button class="apl-btn" type="button" aria-label="تشغيل: ${esc(ausTitle(it))}"><span class="i-play">${icon('play')}</span><span class="i-pause">${icon('pause')}</span></button>
+          <div class="apl-track" role="slider" tabindex="0" aria-label="شريط التقدم"><div class="apl-fill"></div></div>
+          <span class="apl-time">0:00 / ${ausMmss(s)}</span>
+        </div>`;
+};
+
+const audioTotal = () => AUDIO_Y4_ORDER.reduce((s, k) => s + ((AUDIO_SUM[k] || []).length), 0);
+
+function audioTeaserBlock(base) {
+  const total = audioTotal();
+  if (!total) return '';
+  return `
+<section class="aus" id="audio"><div class="wrap">
+  <a class="ateaser" href="${base}audio.html">
+    <span class="ateaser-ic">${icon('play')}</span>
+    <span class="ateaser-tx"><b>ملخصات صوتية</b><span>${total} ملخص صوتي للفرقة الرابعة، مرتبة بالدكتور والمادة.</span></span>
+    <span class="ateaser-go">افتح${icon('arrowLeft')}</span>
+  </a>
+</div></section>
+`;
+}
+
+const AUDIO_PAGE_JS = `<script>(function(){
+var tabs=[].slice.call(document.querySelectorAll('.atab'));
+var panels=[].slice.call(document.querySelectorAll('.apanel'));
+function pick(id){tabs.forEach(function(t){t.setAttribute('aria-selected',t.getAttribute('data-tab')===id?'true':'false');});panels.forEach(function(p){p.hidden=p.getAttribute('data-tab')!==id;});}
+tabs.forEach(function(t){t.addEventListener('click',function(){pick(t.getAttribute('data-tab'));});});
+function shut(scope,keep){[].slice.call(scope.querySelectorAll('.ach')).forEach(function(c){if(c===keep)return;c.classList.remove('open');var h=c.querySelector('.ach-h'),b=c.querySelector('.ach-b');if(h)h.setAttribute('aria-expanded','false');if(b)b.hidden=true;});}
+[].slice.call(document.querySelectorAll('.ach')).forEach(function(c){var h=c.querySelector('.ach-h'),b=c.querySelector('.ach-b');if(!h||!b)return;h.addEventListener('click',function(){var open=!c.classList.contains('open');shut(c.closest('.apanel')||document,c);c.classList.toggle('open',open);h.setAttribute('aria-expanded',open?'true':'false');b.hidden=!open;});});
+var stops=[];
+[].slice.call(document.querySelectorAll('.apl')).forEach(function(p){
+  var src=p.getAttribute('data-src'),secs=parseInt(p.getAttribute('data-secs'),10)||0;
+  var btn=p.querySelector('.apl-btn'),track=p.querySelector('.apl-track'),fill=p.querySelector('.apl-fill'),time=p.querySelector('.apl-time');
+  var audio=null;
+  function fmt(s){if(!isFinite(s)||s<0)s=0;s=Math.floor(s);var m=Math.floor(s/60),x=s%60;return m+':'+(x<10?'0':'')+x;}
+  function paint(){var d=(audio&&isFinite(audio.duration)&&audio.duration>0)?audio.duration:secs;var c=(audio&&audio.currentTime)||0;fill.style.transform='scaleX('+(d?Math.min(1,c/d):0)+')';time.textContent=fmt(c)+' / '+fmt(d);}
+  function stop(){if(audio&&!audio.paused)audio.pause();btn.classList.remove('is-playing');}
+  function make(){if(audio)return audio;audio=new Audio();audio.preload='metadata';audio.src=src;
+    audio.addEventListener('timeupdate',paint);audio.addEventListener('loadedmetadata',paint);
+    audio.addEventListener('play',function(){btn.classList.add('is-playing');});
+    audio.addEventListener('pause',function(){btn.classList.remove('is-playing');});
+    audio.addEventListener('ended',function(){btn.classList.remove('is-playing');try{audio.currentTime=0;}catch(e){}paint();});
+    return audio;}
+  btn.addEventListener('click',function(){var a=make();if(a.paused){stops.forEach(function(f){if(f!==stop)f();});var r=a.play();if(r&&r.catch)r.catch(function(){});}else{a.pause();}});
+  track.addEventListener('click',function(e){var a=make();var r=track.getBoundingClientRect();if(!r.width)return;var ratio=(r.right-e.clientX)/r.width;ratio=Math.max(0,Math.min(1,ratio));var d=(isFinite(a.duration)&&a.duration>0)?a.duration:secs;if(d){try{a.currentTime=ratio*d;}catch(err){}paint();}});
+  track.addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;var a=make();var d=(isFinite(a.duration)&&a.duration>0)?a.duration:secs;if(!d)return;e.preventDefault();var step=e.key==='ArrowRight'?-5:5;a.currentTime=Math.max(0,Math.min(d,(a.currentTime||0)+step));paint();});
+  stops.push(stop);
+  paint();
+});
+})();</script>`;
+
+function buildAudioPage() {
+  const base = '';
+  CUR_BASE = base;
+  const total = audioTotal();
+  if (!total) return '';
+  const firstIdx = AUDIO_Y4_ORDER.findIndex((s) => (AUDIO_SUM[s] || []).length);
+  const tabs = AUDIO_Y4_ORDER.map((slug, i) => `<button class="atab" type="button" role="tab" data-tab="${esc(slug)}" aria-selected="${i === firstIdx ? 'true' : 'false'}">${esc(AUDIO_Y4_NAMES[slug][0])}</button>`).join('');
+  const panels = AUDIO_Y4_ORDER.map((slug, idx) => {
+    const items = AUDIO_SUM[slug] || [];
+    if (!items.length) return '';
+    const byN = new Map(items.map((i) => [i.n, i]));
+    const rowsFor = (ns) => ns.map((n) => byN.get(n)).filter(Boolean).map((it) => `<div class="ai">
+          <p class="ai-t">${esc(ausTitle(it))}</p>
+          ${it.desc ? `<p class="ai-d">${esc(it.desc)}</p>` : ''}
+          ${audioPlayer(base, it)}
+        </div>`).join('');
+    let first = true;
+    const chapter = (label, ns) => {
+      const open = first; first = false;
+      return `<div class="ach${open ? ' open' : ''}">
+        <button class="ach-h" type="button" aria-expanded="${open ? 'true' : 'false'}">${esc(label)}<span class="ach-n">${ns.length}</span><span class="ach-ar">${icon('chevronDown')}</span></button>
+        <div class="ach-b"${open ? '' : ' hidden'}>${rowsFor(ns)}</div>
+      </div>`;
+    };
+    const groups = (AUDIO_Y4_GROUPS[slug] || []).map(([label, ns]) => {
+      if (Array.isArray(ns[0])) return `<h3 class="adoc">${esc(label)}</h3><div class="adoc-b">${ns.map(([sub, subNs]) => chapter(sub, subNs)).join('')}</div>`;
+      return chapter(label, ns);
+    }).join('');
+    return `<section class="apanel" role="tabpanel" data-tab="${esc(slug)}"${idx === firstIdx ? '' : ' hidden'}>
+      <div class="apanel-h"><h2>${esc(AUDIO_Y4_NAMES[slug][0])}</h2><span class="an">${items.length} ملخص</span><span class="as">${esc(AUDIO_Y4_NAMES[slug][1])}</span></div>
+      ${groups}
+    </section>`;
+  }).join('\n');
+  const body = `
+<section class="page-hero"><div class="wrap">
+  <nav class="crumbs"><a href="${base}index.html">الرئيسية</a><span class="sep">/</span><a href="${base}years/fourth.html">الفرقة الرابعة</a><span class="sep">/</span><span class="current">ملخصات صوتية</span></nav>
+  <h1 style="margin:10px 0 6px">ملخصات صوتية</h1>
+  <p class="sub">${total} ملخص للفرقة الرابعة، مرتبة بالدكتور، وتحت كل دكتور شباتره بترقيمه هو — مش بديل عن المحاضرة ولا عن المصدر.</p>
+</div></section>
+<div class="wrap apage">
+  <div class="atabs" role="tablist">${tabs}</div>
+  ${panels}
+</div>
+${AUDIO_PAGE_JS}`;
+  return layout({ base, title: `ملخصات صوتية — ${site.title}`, desc: `ملخصات صوتية لمحاضرات الفرقة الرابعة (CFD، تبريد وتكييف ٢، محطات القوى، آلات الموائع ٢)، مرتبة بالدكتور والشابتر.`, active: '', body, headExtra: AUDIO_PAGE_CSS });
+}
+
 const NEWMAP = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'newmap.json'), 'utf8'));
 const NM_COURSE = { 'محطات القوى': 'mhtat-altaqh', 'تبريد وتكييف 2': 'altbryd-wtkyyf-alhwa-2', 'CFD': 'dynamyka-almwaea-alhsabyh', 'تربو': null };
 const docLabel = (v) => String(v || '').replace(/^دكتور\s*/, '').replace(/^د\.?\s*/, '').replace(/\s+/g, ' ').trim();
@@ -2737,6 +2951,7 @@ write('sw.js', SW_SRC.replace(/__V__/g, CSS_V + JS_V + '-' + BUILD_STAMP).replac
 
 write('courses/index.html', buildCoursesIndex());
 years.forEach((y) => write(`years/${y.id}.html`, buildYear(y)));
+write('audio.html', buildAudioPage());
 
 // ===== خانة «امتحانات سابقة» =====
 write('exams/index.html', buildPastExamsIndex());

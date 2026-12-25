@@ -59,7 +59,21 @@
 }
 
 </style>
-</head>
+<style>
+.aus { padding: 24px 0 4px; }
+.ateaser { display: flex; align-items: center; gap: 13px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 15px 16px; text-decoration: none; color: inherit; }
+.ateaser-ic { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; }
+.ateaser-ic svg { width: 16px; height: 16px; }
+.ateaser-tx { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; text-align: right; }
+.ateaser-tx b { font-size: 15.5px; font-weight: 800; color: var(--brand); }
+.ateaser-tx span { font-size: 12.2px; line-height: 1.8; color: var(--muted); }
+.ateaser-go { flex: none; font-size: 12.5px; font-weight: 800; color: var(--brand-2); display: flex; align-items: center; gap: 4px; }
+.ateaser-go svg { width: 14px; height: 14px; }
+@media (max-width: 760px) {
+  .ateaser { padding: 13px 14px; gap: 11px; }
+  .ateaser-tx b { font-size: 14.5px; }
+}
+</style></head>
 <body>
 
 <header class="site-header" id="siteHeader">
@@ -115,6 +129,14 @@
         <p class="hint" style="margin:0 0 8px">دكاترة المادة على الموقع:</p>
         <div style="display:flex;gap:6px;flex-wrap:wrap"><a class="chip" href="../doctors/d-350f00.html"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/></svg>د. إسلام سيف</a><a class="chip" href="../doctors/d-befd45.html"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/></svg>د. جبران</a><a class="chip" href="../doctors/nm-92d0f3.html"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v5h5"/><path d="M19 8.5V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.5L19 8.5Z"/></svg>د. محمد عميرة</a></div>
       </article></div></div></div></div></section>
+
+<section class="aus" id="audio"><div class="wrap">
+  <a class="ateaser" href="../audio.html">
+    <span class="ateaser-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l13-7.5-13-7.5Z" fill="currentColor" stroke="none"/></svg></span>
+    <span class="ateaser-tx"><b>ملخصات صوتية</b><span>33 ملخص صوتي للفرقة الرابعة، مرتبة بالدكتور والمادة.</span></span>
+    <span class="ateaser-go">افتح<svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+  </a>
+</div></section>
 
 <div class="term-nav">
   <div class="wrap">
