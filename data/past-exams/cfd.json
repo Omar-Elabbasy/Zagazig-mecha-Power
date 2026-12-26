@@ -1,8 +1,8 @@
 {
  "subject": "ديناميكا الموائع الحسابية (CFD)",
  "generated_at": "2026-12-12",
- "paper_count": 10,
- "question_count": 244,
+ "paper_count": 11,
+ "question_count": 264,
  "papers": [
   {
    "id": "cfd-mid-2021",
@@ -133,6 +133,18 @@
    "course": "ديناميكا الموائع الحسابية (CFD)",
    "pdf": "exams/papers/cfd/cfd-mid-2026-model2-sol.pdf",
    "note": "٩ صفحات: سؤال ١ نظري وسؤال ٢ مسألة توصيل حراري غير مستقر، والأسئلة مطبوعة واللي تحتها حل بخط الإيد. الورقة من غير هيدر مطبوع (مفيش تاريخ ولا درجة)، فالعنوان «موديل ٢» جا من اسم الملف."
+  },
+  {
+   "id": "pp-mid-2023",
+   "title": "ميد خريف ٢٠٢٢/٢٠٢٣",
+   "kind": "mid",
+   "kind_ar": "ميد",
+   "date": "٢٣ نوفمبر ٢٠٢٢",
+   "pages": 2,
+   "question_count": 20,
+   "course": "ديناميكا الموائع الحسابية (CFD)",
+   "pdf": "exams/papers/power-plants/pp-mid-2023.pdf",
+   "note": "MPE 424 — ميد ساعة واحدة، ٢٠ سؤال اختيار من متعدد، Model (1)، الدرجة ٢٠. الورقة مطبوعة وفيها طبقة نص، فالأسئلة متفَرّغة بالحرف من غير إجابات. الأسئلة اللي فيها رموز رياضية شكلها المطبوع في صور الصفحات."
   }
  ],
  "questions": [
@@ -6060,6 +6072,548 @@
     "رسم الحيطة والمحاور (Tₛ عند x=0 و x=L) في صورة الصفحة، والحل بخط الإيد تحتها."
    ],
    "paper_id": "cfd-mid-2026-model2-sol"
+  },
+  {
+   "number": 1,
+   "text": "[1] — In a linear PDE, there is ……… of the dependent variable or its derivatives.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Product"
+    },
+    {
+     "key": "b",
+     "text": "No product"
+    },
+    {
+     "key": "c",
+     "text": "Addition"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 2,
+   "text": "[2] — In a non linear PDE, there is product of the …….. and/or of its derivatives.",
+   "options": [
+    {
+     "key": "a",
+     "text": "Dependent constant"
+    },
+    {
+     "key": "b",
+     "text": "variable"
+    },
+    {
+     "key": "c",
+     "text": "dependent variable"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 3,
+   "text": "[3] — The general form of the 2nd order PDEs is given by: A ∂²∅/∂x² + B ∂²∅/∂x∂y + … + D ∂∅/∂x + E ∂∅/∂y + F∅ + G = 0. الخيارات مطبوعة في الورقة على شكل تعبيرات فيها ∂∅/∂y و ∂²∅/∂y² و C∅.",
+   "options": [
+    {
+     "key": "a",
+     "text": "C ∂∅/∂y"
+    },
+    {
+     "key": "b",
+     "text": "H ∂²∅/∂y²"
+    },
+    {
+     "key": "c",
+     "text": "C ∂²∅/∂y²"
+    },
+    {
+     "key": "d",
+     "text": "C∅"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الشكل المطبوع للاختيارات في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 4,
+   "text": "[4] — For Hyperbolic PDE …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "B² − 4DC > 0"
+    },
+    {
+     "key": "b",
+     "text": "B² − 4AC > 0"
+    },
+    {
+     "key": "c",
+     "text": "B² − 4AC ≥ 0"
+    },
+    {
+     "key": "d",
+     "text": "B > 4AC"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 5,
+   "text": "[5] — The equation y ∂²u/∂x² + ∂²u/∂y² = 0 for y < 0 is classified as …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 6,
+   "text": "[6] — The equation (1 − M²) ∂²∅/∂x² + ∂²∅/∂y² = 0 for M = 1 is classified as …………",
+   "options": [
+    {
+     "key": "a",
+     "text": "Parabolic"
+    },
+    {
+     "key": "b",
+     "text": "Elliptic"
+    },
+    {
+     "key": "c",
+     "text": "Hyperbolic"
+    },
+    {
+     "key": "d",
+     "text": "Mixed"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 7,
+   "text": "[7] — The general form of the system of first order PDEs is given by: … + [A] ∂∅/∂x + [B] ∂∅/∂y + ∅ = 0.",
+   "options": [
+    {
+     "key": "a",
+     "text": "x ∂∅/∂z"
+    },
+    {
+     "key": "b",
+     "text": "∂∅/∂t"
+    },
+    {
+     "key": "c",
+     "text": "∂²∅/∂x²"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الاختيار (d) مطبوع في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 8,
+   "text": "[8] — An initial condition is a requirement for which the dependent variable is specified at ……..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Some boundary state"
+    },
+    {
+     "key": "b",
+     "text": "Some initial state"
+    },
+    {
+     "key": "c",
+     "text": "any state"
+    },
+    {
+     "key": "d",
+     "text": "all of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 9,
+   "text": "[9] — The first forward difference approximation of ∂f/∂x of order (ΔX) at i is given by: (a) (fᵢ₊₁ − fᵢ)/ΔX + o(ΔX) — (b) (fᵢ − fᵢ₋₁)/ΔX + o(ΔX) — (c) (fᵢ₋₁ + fᵢ)/ΔX — (d) (fᵢ₋₁ + fᵢ₊₁)/2ΔX.",
+   "options": [
+    {
+     "key": "a",
+     "text": "(fᵢ₊₁ − fᵢ)/ΔX + o(ΔX)"
+    },
+    {
+     "key": "b",
+     "text": "(fᵢ − fᵢ₋₁)/ΔX + o(ΔX)"
+    },
+    {
+     "key": "c",
+     "text": "(fᵢ₋₁ + fᵢ)/ΔX"
+    },
+    {
+     "key": "d",
+     "text": "(fᵢ₋₁ + fᵢ₊₁)/2ΔX"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الشكل المطبوع للاختيارات في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 10,
+   "text": "[10] — The central difference approximation of ∂f/∂x is of order ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "ΔX"
+    },
+    {
+     "key": "b",
+     "text": "(ΔX)³"
+    },
+    {
+     "key": "c",
+     "text": "(ΔX)²"
+    },
+    {
+     "key": "d",
+     "text": "none of the above"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 11,
+   "text": "[11] — The backward difference approximation of ∂²f/∂x² at i is given by: (a) (fᵢ − 2fᵢ₋₁)/ΔX² + o(ΔX) — (b) (fᵢ − 2fᵢ₋₁ + fᵢ₋₂)/ΔX² + o(ΔX) — (c) (fᵢ₋₂ + fᵢ − fᵢ₋₁)/2ΔX — (d) (fᵢ − fᵢ₋₁)/ΔX + o(ΔX).",
+   "options": [
+    {
+     "key": "a",
+     "text": "(fᵢ − 2fᵢ₋₁)/ΔX² + o(ΔX)"
+    },
+    {
+     "key": "b",
+     "text": "(fᵢ − 2fᵢ₋₁ + fᵢ₋₂)/ΔX² + o(ΔX)"
+    },
+    {
+     "key": "c",
+     "text": "(fᵢ₋₂ + fᵢ − fᵢ₋₁)/2ΔX"
+    },
+    {
+     "key": "d",
+     "text": "(fᵢ − fᵢ₋₁)/ΔX + o(ΔX)"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الشكل المطبوع للاختيارات في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 12,
+   "text": "[12] — The forward difference approximation of order (ΔX) at i for ∂⁴f/∂x⁴ is given by: (a) 1/(Δx)⁴ [fᵢ₊₄ − 4fᵢ₊₃ + 6fᵢ₊₂ − 4fᵢ₊₁ + fᵢ] — (b) 1/(Δx)³ [fᵢ₊₄ − 3fᵢ₊₃ + 6fᵢ₊₂ + fᵢ] — (c) 1/(Δx)⁴ [2fᵢ₊₄ − 4fᵢ₊₃ + 6fᵢ₊₂ + 4fᵢ₊₁ − fᵢ] — (d) 1/(Δx)³ [fᵢ₊₄ − fᵢ₋₂ + 6fᵢ₊₂ + fᵢ].",
+   "options": [
+    {
+     "key": "a",
+     "text": "1/(Δx)⁴ [fᵢ₊₄ − 4fᵢ₊₃ + 6fᵢ₊₂ − 4fᵢ₊₁ + fᵢ]"
+    },
+    {
+     "key": "b",
+     "text": "1/(Δx)³ [fᵢ₊₄ − 3fᵢ₊₃ + 6fᵢ₊₂ + fᵢ]"
+    },
+    {
+     "key": "c",
+     "text": "1/(Δx)⁴ [2fᵢ₊₄ − 4fᵢ₊₃ + 6fᵢ₊₂ + 4fᵢ₊₁ − fᵢ]"
+    },
+    {
+     "key": "d",
+     "text": "1/(Δx)³ [fᵢ₊₄ − fᵢ₋₂ + 6fᵢ₊₂ + fᵢ]"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الشكل المطبوع للاختيارات في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 13,
+   "text": "[13] — ∂u/∂t = α ∂²u/∂x² : This equation is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "Third order"
+    },
+    {
+     "key": "b",
+     "text": "second order"
+    },
+    {
+     "key": "c",
+     "text": "no order"
+    },
+    {
+     "key": "d",
+     "text": "first order"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 14,
+   "text": "[14] — uᵢⁿ⁺¹ = uᵢⁿ + α(Δt)/(Δx)² (uᵢ₊₁ⁿ − 2uᵢⁿ + uᵢ₋₁ⁿ) : This scheme is …………….",
+   "options": [
+    {
+     "key": "a",
+     "text": "non-linear"
+    },
+    {
+     "key": "b",
+     "text": "2nd order accurate in time"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 15,
+   "text": "[15] — (uᵢⁿ⁺¹ − uᵢⁿ)/Δt = α (uᵢ₊₁ⁿ⁺¹ − 2uᵢⁿ⁺¹ + uᵢ₋₁ⁿ⁺¹)/(Δx)² : This scheme is ………..",
+   "options": [
+    {
+     "key": "a",
+     "text": "Direct"
+    },
+    {
+     "key": "b",
+     "text": "non-linear"
+    },
+    {
+     "key": "c",
+     "text": "explicit"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 16,
+   "text": "[16] — The time differencing in this scheme is: uᵢⁿ⁺¹ = uᵢⁿ + α(Δt)/(Δx)² (uᵢ₊₁ⁿ − 2uᵢⁿ + uᵢ₋₁ⁿ).",
+   "options": [
+    {
+     "key": "a",
+     "text": "forward"
+    },
+    {
+     "key": "b",
+     "text": "backward"
+    },
+    {
+     "key": "c",
+     "text": "central"
+    },
+    {
+     "key": "d",
+     "text": "explicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 17,
+   "text": "[17] — The space differencing in this scheme is: uᵢⁿ⁺¹ = uᵢⁿ + α(Δt)/(Δx)² (uᵢ₊₁ⁿ − 2uᵢⁿ + uᵢ₋₁ⁿ).",
+   "options": [
+    {
+     "key": "a",
+     "text": "forward"
+    },
+    {
+     "key": "b",
+     "text": "backward"
+    },
+    {
+     "key": "c",
+     "text": "central"
+    },
+    {
+     "key": "d",
+     "text": "implicit"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 18,
+   "text": "[18] — Which of the following is NOT a linearization technique?",
+   "options": [
+    {
+     "key": "a",
+     "text": "time-splitting"
+    },
+    {
+     "key": "b",
+     "text": "lagging"
+    },
+    {
+     "key": "c",
+     "text": "iterative"
+    },
+    {
+     "key": "d",
+     "text": "Newton iteration"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 19,
+   "text": "[19] — الرسم البياني المرسوم في الورقة يمثّل ………… difference approximation of the first derivative at i.",
+   "options": [
+    {
+     "key": "a",
+     "text": "forward"
+    },
+    {
+     "key": "b",
+     "text": "backward"
+    },
+    {
+     "key": "c",
+     "text": "central"
+    },
+    {
+     "key": "d",
+     "text": "stable"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة.",
+    "الرسم نفسه في صورة الصفحة (الصفحة ٢)."
+   ],
+   "paper_id": "pp-mid-2023"
+  },
+  {
+   "number": 20,
+   "text": "[20] — A parabolic PDE needs ………… to be solved.",
+   "options": [
+    {
+     "key": "a",
+     "text": "initial condition"
+    },
+    {
+     "key": "b",
+     "text": "boundary conditions"
+    },
+    {
+     "key": "c",
+     "text": "a and b"
+    },
+    {
+     "key": "d",
+     "text": "no conditions"
+    }
+   ],
+   "context": [
+    "هيدر الورقة: Computational Methods for Mechanical Power Engineering (تطبيقات الحاسب فى هندسة القوى الميكانيكية) — Course Code: MPE 424 — Level: B.Sc. (4th year) — Mechanical Power Engineering, Zagazig University — Midterm Exam — Date: 23-11-2022 — Time: 1 Hr — No. of Pages: 2 — Total Score: 20 — No. of Questions: 20, Model (1).",
+    "اختيار من متعدد. الاختيارات اللي فيها رموز رياضية (الأسئلة ٣، ٧، ٩، ١١، ١٢، ١٤–١٧) مكتوبة هنا بالحروف وبالشكل المبسّط، والشكل المطبوع بالظبط في صورة الصفحة."
+   ],
+   "paper_id": "pp-mid-2023"
   }
  ],
  "notes": [

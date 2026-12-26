@@ -1,380 +1,434 @@
 {
-  "altbryd-wtkyyf-alhwa-2": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — محاضرة ١: سيكرومتري",
-      "src": "audio/ac2-mohamed-elsayed-lec1.mp3",
-      "source": "PDF د. محمد السيد — AC Lecture (1)",
-      "duration": "٤:٤٥",
-      "bytes": 3428459,
-      "desc": "الرطوبة والإنثالبي والرطوبة النوعية، وقراءة خريطة سيكرومتري، والفرق بين الحرارة الجافة والرطبة."
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — محاضرة ٢: العمليات السيكرومترية",
-      "src": "audio/ac2-mohamed-elsayed-lec2.mp3",
-      "source": "PDF د. محمد السيد — AC Lecture (2)",
-      "duration": "٤:٣٨",
-      "bytes": 3337867,
-      "desc": "عمليات الخريطة: التسخين والتبريد والترطيب والتجفيف، وخلط تيارين هوا."
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — تقدير حمل التبريد (Cooling Load Estimation)",
-      "src": "audio/ac2-cooling-load.mp3",
-      "source": "Air Conditioning copy — د. محمد السيد",
-      "duration": "٣:١٨",
-      "bytes": 2377396,
-      "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع.",
-      "desc": "خطوات حساب حمل التبريد: التوصيل والإشعاع والتسرب والتهوية والأشخاص والأجهزة."
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — مسائل تصميم الدكتات (Duct Design Problems)",
-      "src": "audio/ac2-duct-problems.mp3",
-      "source": "Duct Design Problems — د. محمد السيد",
-      "duration": "٣:٤٢",
-      "bytes": 2666415,
-      "desc": "توزيع الهواء في الدكتات: فقد الاحتكاك، طريقة السرعة الثابتة وتقليل المقاومة."
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — أسايمنت حمل التبريد (١)",
-      "src": "audio/ac2-assignment1.mp3",
-      "source": "Assignment (1) Cooling Load — د. محمد السيد",
-      "duration": "٤:٢٤",
-      "bytes": 3168907,
-      "desc": "مسائل الأسايمنت الأول على الحمل: الحساب خطوة خطوة مع الوحدات."
-    }
-  ],
-  "dynamyka-almwaea-alhsabyh": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — الفصل ٤: تحليل الاستقرار (von Neumann)",
-      "src": "audio/cfd-ch4-stability.mp3",
-      "source": "Ch_04 — د. محمد برعي",
-      "duration": "٤:٠٢",
-      "bytes": 2904965,
-      "desc": "تحليل فون نويمان: شكل الخطأ الأسي، معامل التضخيم G، وشرط |G| ≤ 1."
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — Introduction",
-      "src": "audio/cfd-flow-classification.mp3",
-      "source": "Intro (المرجع) — د. برعي",
-      "duration": "٣:٠٩",
-      "bytes": 2267996,
-      "desc": "ليه المعادلة بتتصنف قطع ناقص أو مكافئ أو زائد، وإيه علاقة التصنيف بنوع السريان اللي بتوصفه."
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — رتبة الدقة (Order of Accuracy)",
-      "src": "audio/cfd-order-of-accuracy.mp3",
-      "source": "Order_of_accuracy — د. برعي",
-      "duration": "٢:١٦",
-      "bytes": 1635101,
-      "desc": "يعني إيه طريقة من الرتبة الأولى أو التانية، وإزاي رتبة الدقة بتتحدد من حد الخطأ في مفكوك تايلور."
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — الفصل ١: تصنيف المعادلات",
-      "src": "audio/cfd-ch1-classification.mp3",
-      "source": "محاضرات د. مفرح ch1",
-      "duration": "٥:٠٩",
-      "bytes": 3712776,
-      "note": "فيه تفصيلة واحدة في تركيب المقدار R (ص ١٠–١١) محتاجة تتأكد من المحاضرة نفسها",
-      "desc": "التصنيف بالمعاملات B²−4AC، وأمثلة على المعادلات التلاتة، وإزاي كل نوع بيتحل بشروط حدودية مختلفة."
-    },
-    {
-      "n": 6,
-      "title": "ملخص صوتي — الفصل ٢: الفروق المحدودة",
-      "src": "audio/cfd-ch2-finite-difference.mp3",
-      "source": "محاضرات د. مفرح ch2",
-      "duration": "٣:٥١",
-      "bytes": 2769860,
-      "desc": "الفروق الأمامية والخلفية والمركزية، وحد الخطأ لكل واحدة، وإزاي تبني مشتقات أعلى."
-    },
-    {
-      "n": 7,
-      "title": "ملخص صوتي — الفصل ٣: المعادلات المكافئة",
-      "src": "audio/cfd-ch3-parabolic-schemes.mp3",
-      "source": "سلايدات CH3 CFD",
-      "duration": "٤:٢٧",
-      "bytes": 3209658,
-      "desc": "صيغ FTCS والضمنية لدورة الحرارة، وشرط الاستقرار d ≤ ½، والفرق بين الصريح والضمني."
-    },
-    {
-      "n": 13,
-      "title": "ملخص صوتي — الفصل ٣: Consistency Analysis",
-      "src": "audio/cfd-consistency.mp3",
-      "source": "Ch_03 — د. محمد برعي (ص ٣–٤)",
-      "duration": "٢:٤٢",
-      "bytes": 1951391,
-      "desc": "إمتى الطريقة consistent فعلًا وإمتى بتحل معادلة تانية — FTCS و DuFort-Frankel."
-    },
-    {
-      "n": 14,
-      "title": "ملخص صوتي — الفصل ٣: Linearization",
-      "src": "audio/cfd-linearization.mp3",
-      "source": "Ch_03 — د. محمد برعي (ص ٥–٦)",
-      "duration": "٢:٤٢",
-      "bytes": 1947630,
-      "desc": "تلات طرق لتحويل الحد الغير خطي لخطي، وشرط التوقف اللي كل واحدة محتاجاه."
-    },
-    {
-      "n": 15,
-      "title": "ملخص صوتي — الفصل ٣: Irregular Boundaries",
-      "src": "audio/cfd-irregular-boundaries.mp3",
-      "source": "Ch_03 — د. محمد برعي (ص ٧–٩)",
-      "duration": "١:٥٦",
-      "bytes": 1400939,
-      "desc": "الحد اللي مش على عقدة الشبكة: interpolation بمعاملات α و β، ولا شبكة منحنية، ولا مثلثات."
-    },
-    {
-      "n": 16,
-      "title": "ملخص صوتي — الفصل ٤: Error Analysis",
-      "src": "audio/cfd-error-analysis.mp3",
-      "source": "Ch_04 — د. محمد برعي (ص ٨–١٠ + ١–٧)",
-      "duration": "٢:٠٣",
-      "bytes": 1480560,
-      "desc": "dissipation في طرق الرتبة الأولى و dispersion في الرتبة التانية، وإزاي تعرفهم من شكل الحل."
-    },
-    {
-      "n": 17,
-      "title": "ملخص صوتي — الفصل ٤: Numerical Viscosity",
-      "src": "audio/cfd-numerical-viscosity.mp3",
-      "source": "Ch_04 — د. محمد برعي (ص ١٢ + ٥–٧، ١١)",
-      "duration": "٢:١٣",
-      "bytes": 1602500,
-      "desc": "اللزوجة الصناعية اللي بتدخل من التقريب نفسه، وبتختفي عند Courant number يساوي ١."
-    },
-    {
-      "n": 18,
-      "title": "ملخص صوتي — الفصل ٨: Navier–Stokes",
-      "src": "audio/cfd-navier-stokes.mp3",
-      "source": "Ch_8 — د. محمد برعي (05.1 ص ١–١٨ + 05.2 ص ١–٥٦)",
-      "duration": "٢:٤٢",
-      "bytes": 1955467,
-      "desc": "تلات قوانين حفظ، صيغتين للمعادلات، الضغط من Poisson، والشروط الحدية الخمسة و staggered grid."
-    },
-    {
-      "n": 19,
-      "title": "ملخص صوتي — الفصل ٩: Grid Generation",
-      "src": "audio/cfd-grid-generation.mp3",
-      "source": "Ch_9 — د. محمد برعي (06.1 ص ١–٢١ + 06.2 ص ١–٧)",
-      "duration": "٢:٥٧",
-      "bytes": 2135711,
-      "desc": "المولدات الإلهليلجية: Poisson للإحداثيات المنحنية، دوال التحكم، و metrics الشبكة."
-    },
-    {
-      "n": 20,
-      "title": "ملخص صوتي — الفصل ٣: Elliptic PDEs",
-      "src": "audio/cfd-islam-elliptic.mp3",
-      "source": "2.Elliptic PDE — د. إسلام سيف",
-      "duration": "٤:٤٤",
-      "bytes": 3409965,
-      "desc": "التصنيف بـ B²−4AC = −4، ومعادلة لابلاس وبواسون، والـ five point pattern، وطرق Jacobi و Gauss-Seidel و SOR لحد حل شبكة الصفيحة."
-    },
-    {
-      "n": 21,
-      "title": "ملخص صوتي — الفصل ٣: Hyperbolic PDEs",
-      "src": "audio/cfd-islam-hyperbolic.mp3",
-      "source": "3.hyperbolic PDEs — د. إسلام سيف",
-      "duration": "٣:٢٢",
-      "bytes": 2421549,
-      "desc": "FTFS و FTCS غير مستقرين، و FTBS و Lax بشرط Courant، و BTCS الضمنية، ومثال بسرعة 250 م/ث: الانتشار والتشتت."
-    }
-  ],
-  "mhtat-altaqh": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — مقدمة وتصنيف محطات الطاقة",
-      "src": "audio/pp-intro-course-map.mp3",
-      "source": "a_ power plant — د. حافظ السلماوي وآخرين",
-      "duration": "٥:٣٢",
-      "bytes": 3986121,
-      "desc": "خريطة المادة والتصنيف، وكفاءة كل نوع محطة ومداها، وموضوع التلاتة E."
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — دورة البخار (Rankine)",
-      "src": "audio/pp-steam-cycle-rankine.mp3",
-      "source": "Steam cycles — د. زقلط (ملاحظات بخط اليد، الرموز زي ما هي)",
-      "duration": "٥:٠٧",
-      "bytes": 3684250,
-      "note": "المعادلات هنا بالوصف مش بالصيغة — راجع صيغة الطلمبة من الملاحظة نفسها",
-      "desc": "رانكين البسيطة: المكونات، الرسم الحراري، والشغل والكفاءة من فروق الإنثالبي."
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — إعادة التسخين (Reheat)",
-      "src": "audio/pp-reheat.mp3",
-      "source": "د. زقلط + Rankin Cycle",
-      "duration": "٣:٤٥",
-      "bytes": 2705599,
-      "desc": "ليه الرطوبة بتحدد التمدد، وإزاي إعادة التسخين بترفع الجفافية والكفاءة."
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — التسخين المتجدد (Regeneration)",
-      "src": "audio/pp-regeneration.mp3",
-      "source": "د. زقلط + م. أكمل",
-      "duration": "٣:٥٥",
-      "bytes": 2820329,
-      "note": "ترتيب الضغوط في تشكيل مفتوح+مغلق+إعادة تسخين موصوف بالكلام مش بالرقم",
-      "desc": "استخلاص البخار لتسخين المية، والفرق بين السخّان المفتوح والمغلق، ونسبة الاستخلاص."
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — الغلاية: نظري",
-      "src": "audio/pp-steam-boiler-theory.mp3",
-      "source": "ملخص د. زقلط (خط يد)",
-      "duration": "٥:٤٣",
-      "bytes": 4112136,
-      "note": "حد الضغط في مقارنة أنابيب النار/الماء غير مقروء بيقين في الأصل — الشرح على الاتجاه العام",
-      "desc": "أسئلة الغلاية النظرية: ميزان الحرارة، أنابيب النار والماء، ٥ طرق لتحسين الكفاءة، ٨ تصنيفات."
-    },
-    {
-      "n": 6,
-      "title": "ملخص صوتي — دورة الغاز (Brayton)",
-      "src": "audio/pp-gas-turbine-brayton.mp3",
-      "source": "د. محمد خيري",
-      "duration": "٣:٠٦",
-      "bytes": 2238216,
-      "desc": "برايتون: الأربع عمليات، والشغل والكفاءة ونسبة الشغل الراجع، والضغط النسبي من الجداول."
-    },
-    {
-      "n": 7,
-      "title": "ملخص صوتي — الدورة المركبة",
-      "src": "audio/pp-combined-cycle.mp3",
-      "source": "مقدمة + مسألة A combined gas turbine",
-      "duration": "٢:٥٠",
-      "bytes": 2036028,
-      "desc": "استغلال العادم في توليد بخار، والكفاءة ٥٩٪، والحرق الإضافي وأثره."
-    }
-  ],
-  "aalat-almwaea-2": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — مقدمة وتصنيف الآلات التوربينية",
-      "src": "audio/turbo2-intro-turbomachinery.mp3",
-      "source": "lec1 — د. جبران",
-      "duration": "٣:٢٠",
-      "bytes": 2403101,
-      "desc": "تعريف الآلة التوربينية والتصنيفات الستة، والفرق بين المنتجة والممتصة."
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — الضاغط الطارد المركزي",
-      "src": "audio/turbo2-centrifugal-compressor.mp3",
-      "source": "Lect 2 — د. جبران",
-      "duration": "٣:٤٦",
-      "bytes": 2707480,
-      "desc": "مرحلة العجلة والناشر، وأنواع العجلات، ومعادلة أويلر، والانزلاق وحدود الانهيار."
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — الضاغط المحوري",
-      "src": "audio/turbo2-axial-compressor.mp3",
-      "source": "Lect 3 — د. جبران",
-      "duration": "٣:٤٧",
-      "bytes": 2728796,
-      "desc": "الروتور والستاتور ناشرات، ودرجة التفاعل، ونظرية الدوامة، والكفاءة الأيزنتروبية."
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — التربينة المحورية",
-      "src": "audio/turbo2-axial-turbine.mp3",
-      "source": "Lect 4 — د. جبران",
-      "duration": "٣:٣٧",
-      "bytes": 2599019,
-      "desc": "الفوهة المتسارعة، ومعادلة أويلر، والتوازن القطري، ومقارنة الدفع برد الفعل."
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — التربينة القطرية",
-      "src": "audio/turbo2-radial-turbine.mp3",
-      "source": "Lect 6 — د. جبران",
-      "duration": "٢:٣٠",
-      "bytes": 1802180,
-      "desc": "القطرية الداخلة، وسرعة الانطلاق ومعامل التحميل، واختناق الفوهات."
-    },
-    {
-      "n": 6,
-      "title": "ملخص صوتي — المطابقة (Matching)",
-      "src": "audio/turbo2-matching.mp3",
-      "source": "Lect 7 — د. جبران",
-      "duration": "٣:٠٩",
-      "bytes": 2268309,
-      "desc": "شروط التشغيل المتوازن: القدرة والسريان والسرعة، وخط التشغيل، والتربينة الحرة."
-    }
-  ],
-  "alqdaya-almaasrh": [
-    {
-      "n": 1,
-      "title": "ملخص صوتي — الفصل الأول: التدريب الهندسي والصناعي",
-      "src": "audio/qadaya-ch1-industrial-training.mp3",
-      "source": "د. محسن فؤاد الفايد",
-      "duration": "٤:٤٨",
-      "bytes": 3453537
-    },
-    {
-      "n": 2,
-      "title": "ملخص صوتي — الفصل ٢: الصراع وأنواعه",
-      "src": "audio/qadaya-ch2-conflict.mp3",
-      "source": "د. محسن فؤاد الفايد",
-      "duration": "٤:٢٣",
-      "bytes": 3152606
-    },
-    {
-      "n": 3,
-      "title": "ملخص صوتي — الحوكمة: الدليل المصري",
-      "src": "audio/qadaya-governance.mp3",
-      "source": "محاضرة الحوكمة — الدليل المصري لحوكمة الشركات",
-      "duration": "٥:٠٨",
-      "bytes": 3692087
-    },
-    {
-      "n": 4,
-      "title": "ملخص صوتي — التحول الرقمي والتنمية المستدامة",
-      "src": "audio/qadaya-digital-transformation.mp3",
-      "source": "التحول الرقمي",
-      "duration": "٤:٥٨",
-      "bytes": 3572969
-    },
-    {
-      "n": 5,
-      "title": "ملخص صوتي — الرضا الوظيفي",
-      "src": "audio/qadaya-job-satisfaction.mp3",
-      "source": "د. مدحت عبدالرحمن يوسف لاشين",
-      "duration": "٤:٣٥",
-      "bytes": 3301191
-    },
-    {
-      "n": 6,
-      "title": "ملخص صوتي — نظم إنجاز المشروعات وقانون ١٨٢/٢٠١٨",
-      "src": "audio/qadaya-project-delivery.mp3",
-      "source": "د. مدحت عبدالرحمن يوسف لاشين",
-      "duration": "٣:٥٣",
-      "bytes": 2795251
-    },
-    {
-      "n": 7,
-      "title": "ملخص صوتي — معايير الاعتماد البرامجي ٢٠٢٢",
-      "src": "audio/qadaya-accreditation.mp3",
-      "source": "د. الشحات — الهيئة القومية لضمان جودة التعليم والاعتماد",
-      "duration": "٥:٠٧",
-      "bytes": 3680489,
-      "note": "مؤشرات المعايير ٥ و٦ و٧ مختصرة لأن نص الـPDF فيه ترميز تالف في أجزائها — راجعها من الملف الأصلي"
-    },
-    {
-      "n": 8,
-      "title": "ملخص صوتي — معايير الاعتماد المؤسسي ٢٠١٥ المعدل",
-      "src": "audio/qadaya-institutional-accreditation.mp3",
-      "source": "د. الشحات — الهيئة القومية لضمان جودة التعليم والاعتماد",
-      "duration": "٥:٥٩",
-      "bytes": 4318399,
-      "note": "تفاصيل مؤشرات المعايير ٦–١٢ مختصرة لأن استخراجها من الـPDF مش سليم — الأسماء والأعداد فقط هي المؤكدة"
-    }
-  ]
+ "altbryd-wtkyyf-alhwa-2": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — محاضرة ١: سيكرومتري",
+   "src": "audio/ac2-mohamed-elsayed-lec1.mp3",
+   "source": "PDF د. محمد السيد — AC Lecture (1)",
+   "duration": "٤:٤٥",
+   "bytes": 3428459,
+   "desc": "الرطوبة والإنثالبي والرطوبة النوعية، وقراءة خريطة سيكرومتري، والفرق بين الحرارة الجافة والرطبة."
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — محاضرة ٢: العمليات السيكرومترية",
+   "src": "audio/ac2-mohamed-elsayed-lec2.mp3",
+   "source": "PDF د. محمد السيد — AC Lecture (2)",
+   "duration": "٤:٣٨",
+   "bytes": 3337867,
+   "desc": "عمليات الخريطة: التسخين والتبريد والترطيب والتجفيف، وخلط تيارين هوا."
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — تقدير حمل التبريد (Cooling Load Estimation)",
+   "src": "audio/ac2-cooling-load.mp3",
+   "source": "Air Conditioning copy — د. محمد السيد",
+   "duration": "٣:١٨",
+   "bytes": 2377396,
+   "note": "المصدر الأصلي (Cooling Load Estimation Steps) سكان بخط اليد، فالصوت مبني على الملف المطبوع اللي بيغطي نفس الموضوع.",
+   "desc": "خطوات حساب حمل التبريد: التوصيل والإشعاع والتسرب والتهوية والأشخاص والأجهزة."
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — مسائل تصميم الدكتات (Duct Design Problems)",
+   "src": "audio/ac2-duct-problems.mp3",
+   "source": "Duct Design Problems — د. محمد السيد",
+   "duration": "٣:٤٢",
+   "bytes": 2666415,
+   "desc": "توزيع الهواء في الدكتات: فقد الاحتكاك، طريقة السرعة الثابتة وتقليل المقاومة."
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — أسايمنت حمل التبريد (١)",
+   "src": "audio/ac2-assignment1.mp3",
+   "source": "Assignment (1) Cooling Load — د. محمد السيد",
+   "duration": "٤:٢٤",
+   "bytes": 3168907,
+   "desc": "مسائل الأسايمنت الأول على الحمل: الحساب خطوة خطوة مع الوحدات."
+  }
+ ],
+ "dynamyka-almwaea-alhsabyh": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — الفصل ٤: تحليل الاستقرار (von Neumann)",
+   "src": "audio/cfd-ch4-stability.mp3",
+   "source": "Ch_04 — د. محمد برعي",
+   "duration": "٤:٠٢",
+   "bytes": 2904965,
+   "desc": "تحليل فون نويمان: شكل الخطأ الأسي، معامل التضخيم G، وشرط |G| ≤ 1."
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — Introduction",
+   "src": "audio/cfd-flow-classification.mp3",
+   "source": "Intro (المرجع) — د. برعي",
+   "duration": "٣:٠٩",
+   "bytes": 2267996,
+   "desc": "ليه المعادلة بتتصنف قطع ناقص أو مكافئ أو زائد، وإيه علاقة التصنيف بنوع السريان اللي بتوصفه."
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — رتبة الدقة (Order of Accuracy)",
+   "src": "audio/cfd-order-of-accuracy.mp3",
+   "source": "Order_of_accuracy — د. برعي",
+   "duration": "٢:١٦",
+   "bytes": 1635101,
+   "desc": "يعني إيه طريقة من الرتبة الأولى أو التانية، وإزاي رتبة الدقة بتتحدد من حد الخطأ في مفكوك تايلور."
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — الفصل ١: تصنيف المعادلات",
+   "src": "audio/cfd-ch1-classification.mp3",
+   "source": "محاضرات د. مفرح ch1",
+   "duration": "٥:٠٩",
+   "bytes": 3712776,
+   "note": "فيه تفصيلة واحدة في تركيب المقدار R (ص ١٠–١١) محتاجة تتأكد من المحاضرة نفسها",
+   "desc": "التصنيف بالمعاملات B²−4AC، وأمثلة على المعادلات التلاتة، وإزاي كل نوع بيتحل بشروط حدودية مختلفة."
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — الفصل ٢: الفروق المحدودة",
+   "src": "audio/cfd-ch2-finite-difference.mp3",
+   "source": "محاضرات د. مفرح ch2",
+   "duration": "٣:٥١",
+   "bytes": 2769860,
+   "desc": "الفروق الأمامية والخلفية والمركزية، وحد الخطأ لكل واحدة، وإزاي تبني مشتقات أعلى."
+  },
+  {
+   "n": 7,
+   "title": "ملخص صوتي — الفصل ٣: المعادلات المكافئة",
+   "src": "audio/cfd-ch3-parabolic-schemes.mp3",
+   "source": "سلايدات CH3 CFD",
+   "duration": "٤:٢٧",
+   "bytes": 3209658,
+   "desc": "صيغ FTCS والضمنية لدورة الحرارة، وشرط الاستقرار d ≤ ½، والفرق بين الصريح والضمني."
+  },
+  {
+   "n": 13,
+   "title": "ملخص صوتي — الفصل ٣: Consistency Analysis",
+   "src": "audio/cfd-consistency.mp3",
+   "source": "Ch_03 — د. محمد برعي (ص ٣–٤)",
+   "duration": "٢:٤٢",
+   "bytes": 1951391,
+   "desc": "إمتى الطريقة consistent فعلًا وإمتى بتحل معادلة تانية — FTCS و DuFort-Frankel."
+  },
+  {
+   "n": 14,
+   "title": "ملخص صوتي — الفصل ٣: Linearization",
+   "src": "audio/cfd-linearization.mp3",
+   "source": "Ch_03 — د. محمد برعي (ص ٥–٦)",
+   "duration": "٢:٤٢",
+   "bytes": 1947630,
+   "desc": "تلات طرق لتحويل الحد الغير خطي لخطي، وشرط التوقف اللي كل واحدة محتاجاه."
+  },
+  {
+   "n": 15,
+   "title": "ملخص صوتي — الفصل ٣: Irregular Boundaries",
+   "src": "audio/cfd-irregular-boundaries.mp3",
+   "source": "Ch_03 — د. محمد برعي (ص ٧–٩)",
+   "duration": "١:٥٦",
+   "bytes": 1400939,
+   "desc": "الحد اللي مش على عقدة الشبكة: interpolation بمعاملات α و β، ولا شبكة منحنية، ولا مثلثات."
+  },
+  {
+   "n": 16,
+   "title": "ملخص صوتي — الفصل ٤: Error Analysis",
+   "src": "audio/cfd-error-analysis.mp3",
+   "source": "Ch_04 — د. محمد برعي (ص ٨–١٠ + ١–٧)",
+   "duration": "٢:٠٣",
+   "bytes": 1480560,
+   "desc": "dissipation في طرق الرتبة الأولى و dispersion في الرتبة التانية، وإزاي تعرفهم من شكل الحل."
+  },
+  {
+   "n": 17,
+   "title": "ملخص صوتي — الفصل ٤: Numerical Viscosity",
+   "src": "audio/cfd-numerical-viscosity.mp3",
+   "source": "Ch_04 — د. محمد برعي (ص ١٢ + ٥–٧، ١١)",
+   "duration": "٢:١٣",
+   "bytes": 1602500,
+   "desc": "اللزوجة الصناعية اللي بتدخل من التقريب نفسه، وبتختفي عند Courant number يساوي ١."
+  },
+  {
+   "n": 18,
+   "title": "ملخص صوتي — الفصل ٨: Navier–Stokes",
+   "src": "audio/cfd-navier-stokes.mp3",
+   "source": "Ch_8 — د. محمد برعي (05.1 ص ١–١٨ + 05.2 ص ١–٥٦)",
+   "duration": "٢:٤٢",
+   "bytes": 1955467,
+   "desc": "تلات قوانين حفظ، صيغتين للمعادلات، الضغط من Poisson، والشروط الحدية الخمسة و staggered grid."
+  },
+  {
+   "n": 19,
+   "title": "ملخص صوتي — الفصل ٩: Grid Generation",
+   "src": "audio/cfd-grid-generation.mp3",
+   "source": "Ch_9 — د. محمد برعي (06.1 ص ١–٢١ + 06.2 ص ١–٧)",
+   "duration": "٢:٥٧",
+   "bytes": 2135711,
+   "desc": "المولدات الإلهليلجية: Poisson للإحداثيات المنحنية، دوال التحكم، و metrics الشبكة."
+  },
+  {
+   "n": 20,
+   "title": "ملخص صوتي — الفصل ٣: Elliptic PDEs",
+   "src": "audio/cfd-islam-elliptic.mp3",
+   "source": "2.Elliptic PDE — د. إسلام سيف",
+   "duration": "٤:٤٤",
+   "bytes": 3409965,
+   "desc": "التصنيف بـ B²−4AC = −4، ومعادلة لابلاس وبواسون، والـ five point pattern، وطرق Jacobi و Gauss-Seidel و SOR لحد حل شبكة الصفيحة."
+  },
+  {
+   "n": 21,
+   "title": "ملخص صوتي — الفصل ٣: Hyperbolic PDEs",
+   "src": "audio/cfd-islam-hyperbolic.mp3",
+   "source": "3.hyperbolic PDEs — د. إسلام سيف",
+   "duration": "٣:٢٢",
+   "bytes": 2421549,
+   "desc": "FTFS و FTCS غير مستقرين، و FTBS و Lax بشرط Courant، و BTCS الضمنية، ومثال بسرعة 250 م/ث: الانتشار والتشتت."
+  },
+  {
+   "n": 22,
+   "title": "ملخص صوتي — الشيت ١: تصنيف المعادلات",
+   "src": "audio/cfd-sheet1-classification.mp3",
+   "source": "Sheet_1 — شيتات المادة",
+   "duration": "٣:٥٠",
+   "bytes": 2761396,
+   "desc": "١٧ مسألة (صفحة ٤٣–٤٧): استخراج المعاملات وحساب B²−4AC، سؤال معكوس على قيم X وY، سريان حول مقطع جناح، وأنظمة المعادلات بالقيم الذاتية."
+  },
+  {
+   "n": 23,
+   "title": "ملخص صوتي — الشيت ٢: الفروق المحدودة",
+   "src": "audio/cfd-sheet2-finite-differences.mp3",
+   "source": "Sheet_2 — شيتات المادة",
+   "duration": "٤:٤٤",
+   "bytes": 3413726,
+   "desc": "٢١ مسألة (صفحة ٨٣–٨٦): حساب المشتقة عددياً، اشتقاق صيغ جديدة من تايلور، المشغلات، متعددة الحدود، وإجهاد القص عند الحيطة."
+  },
+  {
+   "n": 24,
+   "title": "ملخص صوتي — الشيت ٣: الحل العددي للمعادلات المكافئة",
+   "src": "audio/cfd-sheet3-parabolic-numerical.mp3",
+   "source": "Sheet_3 — شيتات المادة",
+   "duration": "٤:٠٩",
+   "bytes": 2993677,
+   "desc": "٨ مسائل (صفحة ١٢٣–١٢٧): FTCS و DuFort-Frankel و Laasonen و Crank-Nicolson، الشرط المعزول، اللوحين، وADI وشرط الاستقرار في بعدين."
+  },
+  {
+   "n": 25,
+   "title": "ملخص صوتي — الشيت ٤: تحليل استقرار فون نيومان",
+   "src": "audio/cfd-sheet4-von-neumann.mp3",
+   "source": "Sheet_4 — شيتات المادة",
+   "duration": "٤:١١",
+   "bytes": 3013739,
+   "desc": "١٠ مسائل (صفحة ١٧٥–١٧٧): خطوات التحليل الثابتة، معامل التضخيم G وشرط |G| ≤ 1، والشرط في الأنظمة بالقيم الذاتية."
+  },
+  {
+   "n": 26,
+   "title": "ملخص صوتي — الشيت ٥: الحالة المستقرة ودالة التيار",
+   "src": "audio/cfd-sheet5-elliptic-streamfunction.mp3",
+   "source": "Sheet_5 — شيتات المادة",
+   "duration": "٤:٠٨",
+   "bytes": 2978317,
+   "desc": "٦ مسائل (صفحة ٢٠٦–٢٠٩): توصيل مستقر بجاوس سيدل النقطية والخطية، دالة التيار وشروطها الحدودية، وPSOR وLSOR وADI."
+  },
+  {
+   "n": 27,
+   "title": "ملخص صوتي — فاينل ٢٠٢٢: الأنماط اللي بتتكرر",
+   "src": "audio/cfd-final2022-patterns.mp3",
+   "source": "Final 2022 — ورقة امتحان",
+   "duration": "٣:٣٢",
+   "bytes": 2546356,
+   "desc": "ورقة فاينل ٢٠٢٢ (٨ صفحات، ٣ أسئلة، ١٠٠ درجة): التصنيف من إشارة B²−4AC، ترتيب تقريبات الفروق، الصريح والضمني، وأسئلة الإيرفويل والشبكة."
+  }
+ ],
+ "mhtat-altaqh": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — مقدمة وتصنيف محطات الطاقة",
+   "src": "audio/pp-intro-course-map.mp3",
+   "source": "a_ power plant — د. حافظ السلماوي وآخرين",
+   "duration": "٥:٣٢",
+   "bytes": 3986121,
+   "desc": "خريطة المادة والتصنيف، وكفاءة كل نوع محطة ومداها، وموضوع التلاتة E."
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — دورة البخار (Rankine)",
+   "src": "audio/pp-steam-cycle-rankine.mp3",
+   "source": "Steam cycles — د. زقلط (ملاحظات بخط اليد، الرموز زي ما هي)",
+   "duration": "٥:٠٧",
+   "bytes": 3684250,
+   "note": "المعادلات هنا بالوصف مش بالصيغة — راجع صيغة الطلمبة من الملاحظة نفسها",
+   "desc": "رانكين البسيطة: المكونات، الرسم الحراري، والشغل والكفاءة من فروق الإنثالبي."
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — إعادة التسخين (Reheat)",
+   "src": "audio/pp-reheat.mp3",
+   "source": "د. زقلط + Rankin Cycle",
+   "duration": "٣:٤٥",
+   "bytes": 2705599,
+   "desc": "ليه الرطوبة بتحدد التمدد، وإزاي إعادة التسخين بترفع الجفافية والكفاءة."
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — التسخين المتجدد (Regeneration)",
+   "src": "audio/pp-regeneration.mp3",
+   "source": "د. زقلط + م. أكمل",
+   "duration": "٣:٥٥",
+   "bytes": 2820329,
+   "note": "ترتيب الضغوط في تشكيل مفتوح+مغلق+إعادة تسخين موصوف بالكلام مش بالرقم",
+   "desc": "استخلاص البخار لتسخين المية، والفرق بين السخّان المفتوح والمغلق، ونسبة الاستخلاص."
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — الغلاية: نظري",
+   "src": "audio/pp-steam-boiler-theory.mp3",
+   "source": "ملخص د. زقلط (خط يد)",
+   "duration": "٥:٤٣",
+   "bytes": 4112136,
+   "note": "حد الضغط في مقارنة أنابيب النار/الماء غير مقروء بيقين في الأصل — الشرح على الاتجاه العام",
+   "desc": "أسئلة الغلاية النظرية: ميزان الحرارة، أنابيب النار والماء، ٥ طرق لتحسين الكفاءة، ٨ تصنيفات."
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — دورة الغاز (Brayton)",
+   "src": "audio/pp-gas-turbine-brayton.mp3",
+   "source": "د. محمد خيري",
+   "duration": "٣:٠٦",
+   "bytes": 2238216,
+   "desc": "برايتون: الأربع عمليات، والشغل والكفاءة ونسبة الشغل الراجع، والضغط النسبي من الجداول."
+  },
+  {
+   "n": 7,
+   "title": "ملخص صوتي — الدورة المركبة",
+   "src": "audio/pp-combined-cycle.mp3",
+   "source": "مقدمة + مسألة A combined gas turbine",
+   "duration": "٢:٥٠",
+   "bytes": 2036028,
+   "desc": "استغلال العادم في توليد بخار، والكفاءة ٥٩٪، والحرق الإضافي وأثره."
+  }
+ ],
+ "aalat-almwaea-2": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — مقدمة وتصنيف الآلات التوربينية",
+   "src": "audio/turbo2-intro-turbomachinery.mp3",
+   "source": "lec1 — د. جبران",
+   "duration": "٣:٢٠",
+   "bytes": 2403101,
+   "desc": "تعريف الآلة التوربينية والتصنيفات الستة، والفرق بين المنتجة والممتصة."
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — الضاغط الطارد المركزي",
+   "src": "audio/turbo2-centrifugal-compressor.mp3",
+   "source": "Lect 2 — د. جبران",
+   "duration": "٣:٤٦",
+   "bytes": 2707480,
+   "desc": "مرحلة العجلة والناشر، وأنواع العجلات، ومعادلة أويلر، والانزلاق وحدود الانهيار."
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — الضاغط المحوري",
+   "src": "audio/turbo2-axial-compressor.mp3",
+   "source": "Lect 3 — د. جبران",
+   "duration": "٣:٤٧",
+   "bytes": 2728796,
+   "desc": "الروتور والستاتور ناشرات، ودرجة التفاعل، ونظرية الدوامة، والكفاءة الأيزنتروبية."
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — التربينة المحورية",
+   "src": "audio/turbo2-axial-turbine.mp3",
+   "source": "Lect 4 — د. جبران",
+   "duration": "٣:٣٧",
+   "bytes": 2599019,
+   "desc": "الفوهة المتسارعة، ومعادلة أويلر، والتوازن القطري، ومقارنة الدفع برد الفعل."
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — التربينة القطرية",
+   "src": "audio/turbo2-radial-turbine.mp3",
+   "source": "Lect 6 — د. جبران",
+   "duration": "٢:٣٠",
+   "bytes": 1802180,
+   "desc": "القطرية الداخلة، وسرعة الانطلاق ومعامل التحميل، واختناق الفوهات."
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — المطابقة (Matching)",
+   "src": "audio/turbo2-matching.mp3",
+   "source": "Lect 7 — د. جبران",
+   "duration": "٣:٠٩",
+   "bytes": 2268309,
+   "desc": "شروط التشغيل المتوازن: القدرة والسريان والسرعة، وخط التشغيل، والتربينة الحرة."
+  }
+ ],
+ "alqdaya-almaasrh": [
+  {
+   "n": 1,
+   "title": "ملخص صوتي — الفصل الأول: التدريب الهندسي والصناعي",
+   "src": "audio/qadaya-ch1-industrial-training.mp3",
+   "source": "د. محسن فؤاد الفايد",
+   "duration": "٤:٤٨",
+   "bytes": 3453537
+  },
+  {
+   "n": 2,
+   "title": "ملخص صوتي — الفصل ٢: الصراع وأنواعه",
+   "src": "audio/qadaya-ch2-conflict.mp3",
+   "source": "د. محسن فؤاد الفايد",
+   "duration": "٤:٢٣",
+   "bytes": 3152606
+  },
+  {
+   "n": 3,
+   "title": "ملخص صوتي — الحوكمة: الدليل المصري",
+   "src": "audio/qadaya-governance.mp3",
+   "source": "محاضرة الحوكمة — الدليل المصري لحوكمة الشركات",
+   "duration": "٥:٠٨",
+   "bytes": 3692087
+  },
+  {
+   "n": 4,
+   "title": "ملخص صوتي — التحول الرقمي والتنمية المستدامة",
+   "src": "audio/qadaya-digital-transformation.mp3",
+   "source": "التحول الرقمي",
+   "duration": "٤:٥٨",
+   "bytes": 3572969
+  },
+  {
+   "n": 5,
+   "title": "ملخص صوتي — الرضا الوظيفي",
+   "src": "audio/qadaya-job-satisfaction.mp3",
+   "source": "د. مدحت عبدالرحمن يوسف لاشين",
+   "duration": "٤:٣٥",
+   "bytes": 3301191
+  },
+  {
+   "n": 6,
+   "title": "ملخص صوتي — نظم إنجاز المشروعات وقانون ١٨٢/٢٠١٨",
+   "src": "audio/qadaya-project-delivery.mp3",
+   "source": "د. مدحت عبدالرحمن يوسف لاشين",
+   "duration": "٣:٥٣",
+   "bytes": 2795251
+  },
+  {
+   "n": 7,
+   "title": "ملخص صوتي — معايير الاعتماد البرامجي ٢٠٢٢",
+   "src": "audio/qadaya-accreditation.mp3",
+   "source": "د. الشحات — الهيئة القومية لضمان جودة التعليم والاعتماد",
+   "duration": "٥:٠٧",
+   "bytes": 3680489,
+   "note": "مؤشرات المعايير ٥ و٦ و٧ مختصرة لأن نص الـPDF فيه ترميز تالف في أجزائها — راجعها من الملف الأصلي"
+  },
+  {
+   "n": 8,
+   "title": "ملخص صوتي — معايير الاعتماد المؤسسي ٢٠١٥ المعدل",
+   "src": "audio/qadaya-institutional-accreditation.mp3",
+   "source": "د. الشحات — الهيئة القومية لضمان جودة التعليم والاعتماد",
+   "duration": "٥:٥٩",
+   "bytes": 4318399,
+   "note": "تفاصيل مؤشرات المعايير ٦–١٢ مختصرة لأن استخراجها من الـPDF مش سليم — الأسماء والأعداد فقط هي المؤكدة"
+  }
+ ]
 }
