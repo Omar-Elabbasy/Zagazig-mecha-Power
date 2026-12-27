@@ -2528,6 +2528,11 @@ const AUDIO_Y4_GROUPS = {
     ['محاضرة ٢ — العمليات السيكرومترية', [2]],
     ['حمل التبريد', [3, 5]],
     ['تصميم الدكتات', [4]],
+    ['دوائر الهواء — د. عماد زيدان', [
+      ['دوائر الهواء (١) — دورة الصيف', [6]],
+      ['دوائر الهواء (٢) — البايباس وإعادة التسخين', [7]],
+      ['دوائر الهواء (٣) — الشتاء والتبخيري', [8]],
+    ]],
   ],
   'mhtat-altaqh': [
     ['مقدمة وتصنيف', [1]],
@@ -2691,15 +2696,16 @@ function buildAudioPage() {
           ${audioPlayer(base, it)}
         </div>`).join('');
     let first = true;
-    const chapter = (label, ns) => {
+    const chapter = (label, ns, badge) => {
       const open = first; first = false;
+      const num = badge == null ? ns.length : badge;
       return `<div class="ach${open ? ' open' : ''}">
-        <button class="ach-h" type="button" aria-expanded="${open ? 'true' : 'false'}">${esc(label)}<span class="ach-n">${ns.length}</span><span class="ach-ar">${icon('chevronDown')}</span></button>
+        <button class="ach-h" type="button" aria-expanded="${open ? 'true' : 'false'}">${esc(label)}<span class="ach-n">${num}</span><span class="ach-ar">${icon('chevronDown')}</span></button>
         <div class="ach-b"${open ? '' : ' hidden'}>${rowsFor(ns)}</div>
       </div>`;
     };
     const groups = (AUDIO_Y4_GROUPS[slug] || []).map(([label, ns]) => {
-      if (Array.isArray(ns[0])) return `<h3 class="adoc">${esc(label)}</h3><div class="adoc-b">${ns.map(([sub, subNs]) => chapter(sub, subNs)).join('')}</div>`;
+      if (Array.isArray(ns[0])) return `<h3 class="adoc">${esc(label)}</h3><div class="adoc-b">${ns.map(([sub, subNs], k) => chapter(sub, subNs, k + 1)).join('')}</div>`;
       return chapter(label, ns);
     }).join('');
     return `<section class="apanel" role="tabpanel" data-tab="${esc(slug)}"${idx === firstIdx ? '' : ' hidden'}>
