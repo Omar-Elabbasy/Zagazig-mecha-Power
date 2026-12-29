@@ -135,12 +135,6 @@
    "folders": [],
    "files": [
     {
-     "id": "1p_4ALKm-VS4sr3l57WyP7U0rgqADowm4/view",
-     "name": "تعريف MEASURE",
-     "url": "https://drive.google.com/file/d/1p_4ALKm-VS4sr3l57WyP7U0rgqADowm4/view",
-     "kind": "file"
-    },
-    {
      "id": "16k_hFkf6I6x7pF_h_MFg-1H4-Kv-wIvG/view",
      "name": "تعريف الاستريس تانية ميكانيكا .pdf",
      "url": "https://drive.google.com/file/d/16k_hFkf6I6x7pF_h_MFg-1H4-Kv-wIvG/view",
@@ -19334,12 +19328,6 @@
      "name": "كويز 2 برمجة",
      "url": "https://drive.google.com/file/d/1cja9krChadCYO1amI2yBrj4hlvJmaAS_/view",
      "kind": "file"
-    },
-    {
-     "id": "1cUBwPFqJbDL3qBkElsr3thF_CYLi5TCH/view",
-     "name": "مراجعه النظري",
-     "url": "https://drive.google.com/file/d/1cUBwPFqJbDL3qBkElsr3thF_CYLi5TCH/view",
-     "kind": "file"
     }
    ]
   },
@@ -19557,18 +19545,6 @@
      "id": "1KzJmgjE4E3Cd8K7_Paleo_FIeUTwxY-I/view",
      "name": "Lec 7.pdf",
      "url": "https://drive.google.com/file/d/1KzJmgjE4E3Cd8K7_Paleo_FIeUTwxY-I/view",
-     "kind": "file"
-    },
-    {
-     "id": "1MdXBfZZPT3Y_KMDFVTtObnKWAbrJOR27/view",
-     "name": "Lec 8.pdf",
-     "url": "https://drive.google.com/file/d/1MdXBfZZPT3Y_KMDFVTtObnKWAbrJOR27/view",
-     "kind": "file"
-    },
-    {
-     "id": "1ORmJIksXhQyWxx3oM9ZnFgAXsiSNxZKB/view",
-     "name": "Lec 9.pdf",
-     "url": "https://drive.google.com/file/d/1ORmJIksXhQyWxx3oM9ZnFgAXsiSNxZKB/view",
      "kind": "file"
     }
    ]
@@ -21112,21 +21088,9 @@
      "kind": "file"
     },
     {
-     "id": "1PeyMiKQpGA-yq0sdsMtmgc-HIquFHVej/view",
-     "name": "شابتر 2.",
-     "url": "https://drive.google.com/file/d/1PeyMiKQpGA-yq0sdsMtmgc-HIquFHVej/view",
-     "kind": "file"
-    },
-    {
      "id": "1pt49-yi33ybWZH4olwN-_IxdnuURVN4j/view",
      "name": "شابتر 3.",
      "url": "https://drive.google.com/file/d/1pt49-yi33ybWZH4olwN-_IxdnuURVN4j/view",
-     "kind": "file"
-    },
-    {
-     "id": "1JTpWV825t8t31jBhYZw7uWGN10hrH6fP/view",
-     "name": "شابتر 4.",
-     "url": "https://drive.google.com/file/d/1JTpWV825t8t31jBhYZw7uWGN10hrH6fP/view",
      "kind": "file"
     },
     {
@@ -31815,6 +31779,12 @@
    "depth": 3,
    "folders": [
     {
+     "id": "10e7WtPuDkTXcMS-U0CD-zkoZgg3Z192U",
+     "name": "cycles 2027",
+     "url": "https://drive.google.com/drive/folders/10e7WtPuDkTXcMS-U0CD-zkoZgg3Z192U",
+     "kind": "folder"
+    },
+    {
      "id": "1LBJH1u_4cuiKdptlQBzCUJAADji0A8gT",
      "name": "د عماد زيدان",
      "url": "https://drive.google.com/drive/folders/1LBJH1u_4cuiKdptlQBzCUJAADji0A8gT",
@@ -32598,6 +32568,12 @@
    "depth": 4,
    "folders": [],
    "files": [
+    {
+     "id": "1eSUQdfl6x63BQX7dYDAX3PZhS_JsCaFK/view",
+     "name": "CFD final 2027.pdf",
+     "url": "https://drive.google.com/file/d/1eSUQdfl6x63BQX7dYDAX3PZhS_JsCaFK/view",
+     "kind": "file"
+    },
     {
      "id": "1xbBJD6AHqXUhpy2U-VyAnLBPEIWJ_0qE/view",
      "name": "Final 2015-2016.pdf",
@@ -55460,6 +55436,22 @@
      "id": "1uf_6zjiCZyuGZhoKucenHCEtmVk14y_m/view",
      "name": "Solar-Distillation.mp4",
      "url": "https://drive.google.com/file/d/1uf_6zjiCZyuGZhoKucenHCEtmVk14y_m/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "10e7WtPuDkTXcMS-U0CD-zkoZgg3Z192U": {
+   "id": "10e7WtPuDkTXcMS-U0CD-zkoZgg3Z192U",
+   "name": "cycles 2027",
+   "url": "https://drive.google.com/drive/folders/10e7WtPuDkTXcMS-U0CD-zkoZgg3Z192U",
+   "parent": "1UCoMH6Gw13pAa4ZbHz64_Pw-WOjuBNXi",
+   "depth": 4,
+   "folders": [],
+   "files": [
+    {
+     "id": "1GfCjB1X6gm5y0G46cKSeT9KJlJ2Y8KFP/view",
+     "name": "Air Conditioning Cycles Revision.mp4",
+     "url": "https://drive.google.com/file/d/1GfCjB1X6gm5y0G46cKSeT9KJlJ2Y8KFP/view",
      "kind": "file"
     }
    ]
