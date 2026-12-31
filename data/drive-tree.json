@@ -10961,8 +10961,8 @@
    "id": "1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
    "name": "النشره الاسبوعيه",
    "url": "https://drive.google.com/drive/folders/1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
-   "parent": "1n9kpXbXSeMQN6Frh8oeJT4C7iNV5RJ9o",
-   "depth": 2,
+   "parent": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "depth": 3,
    "folders": [],
    "files": [
     {
@@ -11019,8 +11019,8 @@
    "id": "19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
    "name": "تجمعيات الفاينل",
    "url": "https://drive.google.com/drive/folders/19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
-   "parent": "1n9kpXbXSeMQN6Frh8oeJT4C7iNV5RJ9o",
-   "depth": 2,
+   "parent": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "depth": 3,
    "folders": [
     {
      "id": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
@@ -11405,8 +11405,8 @@
    "id": "1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
    "name": "تجميعه الميد ترم",
    "url": "https://drive.google.com/drive/folders/1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
-   "parent": "1n9kpXbXSeMQN6Frh8oeJT4C7iNV5RJ9o",
-   "depth": 2,
+   "parent": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "depth": 3,
    "folders": [
     {
      "id": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
@@ -32475,7 +32475,7 @@
    "name": "Final 2026",
    "url": "https://drive.google.com/drive/folders/11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
    "parent": "19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
-   "depth": 3,
+   "depth": 4,
    "folders": [
     {
      "id": "1n-Rcl1hbDvrqO8mBpi7DIBiAl7b-172C",
@@ -32531,7 +32531,7 @@
    "name": "Mid 2026 all",
    "url": "https://drive.google.com/drive/folders/1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
    "parent": "1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
-   "depth": 3,
+   "depth": 4,
    "folders": [
     {
      "id": "1XZsYjEIZJ6dvqNaOxYFyy0twXkqLqcxA",
@@ -33615,7 +33615,14 @@
    "url": "https://drive.google.com/drive/folders/1uRzFv4Xb9i6Shw2HzVpgyPRfuWcTG-O2",
    "parent": "1KWYxpbIL12DlFOrtgD_0E56onk391FvQ",
    "depth": 4,
-   "folders": [],
+   "folders": [
+    {
+     "id": "1cThoX0UjlwjIdUXekDDXKBNnSU0VJPU4",
+     "name": "Final 2026",
+     "url": "https://drive.google.com/drive/folders/1cThoX0UjlwjIdUXekDDXKBNnSU0VJPU4",
+     "kind": "folder"
+    }
+   ],
    "files": [
     {
      "id": "1GiiUO7lX-VuWUuk-FbKJMJINzKfgg8W7/view",
@@ -46301,7 +46308,7 @@
    "name": "CFD",
    "url": "https://drive.google.com/drive/folders/1el4VUbHv1x0Xlw8bSfq7TVWvs_MVnpXV",
    "parent": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46329,7 +46336,7 @@
    "name": "Air Conditionning",
    "url": "https://drive.google.com/drive/folders/1n-Rcl1hbDvrqO8mBpi7DIBiAl7b-172C",
    "parent": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46419,6 +46426,12 @@
      "name": "Final 2026 ac 2.jpg",
      "url": "https://drive.google.com/file/d/144Cy7Ou2hcocMQFTDVoLi7Q6-xy7S5I9/view",
      "kind": "file"
+    },
+    {
+     "id": "1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
+     "name": "Final 2027 ac.pdf",
+     "url": "https://drive.google.com/file/d/1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
+     "kind": "file"
     }
    ]
   },
@@ -46427,7 +46440,7 @@
    "name": "Turbo 2",
    "url": "https://drive.google.com/drive/folders/1WfCyauSQbskO81FNEglL739ae65RVowF",
    "parent": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46461,7 +46474,7 @@
    "name": "قضايا معاصرة",
    "url": "https://drive.google.com/drive/folders/1FQnUz_aKhzpFma87C7EgZVmlO654XZeq",
    "parent": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46483,7 +46496,7 @@
    "name": "Power plants",
    "url": "https://drive.google.com/drive/folders/1cThoX0UjlwjIdUXekDDXKBNnSU0VJPU4",
    "parent": "11OWQinfFF8LWX_L2WsVQ3asVmWf6k_j7",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46496,6 +46509,18 @@
      "id": "1s3krgAMRrsrSzZ8O53A4LjEdNS9m6kdi/view",
      "name": "IMG-20260211-WA0034.jpg",
      "url": "https://drive.google.com/file/d/1s3krgAMRrsrSzZ8O53A4LjEdNS9m6kdi/view",
+     "kind": "file"
+    },
+    {
+     "id": "1XrLRuyvkBEm0qQnlloCa4Ce-KbS4TuaC/view",
+     "name": "Photo from Omar Elabbasy ♡",
+     "url": "https://drive.google.com/file/d/1XrLRuyvkBEm0qQnlloCa4Ce-KbS4TuaC/view",
+     "kind": "file"
+    },
+    {
+     "id": "1daHCoaSsdtQswnhkS-32WrEf6yK9jCwe/view",
+     "name": "Photo from Omar Elabbasy ♡",
+     "url": "https://drive.google.com/file/d/1daHCoaSsdtQswnhkS-32WrEf6yK9jCwe/view",
      "kind": "file"
     }
    ]
@@ -46521,7 +46546,7 @@
    "name": "Turbo 2",
    "url": "https://drive.google.com/drive/folders/1POwT3FOSrq3l3U5VlSj29-MOFH_0SQXv",
    "parent": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46537,7 +46562,7 @@
    "name": "Mid 2026 All",
    "url": "https://drive.google.com/drive/folders/1fwiSkOvcxzl06OmX7FQaFJY_cTX1nDmf",
    "parent": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
-   "depth": 4,
+   "depth": 5,
    "folders": [
     {
      "id": "19Hn5pHJV4stHYcrlYuyd1fHGFT3OdF8N",
@@ -46578,7 +46603,7 @@
    "name": "Power Plants",
    "url": "https://drive.google.com/drive/folders/1VI5iZ0vTk6KJ5db3vPiAdW0yUl8Zzrlr",
    "parent": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46600,7 +46625,7 @@
    "name": "CFD",
    "url": "https://drive.google.com/drive/folders/1LTI0ayu9qqwIsnHvUOvVkfm915kicyOu",
    "parent": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -46632,7 +46657,7 @@
    "name": "AC",
    "url": "https://drive.google.com/drive/folders/1XZsYjEIZJ6dvqNaOxYFyy0twXkqLqcxA",
    "parent": "1ldzveilXcp3OXpdKD9Qa4ynFiMyFtIyH",
-   "depth": 4,
+   "depth": 5,
    "folders": [],
    "files": [
     {
@@ -51821,7 +51846,7 @@
    "name": "CFD",
    "url": "https://drive.google.com/drive/folders/19Hn5pHJV4stHYcrlYuyd1fHGFT3OdF8N",
    "parent": "1fwiSkOvcxzl06OmX7FQaFJY_cTX1nDmf",
-   "depth": 5,
+   "depth": 6,
    "folders": [],
    "files": [
     {
@@ -53144,25 +53169,25 @@
     },
     {
      "id": "1Z672iJqPAacKNFPPMBXk_LSW0ifEAC2u",
-     "name": "AC",
+     "name": "AC تكييف",
      "url": "https://drive.google.com/drive/folders/1Z672iJqPAacKNFPPMBXk_LSW0ifEAC2u",
      "kind": "folder"
     },
     {
      "id": "14OvaCkmr2jMYBdGQcR7BWe7EL0W6OQ-7",
-     "name": "CFD",
+     "name": "CFD ديناميكا الموائع الحسابية",
      "url": "https://drive.google.com/drive/folders/14OvaCkmr2jMYBdGQcR7BWe7EL0W6OQ-7",
      "kind": "folder"
     },
     {
      "id": "1Ag4HLdGcwovyBTVwknfHjhgZhz3vUeWg",
-     "name": "Power Plants",
+     "name": "Power Plants محطات",
      "url": "https://drive.google.com/drive/folders/1Ag4HLdGcwovyBTVwknfHjhgZhz3vUeWg",
      "kind": "folder"
     },
     {
      "id": "1dvVTY0CZbSpSnUkaFBc8JAI348qpy5uu",
-     "name": "Turbo 2",
+     "name": "Turbo 2 آلات الموائع",
      "url": "https://drive.google.com/drive/folders/1dvVTY0CZbSpSnUkaFBc8JAI348qpy5uu",
      "kind": "folder"
     },
@@ -53173,21 +53198,9 @@
      "kind": "folder"
     },
     {
-     "id": "1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
-     "name": "النشره الاسبوعيه",
-     "url": "https://drive.google.com/drive/folders/1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
-     "kind": "folder"
-    },
-    {
-     "id": "19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
-     "name": "تجمعيات الفاينل",
-     "url": "https://drive.google.com/drive/folders/19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
-     "kind": "folder"
-    },
-    {
-     "id": "1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
-     "name": "تجميعه الميد ترم",
-     "url": "https://drive.google.com/drive/folders/1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
+     "id": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+     "name": "تجميعات",
+     "url": "https://drive.google.com/drive/folders/1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
      "kind": "folder"
     }
    ],
@@ -55345,7 +55358,7 @@
    "name": "شفوي",
    "url": "https://drive.google.com/drive/folders/1Rx1JAdNdOwzO6jtbK6y1LZ04ACKGkINt",
    "parent": "19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
-   "depth": 3,
+   "depth": 4,
    "folders": [],
    "files": [
     {
@@ -55464,6 +55477,193 @@
      "id": "1GfCjB1X6gm5y0G46cKSeT9KJlJ2Y8KFP/view",
      "name": "Air Conditioning Cycles Revision.mp4",
      "url": "https://drive.google.com/file/d/1GfCjB1X6gm5y0G46cKSeT9KJlJ2Y8KFP/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g": {
+   "id": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "name": "تجميعات",
+   "url": "https://drive.google.com/drive/folders/1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "parent": "1n9kpXbXSeMQN6Frh8oeJT4C7iNV5RJ9o",
+   "depth": 2,
+   "folders": [
+    {
+     "id": "1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
+     "name": "النشره الاسبوعيه",
+     "url": "https://drive.google.com/drive/folders/1ONL4R80gj56ua3tiB6svi2V2JeMqyuke",
+     "kind": "folder"
+    },
+    {
+     "id": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+     "name": "امتحانات",
+     "url": "https://drive.google.com/drive/folders/1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+     "kind": "folder"
+    },
+    {
+     "id": "19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
+     "name": "تجمعيات الفاينل",
+     "url": "https://drive.google.com/drive/folders/19-ZUzl24k2RPQPSK-DN1PwBj8rcq1teB",
+     "kind": "folder"
+    },
+    {
+     "id": "1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
+     "name": "تجميعه الميد ترم",
+     "url": "https://drive.google.com/drive/folders/1eaCf-E8ePOuedBSy2UhGXIdv8u2c_AGG",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm": {
+   "id": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "name": "امتحانات",
+   "url": "https://drive.google.com/drive/folders/1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "parent": "1D9NDuuBhQYHwyrlle4S-njEePql0KM9g",
+   "depth": 3,
+   "folders": [
+    {
+     "id": "1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl",
+     "name": "AC",
+     "url": "https://drive.google.com/drive/folders/1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl",
+     "kind": "folder"
+    },
+    {
+     "id": "19f9s7NyuUcXeY8x9S9A-8rCNl5dCkrgp",
+     "name": "CFD",
+     "url": "https://drive.google.com/drive/folders/19f9s7NyuUcXeY8x9S9A-8rCNl5dCkrgp",
+     "kind": "folder"
+    },
+    {
+     "id": "1NH6sVKpAbtvWCBbt9QoQaiI0e6Az3ms5",
+     "name": "Power Plants",
+     "url": "https://drive.google.com/drive/folders/1NH6sVKpAbtvWCBbt9QoQaiI0e6Az3ms5",
+     "kind": "folder"
+    },
+    {
+     "id": "10VPagfED2jNc16_mxyZA9xksli2GdAK3",
+     "name": "Turbo 2",
+     "url": "https://drive.google.com/drive/folders/10VPagfED2jNc16_mxyZA9xksli2GdAK3",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "19f9s7NyuUcXeY8x9S9A-8rCNl5dCkrgp": {
+   "id": "19f9s7NyuUcXeY8x9S9A-8rCNl5dCkrgp",
+   "name": "CFD",
+   "url": "https://drive.google.com/drive/folders/19f9s7NyuUcXeY8x9S9A-8rCNl5dCkrgp",
+   "parent": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "depth": 4,
+   "folders": [],
+   "files": []
+  },
+  "10VPagfED2jNc16_mxyZA9xksli2GdAK3": {
+   "id": "10VPagfED2jNc16_mxyZA9xksli2GdAK3",
+   "name": "Turbo 2",
+   "url": "https://drive.google.com/drive/folders/10VPagfED2jNc16_mxyZA9xksli2GdAK3",
+   "parent": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "depth": 4,
+   "folders": [],
+   "files": []
+  },
+  "1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl": {
+   "id": "1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl",
+   "name": "AC",
+   "url": "https://drive.google.com/drive/folders/1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl",
+   "parent": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "depth": 4,
+   "folders": [
+    {
+     "id": "1463F_uXmNuPhiXUAvXvC4QENsFV2w7EM",
+     "name": "Final",
+     "url": "https://drive.google.com/drive/folders/1463F_uXmNuPhiXUAvXvC4QENsFV2w7EM",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "1NH6sVKpAbtvWCBbt9QoQaiI0e6Az3ms5": {
+   "id": "1NH6sVKpAbtvWCBbt9QoQaiI0e6Az3ms5",
+   "name": "Power Plants",
+   "url": "https://drive.google.com/drive/folders/1NH6sVKpAbtvWCBbt9QoQaiI0e6Az3ms5",
+   "parent": "1vkoHkzZlSRzGjXdFFkFOslw0poTUzIYm",
+   "depth": 4,
+   "folders": [],
+   "files": []
+  },
+  "1463F_uXmNuPhiXUAvXvC4QENsFV2w7EM": {
+   "id": "1463F_uXmNuPhiXUAvXvC4QENsFV2w7EM",
+   "name": "Final",
+   "url": "https://drive.google.com/drive/folders/1463F_uXmNuPhiXUAvXvC4QENsFV2w7EM",
+   "parent": "1An5M3B59rTUgue-WIzjnb_0e6ZvCpVXl",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1HT80nIs2dVcAMAmSdYEXQ7GBh4uYEZuj/view",
+     "name": "final 2014 ac.pdf",
+     "url": "https://drive.google.com/file/d/1HT80nIs2dVcAMAmSdYEXQ7GBh4uYEZuj/view",
+     "kind": "file"
+    },
+    {
+     "id": "1iGEOMJNNCtLxsXOy02u8snCkUVcuZAsn/view",
+     "name": "final 2016 ac.pdf",
+     "url": "https://drive.google.com/file/d/1iGEOMJNNCtLxsXOy02u8snCkUVcuZAsn/view",
+     "kind": "file"
+    },
+    {
+     "id": "11Ta56Ng9Ous-ag2RPKNknfjRJhKQkPlD/view",
+     "name": "final 2017 ac.pdf",
+     "url": "https://drive.google.com/file/d/11Ta56Ng9Ous-ag2RPKNknfjRJhKQkPlD/view",
+     "kind": "file"
+    },
+    {
+     "id": "1235qTL7lHpA0MNuncz4IxBlKj7_7ZtVu/view",
+     "name": "final 2015 ac.pdf",
+     "url": "https://drive.google.com/file/d/1235qTL7lHpA0MNuncz4IxBlKj7_7ZtVu/view",
+     "kind": "file"
+    },
+    {
+     "id": "1UEpgJUbqvplO_g055TB8Yp9nWEsN17-s/view",
+     "name": "Final 2019 ac .pdf",
+     "url": "https://drive.google.com/file/d/1UEpgJUbqvplO_g055TB8Yp9nWEsN17-s/view",
+     "kind": "file"
+    },
+    {
+     "id": "1ffPAhXUZODGXq-nRFNliovY_-59BZ8ww/view",
+     "name": "Final 2020 ac.pdf",
+     "url": "https://drive.google.com/file/d/1ffPAhXUZODGXq-nRFNliovY_-59BZ8ww/view",
+     "kind": "file"
+    },
+    {
+     "id": "1hgFaRExv66XYt6Bsn1YDOQfucgKPg0L3/view",
+     "name": "Final 2022 ac.pdf",
+     "url": "https://drive.google.com/file/d/1hgFaRExv66XYt6Bsn1YDOQfucgKPg0L3/view",
+     "kind": "file"
+    },
+    {
+     "id": "18D_jzU5eiBNHWtv384m54bpM6fFUMe7n/view",
+     "name": "Final 2025 ac.pdf",
+     "url": "https://drive.google.com/file/d/18D_jzU5eiBNHWtv384m54bpM6fFUMe7n/view",
+     "kind": "file"
+    },
+    {
+     "id": "1tER6Kqpot5jVKMnvY0c6w1AQQilP-bge/view",
+     "name": "Final 2026 ac 1.jpg",
+     "url": "https://drive.google.com/file/d/1tER6Kqpot5jVKMnvY0c6w1AQQilP-bge/view",
+     "kind": "file"
+    },
+    {
+     "id": "1FUSNUlGx7iZQllS9xqfbpqi6wmmwZwxy/view",
+     "name": "Final 2026 ac 2.jpg",
+     "url": "https://drive.google.com/file/d/1FUSNUlGx7iZQllS9xqfbpqi6wmmwZwxy/view",
+     "kind": "file"
+    },
+    {
+     "id": "1XXt_QjTGEemplDTSKLGwGdcDktjaV1fL/view",
+     "name": "Final 2027 ac.pdf",
+     "url": "https://drive.google.com/file/d/1XXt_QjTGEemplDTSKLGwGdcDktjaV1fL/view",
      "kind": "file"
     }
    ]
