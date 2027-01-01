@@ -32250,6 +32250,12 @@
    ],
    "files": [
     {
+     "id": "1WmBrfkmvFtNEjphKihxMe_usTtC4mLZM/view",
+     "name": "Final_Revision_Power_Plants (1).pdf",
+     "url": "https://drive.google.com/file/d/1WmBrfkmvFtNEjphKihxMe_usTtC4mLZM/view",
+     "kind": "file"
+    },
+    {
      "id": "1FNVfSQxYyZrtbceN3ExBCbhGB5LyKN-w/view",
      "name": "ملخص نظري الاربع دكاترة.pdf",
      "url": "https://drive.google.com/file/d/1FNVfSQxYyZrtbceN3ExBCbhGB5LyKN-w/view",
@@ -33388,12 +33394,6 @@
      "name": "Sec 2 power Plant .pdf",
      "url": "https://drive.google.com/file/d/15-RWMm_JKOWnOmGjUZgwnUqzxwT05FJP/view",
      "kind": "file"
-    },
-    {
-     "id": "1hhEn6dYG0kJHI9g1Qagy1fQaNcojvil3/view",
-     "name": "سكشن ١ م أكمل 2027 .pdf",
-     "url": "https://drive.google.com/file/d/1hhEn6dYG0kJHI9g1Qagy1fQaNcojvil3/view",
-     "kind": "file"
     }
    ]
   },
@@ -33568,7 +33568,7 @@
    "folders": [
     {
      "id": "1wIuSDjaPnBK7WkP9nMBYcnlbK4d2AQ2B",
-     "name": "جديد",
+     "name": "2027",
      "url": "https://drive.google.com/drive/folders/1wIuSDjaPnBK7WkP9nMBYcnlbK4d2AQ2B",
      "kind": "folder"
     },
@@ -47468,6 +47468,12 @@
      "id": "1bE5glvu9GSXcT2lTdib2kSw2ulofC2iP/view",
      "name": "Power plant part 2.mp4",
      "url": "https://drive.google.com/file/d/1bE5glvu9GSXcT2lTdib2kSw2ulofC2iP/view",
+     "kind": "file"
+    },
+    {
+     "id": "1hhEn6dYG0kJHI9g1Qagy1fQaNcojvil3/view",
+     "name": "سكشن ١ م أكمل 2027 .pdf",
+     "url": "https://drive.google.com/file/d/1hhEn6dYG0kJHI9g1Qagy1fQaNcojvil3/view",
      "kind": "file"
     }
    ]
