@@ -11259,6 +11259,12 @@
      "kind": "folder"
     },
     {
+     "id": "1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
+     "name": "Exams",
+     "url": "https://drive.google.com/drive/folders/1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
+     "kind": "folder"
+    },
+    {
      "id": "1HflHyQpcAydCGcjtIXZXDRCu1pEu4NUY",
      "name": "PDF",
      "url": "https://drive.google.com/drive/folders/1HflHyQpcAydCGcjtIXZXDRCu1pEu4NUY",
@@ -11280,12 +11286,6 @@
      "id": "1RtplhM_6K4b5a4E8Tqo5N2vzX4YFaZG4",
      "name": "أخري",
      "url": "https://drive.google.com/drive/folders/1RtplhM_6K4b5a4E8Tqo5N2vzX4YFaZG4",
-     "kind": "folder"
-    },
-    {
-     "id": "12APXA2UpiAQOSESLoTozekKfIfb0mDsv",
-     "name": "امتحانات سابقه",
-     "url": "https://drive.google.com/drive/folders/12APXA2UpiAQOSESLoTozekKfIfb0mDsv",
      "kind": "folder"
     },
     {
@@ -11913,6 +11913,12 @@
    "parent": "14OvaCkmr2jMYBdGQcR7BWe7EL0W6OQ-7",
    "depth": 3,
    "folders": [
+    {
+     "id": "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+     "name": "CFD Board",
+     "url": "https://drive.google.com/drive/folders/1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+     "kind": "folder"
+    },
     {
      "id": "1xmlZfH2EGNgi0lg7wZFQKkR-Lrc4Sel9",
      "name": "د محمد برعي",
@@ -32250,9 +32256,9 @@
    ],
    "files": [
     {
-     "id": "1WmBrfkmvFtNEjphKihxMe_usTtC4mLZM/view",
-     "name": "Final_Revision_Power_Plants (1).pdf",
-     "url": "https://drive.google.com/file/d/1WmBrfkmvFtNEjphKihxMe_usTtC4mLZM/view",
+     "id": "1d-6BqXRb_57Q_rqVwgN9W5n6RJP7iekD/view",
+     "name": "Final_Revision_Power_Plants (3).pdf",
+     "url": "https://drive.google.com/file/d/1d-6BqXRb_57Q_rqVwgN9W5n6RJP7iekD/view",
      "kind": "file"
     },
     {
@@ -32458,18 +32464,18 @@
    "id": "1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
    "name": "امتحانات",
    "url": "https://drive.google.com/drive/folders/1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
-   "parent": "12APXA2UpiAQOSESLoTozekKfIfb0mDsv",
-   "depth": 4,
+   "parent": "1Z672iJqPAacKNFPPMBXk_LSW0ifEAC2u",
+   "depth": 3,
    "folders": [
     {
      "id": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
-     "name": "فاينل",
+     "name": "Final",
      "url": "https://drive.google.com/drive/folders/19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
      "kind": "folder"
     },
     {
      "id": "1VCMHWaVzAoFo_G0q6-8g1mtIDtdBbw4C",
-     "name": "ميد",
+     "name": "Mid",
      "url": "https://drive.google.com/drive/folders/1VCMHWaVzAoFo_G0q6-8g1mtIDtdBbw4C",
      "kind": "folder"
     }
@@ -46244,7 +46250,7 @@
    "name": "ميد",
    "url": "https://drive.google.com/drive/folders/1VCMHWaVzAoFo_G0q6-8g1mtIDtdBbw4C",
    "parent": "1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
-   "depth": 5,
+   "depth": 4,
    "folders": [],
    "files": [
     {
@@ -46364,76 +46370,40 @@
    "name": "فاينل",
    "url": "https://drive.google.com/drive/folders/19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
    "parent": "1VV8Z3yMNABawpyGpKir_g_jT3Ik10iE8",
-   "depth": 5,
-   "folders": [],
-   "files": [
+   "depth": 4,
+   "folders": [
     {
-     "id": "1q80DM-INrr08kvFcpdu6PPURPqadOLYu/view",
-     "name": "final 2014 ac.pdf",
-     "url": "https://drive.google.com/file/d/1q80DM-INrr08kvFcpdu6PPURPqadOLYu/view",
-     "kind": "file"
+     "id": "1sSNB6OLFxLFM1LPuHSOaImGENFeB_zwL",
+     "name": "2014-2020",
+     "url": "https://drive.google.com/drive/folders/1sSNB6OLFxLFM1LPuHSOaImGENFeB_zwL",
+     "kind": "folder"
     },
     {
-     "id": "194aBbff-KaR5yY1F2bNyO5e5ZS1c9ggd/view",
-     "name": "final 2016 ac.pdf",
-     "url": "https://drive.google.com/file/d/194aBbff-KaR5yY1F2bNyO5e5ZS1c9ggd/view",
-     "kind": "file"
+     "id": "1L4UKfVlB8W-PA7qwmP5VcFd_2ubykDIM",
+     "name": "2022",
+     "url": "https://drive.google.com/drive/folders/1L4UKfVlB8W-PA7qwmP5VcFd_2ubykDIM",
+     "kind": "folder"
     },
     {
-     "id": "1ipsK9c_3vJyTBhgVf4nS2ZnoC31Kfp5x/view",
-     "name": "final 2017 ac.pdf",
-     "url": "https://drive.google.com/file/d/1ipsK9c_3vJyTBhgVf4nS2ZnoC31Kfp5x/view",
-     "kind": "file"
+     "id": "1XC0EdoZVsQCnv7P2Ny8Y0fpQ8r6t-adH",
+     "name": "2025",
+     "url": "https://drive.google.com/drive/folders/1XC0EdoZVsQCnv7P2Ny8Y0fpQ8r6t-adH",
+     "kind": "folder"
     },
     {
-     "id": "1jgAgKzIDpenVQaRLIzdfQfTsAmSxNIFu/view",
-     "name": "final 2015 ac.pdf",
-     "url": "https://drive.google.com/file/d/1jgAgKzIDpenVQaRLIzdfQfTsAmSxNIFu/view",
-     "kind": "file"
+     "id": "18GUsdlZAnHD-N8ZkXQeK0rqRQfC54mJN",
+     "name": "2026",
+     "url": "https://drive.google.com/drive/folders/18GUsdlZAnHD-N8ZkXQeK0rqRQfC54mJN",
+     "kind": "folder"
     },
     {
-     "id": "1HAssUYRMZ0TCv5RSWS2lj9Dc5lsm9E4r/view",
-     "name": "Final 2019 ac .pdf",
-     "url": "https://drive.google.com/file/d/1HAssUYRMZ0TCv5RSWS2lj9Dc5lsm9E4r/view",
-     "kind": "file"
-    },
-    {
-     "id": "14ArnC6L54HDdYgcaHot-lQc-nONIYVtM/view",
-     "name": "Final 2020 ac.pdf",
-     "url": "https://drive.google.com/file/d/14ArnC6L54HDdYgcaHot-lQc-nONIYVtM/view",
-     "kind": "file"
-    },
-    {
-     "id": "1vg_0fHDkPaIyIUCV-S18yMOIGqdD5Swp/view",
-     "name": "Final 2022 ac.pdf",
-     "url": "https://drive.google.com/file/d/1vg_0fHDkPaIyIUCV-S18yMOIGqdD5Swp/view",
-     "kind": "file"
-    },
-    {
-     "id": "1dDiB5ahs_d70hs6fMoX1rQdL_dQoiIge/view",
-     "name": "Final 2025 ac.pdf",
-     "url": "https://drive.google.com/file/d/1dDiB5ahs_d70hs6fMoX1rQdL_dQoiIge/view",
-     "kind": "file"
-    },
-    {
-     "id": "1eBjbmaOw3CrwIWQZt4Co2Un8bYC8P7f7/view",
-     "name": "Final 2026 ac 1.jpg",
-     "url": "https://drive.google.com/file/d/1eBjbmaOw3CrwIWQZt4Co2Un8bYC8P7f7/view",
-     "kind": "file"
-    },
-    {
-     "id": "144Cy7Ou2hcocMQFTDVoLi7Q6-xy7S5I9/view",
-     "name": "Final 2026 ac 2.jpg",
-     "url": "https://drive.google.com/file/d/144Cy7Ou2hcocMQFTDVoLi7Q6-xy7S5I9/view",
-     "kind": "file"
-    },
-    {
-     "id": "1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
-     "name": "Final 2027 ac.pdf",
-     "url": "https://drive.google.com/file/d/1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
-     "kind": "file"
+     "id": "1NUrLfLoWq7BT82_Vfv6AKJkNumm42prv",
+     "name": "2027",
+     "url": "https://drive.google.com/drive/folders/1NUrLfLoWq7BT82_Vfv6AKJkNumm42prv",
+     "kind": "folder"
     }
-   ]
+   ],
+   "files": []
   },
   "1WfCyauSQbskO81FNEglL739ae65RVowF": {
    "id": "1WfCyauSQbskO81FNEglL739ae65RVowF",
@@ -55670,6 +55640,258 @@
      "id": "1XXt_QjTGEemplDTSKLGwGdcDktjaV1fL/view",
      "name": "Final 2027 ac.pdf",
      "url": "https://drive.google.com/file/d/1XXt_QjTGEemplDTSKLGwGdcDktjaV1fL/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1L4UKfVlB8W-PA7qwmP5VcFd_2ubykDIM": {
+   "id": "1L4UKfVlB8W-PA7qwmP5VcFd_2ubykDIM",
+   "name": "2022",
+   "url": "https://drive.google.com/drive/folders/1L4UKfVlB8W-PA7qwmP5VcFd_2ubykDIM",
+   "parent": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1vg_0fHDkPaIyIUCV-S18yMOIGqdD5Swp/view",
+     "name": "Final 2022 ac.pdf",
+     "url": "https://drive.google.com/file/d/1vg_0fHDkPaIyIUCV-S18yMOIGqdD5Swp/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1XC0EdoZVsQCnv7P2Ny8Y0fpQ8r6t-adH": {
+   "id": "1XC0EdoZVsQCnv7P2Ny8Y0fpQ8r6t-adH",
+   "name": "2025",
+   "url": "https://drive.google.com/drive/folders/1XC0EdoZVsQCnv7P2Ny8Y0fpQ8r6t-adH",
+   "parent": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1dDiB5ahs_d70hs6fMoX1rQdL_dQoiIge/view",
+     "name": "Final 2025 ac.pdf",
+     "url": "https://drive.google.com/file/d/1dDiB5ahs_d70hs6fMoX1rQdL_dQoiIge/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc": {
+   "id": "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+   "name": "CFD Board",
+   "url": "https://drive.google.com/drive/folders/1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+   "parent": "122QVW-WkF-Ot9FXdd5WPUR6dH64xUpZw",
+   "depth": 4,
+   "folders": [
+    {
+     "id": "1JTmmalEvGAUcc12_nC6h9XAoIwZEwXuG",
+     "name": "Dr. Bora3y",
+     "url": "https://drive.google.com/drive/folders/1JTmmalEvGAUcc12_nC6h9XAoIwZEwXuG",
+     "kind": "folder"
+    },
+    {
+     "id": "1w0CiEf57C0P5Mwqlgnytt_TTTEDCZPvj",
+     "name": "Dr. Islam Seif",
+     "url": "https://drive.google.com/drive/folders/1w0CiEf57C0P5Mwqlgnytt_TTTEDCZPvj",
+     "kind": "folder"
+    },
+    {
+     "id": "1pZtDxvJO3p47RS0VkivGmlBi4CrubkH6",
+     "name": "Dr. Moufreh",
+     "url": "https://drive.google.com/drive/folders/1pZtDxvJO3p47RS0VkivGmlBi4CrubkH6",
+     "kind": "folder"
+    }
+   ],
+   "files": []
+  },
+  "18GUsdlZAnHD-N8ZkXQeK0rqRQfC54mJN": {
+   "id": "18GUsdlZAnHD-N8ZkXQeK0rqRQfC54mJN",
+   "name": "2026",
+   "url": "https://drive.google.com/drive/folders/18GUsdlZAnHD-N8ZkXQeK0rqRQfC54mJN",
+   "parent": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1eBjbmaOw3CrwIWQZt4Co2Un8bYC8P7f7/view",
+     "name": "Final 2026 ac 1.jpg",
+     "url": "https://drive.google.com/file/d/1eBjbmaOw3CrwIWQZt4Co2Un8bYC8P7f7/view",
+     "kind": "file"
+    },
+    {
+     "id": "144Cy7Ou2hcocMQFTDVoLi7Q6-xy7S5I9/view",
+     "name": "Final 2026 ac 2.jpg",
+     "url": "https://drive.google.com/file/d/144Cy7Ou2hcocMQFTDVoLi7Q6-xy7S5I9/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1sSNB6OLFxLFM1LPuHSOaImGENFeB_zwL": {
+   "id": "1sSNB6OLFxLFM1LPuHSOaImGENFeB_zwL",
+   "name": "2014-2020",
+   "url": "https://drive.google.com/drive/folders/1sSNB6OLFxLFM1LPuHSOaImGENFeB_zwL",
+   "parent": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1q80DM-INrr08kvFcpdu6PPURPqadOLYu/view",
+     "name": "final 2014 ac.pdf",
+     "url": "https://drive.google.com/file/d/1q80DM-INrr08kvFcpdu6PPURPqadOLYu/view",
+     "kind": "file"
+    },
+    {
+     "id": "194aBbff-KaR5yY1F2bNyO5e5ZS1c9ggd/view",
+     "name": "final 2016 ac.pdf",
+     "url": "https://drive.google.com/file/d/194aBbff-KaR5yY1F2bNyO5e5ZS1c9ggd/view",
+     "kind": "file"
+    },
+    {
+     "id": "1ipsK9c_3vJyTBhgVf4nS2ZnoC31Kfp5x/view",
+     "name": "final 2017 ac.pdf",
+     "url": "https://drive.google.com/file/d/1ipsK9c_3vJyTBhgVf4nS2ZnoC31Kfp5x/view",
+     "kind": "file"
+    },
+    {
+     "id": "1jgAgKzIDpenVQaRLIzdfQfTsAmSxNIFu/view",
+     "name": "final 2015 ac.pdf",
+     "url": "https://drive.google.com/file/d/1jgAgKzIDpenVQaRLIzdfQfTsAmSxNIFu/view",
+     "kind": "file"
+    },
+    {
+     "id": "1HAssUYRMZ0TCv5RSWS2lj9Dc5lsm9E4r/view",
+     "name": "Final 2019 ac .pdf",
+     "url": "https://drive.google.com/file/d/1HAssUYRMZ0TCv5RSWS2lj9Dc5lsm9E4r/view",
+     "kind": "file"
+    },
+    {
+     "id": "14ArnC6L54HDdYgcaHot-lQc-nONIYVtM/view",
+     "name": "Final 2020 ac.pdf",
+     "url": "https://drive.google.com/file/d/14ArnC6L54HDdYgcaHot-lQc-nONIYVtM/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1NUrLfLoWq7BT82_Vfv6AKJkNumm42prv": {
+   "id": "1NUrLfLoWq7BT82_Vfv6AKJkNumm42prv",
+   "name": "2027",
+   "url": "https://drive.google.com/drive/folders/1NUrLfLoWq7BT82_Vfv6AKJkNumm42prv",
+   "parent": "19Sjr4CnZtvwaO1WzP3T4PzB-_v-e924Y",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1NZd3tvB76jQD982W2d9zEcJ_GMm7IFmr/view",
+     "name": "AC Final 2027.pdf",
+     "url": "https://drive.google.com/file/d/1NZd3tvB76jQD982W2d9zEcJ_GMm7IFmr/view",
+     "kind": "file"
+    },
+    {
+     "id": "1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
+     "name": "Final 2027 ac.pdf",
+     "url": "https://drive.google.com/file/d/1BB7zMOZ926JWhXzEf8mXoSYKSxQMsg5S/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1pZtDxvJO3p47RS0VkivGmlBi4CrubkH6": {
+   "id": "1pZtDxvJO3p47RS0VkivGmlBi4CrubkH6",
+   "name": "Dr. Moufreh",
+   "url": "https://drive.google.com/drive/folders/1pZtDxvJO3p47RS0VkivGmlBi4CrubkH6",
+   "parent": "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1eBLV_2BDuk-MljHFWudzoPfob34MBtGh/view",
+     "name": "Lec1.pdf",
+     "url": "https://drive.google.com/file/d/1eBLV_2BDuk-MljHFWudzoPfob34MBtGh/view",
+     "kind": "file"
+    },
+    {
+     "id": "10lw3Rl0BrjWd0qU7483cFFBHUDi-yVfE/view",
+     "name": "Lec2.pdf",
+     "url": "https://drive.google.com/file/d/10lw3Rl0BrjWd0qU7483cFFBHUDi-yVfE/view",
+     "kind": "file"
+    },
+    {
+     "id": "1r8-njuPkxffnY3sSSPGnPxRc8AWpRv2F/view",
+     "name": "Lec3.pdf",
+     "url": "https://drive.google.com/file/d/1r8-njuPkxffnY3sSSPGnPxRc8AWpRv2F/view",
+     "kind": "file"
+    },
+    {
+     "id": "1GmSilao3xhPvuK-7IaK7KyvcVdwgvP5m/view",
+     "name": "Lec4.pdf",
+     "url": "https://drive.google.com/file/d/1GmSilao3xhPvuK-7IaK7KyvcVdwgvP5m/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1JTmmalEvGAUcc12_nC6h9XAoIwZEwXuG": {
+   "id": "1JTmmalEvGAUcc12_nC6h9XAoIwZEwXuG",
+   "name": "Dr. Bora3y",
+   "url": "https://drive.google.com/drive/folders/1JTmmalEvGAUcc12_nC6h9XAoIwZEwXuG",
+   "parent": "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1CytMj7DQBemWBBDvHbL0jenipX0WkcfU/view",
+     "name": "Lec10.pdf",
+     "url": "https://drive.google.com/file/d/1CytMj7DQBemWBBDvHbL0jenipX0WkcfU/view",
+     "kind": "file"
+    },
+    {
+     "id": "1a7zE1TQ2f8YDk1e912AX7o4j3SXNMjdE/view",
+     "name": "Lec11.pdf",
+     "url": "https://drive.google.com/file/d/1a7zE1TQ2f8YDk1e912AX7o4j3SXNMjdE/view",
+     "kind": "file"
+    },
+    {
+     "id": "1b1ThdP2l2D4oTVRgz-QFWitWTMMTpCIz/view",
+     "name": "Lec12.pdf",
+     "url": "https://drive.google.com/file/d/1b1ThdP2l2D4oTVRgz-QFWitWTMMTpCIz/view",
+     "kind": "file"
+    },
+    {
+     "id": "12lWJlCJ9lzWojTE-8X-GOnHXBCHxsrfP/view",
+     "name": "Lec9.pdf",
+     "url": "https://drive.google.com/file/d/12lWJlCJ9lzWojTE-8X-GOnHXBCHxsrfP/view",
+     "kind": "file"
+    }
+   ]
+  },
+  "1w0CiEf57C0P5Mwqlgnytt_TTTEDCZPvj": {
+   "id": "1w0CiEf57C0P5Mwqlgnytt_TTTEDCZPvj",
+   "name": "Dr. Islam Seif",
+   "url": "https://drive.google.com/drive/folders/1w0CiEf57C0P5Mwqlgnytt_TTTEDCZPvj",
+   "parent": "1YOBIYFisqokaym0CIA6va9f6ahMTYBoc",
+   "depth": 5,
+   "folders": [],
+   "files": [
+    {
+     "id": "1MAztXDsrLrt-yPGv3zdLmkFq5FRfT5qq/view",
+     "name": "Lec5.pdf",
+     "url": "https://drive.google.com/file/d/1MAztXDsrLrt-yPGv3zdLmkFq5FRfT5qq/view",
+     "kind": "file"
+    },
+    {
+     "id": "1aJvbWzo2IGL8-ijiNLH0v4w_DaC1E_G-/view",
+     "name": "Lec6.pdf",
+     "url": "https://drive.google.com/file/d/1aJvbWzo2IGL8-ijiNLH0v4w_DaC1E_G-/view",
+     "kind": "file"
+    },
+    {
+     "id": "1WxlMG5HqLDH_gkd0-vIVGIGAe7YoqRvf/view",
+     "name": "Lec7.pdf",
+     "url": "https://drive.google.com/file/d/1WxlMG5HqLDH_gkd0-vIVGIGAe7YoqRvf/view",
+     "kind": "file"
+    },
+    {
+     "id": "1cc8vTvA2iWU2DJl4j3EIQRJoiFx5F5E8/view",
+     "name": "Lec8.pdf",
+     "url": "https://drive.google.com/file/d/1cc8vTvA2iWU2DJl4j3EIQRJoiFx5F5E8/view",
      "kind": "file"
     }
    ]
